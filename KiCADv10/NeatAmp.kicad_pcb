@@ -49356,7 +49356,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "b913f12a-daa5-43a0-8fe4-5fdb8a38d9e2")
-		(at 157.4 37.4)
+		(at 140.5 41)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP4"
@@ -73963,17 +73963,6 @@
 			)
 		)
 	)
-	(gr_arc
-		(start 61.714 30.605)
-		(mid 63.053107 27.372107)
-		(end 66.286 26.033)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "1e9e81af-8e6a-4ea4-a652-a0bb2835fe50")
-	)
 	(gr_poly
 		(pts
 			(xy 119.826475 144.141376) (xy 119.845517 144.151567) (xy 119.845517 144.165988) (xy 119.845517 144.18041)
@@ -75174,15 +75163,16 @@
 		(layer "F.Mask")
 		(uuid "421c60f9-1abd-44a0-b6be-f24f2ee3e68d")
 	)
-	(gr_line
-		(start 66.286 26.033)
-		(end 133 26.033)
+	(gr_arc
+		(start 61.714 30.605)
+		(mid 63.053107 27.372107)
+		(end 66.286 26.033)
 		(stroke
 			(width 0.3)
 			(type dash)
 		)
 		(layer "Dwgs.User")
-		(uuid "3dde6816-2fd6-4cfa-a57d-23d0c4197408")
+		(uuid "1e9e81af-8e6a-4ea4-a652-a0bb2835fe50")
 	)
 	(gr_line
 		(start 61.714 97)
@@ -75193,6 +75183,16 @@
 		)
 		(layer "Dwgs.User")
 		(uuid "8c19ca21-2f9f-45f9-a03b-7e32e49e3030")
+	)
+	(gr_line
+		(start 66.286 26.033)
+		(end 133 26.033)
+		(stroke
+			(width 0.3)
+			(type dash)
+		)
+		(layer "Dwgs.User")
+		(uuid "3dde6816-2fd6-4cfa-a57d-23d0c4197408")
 	)
 	(gr_line
 		(start 111.4 44.8)
