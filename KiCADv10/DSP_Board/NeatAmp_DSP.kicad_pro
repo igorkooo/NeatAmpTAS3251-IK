@@ -857,15 +857,42 @@
         "filename": "NeatAmp_DSP.kicad_sch",
         "name": "NeatAmp_DSP",
         "uuid": "59d97e0d-9fd2-4c25-8670-f1881c68671c"
+      },
+      {
+        "filename": "dsp.kicad_sch",
+        "name": "DSP",
+        "uuid": "9b127a6f-fcad-44e2-9f4e-d9af913ff362"
+      },
+      {
+        "filename": "power.kicad_sch",
+        "name": "Power",
+        "uuid": "a6c56bee-b168-4096-9723-2e00c0835c39"
+      },
+      {
+        "filename": "usbc.kicad_sch",
+        "name": "USBC",
+        "uuid": "bee4e1e9-07d5-4ca8-9515-20605b7f5151"
       }
     ],
-    "used_designators": "#PWR1-2,#PWR14,#PWR117,#PWR160,#PWR163,#PWR175,#PWR231,#PWR249,#PWR251,C70,C77,C79,C108-109,R7,R43-45,R52-55,TP28-29",
+    "used_designators": "#PWR1-15,#PWR19-26,#PWR117,#PWR160,#PWR163,#PWR175,#PWR231,#PWR249,#PWR251,C2-12,C70,C77,C79,C108-109,CN1,CN4-5,R1-7,R43-45,R52-55,TP28-29,U1-3,U5,U7-9,Y1",
     "variants": []
   },
   "sheets": [
     [
       "59d97e0d-9fd2-4c25-8670-f1881c68671c",
       "NeatAmp_DSP"
+    ],
+    [
+      "9b127a6f-fcad-44e2-9f4e-d9af913ff362",
+      "DSP"
+    ],
+    [
+      "a6c56bee-b168-4096-9723-2e00c0835c39",
+      "Power"
+    ],
+    [
+      "bee4e1e9-07d5-4ca8-9515-20605b7f5151",
+      "USBC"
     ]
   ],
   "text_variables": {},
