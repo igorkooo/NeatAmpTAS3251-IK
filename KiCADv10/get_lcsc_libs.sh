@@ -74,3 +74,5 @@ easyeda2kicad --full --lcsc_id=C42431808 --output libs/easyeda2kicad --overwrite
 easyeda2kicad --full --lcsc_id=C654414 --output libs/easyeda2kicad --overwrite || echo 'FAILED C654414'
 easyeda2kicad --full --lcsc_id=C2071044 --output libs/easyeda2kicad --overwrite || echo 'FAILED C2071044'
 easyeda2kicad --full --lcsc_id=C6617472 --output libs/easyeda2kicad --overwrite || echo 'FAILED C6617472'
+easyeda2kicad --full --lcsc_id=C17427482 --output libs/easyeda2kicad --overwrite || echo 'FAILED C17427482'
+easyeda2kicad --full --lcsc_id=C83420 --output libs/easyeda2kicad --overwrite || echo 'FAILED C83420'

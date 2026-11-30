@@ -22091,7 +22091,7 @@
 	(footprint "easyeda2kicad:C1206"
 		(layer "F.Cu")
 		(uuid "4acf5276-fc21-48ba-aa7f-85a391a57d69")
-		(at 124.477593 35.09 90)
+		(at 124.477593 36.4 90)
 		(property "Reference" "C28"
 			(at -3.585 -0.477593 0)
 			(layer "F.SilkS")
@@ -27071,7 +27071,7 @@
 	(footprint "easyeda2kicad:CONN-TH_B2B-XH-A-LF-SN"
 		(layer "F.Cu")
 		(uuid "62e4763b-1636-4bad-9c67-2dca4ea94f68")
-		(at 121.5 29 180)
+		(at 113.5 29 180)
 		(property "Reference" "CN5"
 			(at 5.5 1.5 0)
 			(layer "F.SilkS")
@@ -32936,7 +32936,7 @@
 	(footprint "easyeda2kicad:C1206"
 		(layer "F.Cu")
 		(uuid "7d494cad-5609-40ba-85f7-4f09c1b80f8e")
-		(at 122 35.09 90)
+		(at 122 36.4 90)
 		(property "Reference" "C27"
 			(at -3.41 -2.5 0)
 			(layer "F.SilkS")
@@ -38335,7 +38335,7 @@
 	(footprint "NeatAmp_custom:MountingHole_3.2mm_M3_Pad_7mm"
 		(layer "F.Cu")
 		(uuid "90754572-b89e-4a07-b134-feaf73377eee")
-		(at 113 30)
+		(at 121.5 30)
 		(descr "M3 mounting hole, 3.2 mm plated drill, 7 mm pad (as on the EasyEDA MainBoard)")
 		(tags "mounting hole M3 pad")
 		(property "Reference" "MH5"
@@ -55004,7 +55004,7 @@
 	(footprint "easyeda2kicad:C1206"
 		(layer "F.Cu")
 		(uuid "d071dd2b-ccea-4285-adad-a247be090612")
-		(at 119.522408 35.09 90)
+		(at 119.522408 36.4 90)
 		(property "Reference" "C26"
 			(at -4.91 2.477592 0)
 			(layer "F.SilkS")
@@ -64668,7 +64668,7 @@
 	(footprint "easyeda2kicad:C1206"
 		(layer "F.Cu")
 		(uuid "f076fbfd-84c5-4901-a8d2-99a59812253e")
-		(at 117.044816 35.09 90)
+		(at 117.044816 36.4 90)
 		(property "Reference" "C25"
 			(at -4.41 0.455184 0)
 			(layer "F.SilkS")

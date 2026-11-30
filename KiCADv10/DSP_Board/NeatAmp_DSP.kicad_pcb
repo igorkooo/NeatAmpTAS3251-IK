@@ -607,7 +607,7 @@
 	(footprint "easyeda2kicad:USB-C_SMD-TYPE-C-31-M-12_1"
 		(layer "F.Cu")
 		(uuid "34ad0553-e10f-4f1a-9666-2b1b394360b3")
-		(at 67.03 80.75 -90)
+		(at 66.3368 75.131199 -90)
 		(property "Reference" "CN4"
 			(at 0 -6.474 90)
 			(layer "F.SilkS")
@@ -1220,7 +1220,7 @@
 	(footprint "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
 		(layer "F.Cu")
 		(uuid "3dbfcdbf-08f1-418e-a11a-d290088a8cd4")
-		(at 102.75 30)
+		(at 111.5 30)
 		(property "Reference" "CN1"
 			(at 7.81 -2.555 0)
 			(layer "F.SilkS")
@@ -3467,7 +3467,7 @@
 	(footprint "NeatAmp_custom:MountingHole_3.2mm_M3_Pad_7mm"
 		(layer "F.Cu")
 		(uuid "b7e1ea1a-8cc1-4753-b603-4f6010e0d160")
-		(at 113 30)
+		(at 121.5 30)
 		(descr "M3 mounting hole, 3.2 mm plated drill, 7 mm pad (as on the EasyEDA MainBoard)")
 		(tags "mounting hole M3 pad")
 		(property "Reference" "MH2"
@@ -5090,7 +5090,7 @@
 		(uuid "138ca50f-cb44-4eff-b955-e1cdba99fd47")
 	)
 	(gr_text "CN1 PWR <- CN6"
-		(at 103 36 0)
+		(at 111.5 36 0)
 		(layer "F.SilkS")
 		(uuid "58d1d84c-e786-4a78-8541-f28012a51521")
 		(effects
@@ -5112,7 +5112,7 @@
 		)
 	)
 	(gr_text "CN3 I2S -> CN8"
-		(at 125.5 36 90)
+		(at 118.5 40.5 0)
 		(layer "F.SilkS")
 		(uuid "6566cc7d-4f0c-41fe-bc9b-b8ac44190642")
 		(effects
@@ -5134,7 +5134,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Mounted on 3x M3 standoffs (15-20 mm) above NeatAmp main board.\nSame XY coordinates as NeatAmp.kicad_pcb. Bottom side: no parts.\nKeep 1 mm from heatsink (x>=113.4 below y 45.8)."
+	(gr_text "Mounted on 4x M3 standoffs (15-20 mm) above NeatAmp main board.\nSame XY coordinates as NeatAmp.kicad_pcb. Bottom side: no parts.\nKeep 1 mm from heatsink (x>=113.4 below y 45.8)."
 		(at 61.5 97 0)
 		(layer "Cmts.User")
 		(uuid "f6635b6d-fe6e-43c7-b617-eab68ce6db4f")
