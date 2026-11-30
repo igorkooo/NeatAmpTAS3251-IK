@@ -15,8 +15,9 @@ buck + LDO rails derived from it supply everything else, and USB-C powers the di
 programming.
 
 This README describes **V1.3**, the current design (KiCad 10, layout in progress).
-It also explains how to bring the V1.0/V1.1 prototype boards as close to V1.3 as
-possible.
+The V1.0/V1.1 prototype boards (rework and tests) are covered in [Readme1.0.md](Readme1.0.md),
+and the stacked DSP board (ADAU1466 + XU316 USB audio) in its own
+[DSP board README](KiCADv10/DSP_Board/README.md).
 
 ---
 
@@ -26,7 +27,8 @@ possible.
 - [Project status](#project-status)
 - [Documentation map](#documentation-map)
 - [What's new in V1.3](#whats-new-in-v13)
-- [Upgrading V1.0/V1.1 boards towards V1.3](#upgrading-v10v11-boards-towards-v13)
+- [V1.0/V1.1 boards: rework and tests](#v10v11-boards-rework-and-tests) → [Readme1.0.md](Readme1.0.md)
+- [DSP board](#dsp-board) → [DSP board README](KiCADv10/DSP_Board/README.md)
 - [Building a V1.3 board](#building-a-v13-board)
 - [Hardware description](#hardware-description)
   - [Power supply](#power-supply)
@@ -51,7 +53,7 @@ possible.
 | Output filter | 10 µH + 1.05 µF film caps per leg (f₀ ≈ 49 kHz). Footprints for MA5172-AE (THT; 7 µH MA5173-AE is the same family) and Coilcraft XGL1712 (SMD) |
 | Supply | One external **35 V** supply (Mean Well UHP-500-36, trimmed). USB-C 5 V for the digital side only |
 | Controller | ESP32-S3-WROOM-1U-N8R8 (Wi-Fi, 8 MB flash, 8 MB Octal PSRAM), firmware in [`tas/`](tas/README.md) |
-| DSP | ADAU1466 ready: I²S connector, supply and I²C prepared |
+| DSP | Stacked DSP board (ADAU1466 + XU316 USB audio) on CN6/CN7/CN8, see the [DSP board README](KiCADv10/DSP_Board/README.md) |
 | Protection | 5 A slow-blow fuse, reverse-polarity P-FET, 36 V TVS, pop-free power sequencing with PVDD monitoring |
 | Cooling | ATS heatsink designed for TI's TAS3251EVM, bonded to board GND |
 | PCB | 161.55 × 124.43 mm, 4 layers, 2 oz outer copper, JLCPCB assembled (top side) |
@@ -68,10 +70,11 @@ possible.
 
 | Version | Tool | State |
 |---|---|---|
-| V1.0 | EasyEDA Pro | 5 boards built (JLCPCB). Needs rework before use, see [Upgrading V1.0/V1.1](#upgrading-v10v11-boards-towards-v13) |
+| V1.0 | EasyEDA Pro | 5 boards built (JLCPCB). Needs rework before use, see [Readme1.0.md](Readme1.0.md) |
 | V1.1 | EasyEDA Pro | USB-C orientation fix. Same rework as V1.0 otherwise |
 | V1.2 | EasyEDA Pro | Layout done, DRC clean, **not produced**. Superseded by V1.3 |
 | **V1.3** | **KiCad 10** | **Schematic done (ERC clean). PCB placement done, routing in progress.** Not yet produced |
+| DSP board 0.1 | KiCad 10 | Schematic in progress (parts placed, partly wired). See the [DSP board README](KiCADv10/DSP_Board/README.md) and its [review](hw_review_DSP_board.md#open-items) |
 
 **What's left before V1.3 can be ordered** is tracked in the review's
 [open items summary](hw_review_2026-11-06.md#open-items):
@@ -79,7 +82,8 @@ possible.
 - [pending actions](hw_review_2026-11-06.md#pending): routing, silkscreen, BOM, firmware, docs
 - [parts to buy separately](hw_review_2026-11-06.md#purchase)
 - [bottom-side parts](hw_review_2026-11-06.md#bottom-parts)
-- [bench tests](hw_review_2026-11-06.md#hw-tests) for the first boards
+- [bench tests](hw_review_2026-11-06.md#hw-tests) for the first boards; the ones that can already run on
+  V1.0/V1.1 boards (and which V1.3 decision each one feeds) are in [Readme1.0.md](Readme1.0.md#2-tests-on-v10v11-before-v13-is-finalised)
 
 ⚠️ No revision has been validated in real operation yet. Treat the design as
 experimental until the bench tests are done.
@@ -90,11 +94,14 @@ experimental until the bench tests are done.
 
 | Document | What's in it |
 |---|---|
-| This README | Overview, V1.3 hardware description, building and upgrading boards |
+| This README | Overview, V1.3 hardware description, building a V1.3 board |
+| [Readme1.0.md](Readme1.0.md) | V1.0/V1.1 boards: what to rework to get close to V1.3, and the bench tests to run on them before V1.3 is ordered |
+| [KiCADv10/DSP_Board/README.md](KiCADv10/DSP_Board/README.md) | DSP board (ADAU1466 + XU316): connectors, power, XU316 boot flash/crystal/JTAG, programming, USB audio → I²S |
 | [hw_review_2026-11-06.md](hw_review_2026-11-06.md) | Full hardware review: every finding (P0 fixes, P1 savings, P2 improvements) with reasoning, datasheet references and status. Starts with the **open items summary** |
+| [hw_review_DSP_board.md](hw_review_DSP_board.md) | Hardware review of the DSP board (ADAU1466 + XU316): open items D1–D7, chip data, power architecture, XU316 datasheet checklist and part decisions |
 | [tas/README.md](tas/README.md) | ESP32-S3 firmware: ESP-IDF setup, build, debugging, firmware architecture, and the **step-by-step V1.0/V1.1 rework checklist** |
 | [KiCADv10/README.md](KiCADv10/README.md) | How the KiCad 10 project was converted from EasyEDA, libraries and netlist checks |
-| [Datasheets/](Datasheets/) | TAS3251, LMQ66430-Q1, TPS7A47, UHP-500, ADAU1462/1466, XU316-1024-QF60B (`C7397517.pdf`), heatsink datasheet and STEP |
+| [Datasheets/](Datasheets/) | TAS3251, LMQ66430-Q1, TPS7A47, UHP-500, ADAU1462/1466, XU316-1024 (`XU316-1024-xcore_ai-Datasheet_2_0_0.pdf`, older QF60B sheet `C7397517.pdf`), heatsink datasheet and STEP |
 
 ---
 
@@ -156,67 +163,28 @@ most important changes are listed below. Each links to the detailed finding.
 
 ---
 
-## Upgrading V1.0/V1.1 boards towards V1.3
+## V1.0/V1.1 boards: rework and tests
 
-The five V1.0/V1.1 prototypes are used for firmware development and first
-listening tests. Most V1.3 fixes can be retrofitted by hand. The step-by-step
-instructions (with checks after each step) are in the
-[V1.0/V1.1 rework checklist](tas/README.md#hardware-v10v11-rework-checklist-before-first-power-up)
-in the firmware README. This table summarises what to do and how important it is.
+The five V1.0/V1.1 prototypes are used for firmware development and first listening
+tests. Moved to **[Readme1.0.md](Readme1.0.md)**:
 
-### Must do before the first power-up
+- [what to change](Readme1.0.md#1-changes-upgrading-v10v11-towards-v13) to bring them close to V1.3
+  (must-do before power-up, before full PVDD, recommended, optional, and what can't be retrofitted);
+- [which tests to run on them](Readme1.0.md#2-tests-on-v10v11-before-v13-is-finalised) before V1.3 is
+  ordered, and which V1.3 (or 2.0) decision each result feeds.
 
-| # | V1.3 change | What to do on V1.0/V1.1 | Steps |
-|---|---|---|---|
-| 1 | IO35–IO37 are reserved for the Octal PSRAM (fixed in V1.2) | Remove C51, R17, R18. Bodge the status LEDs to IO8/IO9. Don't press SW2 (or move it to IO10) | [A1–A5](tas/README.md#a-rework-soldering-iron-board-unpowered) |
-| 2 | EN pull-up R52 | 10 kΩ from TP9 (EN) to 3.3 V | [A6](tas/README.md#a-rework-soldering-iron-board-unpowered) |
-| 3 | C1 DNP on the 13.2 V buck | Remove C1 (10 nF). TP2 must then read 13.2 V | [A7](tas/README.md#a-rework-soldering-iron-board-unpowered) |
-| 4 | Shunts on U14/U15/H2/U13 | Fit all control shunts. U13: **exactly one** pair, 3-4 = 10 kΩ = 600 kHz | [B](tas/README.md#b-shunts--jumpers) |
+⚠️ Short version: on V1.0/V1.1, **check CN1 polarity before every connection** (Q1 is mounted the
+wrong way round) and stay at 20–24 V PVDD until the PVDD bypass rework (A8) is done.
 
-### Must do before running at full PVDD and high power
+---
 
-| # | V1.3 change | What to do on V1.0/V1.1 | Steps |
-|---|---|---|---|
-| 5 | 1 µF PVDD bypass at pins 35/40 (C108/C109) | Solder a 1 µF 100 V X7R from the PVDD copper nearest each pin to GND, shortest loop. **Never on the pin row** | [A8](tas/README.md#a-rework-soldering-iron-board-unpowered), [review](hw_review_2026-11-06.md#v10-pvdd) |
+## DSP board
 
-Until then, run at reduced PVDD (20–24 V) and low volume only.
-
-### Recommended (makes the board behave like V1.3)
-
-| # | V1.3 change | What to do on V1.0/V1.1 | Steps |
-|---|---|---|---|
-| 6 | RESET_AMP / ENABLE_12V default off | 4.7 kΩ U15-8 → GND; remove R45 and add 10 kΩ U14-6 → GND | [P1](tas/README.md#optional-pop-free-rework-v13-equivalent) |
-| 7 | PVDD sense | 100 kΩ / 6.8 kΩ / 100 nF divider from TP1 to U7 pin 3 (**IO4** instead of IO8) | [P2](tas/README.md#optional-pop-free-rework-v13-equivalent) |
-| 8 | F1 slow-blow | Replace F1 with 0452005.MRL (same footprint) | [P3](tas/README.md#optional-pop-free-rework-v13-equivalent) |
-| 9 | SW2 user button on IO10 | Cut the trace to IO35, wire SW2 to IO10, add a 10 kΩ pull-up | [SW2 on IO10](tas/README.md#optional-sw2-on-io10-v12-equivalent) |
-
-Without 6–8 the board works, but clicks at switch-on and thumps at switch-off.
-Mute before switching off the mains ([P4](tas/README.md#optional-pop-free-rework-v13-equivalent)),
-and power up from a current-limited supply rather than hot-plugging a stiff 36 V one.
-
-### Optional (audio refinements, same footprints)
-
-These are not in the firmware README's checklist yet. They are simple part swaps on
-existing pads:
-
-| # | V1.3 change | What to do on V1.0/V1.1 |
-|---|---|---|
-| 10 | 1 µF at DAC_DVDD / DAC_AVDD pins (C67/C61) | Replace the 100 nF caps at U12 pins 9 and 56 with 1 µF X7R ≥ 25 V of the same size |
-| 11 | Thin-film DAC network | Replace R23–R26 (499 Ω) and R27–R30 (100 kΩ) with 0.1 % thin-film parts of the same size |
-| 12 | R55 10 kΩ in series with U2 EN | Low priority. Only matters if 3.3 V is present without 13.2 V (USB-C powering) |
-
-### Not possible on V1.0/V1.1: work around instead
-
-| V1.3 change | Workaround on V1.0/V1.1 |
-|---|---|
-| Q1 reverse-polarity FET orientation | **Check CN1 polarity with a meter before every connection** ([step 12a](tas/README.md#d-first-36-v-power-up)) |
-| USB-C (V1.0 only, rotated) | Flash over UART ([section C](tas/README.md#c-flash-the-firmware-first-without-36-v)). No JTAG debugging on V1.0 |
-| I²C off IO0/IO45 | Stays on IO0/IO45. Harmless on the N8R8 module. If a warm reset leaves the board in download mode, power-cycle it |
-| Pin map (LEDs, DSP pins, ADR) | V1.0/V1.1 boards keep the V1.2 firmware pin map. V1.3 needs the new map ([open item A17](hw_review_2026-11-06.md#pending)) |
-| Grounded heatsink, wider board, 2 oz design rules, AGND rework, L15 ferrite, R38 next to FREQ_ADJ | Layout changes, not retrofittable |
-
-The remaining differences between a reworked board and V1.2/V1.3 are listed in
-[Reworked V1.0/V1.1 vs V1.2](tas/README.md#reworked-v10v11-vs-v12).
+The ADAU1466 DSP and the XU316 USB audio interface sit on a separate 4-layer board stacked on
+the main board on four M3 standoffs. It connects through **CN6** (power from 5V_PVDD), **CN7**
+(I²C, DSP_RESET, DSP_SELFBOOT) and **CN8** (I²S to the TAS3251), and makes all its own rails.
+Everything about it (connectors, power, XU316 boot flash/crystal/JTAG, programming, USB audio
+firmware, clocking, open items) is in the **[DSP board README](KiCADv10/DSP_Board/README.md)**.
 
 ---
 
@@ -372,11 +340,10 @@ USB-C charger that advertises ≥ 1.5 A.
 #### 3.3 V rails
 
 - **3.3V digital, U4 AP63203:** fixed 3.3 V, 2 A buck from +5V, always on (L5 6.8 µH,
-  1.1 MHz). Feeds the ESP32-S3 and TAS3251 DAC_DVDD (~0.55 A peak). From the datasheets,
-  the DSP board (ADAU1466 + XU316) adds ~0.6 A typical and ~1 A or more with a heavy DSP
-  program. That leaves U4 with no margin. **The DSP board should therefore take its power
-  from +5V** (U11 pin 2) and make its own 3.3 V, 1.8 V and 0.9 V (XU316) and 1.2 V
-  (ADAU1466 core). Budget and details: [P2-10](hw_review_2026-11-06.md#p2-10).
+  1.1 MHz). Feeds the ESP32-S3 and TAS3251 DAC_DVDD (~0.55 A peak). The DSP board would
+  leave U4 with no margin, so it takes its power from **CN6** (5V_PVDD) and makes its own
+  rails ([DSP board README](KiCADv10/DSP_Board/README.md#power), budget in
+  [P2-10](hw_review_2026-11-06.md#p2-10)).
 - **+3.3VA analog, U5 TPS7A2033:** ultra-low-noise LDO (7 µVrms) for TAS3251 DAC_AVDD
   only. From V1.3 it is fed through **L15** (600 Ω ferrite bead) with **C77** 10 µF on the
   +5V side, so switching noise on +5V doesn't reach the DAC. Enabled by default (100 kΩ
@@ -663,7 +630,7 @@ These must match the N8R8 module. They are seeded from
 The I²S connector U11 (JST XH, 6-pin) accepts audio from:
 
 - an **SPDIF → I²S receiver module** (e.g. LHY Audio DIR9001, 24-bit / 96 kHz)
-- the **ADAU1466 DSP board** (future)
+- the **DSP board** (ADAU1466 + XU316 USB audio), see the [DSP board README](KiCADv10/DSP_Board/README.md)
 
 | Pin | Signal |
 |---|---|

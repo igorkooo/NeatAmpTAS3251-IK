@@ -278,7 +278,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.1"
     },
     "layer_pairs": [],
     "layer_presets": [
@@ -859,10 +859,15 @@
         "uuid": "59d97e0d-9fd2-4c25-8670-f1881c68671c"
       }
     ],
-    "used_designators": "#PWR14,#PWR117,#PWR160,#PWR163,#PWR175,#PWR231,#PWR249,#PWR251,C70,C77,C79,C108-109,R7,R43-45,R52-55,TP28-29",
+    "used_designators": "#PWR1-2,#PWR14,#PWR117,#PWR160,#PWR163,#PWR175,#PWR231,#PWR249,#PWR251,C70,C77,C79,C108-109,R7,R43-45,R52-55,TP28-29",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "59d97e0d-9fd2-4c25-8670-f1881c68671c",
+      "NeatAmp_DSP"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

@@ -11,6 +11,129 @@
 		(company "zoomMediaPlus")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -226,129 +349,8 @@
 				)
 			)
 			(embedded_fonts no)
-		)		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)		(symbol "Connector_Generic:Conn_01x06"
+		)
+		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -621,7 +623,340 @@
 				)
 			)
 			(embedded_fonts no)
-		)	
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "NeatAmp:AP63203WU-7"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -798,6 +1133,220 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NeatAmp:PWR_3.3V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_3.3V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NeatAmp:PWR_GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2800,6 +3349,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "easyeda2kicad:PLR237_T10BK"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PLR237/T10BK"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:OPTO-TH_PLR237-T10BK"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C17427482.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "EVERLIGHT(亿光)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PLR237/T10BK"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C17427482"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Fiber Optical Transceivers"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PLR237_T10BK_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -5.08 3.81)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -1.27 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 1.27 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "easyeda2kicad:XU316-1024-QF60B-C24"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4099,52 +4867,33 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
+			(symbol "Memory_Flash:W25Q32JVSS"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
+			(property "Reference" "U"
+				(at -6.35 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
+			(property "Value" "W25Q32JVSS"
+				(at 7.62 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
+			(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4155,7 +4904,7 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
+			(property "Datasheet" "http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4166,7 +4915,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "cap capacitor"
+			(property "Description" "32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4177,7 +4926,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "ki_keywords" "flash memory SPI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4188,37 +4937,35 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+			(property "ki_fp_filters" "*SOIC*5.3x5.3mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+				)
+			)
+			(symbol "W25Q32JVSS_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 10.16 -10.16)
 					(stroke
-						(width 0.508)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
+						(type background)
 					)
 				)
 			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
+			(symbol "W25Q32JVSS_1_1"
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "~{CS}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4233,10 +4980,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "DO/IO_{1}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4251,13 +4998,118 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "~{WP}/IO_{2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "DI/IO_{0}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "~{HOLD}/~{RESET}/IO_{3}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Device:Crystal_GND24"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -4267,24 +5119,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at -1.27 0 90)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "L"
-				(at 1.905 0 90)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -4309,7 +5163,7 @@
 					)
 				)
 			)
-			(property "Description" "Inductor"
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4320,7 +5174,29 @@
 					)
 				)
 			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4331,7 +5207,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(property "ki_fp_filters" "Crystal*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4342,11 +5218,11 @@
 					)
 				)
 			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
 					(stroke
 						(width 0)
 						(type default)
@@ -4355,10 +5231,10 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
 					(stroke
 						(width 0)
 						(type default)
@@ -4367,10 +5243,10 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
 					(stroke
 						(width 0)
 						(type default)
@@ -4379,12 +5255,59 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
 					(stroke
 						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -4392,9 +5315,9 @@
 					)
 				)
 			)
-			(symbol "L_1_1"
+			(symbol "Crystal_GND24_1_1"
 				(pin passive line
-					(at 0 3.81 270)
+					(at -3.81 0 0)
 					(length 1.27)
 					(name "1"
 						(effects
@@ -4412,9 +5335,186 @@
 					)
 				)
 				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "2"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4432,14 +5532,18 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:PLR237_T10BK"
+		(symbol "Connector_Generic:Conn_02x05_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
+			(property "Reference" "J"
+				(at 1.27 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4448,8 +5552,8 @@
 					)
 				)
 			)
-			(property "Value" "PLR237/T10BK"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_02x05_Odd_Even"
+				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4458,29 +5562,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:OPTO-TH_PLR237-T10BK"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C17427482.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4491,40 +5573,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "EVERLIGHT(亿光)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "PLR237/T10BK"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C17427482"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Fiber Optical Transceivers"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4535,33 +5584,165 @@
 					)
 				)
 			)
-			(symbol "PLR237_T10BK_0_1"
+			(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x05_Odd_Even_1_1"
 				(rectangle
-					(start -6.35 5.08)
-					(end 6.35 -5.08)
+					(start -1.27 6.35)
+					(end 3.81 -6.35)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(circle
-					(center -5.08 3.81)
-					(radius 0.38)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin unspecified line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "VCC"
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4576,8 +5757,291 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -8.89 0 0)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+			(symbol "Regulator_Linear:TLV75518PDBV"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TLV75518PDBV"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LDO Regulator Fixed Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV75518PDBV_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TLV75518PDBV_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -4594,10 +6058,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -8.89 -2.54 0)
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "VOUT"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4612,9 +6076,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 8.89 -1.27 180)
+				(pin no_connect line
+					(at 5.08 0 180)
 					(length 2.54)
+					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -4630,10 +6095,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 8.89 1.27 180)
+				(pin power_out line
+					(at 7.62 2.54 180)
 					(length 2.54)
-					(name "NC"
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4651,170 +6116,300 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Supervisor:TPS3808DBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS3808DBV"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps3808.pdf"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "supply voltage supervisor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS3808DBV_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS3808DBV_1_1"
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "~{MR}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "CT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SENSE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 80.01 50.8 0)
-		(unit 1)
-		(body_style 1)
+	(text "DSP: U4 ADAU1466 (C654414) + U5 XU316 (C6617472). CN4 USB-C (C165948, same as amp CN14) -> XU316 USB."
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d4edccc1-678b-40c0-b07b-1cd4399e4b87")
-		(property "Reference" "CN1"
-			(at 82.55000000000001 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B4B-XH-A(LF)(SN)"
-			(at 82.55000000000001 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C144395.html"
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C144395"
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B4B-XH-A(LF)(SN)"
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 80.01 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58f6082b-f5da-4191-bf58-dc23eff8b542")
-		)
-		(pin "2"
-			(uuid "8ee3c99e-c6ac-4383-bf3b-c9bd1497aedb")
-		)
-		(pin "3"
-			(uuid "ce4d28d7-5f29-4dd8-aef0-4d8a17435392")
-		)
-		(pin "4"
-			(uuid "ff1f2a14-151d-45cd-afee-9a461092a6c5")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "CN1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 67.31 48.26) (xy 74.93 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "584e8845-791a-45b0-8017-a8a018b8fe9f")
-	)
-	(label "+5V_IN"
-		(at 67.31 48.26 0)
+		(at 30.48 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5c0de199-6d81-4c52-addf-c2d7d100dc66")
+		(uuid "39818872-6e69-46c4-87bc-f06533ae60cc")
 	)
-	(wire
-		(pts
-			(xy 67.31 50.8) (xy 74.93 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2236eb5-59e0-4c84-8d22-6fed8cdb219c")
-	)
-	(label "+5V_IN"
-		(at 67.31 50.8 0)
+	(text "Control from amp CN7: 1 GND, 2 amp 3.3V (not used here), 3 DSP_RESET, 4 SDA, 5 SCL, 6 SELFBOOT."
+		(exclude_from_sim no)
+		(at 90.17 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c3ac8a85-9286-417e-a338-f58fa63b6ae7")
+		(uuid "a75b504f-9aa1-4e72-b5d9-5f076de1f27e")
 	)
-	(wire
-		(pts
-			(xy 67.31 53.34) (xy 74.93 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ddf99d7-afe9-403c-9dac-2d6b0b2f6a72")
-	)
-	(label "GND"
-		(at 67.31 53.34 0)
+	(text "I2S to amp CN8: 1 GND, 2 amp +5V (NOT connected here, review A26), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP -> TAS3251)."
+		(exclude_from_sim no)
+		(at 90.17 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4e90fc0b-c922-4d29-abe6-0e1084d14eb3")
+		(uuid "b1454758-9ee4-418a-9aab-aef173394704")
+	)
+	(text "DSP board (ADAU1466 + XU316) for NeatAmp V1.3 - connectors + main parts placed (2026-11-27).\nStacked on the main board on 4 x M3 standoffs (15-20 mm) at MH1-MH4; same XY coordinates as NeatAmp.kicad_pcb.\nPower: own regulators from +5V_IN (review P2-10): AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V, LDO 1.8 V, sequenced via EN;\ninput bulk 47-100 uF + ceramics. I2C pull-ups to this board 3.3 V. Bottom side: no parts (faces the main board)."
+		(exclude_from_sim no)
+		(at 30.48 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9870dc3-8dca-40df-8951-56e46e0679c6")
+	)
+	(text "POWER (review A24 / P2-10) - parts placed, not wired yet. All bucks from +5V_IN, EN chain for sequencing\n(3.3 V first, then 1.2 V / 0.9 V); soft-start limits inrush through CN1.\nU1 AP63203 3.3 V | U2 AP63201 1.2 V ADAU1466 DVDD (FB divider) | U3 AP63201 0.9 V XU316 VDD (FB divider)\nStill to add: 1.8 V LDO (XU316 VDDIOB18, OTP, USB_VDD18), inductors 6.8 uH (AP63201) / 3.9 uH (AP63203), caps."
+		(exclude_from_sim no)
+		(at 30.48 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4640cc3-f421-43c2-912e-d02b19c7ca59")
+	)
+	(text "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
+		(exclude_from_sim no)
+		(at 90.17 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eca60946-3099-4dcc-8f8f-7ddcb0006c21")
+	)
+	(junction
+		(at 271.78 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b750661b-641e-431a-ae8b-6e83b305a60d")
+	)
+	(junction
+		(at 271.78 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce78f613-debb-43b3-b592-55626f643cce")
+	)
+	(no_connect
+		(at 74.93 78.74)
+		(uuid "b1c6345e-b8de-4bae-892e-96c4d76f1928")
+	)
+	(no_connect
+		(at 74.93 109.22)
+		(uuid "b7428816-0ff6-4c4d-93de-069760835871")
 	)
 	(wire
 		(pts
@@ -4826,6 +6421,326 @@
 		)
 		(uuid "0173b584-8f1e-416e-87dc-cf00849f009a")
 	)
+	(wire
+		(pts
+			(xy 67.31 119.38) (xy 74.93 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c4b98b5-9dee-4518-9e7f-98fcdb28584b")
+	)
+	(wire
+		(pts
+			(xy 278.13 59.69) (xy 278.13 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12323648-cb88-4f26-8819-b4bd4af3b17c")
+	)
+	(wire
+		(pts
+			(xy 281.94 62.23) (xy 281.94 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "288d65f5-cf7d-4e6b-98ae-7ecf1574bc49")
+	)
+	(wire
+		(pts
+			(xy 271.78 57.15) (xy 284.48 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a77da6c-7b95-4552-80d9-b3719d812dcb")
+	)
+	(wire
+		(pts
+			(xy 67.31 114.3) (xy 74.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3758948a-87a4-4bda-b20f-24c63a97694a")
+	)
+	(wire
+		(pts
+			(xy 67.31 81.28) (xy 74.93 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c2fff1-3689-4544-abc1-ad3ade92a946")
+	)
+	(wire
+		(pts
+			(xy 67.31 48.26) (xy 74.93 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "584e8845-791a-45b0-8017-a8a018b8fe9f")
+	)
+	(wire
+		(pts
+			(xy 67.31 111.76) (xy 74.93 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b82d49-bb59-4fa0-b915-5e279c9379b3")
+	)
+	(wire
+		(pts
+			(xy 67.31 83.82) (xy 74.93 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8503255f-73a0-4514-bbc6-6dca413a27a7")
+	)
+	(wire
+		(pts
+			(xy 67.31 106.68) (xy 74.93 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9846c5f3-77df-4579-85ca-db9946162981")
+	)
+	(wire
+		(pts
+			(xy 67.31 53.34) (xy 74.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ddf99d7-afe9-403c-9dac-2d6b0b2f6a72")
+	)
+	(wire
+		(pts
+			(xy 274.32 77.47) (xy 281.94 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72d86ac-51bc-402c-bc90-1b61bd5b4439")
+	)
+	(wire
+		(pts
+			(xy 67.31 116.84) (xy 74.93 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adcad8f8-c0b8-4547-aa81-655b26a92b5f")
+	)
+	(wire
+		(pts
+			(xy 67.31 50.8) (xy 74.93 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2236eb5-59e0-4c84-8d22-6fed8cdb219c")
+	)
+	(wire
+		(pts
+			(xy 271.78 66.04) (xy 271.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4ba33a9-ae95-473e-8eb9-8c4924765271")
+	)
+	(wire
+		(pts
+			(xy 67.31 88.9) (xy 74.93 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6511fc-66de-4b1b-befe-3ba9ae88cefc")
+	)
+	(wire
+		(pts
+			(xy 271.78 48.26) (xy 271.78 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c02dc331-af5a-4b79-9cde-9cae83782271")
+	)
+	(wire
+		(pts
+			(xy 271.78 64.77) (xy 271.78 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d377e5b6-2c89-4023-bcf9-93620c08bc61")
+	)
+	(wire
+		(pts
+			(xy 284.48 62.23) (xy 281.94 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfd20b35-4181-43cd-ba49-b0f2018f481b")
+	)
+	(wire
+		(pts
+			(xy 67.31 76.2) (xy 74.93 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee35fae5-cccd-4e0e-a8c8-143017efb962")
+	)
+	(wire
+		(pts
+			(xy 278.13 66.04) (xy 271.78 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5ac1091-5cd1-4075-a1f5-9693e53be756")
+	)
+	(wire
+		(pts
+			(xy 67.31 86.36) (xy 74.93 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc0f8b69-11ba-43e1-8be4-0bc1f872b463")
+	)
+	(wire
+		(pts
+			(xy 284.48 59.69) (xy 278.13 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd306c41-6927-477a-9e25-b99a2e025024")
+	)
+	(label "GND"
+		(at 67.31 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "013259f4-e4ba-4f95-a671-869e1ffe0126")
+	)
+	(label "SDIN"
+		(at 67.31 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "123b0ffd-da1e-4b88-8fab-98de035e2f11")
+	)
+	(label "LRCK"
+		(at 67.31 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23c841cd-a4b9-42a9-a1aa-8ba1d5e34214")
+	)
+	(label "DSP_RESET"
+		(at 67.31 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "410f3c72-1e43-4d94-aabb-625e49ff9a2d")
+	)
+	(label "GND"
+		(at 67.31 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e90fc0b-c922-4d29-abe6-0e1084d14eb3")
+	)
+	(label "GND"
+		(at 302.26 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "525b41d8-905a-4a34-a337-ad7879b48737")
+	)
+	(label "MCLK"
+		(at 67.31 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "574f9c2c-b822-46b0-b83a-1103fa9b751f")
+	)
+	(label "+5V_IN"
+		(at 67.31 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c0de199-6d81-4c52-addf-c2d7d100dc66")
+	)
+	(label "GND"
+		(at 302.26 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72213ce1-3554-4994-8a9e-c79b7f6f1950")
+	)
 	(label "GND"
 		(at 67.31 55.88 0)
 		(effects
@@ -4836,16 +6751,85 @@
 		)
 		(uuid "a0ecc0f0-564b-48b4-83c9-12c87ade32ca")
 	)
-	(text "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
-		(exclude_from_sim no)
-		(at 90.17 53.339999999999996 0)
+	(label "SPDIF_IN"
+		(at 71.12 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "adc2b754-eb76-4148-bc50-40798a3113f6")
+	)
+	(label "GND"
+		(at 67.31 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "eca60946-3099-4dcc-8f8f-7ddcb0006c21")
+		(uuid "be40b382-ed7d-4aa5-b7b6-dc564b1af86e")
+	)
+	(label "+5V_IN"
+		(at 67.31 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3ac8a85-9286-417e-a338-f58fa63b6ae7")
+	)
+	(label "SPDIF_IN"
+		(at 274.32 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c54f6b31-3b32-44f3-8f2e-73a5bfca009a")
+	)
+	(label "DSP_SDA"
+		(at 67.31 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c79f96b9-da7e-4fbf-ba4d-082c029254f1")
+	)
+	(label "SCLK"
+		(at 67.31 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4babbfc-2a95-434b-9be1-9a7f8648083d")
+	)
+	(label "DSP_SELFBOOT"
+		(at 67.31 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1ad2471-5715-48fe-9110-d12672eaba12")
+	)
+	(label "DSP_SCL"
+		(at 67.31 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5359097-a512-40cd-8ff6-65d8c8261205")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
@@ -4859,7 +6843,9 @@
 		(dnp no)
 		(uuid "0acc341b-d54f-4325-a989-7856f2287795")
 		(property "Reference" "CN2"
-			(at 82.55000000000001 73.66 0)
+			(at 82.55 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4868,7 +6854,9 @@
 			)
 		)
 		(property "Value" "B6B-XH-A(LF)(SN)"
-			(at 82.55000000000001 71.12 0)
+			(at 82.55 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4879,6 +6867,8 @@
 		(property "Footprint" "easyeda2kicad:CONN-TH_6P-P2.50_B6B-XH-A-LF-SN"
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4888,6 +6878,8 @@
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C144397.html"
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4897,6 +6889,8 @@
 		(property "Description" "Control from amp CN7: 1 GND, 2 amp 3.3V (not used here), 3 DSP_RESET, 4 SDA, 5 SCL, 6 SELFBOOT."
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4906,6 +6900,8 @@
 		(property "LCSC" "C144397"
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4915,6 +6911,8 @@
 		(property "MPN" "B6B-XH-A(LF)(SN)"
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4924,6 +6922,8 @@
 		(property "Manufacturer" "JST"
 			(at 80.01 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4950,683 +6950,8 @@
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
 					(reference "CN2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 67.31 76.2) (xy 74.93 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee35fae5-cccd-4e0e-a8c8-143017efb962")
-	)
-	(label "GND"
-		(at 67.31 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "be40b382-ed7d-4aa5-b7b6-dc564b1af86e")
-	)
-	(no_connect
-		(at 74.93 78.74)
-		(uuid "b1c6345e-b8de-4bae-892e-96c4d76f1928")
-	)
-	(wire
-		(pts
-			(xy 67.31 81.28) (xy 74.93 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39c2fff1-3689-4544-abc1-ad3ade92a946")
-	)
-	(label "DSP_RESET"
-		(at 67.31 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "410f3c72-1e43-4d94-aabb-625e49ff9a2d")
-	)
-	(wire
-		(pts
-			(xy 67.31 83.82) (xy 74.93 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8503255f-73a0-4514-bbc6-6dca413a27a7")
-	)
-	(label "DSP_SDA"
-		(at 67.31 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c79f96b9-da7e-4fbf-ba4d-082c029254f1")
-	)
-	(wire
-		(pts
-			(xy 67.31 86.36) (xy 74.93 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc0f8b69-11ba-43e1-8be4-0bc1f872b463")
-	)
-	(label "DSP_SCL"
-		(at 67.31 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f5359097-a512-40cd-8ff6-65d8c8261205")
-	)
-	(wire
-		(pts
-			(xy 67.31 88.9) (xy 74.93 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6511fc-66de-4b1b-befe-3ba9ae88cefc")
-	)
-	(label "DSP_SELFBOOT"
-		(at 67.31 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f1ad2471-5715-48fe-9110-d12672eaba12")
-	)
-	(text "Control from amp CN7: 1 GND, 2 amp 3.3V (not used here), 3 DSP_RESET, 4 SDA, 5 SCL, 6 SELFBOOT."
-		(exclude_from_sim no)
-		(at 90.17 83.82000000000001 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a75b504f-9aa1-4e72-b5d9-5f076de1f27e")
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 80.01 111.75999999999999 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d93b78f-f666-483e-b7cc-4bce8cabc8c1")
-		(property "Reference" "CN3"
-			(at 82.55000000000001 104.13999999999999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B6B-XH-A(LF)(SN)"
-			(at 82.55000000000001 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:CONN-TH_6P-P2.50_B6B-XH-A-LF-SN"
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C144397.html"
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "I2S to amp CN8: 1 GND, 2 amp +5V (NOT connected here, review A26), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP -> TAS3251)."
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C144397"
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B6B-XH-A(LF)(SN)"
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 80.01 111.75999999999999 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93d5fcac-e288-4fd0-be14-6c15ab47e19b")
-		)
-		(pin "2"
-			(uuid "3081e92a-3cce-4c58-991f-6cdfc3d8381d")
-		)
-		(pin "3"
-			(uuid "0d9517a4-6add-42ce-afb2-65af1daa1937")
-		)
-		(pin "4"
-			(uuid "d100f0c0-bb1a-44af-af16-9e7eeb43171c")
-		)
-		(pin "5"
-			(uuid "31604b4b-50b8-4ac4-adbb-d631f69bd9da")
-		)
-		(pin "6"
-			(uuid "e00d44bf-b392-4c37-81cd-f6f5ad7c3a36")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "CN3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 67.31 106.68) (xy 74.93 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9846c5f3-77df-4579-85ca-db9946162981")
-	)
-	(label "GND"
-		(at 67.31 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "013259f4-e4ba-4f95-a671-869e1ffe0126")
-	)
-	(no_connect
-		(at 74.93 109.22)
-		(uuid "b7428816-0ff6-4c4d-93de-069760835871")
-	)
-	(wire
-		(pts
-			(xy 67.31 111.76) (xy 74.93 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82b82d49-bb59-4fa0-b915-5e279c9379b3")
-	)
-	(label "MCLK"
-		(at 67.31 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "574f9c2c-b822-46b0-b83a-1103fa9b751f")
-	)
-	(wire
-		(pts
-			(xy 67.31 114.3) (xy 74.93 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3758948a-87a4-4bda-b20f-24c63a97694a")
-	)
-	(label "LRCK"
-		(at 67.31 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23c841cd-a4b9-42a9-a1aa-8ba1d5e34214")
-	)
-	(wire
-		(pts
-			(xy 67.31 116.84) (xy 74.93 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adcad8f8-c0b8-4547-aa81-655b26a92b5f")
-	)
-	(label "SCLK"
-		(at 67.31 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4babbfc-2a95-434b-9be1-9a7f8648083d")
-	)
-	(wire
-		(pts
-			(xy 67.31 119.38) (xy 74.93 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c4b98b5-9dee-4518-9e7f-98fcdb28584b")
-	)
-	(label "SDIN"
-		(at 67.31 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "123b0ffd-da1e-4b88-8fab-98de035e2f11")
-	)
-	(text "I2S to amp CN8: 1 GND, 2 amp +5V (NOT connected here, review A26), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP -> TAS3251)."
-		(exclude_from_sim no)
-		(at 90.17 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1454758-9ee4-418a-9aab-aef173394704")
-	)
-	(text "DSP board (ADAU1466 + XU316) for NeatAmp V1.3 - connectors + main parts placed (2026-11-27).\nStacked on the main board on 4 x M3 standoffs (15-20 mm) at MH1-MH4; same XY coordinates as NeatAmp.kicad_pcb.\nPower: own regulators from +5V_IN (review P2-10): AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V, LDO 1.8 V, sequenced via EN;\ninput bulk 47-100 uF + ceramics. I2C pull-ups to this board 3.3 V. Bottom side: no parts (faces the main board)."
-		(exclude_from_sim no)
-		(at 30.48 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9870dc3-8dca-40df-8951-56e46e0679c6")
-	)
-	(symbol
-		(lib_id "NeatAmp:AP63203WU-7")
-		(at 63.5 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce410c2a-958d-45be-8984-b0b0b635f05a")
-		(property "Reference" "U1"
-			(at 55.88 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP63203WU-7"
-			(at 55.88 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/AP63203WU-7/832852.html"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3 V buck from +5V_IN (fixed 3.3 V, 2 A, 1.1 MHz): IOVDD/AVDD/PVDD ADAU1466, VDDIO + USB_VDD33 XU316, 1.8 V LDO input"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C780769"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AP63203WU-7"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Diodes Inc."
-			(at 63.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b9d2df4-18ca-4152-81b3-c449cc64ef29")
-		)
-		(pin "2"
-			(uuid "098c3207-d981-4ad6-b13d-cb0ff489a29e")
-		)
-		(pin "3"
-			(uuid "b5833bf7-268b-4f25-8ed5-ee05eb6e4896")
-		)
-		(pin "4"
-			(uuid "5c866f27-d8e9-4cf0-9599-0a9cb1a9bba7")
-		)
-		(pin "5"
-			(uuid "a6c31159-57c1-454c-a72b-484407635f6e")
-		)
-		(pin "6"
-			(uuid "5528c19b-5f6c-4e78-a2df-ca1067d0e5e3")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:AP63201WU-7")
-		(at 127 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "603a59d9-0f37-48d0-9f5e-8808f9c23e16")
-		(property "Reference" "U2"
-			(at 127 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP63201WU-7"
-			(at 127 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
-			(at 127 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2071044.pdf"
-			(at 127 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1.2 V buck from +5V_IN (adj., 500 kHz, CCM): ADAU1466 DVDD core, VDRIVE -> GND (review P2-10)"
-			(at 127 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2071044"
-			(at 127 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AP63201WU-7"
-			(at 127 170.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Diodes Inc."
-			(at 127 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "116a06c1-151d-443f-9427-b4155d3a7fdc")
-		)
-		(pin "2"
-			(uuid "b9ca4676-ac24-478a-b8e4-883ef3e1031b")
-		)
-		(pin "3"
-			(uuid "d97a9429-ceca-436c-99cd-403e68dfdb9e")
-		)
-		(pin "4"
-			(uuid "90113029-754b-4cdc-b929-1a0f010d1ff2")
-		)
-		(pin "5"
-			(uuid "6a05e3f4-a6de-4ce3-a035-c99bbbb60888")
-		)
-		(pin "6"
-			(uuid "32f14943-5f01-4d92-8998-1c1e793ba9e7")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:AP63201WU-7")
-		(at 190.5 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b2fc4218-c7a3-459d-8548-1ced731bc230")
-		(property "Reference" "U3"
-			(at 190.5 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP63201WU-7"
-			(at 190.5 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
-			(at 190.5 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2071044.pdf"
-			(at 190.5 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.9 V buck from +5V_IN (adj., 500 kHz, CCM): XU316 VDD core + PLL_AVDD (via ferrite)"
-			(at 190.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2071044"
-			(at 190.5 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AP63201WU-7"
-			(at 190.5 170.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Diodes Inc."
-			(at 190.5 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d16375b-189c-4543-af0b-aa9a80055771")
-		)
-		(pin "2"
-			(uuid "42a26216-0bf8-4a7a-98c9-366b50e45421")
-		)
-		(pin "3"
-			(uuid "00fa7b38-c43e-4db7-8407-68db19251058")
-		)
-		(pin "4"
-			(uuid "7ec2fabd-5309-48e2-b3ac-6ebeb4f24d81")
-		)
-		(pin "5"
-			(uuid "c6fc19b5-8246-4dbb-84b0-e66d32bf2067")
-		)
-		(pin "6"
-			(uuid "862470b6-9c15-4cc7-bee5-c7d31a673eae")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -5645,6 +6970,8 @@
 		(uuid "2510e51a-413f-4a95-bfce-b7a8657068a8")
 		(property "Reference" "U4"
 			(at 101.6 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5653,6 +6980,8 @@
 		)
 		(property "Value" "ADAU1466WBCPZ300RL"
 			(at 101.6 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5662,6 +6991,8 @@
 		(property "Footprint" "easyeda2kicad:LFCSP-72_L10.0-W10.0-P0.50-LS10.2-BL-EP5.3"
 			(at 101.6 281.94 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5671,6 +7002,8 @@
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C654414.pdf"
 			(at 101.6 284.48 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5680,6 +7013,8 @@
 		(property "Description" "SigmaDSP 294.912 MHz, LFCSP-72 10x10 mm 0.5 mm pitch + EP"
 			(at 101.6 228.6 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5689,6 +7024,8 @@
 		(property "LCSC" "C654414"
 			(at 101.6 228.6 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5698,6 +7035,8 @@
 		(property "MPN" "ADAU1466WBCPZ300RL"
 			(at 101.6 289.56 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5707,6 +7046,8 @@
 		(property "Manufacturer" "Analog Devices"
 			(at 101.6 287.02 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5934,7 +7275,7 @@
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
 					(reference "U4")
 					(unit 1)
 				)
@@ -5954,6 +7295,8 @@
 		(uuid "34a50c29-58b1-41de-90f5-d29496ce1617")
 		(property "Reference" "U5"
 			(at 215.9 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5962,6 +7305,8 @@
 		)
 		(property "Value" "XU316-1024-QF60B-C24"
 			(at 215.9 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5971,6 +7316,8 @@
 		(property "Footprint" "easyeda2kicad:QFN-60_L7.0-W7.0-P0.40-TL-EP_XU316-1024"
 			(at 215.9 276.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5980,6 +7327,8 @@
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C6617472.pdf"
 			(at 215.9 279.4 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5989,6 +7338,8 @@
 		(property "Description" "xcore.ai 2 tiles, USB 2.0 HS (USB audio), QFN-60 7x7 mm 0.4 mm pitch + EP"
 			(at 215.9 228.6 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5998,6 +7349,8 @@
 		(property "LCSC" "C6617472"
 			(at 215.9 228.6 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6007,6 +7360,8 @@
 		(property "MPN" "XU316-1024-QF60B-C24"
 			(at 215.9 284.48 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6016,6 +7371,8 @@
 		(property "Manufacturer" "XMOS"
 			(at 215.9 281.94 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6219,8 +7576,253 @@
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:PLR237_T10BK")
+		(at 293.37 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c06339d-75e7-402a-8ec1-33c36d594d5a")
+		(property "Reference" "U6"
+			(at 293.37 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PLR237/T10BK"
+			(at 293.37 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:OPTO-TH_PLR237-T10BK"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17427482.pdf"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Optical (TOSLINK) S/PDIF receiver, THT; pins 4/5 = shell/fixing pins -> GND"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17427482"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PLR237/T10BK"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Everlight"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e672da4-d947-4fd6-a8a9-86e93c200d5c")
+		)
+		(pin "2"
+			(uuid "b43c0726-7095-4aa2-ba3c-59523a7e03a1")
+		)
+		(pin "3"
+			(uuid "5aed508d-89f1-4ab1-bcae-2d89a021989f")
+		)
+		(pin "4"
+			(uuid "72e91c76-9ba8-4101-8b8d-a152e23ffb10")
+		)
+		(pin "5"
+			(uuid "74fe11f0-34e9-4216-85db-2d71c55bc6cb")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:AP63201WU-7")
+		(at 127 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "603a59d9-0f37-48d0-9f5e-8808f9c23e16")
+		(property "Reference" "U2"
+			(at 127 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP63201WU-7"
+			(at 127 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+			(at 127 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2071044.pdf"
+			(at 127 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.2 V buck from +5V_IN (adj., 500 kHz, CCM): ADAU1466 DVDD core, VDRIVE -> GND (review P2-10)"
+			(at 127 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2071044"
+			(at 127 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP63201WU-7"
+			(at 127 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Inc."
+			(at 127 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "116a06c1-151d-443f-9427-b4155d3a7fdc")
+		)
+		(pin "2"
+			(uuid "b9ca4676-ac24-478a-b8e4-883ef3e1031b")
+		)
+		(pin "3"
+			(uuid "d97a9429-ceca-436c-99cd-403e68dfdb9e")
+		)
+		(pin "4"
+			(uuid "90113029-754b-4cdc-b929-1a0f010d1ff2")
+		)
+		(pin "5"
+			(uuid "6a05e3f4-a6de-4ce3-a035-c99bbbb60888")
+		)
+		(pin "6"
+			(uuid "32f14943-5f01-4d92-8998-1c1e793ba9e7")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -6239,6 +7841,8 @@
 		(uuid "6c46da68-f00f-4bae-8a3d-9f3d3a6a2341")
 		(property "Reference" "CN4"
 			(at 299.72 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6247,6 +7851,8 @@
 		)
 		(property "Value" "TYPE-C-31-M-12"
 			(at 299.72 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6256,6 +7862,8 @@
 		(property "Footprint" "easyeda2kicad:USB-C_SMD-TYPE-C-31-M-12_1"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6265,6 +7873,8 @@
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6274,6 +7884,8 @@
 		(property "Description" "USB-C 2.0 for XU316 USB audio (same part as amp board CN14, LCSC C165948, hand-edited footprint)"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6283,6 +7895,8 @@
 		(property "LCSC" "C165948"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6292,6 +7906,8 @@
 		(property "MPN" "TYPE-C-31-M-12"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6301,6 +7917,8 @@
 		(property "JLC Class" "Extended Part"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6310,6 +7928,8 @@
 		(property "EasyEDA Footprint" "USB-C_SMD-TYPE-C-31-M-12_1"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6319,6 +7939,8 @@
 		(property "EasyEDA Device" "TYPE-C-31-M-12"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6328,6 +7950,8 @@
 		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 307.34 220.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6375,231 +7999,8 @@
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
 					(reference "CN4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "POWER (review A24 / P2-10) - parts placed, not wired yet. All bucks from +5V_IN, EN chain for sequencing\n(3.3 V first, then 1.2 V / 0.9 V); soft-start limits inrush through CN1.\nU1 AP63203 3.3 V | U2 AP63201 1.2 V ADAU1466 DVDD (FB divider) | U3 AP63201 0.9 V XU316 VDD (FB divider)\nStill to add: 1.8 V LDO (XU316 VDDIOB18, OTP, USB_VDD18), inductors 6.8 uH (AP63201) / 3.9 uH (AP63203), caps."
-		(exclude_from_sim no)
-		(at 30.48 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4640cc3-f421-43c2-912e-d02b19c7ca59")
-	)
-	(text "DSP: U4 ADAU1466 (C654414) + U5 XU316 (C6617472). CN4 USB-C (C165948, same as amp CN14) -> XU316 USB."
-		(exclude_from_sim no)
-		(at 30.48 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "39818872-6e69-46c4-87bc-f06533ae60cc")
-	)
-	(symbol
-		(lib_id "easyeda2kicad:PLR237_T10BK")
-		(at 330.2 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c06339d-75e7-402a-8ec1-33c36d594d5a")
-		(property "Reference" "U6"
-			(at 330.2 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PLR237/T10BK"
-			(at 330.2 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:OPTO-TH_PLR237-T10BK"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17427482.pdf"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optical (TOSLINK) S/PDIF receiver, THT; pins 4/5 = shell/fixing pins -> GND"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17427482"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PLR237/T10BK"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Everlight"
-			(at 330.2 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e672da4-d947-4fd6-a8a9-86e93c200d5c")
-		)
-		(pin "2"
-			(uuid "b43c0726-7095-4aa2-ba3c-59523a7e03a1")
-		)
-		(pin "3"
-			(uuid "5aed508d-89f1-4ab1-bcae-2d89a021989f")
-		)
-		(pin "4"
-			(uuid "72e91c76-9ba8-4101-8b8d-a152e23ffb10")
-		)
-		(pin "5"
-			(uuid "74fe11f0-34e9-4216-85db-2d71c55bc6cb")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 304.8 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "edf1381c-e459-4e18-8228-fbca3dd5ef67")
-		(property "Reference" "L1"
-			(at 304.8 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47uH"
-			(at 304.8 101.6 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:IND-SMD_L3.0-W3.0"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C83420.pdf"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47 uH shielded 3x3 mm, opto VCC filter (Sunlord SWPA3012S470MT)"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C83420"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SWPA3012S470MT"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Sunlord"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87dc5ce2-36cc-4ae0-9d27-4d543ebba4cb")
-		)
-		(pin "2"
-			(uuid "0af400c2-43e1-44ad-b905-8e34391529b5")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -6607,7 +8008,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 313.69 102.87 0)
+		(at 271.78 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6617,7 +8018,9 @@
 		(dnp no)
 		(uuid "883ed29a-2f95-46dc-aae6-e60ada311dd5")
 		(property "Reference" "C1"
-			(at 309.6 102.87 0)
+			(at 267.69 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6625,7 +8028,9 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 309 105.41 0)
+			(at 267.09 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6633,8 +8038,10 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6642,8 +8049,10 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6651,8 +8060,10 @@
 			)
 		)
 		(property "Description" "Opto VCC decoupling, place at U6 pins 1-2"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6660,8 +8071,10 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6669,8 +8082,10 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6678,8 +8093,10 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6687,8 +8104,10 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 313.69 102.87 0)
+			(at 271.78 60.96 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6703,7 +8122,7 @@
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
 					(reference "C1")
 					(unit 1)
 				)
@@ -6711,8 +8130,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 311.15 114.3 90)
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 80.01 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6720,71 +8139,89 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1a36cdac-8320-439b-88d9-00ce16eae216")
-		(property "Reference" "C2"
-			(at 311.15 110.49 90)
+		(uuid "8d93b78f-f666-483e-b7cc-4bce8cabc8c1")
+		(property "Reference" "CN3"
+			(at 82.55 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "30pF"
-			(at 311.15 118.11 90)
+		(property "Value" "B6B-XH-A(LF)(SN)"
+			(at 82.55 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 311.15 114.3 0)
+		(property "Footprint" "easyeda2kicad:CONN-TH_6P-P2.50_B6B-XH-A-LF-SN"
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1570.pdf"
-			(at 311.15 114.3 0)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C144397.html"
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "30 pF C0G 50 V, in series with opto VOUT -> SPDIFIN"
-			(at 311.15 114.3 0)
+		(property "Description" "I2S to amp CN8: 1 GND, 2 amp +5V (NOT connected here, review A26), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP -> TAS3251)."
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC" "C1570"
-			(at 311.15 114.3 0)
+		(property "LCSC" "C144397"
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "0402CG300J500NT"
-			(at 311.15 114.3 0)
+		(property "MPN" "B6B-XH-A(LF)(SN)"
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "FH (Guangdong Fenghua)"
-			(at 311.15 114.3 0)
+		(property "Manufacturer" "JST"
+			(at 80.01 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6792,146 +8229,1237 @@
 			)
 		)
 		(pin "1"
-			(uuid "da5da8b0-2273-4a25-9b9c-00dbe9cd4147")
+			(uuid "93d5fcac-e288-4fd0-be14-6c15ab47e19b")
 		)
 		(pin "2"
-			(uuid "58156cdb-5e19-4e66-8a0d-77de3c303205")
+			(uuid "3081e92a-3cce-4c58-991f-6cdfc3d8381d")
+		)
+		(pin "3"
+			(uuid "0d9517a4-6add-42ce-afb2-65af1daa1937")
+		)
+		(pin "4"
+			(uuid "d100f0c0-bb1a-44af-af16-9e7eeb43171c")
+		)
+		(pin "5"
+			(uuid "31604b4b-50b8-4ac4-adbb-d631f69bd9da")
+		)
+		(pin "6"
+			(uuid "e00d44bf-b392-4c37-81cd-f6f5ad7c3a36")
 		)
 		(instances
 			(project "NeatAmp_DSP"
-				(path "/843bf0e3-36aa-4ba1-99a1-1f3cf7735b78"
-					(reference "C2")
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "CN3")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 308.61 99.06) (xy 321.31 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a77da6c-7b95-4552-80d9-b3719d812dcb")
-	)
-	(junction
-		(at 313.69 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b750661b-641e-431a-ae8b-6e83b305a60d")
-	)
-	(label "+3V3"
-		(at 300.99 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2baf0e83-9054-41a5-bc95-a974775ea7d5")
-	)
-	(label "GND"
-		(at 313.69 106.68 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e58de83d-c583-4843-989d-f376da3d8da5")
-	)
-	(label "GND"
-		(at 321.31 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "22a439a0-b276-4a9d-b469-3392156c65f2")
-	)
-	(wire
-		(pts
-			(xy 321.31 104.14) (xy 318.77 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfd20b35-4181-43cd-ba49-b0f2018f481b")
-	)
-	(wire
-		(pts
-			(xy 318.77 104.14) (xy 318.77 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "288d65f5-cf7d-4e6b-98ae-7ecf1574bc49")
-	)
-	(wire
-		(pts
-			(xy 318.77 114.3) (xy 314.96 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07bf4346-bc0e-436d-9450-77899ccf99ca")
-	)
-	(label "SPDIF_IN"
-		(at 307.34 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c54f6b31-3b32-44f3-8f2e-73a5bfca009a")
-	)
-	(label "GND"
-		(at 339.09 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "525b41d8-905a-4a34-a337-ad7879b48737")
-	)
-	(label "GND"
-		(at 339.09 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72213ce1-3554-4994-8a9e-c79b7f6f1950")
-	)
-	(text "OPTICAL IN: U6 PLR237/T10BK (C17427482). VCC from +3V3 via L1 47 uH shielded (C83420) + C1 100 nF at the pins;\nVOUT -> C2 30 pF series -> SPDIF_IN (ADAU1466 pin 4 SPDIFIN). Shell pins 4/5 -> GND. Check supply range vs datasheet."
+	(symbol
+		(lib_id "easyeda2kicad:AP63201WU-7")
+		(at 190.5 152.4 0)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 279.4 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2fc4218-c7a3-459d-8548-1ced731bc230")
+		(property "Reference" "U3"
+			(at 190.5 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "18185a12-c100-455f-a655-9ec2928acab0")
+		(property "Value" "AP63201WU-7"
+			(at 190.5 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+			(at 190.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2071044.pdf"
+			(at 190.5 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.9 V buck from +5V_IN (adj., 500 kHz, CCM): XU316 VDD core + PLL_AVDD (via ferrite)"
+			(at 190.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2071044"
+			(at 190.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP63201WU-7"
+			(at 190.5 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Inc."
+			(at 190.5 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d16375b-189c-4543-af0b-aa9a80055771")
+		)
+		(pin "2"
+			(uuid "42a26216-0bf8-4a7a-98c9-366b50e45421")
+		)
+		(pin "3"
+			(uuid "00fa7b38-c43e-4db7-8407-68db19251058")
+		)
+		(pin "4"
+			(uuid "7ec2fabd-5309-48e2-b3ac-6ebeb4f24d81")
+		)
+		(pin "5"
+			(uuid "c6fc19b5-8246-4dbb-84b0-e66d32bf2067")
+		)
+		(pin "6"
+			(uuid "862470b6-9c15-4cc7-bee5-c7d31a673eae")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(label "SPDIF_IN"
-		(at 71.12 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "NeatAmp:PWR_3.3V")
+		(at 271.78 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be554f31-1939-4821-91b5-5812e6d47768")
+		(property "Reference" "#PWR02"
+			(at 271.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify right bottom)
 		)
-		(uuid "adc2b754-eb76-4148-bc50-40798a3113f6")
+		(property "Value" "3.3V"
+			(at 271.78 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e06e0c1-34be-4e47-b34f-92533751c672")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NeatAmp:AP63203WU-7")
+		(at 63.5 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce410c2a-958d-45be-8984-b0b0b635f05a")
+		(property "Reference" "U1"
+			(at 55.88 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP63203WU-7"
+			(at 55.88 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/AP63203WU-7/832852.html"
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.3 V buck from +5V_IN (fixed 3.3 V, 2 A, 1.1 MHz): IOVDD/AVDD/PVDD ADAU1466, VDDIO + USB_VDD33 XU316, 1.8 V LDO input"
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C780769"
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP63203WU-7"
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Inc."
+			(at 63.5 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b9d2df4-18ca-4152-81b3-c449cc64ef29")
+		)
+		(pin "2"
+			(uuid "098c3207-d981-4ad6-b13d-cb0ff489a29e")
+		)
+		(pin "3"
+			(uuid "b5833bf7-268b-4f25-8ed5-ee05eb6e4896")
+		)
+		(pin "4"
+			(uuid "5c866f27-d8e9-4cf0-9599-0a9cb1a9bba7")
+		)
+		(pin "5"
+			(uuid "a6c31159-57c1-454c-a72b-484407635f6e")
+		)
+		(pin "6"
+			(uuid "5528c19b-5f6c-4e78-a2df-ca1067d0e5e3")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 80.01 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4edccc1-678b-40c0-b07b-1cd4399e4b87")
+		(property "Reference" "CN1"
+			(at 82.55 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B4B-XH-A(LF)(SN)"
+			(at 82.55 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C144395.html"
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C144395"
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B4B-XH-A(LF)(SN)"
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 80.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58f6082b-f5da-4191-bf58-dc23eff8b542")
+		)
+		(pin "2"
+			(uuid "8ee3c99e-c6ac-4383-bf3b-c9bd1497aedb")
+		)
+		(pin "3"
+			(uuid "ce4d28d7-5f29-4dd8-aef0-4d8a17435392")
+		)
+		(pin "4"
+			(uuid "ff1f2a14-151d-45cd-afee-9a461092a6c5")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "CN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NeatAmp:PWR_GND")
+		(at 271.78 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e775a719-eee4-4aa0-b392-5c5d44c92a5a")
+		(property "Reference" "#PWR01"
+			(at 271.78 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "800438cd-8ed8-4a8c-ac86-f6a6e66db0b9")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 271.78 53.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "edf1381c-e459-4e18-8228-fbca3dd5ef67")
+		(property "Reference" "L1"
+			(at 269.24 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47uH"
+			(at 274.32 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:IND-SMD_L3.0-W3.0"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C83420.pdf"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47 uH shielded 3x3 mm, opto VCC filter (Sunlord SWPA3012S470MT)"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83420"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SWPA3012S470MT"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sunlord"
+			(at 271.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87dc5ce2-36cc-4ae0-9d27-4d543ebba4cb")
+		)
+		(pin "2"
+			(uuid "0af400c2-43e1-44ad-b905-8e34391529b5")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 198.12 195.58) (xy 195.58 195.58)) (stroke (width 0) (type default)) (uuid "e10d1b91-26eb-4cbd-adab-dcf2beb00909"))
+	(label "QSPI_CS" (at 195.58 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a392f51d-f05f-4337-9371-9f9b95a89f52"))
+	(wire (pts (xy 198.12 200.66) (xy 195.58 200.66)) (stroke (width 0) (type default)) (uuid "b72264f1-d487-470a-a528-7da0d0239496"))
+	(label "QSPI_CLK" (at 195.58 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a1d7ab8d-34da-48f2-b3e4-891e3b740779"))
+	(wire (pts (xy 198.12 190.5) (xy 195.58 190.5)) (stroke (width 0) (type default)) (uuid "7fed5fff-63f5-4d47-8613-f55fc31d18d0"))
+	(label "QSPI_D1" (at 195.58 190.5 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0cbdf208-4720-4a0b-94cf-25c9d39ca444"))
+	(wire (pts (xy 198.12 193.04) (xy 195.58 193.04)) (stroke (width 0) (type default)) (uuid "6c3083ff-2a9c-42eb-b664-2c0c0b304f5e"))
+	(label "QSPI_D3" (at 195.58 193.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f12e29df-cbef-43bc-9404-5966ed0acc0b"))
+	(wire (pts (xy 198.12 226.06) (xy 195.58 226.06)) (stroke (width 0) (type default)) (uuid "be762827-4ce6-4acb-a064-973dad2c8ba1"))
+	(label "XU_XOUT" (at 195.58 226.06 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "951a8ecb-bcd2-4bcd-93d6-487d8a0c9f3e"))
+	(wire (pts (xy 198.12 228.6) (xy 195.58 228.6)) (stroke (width 0) (type default)) (uuid "510a3962-cdb0-461f-80d3-b0da88bc91a4"))
+	(label "XU_XIN" (at 195.58 228.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ec823c77-7432-4463-8da2-4d7265f61ea6"))
+	(wire (pts (xy 198.12 233.68) (xy 195.58 233.68)) (stroke (width 0) (type default)) (uuid "277de5b9-17c1-402d-b072-71eecd961ff3"))
+	(label "XU_TDI" (at 195.58 233.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a9810dde-b762-404e-8f00-3f30a28823f7"))
+	(wire (pts (xy 198.12 238.76) (xy 195.58 238.76)) (stroke (width 0) (type default)) (uuid "3e0672f9-27ec-4353-9a9c-c89f9a101656"))
+	(label "XU_TDO" (at 195.58 238.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b6b50060-32af-48fa-b2ee-cf94e6eb6ac0"))
+	(wire (pts (xy 198.12 241.3) (xy 195.58 241.3)) (stroke (width 0) (type default)) (uuid "e773288e-aad0-4ef2-b981-49fb738ac061"))
+	(label "XU_RST_N" (at 195.58 241.3 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "36a553b7-a40b-43c0-b939-9bceadc2ed86"))
+	(wire (pts (xy 198.12 246.38) (xy 195.58 246.38)) (stroke (width 0) (type default)) (uuid "21a96eec-1773-4f55-9813-574aa2f61a4f"))
+	(label "XU_TMS" (at 195.58 246.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "43edac62-122f-45de-bb85-83774fb7d0a8"))
+	(wire (pts (xy 198.12 248.92) (xy 195.58 248.92)) (stroke (width 0) (type default)) (uuid "45cfbcba-f77e-432a-bb55-830634083c0d"))
+	(label "XU_TCK" (at 195.58 248.92 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e1026398-54ff-4d78-af68-26d61d9ff441"))
+	(wire (pts (xy 233.68 203.2) (xy 236.22 203.2)) (stroke (width 0) (type default)) (uuid "e950597f-45b4-4ab6-b98c-0a312477e625"))
+	(label "QSPI_D0" (at 236.22 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "92bb70fb-c020-4684-b858-4f250b733fe8"))
+	(wire (pts (xy 233.68 200.66) (xy 236.22 200.66)) (stroke (width 0) (type default)) (uuid "3fcc12fc-216b-4401-b113-3a372e7d6b88"))
+	(label "QSPI_D2" (at 236.22 200.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3b668da5-724b-40e4-9cd8-882c5cc26a91"))
+	(text "XU316 BOOT + DEBUG (Datasheets/XU316-1024-xcore_ai-Datasheet_2_0_0.pdf), connected to U5 by labels:" (exclude_from_sim no) (at 243.84 93.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "80d15331-fc55-4e69-826d-d1747a5e669b"))
+	(text "U7 QSPI flash on the fixed boot pins X0D01 CS, X0D10 CLK, X0D04..07 IO0..3 (3.3 V VDDIOL/T domain)." (exclude_from_sim no) (at 243.84 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cde3a1dd-b488-403c-980e-98813c6e8cba"))
+	(text "No pull-ups on QSPI_D0..D3: X0D04..06 are boot straps (internal pull-downs, 000 = QSPI boot)." (exclude_from_sim no) (at 243.84 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "025a28ff-1375-4e4f-9b12-2c37d924015c"))
+	(text "R1 = CS_N pull-up (datasheet Fig. 15). xflash sets the flash QE bit when programming." (exclude_from_sim no) (at 243.84 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "315ef783-07cc-4e49-87ce-343ba435f6d2"))
+	(text "Y1 24 MHz 12 pF, ESR 50R (C70590): Rd R3 680R, Rf R2 1M, C3/C4 22 pF as datasheet 7.3." (exclude_from_sim no) (at 243.84 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "53fa102c-aa51-4a9c-8ec8-62114aaf3072"))
+	(text "XIN/XOUT, JTAG and RST_N are in the 1.8 V VDDIOB18 domain." (exclude_from_sim no) (at 243.84 106.68 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "075123fb-ed58-4db9-b286-38aa2683eabf"))
+	(text "CN5 = xSYS2 JTAG-only 2x5 1.27 mm (datasheet G.3, same pinout as ARM 10-pin); VREF = +1V8, 1.8 V XTAG4 only." (exclude_from_sim no) (at 243.84 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "48c210cf-5347-4921-b130-a38ab61769c0"))
+	(text "TODO: RST_N from a supervisor, held low until the 3.3 V I/O rails are valid (datasheet H.3)." (exclude_from_sim no) (at 243.84 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9a028b46-3c4b-44a0-93a8-dc3c9335ecfc"))
+	(symbol (lib_id "Memory_Flash:W25Q32JVSS") (at 274.32 134.62 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7239fb6e-ea23-4dbd-bc30-265d4c7b263c")
+		(property "Reference" "U7" (at 276.86 133.35 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "W25Q64JVSSIQ" (at 276.86 135.89 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.winbond.com/resource-files/w25q64jv%20revj%2003272018%20plus.pdf" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 QSPI boot flash 64 Mbit, 3.3 V (pinout = W25Q32JVSS symbol)" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C83140" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "W25Q64JVSSIQ" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Winbond" (at 274.32 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "U7") (unit 1))))
+	)
+	(wire (pts (xy 264.16 127.0) (xy 261.62 127.0)) (stroke (width 0) (type default)) (uuid "b61813ed-e927-4328-91c9-e4d972cc4ba2"))
+	(label "QSPI_CS" (at 261.62 127.0 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "475af763-f1c1-4206-82f3-ffb5de78876e"))
+	(wire (pts (xy 264.16 129.54) (xy 261.62 129.54)) (stroke (width 0) (type default)) (uuid "df2a769a-53a7-495c-b693-ea9faf7e8ac5"))
+	(label "QSPI_CLK" (at 261.62 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0d87cf9e-5176-4d80-94ea-922358ebd895"))
+	(wire (pts (xy 264.16 132.08) (xy 261.62 132.08)) (stroke (width 0) (type default)) (uuid "5495d9f4-fe26-40fb-9d72-701082e7bdb9"))
+	(label "QSPI_D0" (at 261.62 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4ac885d8-e3cc-45d1-a04c-41612d96fb86"))
+	(wire (pts (xy 264.16 134.62) (xy 261.62 134.62)) (stroke (width 0) (type default)) (uuid "e3bc38c6-60bf-457a-ad31-5065c0f3a17a"))
+	(label "QSPI_D1" (at 261.62 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "90e61c4e-2c19-4c20-9ec6-7238d7d4b14f"))
+	(wire (pts (xy 264.16 137.16) (xy 261.62 137.16)) (stroke (width 0) (type default)) (uuid "8f584b2c-a38e-4c6d-8478-7785fba9a07e"))
+	(label "QSPI_D2" (at 261.62 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2e95ef5f-cab1-4cdf-814d-82253bf08431"))
+	(wire (pts (xy 264.16 139.7) (xy 261.62 139.7)) (stroke (width 0) (type default)) (uuid "d50cfcd9-506a-42f6-816b-9327ccfa77e0"))
+	(label "QSPI_D3" (at 261.62 139.7 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "de1aab3b-fa02-47ae-9b4b-c0a6dae6021e"))
+	(wire (pts (xy 274.32 121.92) (xy 274.32 119.38)) (stroke (width 0) (type default)) (uuid "55043a29-b58d-42b4-b281-6e199f7de383"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 274.32 119.38 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "f9c6a85f-1855-423f-b7c7-34e290a9b0a3")
+		(property "Reference" "#PWR03" (at 274.32 125.73 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 274.32 115.57 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 274.32 119.38 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 274.32 119.38 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 274.32 119.38 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR03") (unit 1))))
+	)
+	(wire (pts (xy 274.32 147.32) (xy 274.32 149.86)) (stroke (width 0) (type default)) (uuid "939a919a-8082-4caa-abef-7b2a44c9a5a9"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 274.32 149.86 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "c61e81d9-fcf7-41e6-b2c5-8fb6e19fafcf")
+		(property "Reference" "#PWR04" (at 274.32 156.21 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 274.32 153.67 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 274.32 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 274.32 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 274.32 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR04") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 299.72 127.0 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8afcef95-472c-4bc1-91b7-a12f1314d7e2")
+		(property "Reference" "R1" (at 302.26 125.73 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10kΩ" (at 302.26 128.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0603" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "QSPI CS_N pull-up (XU316 datasheet Fig. 15)" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25804" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0603WAF1002T5E" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R1") (unit 1))))
+	)
+	(wire (pts (xy 299.72 123.19) (xy 299.72 120.65)) (stroke (width 0) (type default)) (uuid "62eef559-c6e9-4bc7-ad04-f38e49ffcbbe"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 299.72 120.65 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "fd116a34-510d-4239-b84b-a1f681e5aad8")
+		(property "Reference" "#PWR05" (at 299.72 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 299.72 116.84 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 299.72 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 299.72 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 299.72 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR05") (unit 1))))
+	)
+	(wire (pts (xy 299.72 130.81) (xy 299.72 133.35)) (stroke (width 0) (type default)) (uuid "81778518-0c57-4265-9b52-1950c8d5b983"))
+	(label "QSPI_CS" (at 299.72 133.35 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "45f9ab02-7dc2-4bd1-9c33-fd86fc621ea9"))
+	(symbol (lib_id "Device:C") (at 309.88 127.0 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4f2e0e6c-f9dc-4721-8cab-7c45163a8923")
+		(property "Reference" "C2" (at 312.42 125.73 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 312.42 128.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "U7 VCC decoupling, at pin 8" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C307331" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B104KB54PNC" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C2") (unit 1))))
+	)
+	(wire (pts (xy 309.88 123.19) (xy 309.88 120.65)) (stroke (width 0) (type default)) (uuid "feeddb36-d624-4f9f-9d54-6b4714f05525"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 309.88 120.65 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "411846be-349f-42fb-916c-580bf93bdcaf")
+		(property "Reference" "#PWR06" (at 309.88 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 309.88 116.84 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 309.88 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 309.88 120.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR06") (unit 1))))
+	)
+	(wire (pts (xy 309.88 130.81) (xy 309.88 133.35)) (stroke (width 0) (type default)) (uuid "b523463b-57c3-4e32-a72b-2205e89fe5e0"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 309.88 133.35 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "60dadbad-2f00-42dc-b416-521adf65f08f")
+		(property "Reference" "#PWR07" (at 309.88 139.7 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 309.88 137.16 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 309.88 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 309.88 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR07") (unit 1))))
+	)
+	(symbol (lib_id "Device:Crystal_GND24") (at 271.78 172.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b03728b7-785a-451e-af86-71d952a0ca9b")
+		(property "Reference" "Y1" (at 269.24 166.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "24MHz" (at 276.86 166.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 system clock, 24 MHz 12 pF, ESR <= 60R (USB needs 12/24 MHz)" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C70590" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "X322524MOB4SI" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YXC" (at 271.78 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "Y1") (unit 1))))
+	)
+	(wire (pts (xy 271.78 177.8) (xy 271.78 180.34)) (stroke (width 0) (type default)) (uuid "a9961eeb-16b7-41e7-8c88-921b97e73f7e"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 271.78 180.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "54d85439-0d39-4348-8319-4a4115324fec")
+		(property "Reference" "#PWR08" (at 271.78 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 271.78 184.15 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 271.78 180.34 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 271.78 180.34 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 271.78 180.34 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR08") (unit 1))))
+	)
+	(wire (pts (xy 260.35 172.72) (xy 267.97 172.72)) (stroke (width 0) (type default)) (uuid "ca0c73ab-02bd-48e7-878f-b2620c4d7e15"))
+	(wire (pts (xy 275.59 172.72) (xy 283.21 172.72)) (stroke (width 0) (type default)) (uuid "cce2e5a4-5018-45c5-95a7-a838b7441822"))
+	(symbol (lib_id "Device:R") (at 260.35 165.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2feaac65-8a0c-4de5-b802-17eb616799d6")
+		(property "Reference" "R3" (at 262.89 163.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "680Ω" (at 262.89 166.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0402" (at 260.35 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 260.35 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 crystal drive resistor Rd (datasheet 7.3)" (at 260.35 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25130" (at 260.35 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402WGF6800TCE" (at 260.35 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R3") (unit 1))))
+	)
+	(wire (pts (xy 260.35 168.91) (xy 260.35 172.72)) (stroke (width 0) (type default)) (uuid "6df68c0c-e1ee-40d9-9481-7bbaa08d4811"))
+	(wire (pts (xy 260.35 161.29) (xy 260.35 158.75)) (stroke (width 0) (type default)) (uuid "cc893dd2-e977-4c7c-9d63-74aadccc28d6"))
+	(label "XU_XOUT" (at 260.35 158.75 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7b481641-8649-4804-a524-896f22a07710"))
+	(symbol (lib_id "Device:C") (at 260.35 176.53 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "920468f3-eece-494f-81cb-994e0cacad49")
+		(property "Reference" "C3" (at 262.89 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22pF" (at 262.89 177.8 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 260.35 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 260.35 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "Crystal load Cl1, C0G" (at 260.35 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1555" (at 260.35 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402CG220J500NT" (at 260.35 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C3") (unit 1))))
+	)
+	(wire (pts (xy 260.35 180.34) (xy 260.35 182.88)) (stroke (width 0) (type default)) (uuid "c1c0c71b-4dfc-41e4-9522-6de8b7e3bb80"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 260.35 182.88 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "69a7351a-a1ca-434a-9f87-153798ece124")
+		(property "Reference" "#PWR09" (at 260.35 189.23 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 260.35 186.69 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 260.35 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 260.35 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 260.35 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR09") (unit 1))))
+	)
+	(junction (at 260.35 172.72) (diameter 0) (color 0 0 0 0) (uuid "65e8b32a-42fa-40bc-a9f0-449989deba32"))
+	(symbol (lib_id "Device:C") (at 283.21 176.53 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dcfa540e-e430-4a72-8afc-d2be806a1490")
+		(property "Reference" "C4" (at 285.75 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22pF" (at 285.75 177.8 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 283.21 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 283.21 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "Crystal load Cl2, C0G" (at 283.21 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1555" (at 283.21 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402CG220J500NT" (at 283.21 176.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C4") (unit 1))))
+	)
+	(wire (pts (xy 283.21 180.34) (xy 283.21 182.88)) (stroke (width 0) (type default)) (uuid "fd920674-4c45-4d7a-b894-b68e36c42581"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 283.21 182.88 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "67e0db2e-9b43-4303-a2a4-5caabb71d257")
+		(property "Reference" "#PWR10" (at 283.21 189.23 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 283.21 186.69 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 283.21 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 283.21 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 283.21 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR10") (unit 1))))
+	)
+	(wire (pts (xy 283.21 172.72) (xy 283.21 170.18)) (stroke (width 0) (type default)) (uuid "661eba70-a0a3-492b-a67c-8bb1adb2e404"))
+	(label "XU_XIN" (at 283.21 170.18 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "91417374-ff44-44f8-91f5-11321fcc1ecc"))
+	(junction (at 283.21 172.72) (diameter 0) (color 0 0 0 0) (uuid "bf63becc-0d2f-4fed-950f-8e04788fa806"))
+	(symbol (lib_id "Device:R") (at 297.18 165.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "02df73e2-54b5-4963-a69b-9debcbb91544")
+		(property "Reference" "R2" (at 299.72 163.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1MΩ" (at 299.72 166.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0603" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "Crystal feedback resistor Rf (datasheet 7.3)" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22935" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0603WAF1004T5E" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R2") (unit 1))))
+	)
+	(wire (pts (xy 297.18 161.29) (xy 297.18 158.75)) (stroke (width 0) (type default)) (uuid "c4285ca6-1467-45f7-87ec-4e652956a40b"))
+	(label "XU_XOUT" (at 297.18 158.75 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5e23803e-64db-477e-ba03-a5b2c44966a6"))
+	(wire (pts (xy 297.18 168.91) (xy 297.18 171.45)) (stroke (width 0) (type default)) (uuid "c716c4fe-27c9-40be-b43c-577699316c9f"))
+	(label "XU_XIN" (at 297.18 171.45 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "39c8697d-fc38-48dc-af44-d4637baeefb6"))
+	(symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 355.6 134.62 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a5125390-dfab-4d2e-ab49-290d780ef044")
+		(property "Reference" "CN5" (at 356.87 125.73 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "JTAG xSYS2" (at 356.87 143.51 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 xSYS2 JTAG-only header for XTAG4 (1.8 V). 1 VREF, 2 TMS, 4 TCK, 6 TDO, 8 TDI, 10 RST_N, odd GND" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C41376037" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HX PZ1.27-2x5P TP" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "HX" (at 355.6 134.62 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "CN5") (unit 1))))
+	)
+	(wire (pts (xy 363.22 129.54) (xy 365.76 129.54)) (stroke (width 0) (type default)) (uuid "be95839c-1880-4f8c-85f9-ce2cfb730d7a"))
+	(label "XU_TMS" (at 365.76 129.54 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "95e130f2-9bf3-41db-8da0-5c88f536bb3d"))
+	(wire (pts (xy 363.22 132.08) (xy 365.76 132.08)) (stroke (width 0) (type default)) (uuid "18fe648b-42b8-4629-809f-4901e9467657"))
+	(label "XU_TCK" (at 365.76 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a949f743-9d06-48e1-a164-0a34109f1211"))
+	(wire (pts (xy 363.22 134.62) (xy 365.76 134.62)) (stroke (width 0) (type default)) (uuid "b7390233-d220-49aa-a9b2-02ef118746df"))
+	(label "XU_TDO" (at 365.76 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "52dc8b9c-4c3e-4410-9a4a-d73e4da9142f"))
+	(wire (pts (xy 363.22 137.16) (xy 365.76 137.16)) (stroke (width 0) (type default)) (uuid "246dc9ef-6a87-4f59-b914-7ae26f559183"))
+	(label "XU_TDI" (at 365.76 137.16 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b410581d-1b0f-4101-ab12-d5bba783f6a3"))
+	(wire (pts (xy 363.22 139.7) (xy 365.76 139.7)) (stroke (width 0) (type default)) (uuid "d79c6242-5271-45a9-bc33-a4a0472a9e9d"))
+	(label "XU_RST_N" (at 365.76 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "20e063d5-ae11-4810-8df2-e91306d8a3f6"))
+	(wire (pts (xy 350.52 132.08) (xy 347.98 132.08)) (stroke (width 0) (type default)) (uuid "e14deeb4-25d7-43cd-b472-7922a760fb6f"))
+	(wire (pts (xy 350.52 134.62) (xy 347.98 134.62)) (stroke (width 0) (type default)) (uuid "b210b225-7dfb-4e7f-8ce4-03e001c29ff5"))
+	(wire (pts (xy 350.52 137.16) (xy 347.98 137.16)) (stroke (width 0) (type default)) (uuid "d08198d0-c1a5-4b8a-8f05-092b89e89bd0"))
+	(wire (pts (xy 350.52 139.7) (xy 347.98 139.7)) (stroke (width 0) (type default)) (uuid "f421141a-2e0e-4bb7-98a5-4b0b6db2d431"))
+	(wire (pts (xy 347.98 132.08) (xy 347.98 134.62)) (stroke (width 0) (type default)) (uuid "dfa5fce0-e5ce-4c2b-bc51-8c042a27662d"))
+	(wire (pts (xy 347.98 134.62) (xy 347.98 137.16)) (stroke (width 0) (type default)) (uuid "f3aa8a56-d569-452f-bc03-d8a4f16c123f"))
+	(wire (pts (xy 347.98 137.16) (xy 347.98 139.7)) (stroke (width 0) (type default)) (uuid "0ad45b8c-e238-479f-88ad-d31f32f8e509"))
+	(wire (pts (xy 347.98 139.7) (xy 347.98 142.24)) (stroke (width 0) (type default)) (uuid "1864b3c8-6aeb-4595-a8ff-dd090c50ac96"))
+	(junction (at 347.98 134.62) (diameter 0) (color 0 0 0 0) (uuid "7c9e1b20-0edb-4350-b022-a0e05f674981"))
+	(junction (at 347.98 137.16) (diameter 0) (color 0 0 0 0) (uuid "f8c5cd12-1259-4359-bc2f-2212053966ff"))
+	(junction (at 347.98 139.7) (diameter 0) (color 0 0 0 0) (uuid "963b2fcd-8a11-4209-92b6-4e16191179fd"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 347.98 142.24 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "4b0f496c-c3d8-4a1c-b7b0-9479a0c6ca5f")
+		(property "Reference" "#PWR11" (at 347.98 148.59 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 347.98 146.05 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 347.98 142.24 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 347.98 142.24 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 347.98 142.24 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR11") (unit 1))))
+	)
+	(wire (pts (xy 350.52 129.54) (xy 335.28 129.54)) (stroke (width 0) (type default)) (uuid "f5f1c35c-6609-4b93-85e4-e1f133747e2e"))
+	(symbol (lib_id "Device:C") (at 335.28 133.35 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c86a6bef-3e0d-44d4-b969-04707110cedc")
+		(property "Reference" "C5" (at 337.82 132.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 337.82 134.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 335.28 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 335.28 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "CN5 VREF (+1V8) decoupling (datasheet G.3)" (at 335.28 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C307331" (at 335.28 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B104KB54PNC" (at 335.28 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C5") (unit 1))))
+	)
+	(wire (pts (xy 335.28 129.54) (xy 335.28 127.0)) (stroke (width 0) (type default)) (uuid "d89c845c-4da3-4a73-87e5-39955a1a0a22"))
+	(label "+1V8" (at 335.28 127.0 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "18552f5c-3528-421f-92f3-fed1558c3c7d"))
+	(junction (at 335.28 129.54) (diameter 0) (color 0 0 0 0) (uuid "9c6fb858-b83b-41dc-be71-eeccac1ee884"))
+	(wire (pts (xy 335.28 137.16) (xy 335.28 139.7)) (stroke (width 0) (type default)) (uuid "50b4e27c-ff3e-41e4-8318-1df0d167715c"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 335.28 139.7 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "d4318496-9753-4524-b462-0e677c3f743b")
+		(property "Reference" "#PWR12" (at 335.28 146.05 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 335.28 143.51 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 335.28 139.7 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 335.28 139.7 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 335.28 139.7 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR12") (unit 1))))
+	)
+	(wire (pts (xy 198.12 231.14) (xy 195.58 231.14)) (stroke (width 0) (type default)) (uuid "162423fe-ab41-495e-9ca3-faa7e22fa1f8"))
+	(label "+1V8" (at 195.58 231.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b51931db-00ae-4f07-9b75-e689424677f6"))
+	(wire (pts (xy 198.12 254.0) (xy 195.58 254.0)) (stroke (width 0) (type default)) (uuid "c8027f05-1997-473a-8e92-caa65547ed9d"))
+	(label "+1V8" (at 195.58 254.0 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fb2a95aa-f4be-4404-af77-10894789f5ba"))
+	(wire (pts (xy 198.12 266.7) (xy 195.58 266.7)) (stroke (width 0) (type default)) (uuid "78bc5ae6-75e5-4b56-8c5d-150c592f6d82"))
+	(label "+1V8" (at 195.58 266.7 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9cee47cd-608f-4802-a979-0c284446c3bd"))
+	(text "XU316 1.8 V + RESET (connected to U5 by labels):" (exclude_from_sim no) (at 320.04 152.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4b679d21-1c7f-4f45-ab0e-2092c6461f0e"))
+	(text "U8 TLV75518 LDO 3.3 V -> +1V8: VDDIOB18 pins 17/26, USB_VDD18 pin 31," (exclude_from_sim no) (at 320.04 154.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "29dd63a8-6b46-47f4-8981-3b23c154c4d3"))
+	(text "  CN5 VREF, ~50 mA. C9/C10 100 nF at pins 17/26, C11 1 uF at pin 31." (exclude_from_sim no) (at 320.04 157.48 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "15448528-2935-492b-a39c-aac5324b8cf2"))
+	(text "U9 TPS3808G01 holds XU_RST_N low until +0V9 (XU316 VDD) > 0.81 V," (exclude_from_sim no) (at 320.04 160.02 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b51d79c9-2b1d-44d2-81e9-bf259602e51e"))
+	(text "  then 20 ms (CT open). +0V9 is up last (U3 EN from 3.3 V), so 3.3 V" (exclude_from_sim no) (at 320.04 162.56 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "babfe726-cbb6-421c-aa9f-807e9536dcbe"))
+	(text "  I/O and +1V8 are valid before reset is released (datasheet H.3)." (exclude_from_sim no) (at 320.04 165.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b1be6d2e-4265-43ea-9ba6-52ea7118ee5f"))
+	(text "~MR = DSP_RESET from the ESP32 (CN2-3): resets XU316 with the ADAU1466." (exclude_from_sim no) (at 320.04 167.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e08322b9-2b33-4c00-abd4-12fe4a890147"))
+	(text "Open-drain: XTAG4 (CN5-10) can pull XU_RST_N low too. R4 to +1V8." (exclude_from_sim no) (at 320.04 170.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "41ca9006-d205-4004-913d-057e0dba5d47"))
+	(text "TODO: label the U3 (AP63201 0.9 V) output +0V9 when the bucks are wired." (exclude_from_sim no) (at 320.04 172.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0d0e5c10-4117-40f5-89ef-ffed14200bd1"))
+	(symbol (lib_id "Regulator_Linear:TLV75518PDBV") (at 355.6 190.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4023653c-63bb-4f06-95ee-cf9da1a44680")
+		(property "Reference" "U8" (at 355.6 184.15 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "TLV75518PDBVR" (at 356.87 201.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv755p.pdf" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 1.8 V: VDDIOB18, USB_VDD18, JTAG VREF. 500 mA LDO, needs >= 1 uF in/out" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2877863" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "TLV75518PDBVR" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TI" (at 355.6 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "U8") (unit 1))))
+	)
+	(wire (pts (xy 347.98 187.96) (xy 345.44 187.96)) (stroke (width 0) (type default)) (uuid "4be164e7-31f5-481e-8edc-d858a344ba9a"))
+	(wire (pts (xy 347.98 190.5) (xy 345.44 190.5)) (stroke (width 0) (type default)) (uuid "cdc61ab5-dd54-4626-8077-ff12cb7662fd"))
+	(wire (pts (xy 345.44 190.5) (xy 345.44 187.96)) (stroke (width 0) (type default)) (uuid "e1df8b40-5a93-4002-a937-ff27a0d79d6e"))
+	(junction (at 345.44 187.96) (diameter 0) (color 0 0 0 0) (uuid "5ee7054b-46f0-4d7d-9b73-d9a44682714b"))
+	(wire (pts (xy 345.44 187.96) (xy 345.44 185.42)) (stroke (width 0) (type default)) (uuid "b48d12b9-43d1-46df-a20f-bcd9c00a7b60"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 345.44 185.42 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "05ed4941-b9bf-4f59-9b96-290ad10522ce")
+		(property "Reference" "#PWR13" (at 345.44 191.77 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 345.44 181.61 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 345.44 185.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 345.44 185.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 345.44 185.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR13") (unit 1))))
+	)
+	(no_connect (at 360.68 190.5) (uuid "c2745d28-e9a9-4445-bed3-52c59d33dd40"))
+	(wire (pts (xy 363.22 187.96) (xy 365.76 187.96)) (stroke (width 0) (type default)) (uuid "34298bae-577c-4fa8-bc1b-1b63ea3151f8"))
+	(label "+1V8" (at 365.76 187.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a71255ef-6afd-46a6-8137-5e3612bc8933"))
+	(wire (pts (xy 355.6 198.12) (xy 355.6 200.66)) (stroke (width 0) (type default)) (uuid "7961f9f9-d4be-4328-9b59-2009054c1763"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 355.6 200.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "0969759a-c8ee-4645-b63a-7ac12b6a50c7")
+		(property "Reference" "#PWR14" (at 355.6 207.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 355.6 204.47 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 355.6 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 355.6 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 355.6 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR14") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 337.82 190.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3b36c6ab-7467-49eb-86c6-19fcf80f6568")
+		(property "Reference" "C6" (at 340.36 189.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 340.36 191.77 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0603" (at 337.82 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 337.82 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "U8 input cap, at pin 1" (at 337.82 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C5199872" (at 337.82 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C6") (unit 1))))
+	)
+	(wire (pts (xy 337.82 186.69) (xy 337.82 184.15)) (stroke (width 0) (type default)) (uuid "ce50b5a9-0977-4c0b-ac54-a93417eb285b"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 337.82 184.15 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "df41797c-91c7-4254-8ff3-ebd190107a29")
+		(property "Reference" "#PWR15" (at 337.82 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 337.82 180.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 337.82 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 337.82 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 337.82 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR15") (unit 1))))
+	)
+	(wire (pts (xy 337.82 194.31) (xy 337.82 196.85)) (stroke (width 0) (type default)) (uuid "24f821ae-c144-4d18-bf19-1da93f019f70"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 337.82 196.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "c4e16db6-cc9c-4093-b91d-da5fcac1efc5")
+		(property "Reference" "#PWR16" (at 337.82 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 337.82 200.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 337.82 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 337.82 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 337.82 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR16") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 375.92 190.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e199db0e-bfdd-4035-a293-c12ad3124414")
+		(property "Reference" "C7" (at 378.46 189.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 378.46 191.77 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0603" (at 375.92 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 375.92 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "U8 output cap, at pin 5" (at 375.92 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C5199872" (at 375.92 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C7") (unit 1))))
+	)
+	(wire (pts (xy 375.92 186.69) (xy 375.92 184.15)) (stroke (width 0) (type default)) (uuid "195ebc96-81be-457f-b7ca-9f1ebcc3076b"))
+	(label "+1V8" (at 375.92 184.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b291b0ef-810c-4a86-a602-e1769711e78d"))
+	(wire (pts (xy 375.92 194.31) (xy 375.92 196.85)) (stroke (width 0) (type default)) (uuid "5bb18c6f-7731-4048-8b65-9c35c6d5b1da"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 375.92 196.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "0a0b794a-e5d3-4b60-a478-23cd41c71664")
+		(property "Reference" "#PWR17" (at 375.92 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 375.92 200.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 375.92 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 375.92 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 375.92 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR17") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 383.54 190.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e46829d6-a06d-498f-a5da-f58514c8de3c")
+		(property "Reference" "C8" (at 386.08 189.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF" (at 386.08 191.77 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C1210" (at 383.54 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 383.54 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "+1V8 bulk (XU316 datasheet: >= 10 uF per supply)" (at 383.54 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C138687" (at 383.54 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL32B106KBJNNNE" (at 383.54 190.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C8") (unit 1))))
+	)
+	(wire (pts (xy 383.54 186.69) (xy 383.54 184.15)) (stroke (width 0) (type default)) (uuid "6bb2a95f-7120-457c-885d-4ca02839702b"))
+	(label "+1V8" (at 383.54 184.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "08792c4d-44ad-4485-9ee4-601a16f6f4ad"))
+	(wire (pts (xy 383.54 194.31) (xy 383.54 196.85)) (stroke (width 0) (type default)) (uuid "4aabe859-6b40-4921-aeac-4d4c356b05ac"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 383.54 196.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "1da68a8f-0f39-4924-b595-532b821d0ced")
+		(property "Reference" "#PWR18" (at 383.54 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 383.54 200.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 383.54 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 383.54 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 383.54 196.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR18") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 340.36 218.44 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "29f0b64f-8c50-4964-a14d-b54912792a47")
+		(property "Reference" "C9" (at 342.9 217.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 342.9 219.71 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 340.36 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 340.36 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 VDDIOB18 pin 17 decoupling" (at 340.36 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C307331" (at 340.36 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B104KB54PNC" (at 340.36 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C9") (unit 1))))
+	)
+	(wire (pts (xy 340.36 214.63) (xy 340.36 212.09)) (stroke (width 0) (type default)) (uuid "7ce5d626-6a92-461f-b033-585529b984fb"))
+	(label "+1V8" (at 340.36 212.09 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "762ced99-ce62-458f-a98e-d908d7fc4fdb"))
+	(wire (pts (xy 340.36 222.25) (xy 340.36 224.79)) (stroke (width 0) (type default)) (uuid "07d93f76-9ae2-49fd-854a-d0a9aec5573f"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 340.36 224.79 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "90e34b9c-73a2-4084-a300-8f10817e5146")
+		(property "Reference" "#PWR19" (at 340.36 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 340.36 228.6 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 340.36 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 340.36 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 340.36 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR19") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 350.52 218.44 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "835dd9fd-ad18-4592-bd25-686895494d7e")
+		(property "Reference" "C10" (at 353.06 217.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 353.06 219.71 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 350.52 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 350.52 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 VDDIOB18 pin 26 decoupling" (at 350.52 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C307331" (at 350.52 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B104KB54PNC" (at 350.52 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C10") (unit 1))))
+	)
+	(wire (pts (xy 350.52 214.63) (xy 350.52 212.09)) (stroke (width 0) (type default)) (uuid "0bbfda59-a8de-40ea-b4ee-d3ecc0b2e18a"))
+	(label "+1V8" (at 350.52 212.09 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5e3281b3-2982-458b-8282-a1b62bcf7392"))
+	(wire (pts (xy 350.52 222.25) (xy 350.52 224.79)) (stroke (width 0) (type default)) (uuid "cbb5cd2d-c369-4980-92af-01da45bc0664"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 350.52 224.79 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "8b2c2551-2d27-4b4c-866b-7e4ab3a2389c")
+		(property "Reference" "#PWR20" (at 350.52 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 350.52 228.6 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 350.52 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 350.52 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 350.52 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR20") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 360.68 218.44 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "d2a6092a-47c6-447f-a3f3-8ffd8f5c04a5")
+		(property "Reference" "C11" (at 363.22 217.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 363.22 219.71 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0603" (at 360.68 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 360.68 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 USB_VDD18 pin 31 decoupling (1-10 uF)" (at 360.68 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C5199872" (at 360.68 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C11") (unit 1))))
+	)
+	(wire (pts (xy 360.68 214.63) (xy 360.68 212.09)) (stroke (width 0) (type default)) (uuid "bbe915c0-89fb-4e5f-b66a-fb7a2893d023"))
+	(label "+1V8" (at 360.68 212.09 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "aa714d2d-a85e-45f8-a215-d4e0ecc6f172"))
+	(wire (pts (xy 360.68 222.25) (xy 360.68 224.79)) (stroke (width 0) (type default)) (uuid "b2cdc380-56a5-4f43-ba83-fc66b47e0603"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 360.68 224.79 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "bb6cac7b-11d3-48c6-96ce-8a213ae6d44e")
+		(property "Reference" "#PWR21" (at 360.68 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 360.68 228.6 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 360.68 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 360.68 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 360.68 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR21") (unit 1))))
+	)
+	(symbol (lib_id "Power_Supervisor:TPS3808DBV") (at 266.7 231.14 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "72fd48a9-5514-4d4b-b3fd-e8a0c687b053")
+		(property "Reference" "U9" (at 270.51 224.79 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPS3808G01" (at 270.51 240.03 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3808.pdf" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU316 RST_N supervisor: SENSE 0.405 V on +0V9 divider, MR = DSP_RESET, CT open = 20 ms, open-drain" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C130062" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "TPS3808G01QDBVRQ1" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TI" (at 266.7 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "U9") (unit 1))))
+	)
+	(wire (pts (xy 266.7 238.76) (xy 266.7 241.3)) (stroke (width 0) (type default)) (uuid "4dc202f1-2b94-4b2e-acb0-c1c3007093c6"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 266.7 241.3 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "29ccb2e1-6768-43b3-8fde-2f87b4f593fc")
+		(property "Reference" "#PWR22" (at 266.7 247.65 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 266.7 245.11 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 266.7 241.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 266.7 241.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 266.7 241.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR22") (unit 1))))
+	)
+	(wire (pts (xy 256.54 231.14) (xy 254.0 231.14)) (stroke (width 0) (type default)) (uuid "05da34ae-8b0a-4def-ba23-ab6d1676ac8a"))
+	(label "DSP_RESET" (at 254.0 231.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f6b0a5b2-0092-42d5-aa32-b41a768ed322"))
+	(no_connect (at 256.54 233.68) (uuid "196560a4-ed1b-421c-8788-9e5af4b0263b"))
+	(wire (pts (xy 256.54 228.6) (xy 254.0 228.6)) (stroke (width 0) (type default)) (uuid "9eb85d1c-ed6b-41a5-86a1-1a191de0cc63"))
+	(label "XU_VDD_SENSE" (at 254.0 228.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "815da660-349f-4747-947f-39ede9c22ef7"))
+	(wire (pts (xy 266.7 223.52) (xy 266.7 220.98)) (stroke (width 0) (type default)) (uuid "0240f60a-6c67-4ae5-9937-9b44d70880e7"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 266.7 220.98 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "0bee1fb2-9eeb-451e-be57-2d269360637b")
+		(property "Reference" "#PWR23" (at 266.7 227.33 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 266.7 217.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 266.7 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 266.7 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 266.7 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR23") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 281.94 222.25 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "eb2cd89e-3a91-485e-b0d3-d0d9697f4ffa")
+		(property "Reference" "R4" (at 284.48 220.98 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10kΩ" (at 284.48 223.52 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0603" (at 281.94 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 281.94 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "XU_RST_N pull-up to +1V8 (TPS3808 open-drain, 10k-1M)" (at 281.94 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25804" (at 281.94 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0603WAF1002T5E" (at 281.94 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R4") (unit 1))))
+	)
+	(wire (pts (xy 281.94 218.44) (xy 281.94 215.9)) (stroke (width 0) (type default)) (uuid "5111381d-1a95-4039-86f5-ff42de3a43b9"))
+	(label "+1V8" (at 281.94 215.9 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3f864102-cf4e-4575-ae1c-855d5fd191ec"))
+	(wire (pts (xy 276.86 231.14) (xy 281.94 231.14)) (stroke (width 0) (type default)) (uuid "42fc205b-a09c-4fa4-97dc-aef5563ee12c"))
+	(wire (pts (xy 281.94 231.14) (xy 281.94 226.06)) (stroke (width 0) (type default)) (uuid "b891fb22-c5c0-4640-b182-a527de2ca20a"))
+	(label "XU_RST_N" (at 281.94 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fbfd723a-2d41-48cb-8176-1fda59b60a68"))
+	(symbol (lib_id "Device:C") (at 251.46 215.9 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3efe4a32-41d3-4804-b041-b143c5f98b17")
+		(property "Reference" "C12" (at 254.0 214.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 254.0 217.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:C0402" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "U9 VDD decoupling" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C307331" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B104KB54PNC" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "C12") (unit 1))))
+	)
+	(wire (pts (xy 251.46 212.09) (xy 251.46 209.55)) (stroke (width 0) (type default)) (uuid "4a31237c-4aea-4c65-bc5f-239317692722"))
+	(symbol (lib_id "NeatAmp:PWR_3.3V") (at 251.46 209.55 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "e77ef28e-c119-4134-a91e-38d919bafa23")
+		(property "Reference" "#PWR24" (at 251.46 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3V" (at 251.46 205.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 251.46 209.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 251.46 209.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 251.46 209.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR24") (unit 1))))
+	)
+	(wire (pts (xy 251.46 219.71) (xy 251.46 222.25)) (stroke (width 0) (type default)) (uuid "dc207b01-2170-4e23-bfec-92cdf78e940f"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 251.46 222.25 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "4bf1f542-cf0d-4f12-8544-ba258f3b7595")
+		(property "Reference" "#PWR25" (at 251.46 228.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 251.46 226.06 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 251.46 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 251.46 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 251.46 222.25 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR25") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 248.92 248.92 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7523d5c5-f358-4f78-98c1-09ef6e3c849c")
+		(property "Reference" "R5" (at 251.46 247.65 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10kΩ" (at 251.46 250.19 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0603" (at 248.92 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 248.92 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "+0V9 sense divider top: trip 0.405 V x 2 = 0.81 V" (at 248.92 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25804" (at 248.92 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0603WAF1002T5E" (at 248.92 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R5") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 248.92 259.08 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "28527433-da16-4397-ba76-5a60e353c4d7")
+		(property "Reference" "R6" (at 251.46 257.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10kΩ" (at 251.46 260.35 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "easyeda2kicad:R0603" (at 248.92 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 248.92 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "+0V9 sense divider bottom" (at 248.92 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25804" (at 248.92 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0603WAF1002T5E" (at 248.92 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "R6") (unit 1))))
+	)
+	(wire (pts (xy 248.92 245.11) (xy 248.92 242.57)) (stroke (width 0) (type default)) (uuid "ff516747-e939-4bd9-82e8-146165621d57"))
+	(label "+0V9" (at 248.92 242.57 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d20d9c64-ed1b-42cc-a7dc-62c47b8775e3"))
+	(wire (pts (xy 248.92 252.73) (xy 248.92 255.27)) (stroke (width 0) (type default)) (uuid "b4aec8cf-3502-4e70-b329-6fd421b7f665"))
+	(junction (at 248.92 252.73) (diameter 0) (color 0 0 0 0) (uuid "ddd9c2c0-f389-4b4a-ad00-ac6b91f0dd7c"))
+	(wire (pts (xy 248.92 252.73) (xy 254.0 252.73)) (stroke (width 0) (type default)) (uuid "e801028a-f418-445f-a81c-9894b4a3755a"))
+	(label "XU_VDD_SENSE" (at 254.0 252.73 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6e6dedc0-518a-4bf8-8d60-a9be0da7c3ec"))
+	(wire (pts (xy 248.92 262.89) (xy 248.92 265.43)) (stroke (width 0) (type default)) (uuid "dd42a70b-ed3a-4c18-8324-439b83aa7e2a"))
+	(symbol (lib_id "NeatAmp:PWR_GND") (at 248.92 265.43 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "439537ca-a156-45d3-bdaa-ef53088a88a5")
+		(property "Reference" "#PWR26" (at 248.92 271.78 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 248.92 269.24 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 248.92 265.43 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 248.92 265.43 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 248.92 265.43 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(instances (project "NeatAmp_DSP" (path "/59d97e0d-9fd2-4c25-8670-f1881c68671c" (reference "#PWR26") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"

@@ -1,0 +1,163 @@
+# NeatAmp DSP board – Hardware Review
+
+**Started:** 2026-11-25 (power architecture in the main review); split into this file 2026-11-30
+**Scope:** KiCad 10 project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro` (ADAU1466 + XU316-1024-QF60B, rev 0.1), cross-checked against the datasheets in `Datasheets/`
+**Related:** main-board review [hw_review_2026-11-06.md](hw_review_2026-11-06.md) (CN6/CN7/CN8 on the main board, 3.3 V budget [P2-10](hw_review_2026-11-06.md#p2-10)); board overview [KiCADv10/DSP_Board/README.md](KiCADv10/DSP_Board/README.md)
+
+Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kept in brackets.
+
+---
+
+<a id="open-items"></a>
+
+## 📋 Open items summary (as of 2026-11-30)
+
+<a id="d1"></a>
+
+- [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro`.
+  - **Board:** 4 layers, 1.6 mm, **1 oz** outer copper (main board is 2 oz), JLC rules 0.1 mm min track/space.
+  - **Coordinates:** the same XY coordinates as the main board, so its MH1/MH2/MH3 sit exactly over main MH2 (corner), MH5 (mid-top) and MH6 (middle). The duplicate "MH2" references on the main board were renamed MH5/MH6.
+  - **4 standoffs (2026-11-27):** a 4th hole was added for stability, DSP **MH4 = main MH7 at (65.6, 92.5)** (bottom-left; placed at 65.5 in KiCad, moved 0.1 mm right so the 7 mm pad keeps the 0.3 mm edge clearance on both boards). MH6 / DSP MH3 moved from x 86 to **(103, 92.5)** for a wider base. DSP CN2 moved from x 72 to **80** to clear MH4. Top-left corner rounded with R 4.572 mm, same as the main board (also on the main board's Dwgs.User outline).
+  - **Outline (L-shape):** **71.3 × 71.0 mm** (enlarged 2026-11-26 to meet JLC Standard PCBA ≥ 70 × 70 mm). Top band x 61.7–133.0, y 26.0–44.8 (1 mm above the heatsink); lower part x 61.7–111.4, y 44.8–97.0 (2 mm left of the heatsink, ~1 mm above C4, the 18 mm 2200 µF can). MH6 moved to (86, 92.5). The edge overlaps the top ~6 mm of CN7 (the XH plug still fits underneath with 15–20 mm standoffs).
+  - **Connectors:** CN1 power (to amp CN6), CN2 control (to amp CN7), CN3 I²S (to amp CN8), wired with straight XH cables, pin 1 to pin 1. CN3 pin 2 (amp +5V) is not connected (A26).
+  - **On the main board:** the DSP outline is drawn on Dwgs.User for placement checks.
+  - **Schematic parts placed, not wired yet (2026-11-27):** U1 AP63203WU-7 3.3 V (C780769), U2 AP63201WU-7 1.2 V for ADAU1466 DVDD (C2071044), U3 AP63201WU-7 0.9 V for XU316 VDD (C2071044), U4 ADAU1466WBCPZ300RL (C654414, LFCSP-72), U5 XU316-1024-QF60B-C24 (C6617472, QFN-60), CN4 USB-C TYPE-C-31-M-12 (C165948, same part and hand-edited footprint as amp CN14) for XU316 USB. Sheet is A3. Still to add: 1.8 V LDO, inductors, FB dividers, caps, crystals, wiring.
+  - **XU316 boot/debug added (2026-11-30):** U7 W25Q64JVSSIQ QSPI flash (C83140) + R1 CS pull-up + C2, Y1 24 MHz 12 pF (C70590) with Rd 680 Ω / Rf 1 MΩ / 2 × 22 pF, CN5 xSYS2 JTAG 2×5 1.27 mm (C41376037, VREF +1V8) + C5. Details and the remaining XU316 to-do list: [DSP board README](KiCADv10/DSP_Board/README.md#xu316-boot-flash-crystal-and-jtag).
+  - **XU316 1.8 V and reset added (2026-11-30):** U8 TLV75518PDBVR LDO 3.3 V → +1V8 (C2877863) with C6–C11; U9 TPS3808G01QDBVRQ1 supervisor (C130062) sensing +0V9 via R5/R6 (0.81 V, 20 ms), ~MR = DSP_RESET, R4 pull-up to +1V8, C12. → [DSP board README](KiCADv10/DSP_Board/README.md#xu316-18-v-rail-and-reset)
+  - **Open:** standoff height (≥ 15 mm to clear headers with shunts and XH plugs); access to what sits under it: CN4, CN5, CN9–CN12, U6's U.FL antenna cable (SW1/SW2 moved to the bottom-left edge, now outside).
+
+<a id="d2"></a>
+
+- [ ] D2. **Own regulators from +5V_IN (was A24, DSP side):** AP63203 (3.3 V), 2 × AP63201 (1.2 V, 0.9 V), LDO (1.8 V), sequenced through EN. Parts U1–U3 placed (2026-11-27); 1.8 V LDO done ([D4](#d4)). Still to do: inductors, FB dividers, EN chain, input bulk 47–100 µF + ceramics at CN1, output caps; label the U3 output `+0V9`. Design: [power architecture](#power-architecture).
+
+<a id="d3"></a>
+
+- [x] D3. **XU316 boot flash, crystal and JTAG (2026-11-30):** U7 W25Q64JVSSIQ (C83140) on the fixed QSPI boot pins, R1 CS_N pull-up, C2; Y1 24 MHz 12 pF (C70590) with R3 680 Ω, R2 1 MΩ, C3/C4 22 pF; CN5 xSYS2 JTAG 2×5 1.27 mm (C41376037), VREF = +1V8, C5. → [findings](#xu316-findings)
+
+<a id="d4"></a>
+
+- [x] D4. **XU316 1.8 V rail and reset (2026-11-30):** U8 TLV75518PDBVR (C2877863), C6–C11; U9 TPS3808G01QDBVRQ1 (C130062) on `+0V9` via R5/R6 (0.81 V, 20 ms), ~MR = DSP_RESET, R4 pull-up to +1V8, C12. Open: `+0V9` label on U3 (D2). → [findings](#xu316-findings)
+
+<a id="d5"></a>
+
+- [ ] D5. **Remaining schematic:**
+  - [ ] XU316 power pins: VDD 0.9 V (≥ 8 × 100 nF + ≥ 10 µF bulk), PLL_AVDD (pin 22) via 600 Ω ferrite + 1 µF, VDDIOL/R/T and USB_VDD33 at 3.3 V (100 nF per pin), exposed pad (pin 65) to GND.
+  - [ ] USB-C CN4: D+/D− to XU316 pins 29/28, CC 5.1 kΩ pull-downs, ESD protection. VBUS sensing on a GPIO if lib_xud must switch the D+/D− pull-ups (datasheet Fig. 19: divider to the GPIO).
+  - [ ] XU316 pins for I²S/TDM to the ADAU1466 and for I²C (3.3 V domains only).
+  - [ ] ADAU1466: supplies (VDRIVE → GND, DVDD from U2), PLL filter, crystal or MCLK, RESET (supervisor or DSP_RESET), SELFBOOT EEPROM, serial ports to CN3, SPDIF_IN from U6.
+  - [ ] I²C pull-ups on this board's 3.3 V (main review CN6 note).
+  - [ ] ERC: set the pin types in the XU316 symbol (all "unspecified" from easyeda2kicad) to clear the pin-type warnings.
+
+<a id="d6"></a>
+
+- [ ] D6. **Layout:**
+  - [ ] U7 and R1 close to the XU316 QSPI pins; keep QSPI_CLK short.
+  - [ ] Y1, C3, C4, R2, R3 tight at XIN/XOUT (pins 15/16), guarded by GND.
+  - [ ] C9/C10/C11 at XU316 pins 17/26/31; VDD decoupling spread around the chip with a short GND return to the exposed pad.
+  - [ ] PLL_AVDD filter close to pin 22.
+  - [ ] USB D+/D− as a 90 Ω differential pair.
+  - [ ] Many vias from the exposed pad to GND, few other vias under the chip (datasheet appendix I).
+  - [ ] CN5 reachable with the board on its standoffs; pin 1 marked on the silkscreen.
+  - [ ] Silkscreen: CN2/CN3 labels (6-pin XH, don't swap the cables; main A26).
+
+<a id="d7"></a>
+
+- [ ] D7. **Bench tests (first board):**
+  - [ ] Rails 3.3 / 1.2 / 0.9 / 1.8 V, start-up order on a scope, XU_RST_N released ~20 ms after `+0V9`.
+  - [ ] 0.9 V load-step dip with a heavy XU316 load: must stay within 0.855–0.945 V.
+  - [ ] XU316 boots from U7 after `xflash`; JTAG with the XTAG4 at 1.8 V.
+  - [ ] USB enumeration as UAC2 on macOS / Windows / Linux; I²S to the ADAU1466; DFU update over USB-C.
+  - [ ] DSP_RESET from the ESP32 resets both chips; no back-powering while the main board's PVDD is off.
+
+---
+
+<a id="chip-data"></a>
+
+## Chip data
+
+Supply data used for the power budget (main review [P2-10](hw_review_2026-11-06.md#p2-10)) and the regulators below. Datasheets: `Datasheets/adau1462-1466.pdf` (ADI, Rev. C), `Datasheets/C7397517.pdf` (XMOS XU316-1024-QF60B, 2021, preliminary) and `Datasheets/XU316-1024-xcore_ai-Datasheet_2_0_0.pdf` (XMOS, v2.0.0, 2025-01-13).
+
+**ADAU1466** (fCORE = 294.912 MHz):
+- Rails: IOVDD 1.71–3.63 V, AVDD and PVDD 2.97–3.63 V, DVDD 1.14–1.26 V (1.2 V core).
+- **DVDD is made from IOVDD by an on-chip regulator with an external PNP** (NSS1C300ET4G recommended, up to 800 mA). So the core current is drawn **linearly from 3.3 V**, and the PNP dissipates (3.3 − 1.2) V × I_DVDD. Alternatively DVDD can be fed from an external 1.2 V supply (then VDRIVE → GND).
+- DVDD current (Table 2, 25 °C / Table 3, −40…+105 °C): minimal program 213 / 213 mA, typical program 220 / **330 mA**, maximum program 233–495 / **485 typ, 920 mA max**. Idle/reset 18.7 mA typ (559 mA max hot).
+- IOVDD **53 mA** at 3.3 V with all serial ports as clock masters; PVDD 10–15 mA; AVDD ≈ 2 mA.
+- Sequencing: IOVDD first (or together), never AVDD/PVDD/DVDD before IOVDD. With the internal regulator this happens automatically.
+
+**XU316-1024-QF60B** (2 tiles, 600 MHz):
+- Rails: **VDD 0.9 V** (0.855–0.945 V, abs. max 1.05 V) and **PLL_AVDD 0.9 V** (ferrite + 1 µF filter); **VDDIOL/R/T 3.3 V**; **VDDIOB18 1.8 V** (bottom I/O domain is 1.8 V only) and OTP_VCC 1.8 V; USB_VDD33 3.3 V and USB_VDD18 1.8 V (can be left open if USB is unused). So the DSP board needs **0.9 V, 1.8 V and 3.3 V**.
+- **I(VDD) active: 300 mA typ, 1000 mA max** (§14.6, at 0.9 V). PLL ≤ 5 mA. USB_VDD18 30–36 mA (HS), USB_VDD33 ≤ 25 mA. VDDIO up to 126 mA per domain (abs. max); realistically tens of mA.
+- Sequencing: monotonic ramps, VDD and VDDIO within 50 ms of each other; VDDIOL/R/T valid before reset is released. Bulk ≥ 10 µF on VDD and VDDIO, ≥ 8 × 100 nF at VDD.
+
+---
+
+<a id="power-architecture"></a>
+
+## Power architecture (A24, proposal 2026-11-25)
+
+
+For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board's **5V_PVDD (≈ 5.0 V) through CN6** (main review, [CN6](hw_review_2026-11-06.md#p2-10)). The original idea was +5V through U11 pin 2.
+
+**Principle:** one buck per high-current rail, **each fed directly from the 4.6 V input**. Don't make 3.3 V first and then the cores linearly from it (that just moves the U4 problem onto the DSP board). Never connect two buck outputs to the same rail: these converters don't share current. Several bucks on the same *input* line is fine; give each its own 10 µF input cap.
+
+**Reusing the AP632xx family (same as U4):** yes, it fits.
+- VIN 3.8–32 V (UVLO rising 3.5 V), so 4.4–5.25 V is fine. 2 A each, more than any single rail needs.
+- **AP63203** (fixed 3.3 V, 1.1 MHz, LCSC C780769, already in the amp BOM) for 3.3 V.
+- **AP63201** (adjustable, 500 kHz, **PWM only, no PFM**) for 1.2 V and 0.9 V. No light-load bursts in the audio band. The AP63200 (PFM version) is not recommended here.
+- V_FB = 800 mV ±1 %, so 0.9 V and 1.2 V are both reachable. At 4.6 V in and 500 kHz the on-time is ≥ 0.39 µs, far above the 80 ns minimum.
+- They have **no power-good pin**, but the EN pin has a precise threshold (1.18 V rising), which is enough for sequencing (below).
+
+| Rail | Loads | Converter | Setting | Load (typ / max) |
+|---|---|---|---|---|
+| 3.3 V | ADAU1466 IOVDD (+ AVDD/PVDD via ferrite or small LDO); XU316 VDDIOL/R/T, USB_VDD33; QSPI flash, oscillator | **AP63203** | L 3.9 µH, C_OUT 2 × 22 µF | ~0.3 A / ~0.35 A |
+| 1.2 V | ADAU1466 DVDD (VDRIVE → GND, no PNP) | **AP63201** | R1 30.9 k / R2 62 k → 1.199 V (Table 1); L 2.2 µH; C_OUT 2 × 22 µF | 0.22–0.33 A / 0.49 A (0.92 A hot worst case) |
+| 0.9 V | XU316 VDD | **AP63201** | R1 7.68 k / R2 61.9 k → 0.899 V; L 2.2 µH; C_OUT ≥ 3 × 22 µF + ≥ 8 × 100 nF at the pins | 0.3 A / 1.0 A |
+| 0.9 V PLL | XU316 PLL_AVDD | from 0.9 V via 600 Ω ferrite + 1 µF (XMOS) | | ≤ 5 mA |
+| 1.8 V | XU316 VDDIOB18, OTP_VCC, USB_VDD18 | LDO from 3.3 V | | ~50 mA |
+
+- **0.9 V accuracy:** XU316 VDD must stay within 0.855–0.945 V (±5 %), abs. max 1.05 V. Reference ±1 % plus 1 % resistors (the divider error counts only ~11 % at this ratio) gives about ±1.3 % DC, which leaves ~3.5 % for ripple and load steps. The core current steps by several hundred mA, so the output caps and the 500 kHz loop response matter: measure the dip on the first DSP board. If it's too large, add capacitance or use a faster (1–2 MHz) adjustable buck for this one rail.
+- **Ripple:** with 2.2 µH at 500 kHz, ΔI_L ≈ 0.66 A (0.9 V) and 0.81 A (1.2 V), i.e. 30–40 % of 2 A, as the datasheet designs for.
+- **Input current at 4.6 V:** about **0.45 A typical, 0.7–0.8 A heavy** (~80–85 % efficiency). That's less than feeding the same board from the amp's 3.3V with linear core regulators (~0.8–1.0 A at 4.6 V), so it also relieves U3 and D5 (finding 5).
+- **Sequencing:**
+  1. The AP63203 (3.3 V) starts first (EN tied to VIN, 4 ms soft-start).
+  2. EN of both AP63201 bucks comes from the 3.3 V rail through a divider (e.g. 10 k / 10 k → 1.65 V, so they enable once 3.3 V passes ~2.4 V). That gives **IOVDD before DVDD** (ADAU1466) and **VDD within 50 ms of VDDIO** (XU316).
+  3. The 1.8 V LDO follows 3.3 V directly.
+  4. **XU316 RST_N and ADAU1466 RESET** stay low until all rails are up: a small voltage supervisor on 0.9 V/1.2 V, ANDed with DSP_RESET from the ESP32 (U10 pin 3). **XU316 side done 2026-11-30** ([D4](#d4)); ADAU1466 RESET still open ([D5](#d5)).
+- **Input:** 47–100 µF bulk + ceramics at the connector. The bucks' 4 ms soft-start limits the inrush. Optional: a load switch at the input, enabled by an ESP32 GPIO, so the firmware can power-cycle the DSP board. Plug the DSP board in only with the amp board unpowered.
+- **The amp board's 3.3V on U10/CN5** is then only a logic reference for the DSP board (I²C pull-ups R21/R22 are on the amp board), not its supply.
+
+**DSP board input (was P2-10 finding 7):** its supply arrives through a cable (U11 pin 2 +5V if A24 is adopted, otherwise U10/CN5 3.3 V). Put local bulk at the DSP board input (≥ 47–100 µF + ceramics) so its load steps don't travel back up the cable. On 3.3V, U4's 4 ms soft-start keeps the inrush of 200 µF extra bulk at ~0.17 A. On +5V there is no soft-start in front of the bulk, so give the DSP board's regulators a soft-start or an inrush limit; the hot-plug rule is the same as for the rest of the board (plug the DSP board in unpowered).
+
+---
+
+<a id="xu316-findings"></a>
+
+## XU316 findings (datasheet v2.0.0, 2026-11-30)
+
+### Datasheet schematic checklist (appendix H)
+
+| Item | Requirement | Status |
+|---|---|---|
+| H.1 | VDD supply sized (300 mA typ, 1 A max) | U3 AP63201 2 A. Wiring open (D2) |
+| H.1 | PLL_AVDD low-pass filtered | Open (D5): 600 Ω ferrite + 1 µF |
+| H.1 | QF60B with 3.3 V VDDIO: supplies sequenced (don't turn VDDIOB18 on last) | +1V8 follows 3.3 V via U8; VDD last (EN from 3.3 V) ✅ |
+| H.2 | Several decouplers per supply, ≥ 10 µF bulk per supply | +1V8 done (C8–C11). VDD, VDDIO open (D5) |
+| H.3 | RST_N low until all VDDIO valid (multiple supplies) | U9 on `+0V9` ✅ (D4) |
+| H.4 | Crystal per §7.3; 12 or 24 MHz for USB | Y1 24 MHz, Rd 680 Ω, Rf 1 MΩ, 22 pF ✅ |
+| H.5 | QSPI flash on X0D01, X0D04–07, X0D10; flash supported by the tools | U7 ✅. Tool support of W25Q64JV: check with `xflash` on the first board |
+| H.6 | xSYS2 decision; small 0.05" header | JTAG-only 2×5 1.27 mm ✅ (no xSCOPE link) |
+| H.7 | X0D04–07 not pulled the wrong way at reset | No pull-ups on QSPI_D0–D3 ✅ |
+
+### Decisions and reasoning
+
+1. **Flash U7: W25Q64JVSSIQ, C83140.** Same part as C179171, which had only 6 in stock. 64 Mbit leaves room for a factory image plus a DFU upgrade image. SOIC-8 208 mil for hand rework. It runs from 3.3 V because the QSPI boot pins are in the 3.3 V VDDIOL/T domains (QF60B: left/right/top are 3.3 V only).
+2. **No pull-ups on QSPI_D0–D3.** X0D04–X0D06 are sampled at reset with internal pull-downs as the boot mode (000 = QSPI flash). A habitual WP/HOLD pull-up on IO2 (X0D06) would select link boot. R1 (CS_N pull-up) follows datasheet Fig. 15.
+3. **Crystal Y1: YXC X322524MOB4SI, C70590** (12 pF, ESR 50 Ω, ±10 ppm; 336k in stock). Within the datasheet's crystal spec (12 pF, ESR ≤ 60 Ω); network values from §7.3 for 12 pF crystals.
+4. **JTAG CN5: JTAG-only xSYS2** (appendix G.3) on a 2×5 1.27 mm SMD header (C41376037). JTAG and RST_N are 1.8 V only, so pin 1 VREF = +1V8 and only a 1.8 V XTAG4 may be used. The header isn't shrouded or keyed.
+5. **1.8 V LDO U8: TI TLV75518PDBVR, C2877863.** ~50 mA load (USB_VDD18 30–36 mA in HS + VDDIOB18). 1 µF in/out meets the TLV755P minimum (> 0.47 µF effective). C11 1 µF at USB_VDD18 per the datasheet's 1–10 µF.
+6. **Reset supervisor U9: TI TPS3808G01QDBVRQ1, C130062.**
+   - SENSE on `+0V9` via 10 k / 10 k: trip 0.405 V × 2 = **0.81 V** (−1.5 %/+1.5 % reference, 1 % resistors). Below the 0.855 V VDD minimum, so no false trips, and the 20 ms delay (CT open) covers U3's 4 ms soft-start.
+   - `+0V9` is the last rail up, so watching it also covers 3.3 V and +1V8; the XU316's internal POR still watches VDD and VDDIOB18.
+   - ~MR = DSP_RESET (internal 90 kΩ pull-up to 3.3 V): the ESP32 resets the XU316 together with the ADAU1466.
+   - Open-drain output, R4 10 kΩ to +1V8 (RST_N is a 1.8 V pin). The XTAG4 can pull it low too.
+   - TI's TPS3808G01DBVR (C19653) has 1 in stock; C42394092 is a TECH PUBLIC clone; the WSON TPS3808G01DRVR (C477447) has a **different pinout** (pin 1 VDD … pin 6 RESET). Hence the Q1 automotive SOT-23-6 (86 in stock).
