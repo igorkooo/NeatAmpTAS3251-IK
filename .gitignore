@@ -126,3 +126,6 @@ eim_config.toml
 
 # EasyEDA exports (regenerable from the EasyEDA project)
 EasyEDA-Pro/export/
+
+# Third-party reference material that must not be published (licence / legal)
+Datasheets/XMS0021-XD-SWDAC-316-SCHEMATIC-1V1-A.pdf
