@@ -10,7 +10,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="open-items"></a>
 
-## 📋 Open items summary (as of 2026-11-30)
+## 📋 Open items summary (as of 2026-12-01)
 
 <a id="d1"></a>
 
@@ -41,9 +41,10 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 <a id="d5"></a>
 
 - [ ] D5. **Remaining schematic:**
-  - [ ] XU316 power pins: VDD 0.9 V (≥ 8 × 100 nF + ≥ 10 µF bulk), PLL_AVDD (pin 22) via 600 Ω ferrite + 1 µF, VDDIOL/R/T and USB_VDD33 at 3.3 V (100 nF per pin), exposed pad (pin 65) to GND.
-  - [ ] USB-C CN4: D+/D− to XU316 pins 29/28, CC 5.1 kΩ pull-downs, ESD protection. VBUS sensing on a GPIO if lib_xud must switch the D+/D− pull-ups (datasheet Fig. 19: divider to the GPIO).
-  - [ ] XU316 pins for I²S/TDM to the ADAU1466 and for I²C (3.3 V domains only).
+  - **Checked against the XMOS USB Audio reference schematic (2026-12-01, XMS0021 1V1, kept local, not in git).** Pin-level list: [README – XU316: what the schematic still needs](KiCADv10/DSP_Board/README.md#xu316-what-the-schematic-still-needs).
+  - [ ] XU316 power pins: 12 × VDD + PLL_AVDD (pin 22, 0 Ω/ferrite option) on `+0V9` with 7 × 100 nF + 22 µF; VDDIOL/R/T (8/38/52) and USB_VDD33 (30) on 3.3V with 4 × 100 nF; exposed pad (pin 65) to GND.
+  - [ ] USB-C CN4: A6+B6 → USB_DP (pin 29), A7+B7 → USB_DM (pin 28), no series R; CC1/CC2 5.1 kΩ each to GND; SBU open; low-cap ESD array; VBUS: PTC → TVS → ferrite. VBUS_DET divider on X0D11 (pin 7) only if self-powered without the isolator.
+  - [ ] XU316 I²S master to the ADAU1466 (3.3 V right-side pins): MCLK from the application PLL X1D11/APLLOUT (pin 14) looped into X0D35 (pin 41), BCLK X0D36 (43), LRCLK X0D37 (44), SDATA X0D38 (45), optional SDIN X0D39 (47); 0 Ω + footprint for a fallback MCLK oscillator.
   - [ ] ADAU1466: supplies (VDRIVE → GND, DVDD from U2), PLL filter, crystal or MCLK, RESET (supervisor or DSP_RESET), SELFBOOT EEPROM, serial ports to CN3, SPDIF_IN from U6.
   - [ ] I²C pull-ups on this board's 3.3 V (main review CN6 note).
   - [ ] ERC: set the pin types in the XU316 symbol (all "unspecified" from easyeda2kicad) to clear the pin-type warnings.
@@ -68,6 +69,17 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
   - [ ] XU316 boots from U7 after `xflash`; JTAG with the XTAG4 at 1.8 V.
   - [ ] USB enumeration as UAC2 on macOS / Windows / Linux; I²S to the ADAU1466; DFU update over USB-C.
   - [ ] DSP_RESET from the ESP32 resets both chips; no back-powering while the main board's PVDD is off.
+  - [ ] Standalone: current from USB at full load (target ≤ 450 mA), inrush at plug-in; on NeatAmp with JP1/JP2 open: no hum change when the PC is plugged in, DC/AC between PC GND and amp GND.
+
+<a id="d8"></a>
+
+- [ ] D8. **Standalone power from USB-C (2026-12-01):** the board must also work alone as a USB-C → I²S converter, powered from CN4. VBUS: 100 nF → PTC (≈ 0.5 A hold) → 5 V TVS → ferrite → `USB_5V` → JP1 → power mux (e.g. TPS2116, NeatAmp input preferred, slew-limited) or Schottky OR → `+5V_SYS` feeds U1–U3 (rename from `+5V_IN`). NeatAmp 5 V must never back-feed VBUS; keep bulk caps behind the mux slew control (USB ≈ 10 µF limit). Budget ≈ 0.4 A at 5 V → USB 2.0 port OK with little margin, `bMaxPower` 500 mA. → [README](KiCADv10/DSP_Board/README.md#standalone-operation-powered-from-usb-c)
+
+<a id="d9"></a>
+
+- [ ] D9. **USB ground loop (2026-12-01):** on NeatAmp the PC ground (USB) and the amp ground (earthed PSU) meet on this board. **Decision proposal: isolate the USB with a TI ISOUSB211** (USB 2.0 isolator incl. High Speed 480 Mbps; side 1 from VBUS, side 2 from 3.3V, no isolated DC/DC needed) and keep CN1/CN2/CN3 non-isolated. Rejected alternative: isolating I²S/I²C/power to the amp (isolated 2 W DC/DC + 3 isolators, isolator jitter on the TAS3251 MCLK/BCLK, DC/DC noise across the barrier). `GND_USB` island for CN4/ESD/CC/VBUS/isolator side 1 with ≥ 2 mm gap; JP2 joins GND_USB to GND for standalone mode (with JP1). Optional Y-cap across the barrier for EMC. → [README](KiCADv10/DSP_Board/README.md#ground-loop-and-galvanic-isolation)
+  - [x] Decision taken: U10 **ISOUSB211DPR (C5772877)** added to the USB sheet as datasheet Fig. 8-6 (internal LDOs), with C13–C28 decoupling, EQ pins to ground, CDPENZ high. CN4 D+/D− → `USB_C_DP/DM` → U10 → `USB_DP/DM` → U5 pins 29/28; CN4 GND → `GND_USB` (new `NeatAmp:PWR_GND_USB` symbol); U10 V1OK → `VBUS_DET` → U5 X0D11 pin 7 (VBUS detection, no divider). Netlist checked (2026-12-01).
+  - [ ] Still open: CN4 VBUS → PTC → TVS → ferrite → `USB_5V`, CC 5.1 kΩ ×2, ESD on `USB_C_DP/DM`, CN4 shield, JP1/JP2; U10 thermal (≈ 0.96 W worst case) and creepage in layout.
 
 ---
 

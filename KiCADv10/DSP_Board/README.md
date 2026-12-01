@@ -3,12 +3,18 @@
 A small 4-layer board stacked on the NeatAmp V1.3 main board. It carries:
 
 - **ADAU1466** (Analog Devices SigmaDSP): EQ, crossover, volume, ASRC, S/PDIF receiver.
-- **XU316-1024-QF60B** (XMOS xcore.ai): USB Audio Class 2.0 sound card over USB-C, outputs I²S to the ADAU1466.
+- **XU316-1024-QF60B** (XMOS xcore.ai): a **USB-C → I²S bridge** (USB Audio Class 2.0 device, no DAC on this
+  board). It sends I²S to the ADAU1466.
 - An **optical S/PDIF input** (PLR237/T10BK) into the ADAU1466.
 
 The ADAU1466 then sends I²S to the TAS3251 on the main board through CN3 → main CN8.
 
-> Status (2026-11-30): **schematic in progress.** Connectors, regulators, ADAU1466, XU316,
+> Status (2026-12-01): **schematic in progress.** The XU316 part was checked against the XMOS USB
+> Audio reference schematic: see [XU316: what the schematic still needs](#xu316-what-the-schematic-still-needs).
+> New goals: the board must also [work alone, powered from USB-C](#standalone-operation-powered-from-usb-c),
+> and the [USB ground loop](#ground-loop-and-galvanic-isolation) to the PC must be broken when it sits on NeatAmp.
+>
+> Earlier status (2026-11-30): Connectors, regulators, ADAU1466, XU316,
 > USB-C, optical input, and the XU316 **QSPI flash, 24 MHz crystal and JTAG header** are
 > placed, as are the XU316 **1.8 V LDO** and **reset supervisor**. Most other power and signal
 > wiring is still to do (see [Open items](#open-items)).
@@ -29,9 +35,12 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
   - [XU316 1.8 V rail and reset](#xu316-18-v-rail-and-reset)
 - [XU316 overview](#xu316-overview)
 - [XU316 boot flash, crystal and JTAG](#xu316-boot-flash-crystal-and-jtag)
+- [XU316: what the schematic still needs](#xu316-what-the-schematic-still-needs)
 - [Programming the XU316](#programming-the-xu316)
 - [USB audio to I2S firmware](#usb-audio-to-i2s-firmware)
 - [Clocking between XU316 and ADAU1466](#clocking-between-xu316-and-adau1466)
+- [Standalone operation (powered from USB-C)](#standalone-operation-powered-from-usb-c)
+- [Ground loop and galvanic isolation](#ground-loop-and-galvanic-isolation)
 - [Open items](#open-items)
 
 ---
@@ -213,11 +222,97 @@ requires a **12 or 24 MHz** reference. Instead of Y1, a 1.8 V oscillator can dri
 - No xSCOPE link is wired (the full 2×10 xSYS2 header would add it). Debug printing then goes
   over JTAG, which is slower but fine for this project.
 
+## XU316: what the schematic still needs
+
+Checked on 2026-12-01 against the XMOS **USB Audio reference schematic for the XU316** (XMS0021, rev 1V1).
+That PDF is kept in `Datasheets/` locally but is **not in git** (licence), see `.gitignore`.
+The reference is a USB DAC (PWM DAC + headphone amp); here the XU316 is only a **USB-C → I²S bridge**,
+so its DAC, headphone amp, MCLK oscillator and jack parts are not needed.
+
+Already on the **USB Audio XU316** sheet and matching the reference: QSPI flash on the boot pins with
+the CS_N pull-up, 24 MHz crystal with Rd 680 Ω / Rf 1 MΩ, JTAG (TCK/TMS/TDI/TDO), `+1V8` on
+VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
+
+| Here | Reference | Why it stays |
+|---|---|---|
+| U9 supervisor drives RST_N | RST_N left open (internal power-on reset) | Our `+0V9` comes up last and DSP_RESET must reset the XU316 with the ADAU1466 |
+| CN5 xSYS2 2×5 1.27 mm header, with RST_N | 6-pin Tag-Connect, no RST_N | Plugs straight into an XTAG4; RST_N lets xflash reset the chip |
+| 64 Mbit W25Q64JV | 16 Mbit W25Q16JV | Room for a factory image plus a DFU upgrade image |
+| C3/C4 22 pF | 12 pF | Load caps belong to the crystal: ours is a 12 pF-load part (C70590), theirs a low-CL Murata |
+
+### 1. Supply pins of U5 (not wired yet)
+
+| U5 pins | Net | Decoupling (reference count in brackets) |
+|---|---|---|
+| VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | **7 × 100 nF** spread around the chip + **22 µF** bulk at U3's output |
+| PLL_AVDD 22 | `+0V9` | The reference ties it straight to 0V9. Keep our ferrite + 1 µF as an option (0 Ω fit first) |
+| VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | **4 × 100 nF** together with USB_VDD33 (one per pin) |
+| USB_VDD33 30 | 3.3V | (see above) |
+| VDDIOB18 17, 26 / USB_VDD18 31 | `+1V8` | Done: C9, C10 100 nF, C11 1 µF |
+| GND 65 (exposed pad) | GND | Via array into the GND plane |
+| NC 25 | – | Leave open |
+
+### 2. USB-C CN4 → XU316 USB
+
+| CN4 pins | Connect to |
+|---|---|
+| DP1 A6 + DP2 B6 | joined at the connector → `USB_C_DP` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_DP` → U5 **pin 29**. Done |
+| DN1 A7 + DN2 B7 | joined at the connector → `USB_C_DM` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_DM` → U5 **pin 28**. Done |
+| CC1 A5, CC2 B5 | **one 5.1 kΩ to GND each** (two resistors, never one shared): marks the board as a USB device (sink) |
+| SBU1 A8, SBU2 B8 | not connected |
+| VBUS A4/B9, B4/A9 | `VBUS` → input protection below |
+| GND A1/B12, B1/A12 | `GND_USB` (see [isolation](#ground-loop-and-galvanic-isolation)). Done |
+| SHIELD | open for now; decide on the first board (direct to `GND_USB`, or 1 MΩ ‖ 4.7 nF) |
+
+- **No series resistors** on D+/D−: the XU316 PHY and the ISOUSB211 connect directly, as in the
+  references. Route both segments (CN4 → U10, U10 → U5) as 90 Ω pairs, short, no stubs; the A/B join
+  must be under the connector.
+- **ESD:** a low-capacitance (< 1 pF) TVS array on D+/D− and VBUS, next to CN4 (the reference uses
+  an NUP4114; a USBLC6-2SC6 does the same).
+- **VBUS input** (reference order): 100 nF at the connector → **PTC fuse** → **5 V TVS** to GND →
+  **ferrite** (≈ 220 Ω, ≥ 1.4 A) → 100 nF → `USB_5V`. The reference fuse is 0.35 A because that board
+  draws little; for [standalone power](#standalone-operation-powered-from-usb-c) use ≈ 0.5 A hold.
+- **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Done through the
+  isolator: U10 **V1OK** (pin 23, high when side 1 is powered, i.e. the PC's VBUS is present, 3.3 V
+  logic on the XU316 side) → `VBUS_DET` → U5 **X0D11 (pin 7)**. No divider needed. (Without U10 it would
+  be a 15 kΩ / 22 kΩ divider from VBUS.) The firmware must read X0D11 as its VBUS input.
+
+### 3. MCLK and I²S to the ADAU1466 (3.3 V right-side pins)
+
+As a USB → I²S bridge the XU316 is the I²S **master**. The ADAU1466 takes the stream on a serial
+input in slave mode through its ASRC ([clocking](#clocking-between-xu316-and-adau1466)), so the ADAU1466
+doesn't need the XU316's MCLK.
+
+| Signal | U5 pin | Port | Net |
+|---|---|---|---|
+| MCLK out (application PLL) | **14** X1D11 / APLLOUT | – | `XU_MCLK` |
+| MCLK in (loop back for the audio clock block) | **41** X0D35 | 1L | `XU_MCLK` (same net as pin 14) |
+| BCLK out | **43** X0D36 | 1M | `XU_BCLK` → ADAU1466 BCLK_IN0 |
+| LRCLK out | **44** X0D37 | 1N | `XU_LRCLK` → ADAU1466 LRCLK_IN0 |
+| SDATA out | **45** X0D38 | 1O | `XU_SDATA` → ADAU1466 SDATA_IN0 |
+| SDATA in (optional, USB recording) | 47 X0D39 | 1P | `XU_SDIN` ← ADAU1466 SDATA_OUT |
+| Status LED (optional) | 46 X0D40 | 8D4 | LED + 680 Ω to GND |
+
+- **MCLK without an oscillator:** the reference board feeds a fixed 24 MHz oscillator into X0D35.
+  The xcore.ai's own **application PLL** can make both 24.576 MHz (48 kHz family) and 22.5792 MHz
+  (44.1 kHz family) on APLLOUT; looping it back into X0D35 is how XMOS's multichannel board does it
+  (MCLK_DIR = application PLL). Put a **0 Ω + footprint for a 3.3 V oscillator** on `XU_MCLK` as a
+  fallback if jitter measurements ask for it.
+- Add 22–33 Ω series resistors at the XU316 end of BCLK/LRCLK/SDATA (and MCLK if it leaves the chip
+  area) to tame edges on the way to the ADAU1466.
+- Pin numbers and port names must match the firmware's `.xn` file ([firmware](#usb-audio-to-i2s-firmware)).
+- Unused GPIOs: leave open, as the reference does. No pull-ups on X0D04–X0D06 (boot straps).
+
+
 ## Programming the XU316
+
+The flash U7 is empty on a new board, so the **first** programming needs JTAG. **CN5 is that JTAG
+connector** (xSYS2, 2×5 1.27 mm, already on the schematic). After that, updates can go over USB-C.
 
 1. Install the free **XMOS XTC Tools**: `xcc` (compiler), `xrun` (load into RAM and run/debug),
    `xflash` (write the boot flash).
-2. Connect an **XTAG4** to CN5 and power the board.
+2. Connect an **XTAG4** (XMOS' USB debug adapter, 1.8 V JTAG) to CN5, pin 1 = VREF, and power the
+   board: from NeatAmp (CN1), or from USB-C once [standalone power](#standalone-operation-powered-from-usb-c) is built.
 3. Development: `xrun --io app.xe` loads the firmware into SRAM without touching the flash.
 4. Write the flash: `xflash app.xe`. The board then boots from U7 on every power-up.
 5. **Field updates over USB-C (DFU):** the XMOS USB Audio firmware supports USB DFU. After the
@@ -228,7 +323,9 @@ requires a **12 or 24 MHz** reference. Instead of Y1, a 1.8 V oscillator can dri
 ## USB audio to I2S firmware
 
 XMOS provides the reference application **`sw_usb_audio`** built on **`lib_xua`**. It already does
-what this board needs: a USB Audio Class 2.0 device that sends I²S/TDM to a codec or DSP.
+what this board needs: a USB Audio Class 2.0 device that sends I²S/TDM to a codec or DSP. Here it
+runs as a pure **USB → I²S bridge**: no DAC, no codec setup over I²C, no mixer. The PWM DAC,
+headphone and jack code of the XMOS DAC reference is left out.
 
 - **UAC2** works without drivers on macOS, Linux, Android and Windows 10 (1703) or later.
   UAC1 is optional.
@@ -239,7 +336,8 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
 
 1. **Board file (`.xn`):** chip type, crystal (24 MHz), flash, and the port names used, e.g.
    `PORT_I2S_DAC0`, `PORT_I2S_BCLK`, `PORT_I2S_LRCLK`, `PORT_MCLK_IN` mapped to the pins chosen
-   for the ADAU1466 link.
+   for the ADAU1466 link: MCLK in X0D35 (1L), BCLK X0D36 (1M), LRCLK X0D37 (1N), DAC0 X0D38 (1O),
+   optional ADC0 X0D39 (1P); MCLK made by the application PLL on X1D11/APLLOUT.
 2. **Build defines (`xua_conf.h` / CMake):**
 
    ```c
@@ -253,6 +351,7 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
    #define MCLK_441           (512 * 44100)        // 22.5792 MHz
    #define MCLK_48            (512 * 48000)        // 24.576 MHz
    #define XUA_DFU_EN         1
+   #define SELF_POWERED       1                    // 0 when powered from USB VBUS only (bMaxPower 500 mA)
    ```
 
 3. **Board hooks:** `AudioHwInit()` and `AudioHwConfig()` run at start-up and on every
@@ -274,6 +373,91 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
   sample-rate conversion on the USB path, but the S/PDIF input still needs an ASRC, and
   switching between sources gets harder.
 
+## Standalone operation (powered from USB-C)
+
+Goal: the DSP board also works on its own (USB-C → I²S converter, e.g. CN3 to another DAC), powered
+only from USB-C. On NeatAmp it keeps running from CN1.
+
+```text
+CN1 +5V_IN (NeatAmp) ──────────────────────────────┐
+                                                   ├─ power mux / OR ─→ +5V_SYS ─→ U1, U2, U3 (bucks)
+CN4 VBUS ─ PTC ─ TVS ─ ferrite ─ USB_5V ─ [JP1] ───┘
+```
+
+- **Rename the bucks' input** from `+5V_IN` to `+5V_SYS` (output of the mux).
+- **Power mux:** a priority power mux such as **TI TPS2116** (1.6–5.5 V, NeatAmp input preferred,
+  controlled output slew), or two Schottky diodes (≈ 0.3 V drop is fine, the bucks need ≥ 3.8 V).
+  Either way the NeatAmp 5 V can **never back-feed the PC's VBUS** (USB rule).
+- **Inrush:** USB allows ≈ 10 µF directly on VBUS. The 47–100 µF bulk planned at the buck inputs must
+  sit behind the mux's slew-rate control (or a load switch), not directly on VBUS.
+- **Current budget from USB:** 3.3 V ≈ 0.3 A, 1.2 V ≈ 0.3 A, 0.9 V ≈ 0.3 A, 1.8 V ≈ 0.05 A →
+  ≈ 1.7 W out, **≈ 0.4 A at 5 V** with ~85 % efficiency. That fits a USB 2.0 port (500 mA) with little
+  margin; USB 3 and USB-C ports give 900 mA–1.5 A. Measure it on the first board (D7) and set
+  `bMaxPower` to 500 mA.
+- **JP1** (and JP2 in the next section) choose the mode, so the isolation isn't bypassed by accident on NeatAmp.
+
+## Ground loop and galvanic isolation
+
+On NeatAmp, two grounds meet at this board: the PC's (through the USB cable shield/GND, PC earthed via
+its PSU) and NeatAmp's (UHP-500-36, chassis earthed). That loop can bring hum and USB noise into the
+amplifier. The loop has to be broken **once**, at one of two places:
+
+| | **A. Isolate USB (recommended)** | B. Isolate the link to NeatAmp (CN1/CN2/CN3) |
+|---|---|---|
+| Parts | 1 × **TI ISOUSB211** (USB 2.0 isolator, Low/Full/**High Speed 480 Mbps**, reinforced isolation) between CN4 and the XU316 | Isolated DC/DC 5 V → 5 V ≥ 2 W for CN1, a 4-channel isolator for MCLK/BCLK/LRCLK/SDIN (CN3), an I²C isolator + 2 channels for DSP_RESET/SELFBOOT (CN2) |
+| Power across the barrier | None: side 1 runs from the PC's VBUS, side 2 from this board's 3.3 V | The whole DSP board (≈ 2 W) through the DC/DC module |
+| Audio clocks to the TAS3251 | Untouched (same ground, no isolator in the clock path) | MCLK/BCLK cross an isolator: added jitter straight into the DAC clocks |
+| Noise | Low: only the USB data path crosses | The DC/DC module's switching and its barrier capacitance (tens of pF) couple noise across |
+| Standalone mode | Close **JP1** (VBUS → mux) and **JP2** (USB GND ↔ GND); the isolator then just passes data through | Works without jumpers (DSP side is already the "USB side") |
+| Cost / size | 1 SSOP-28 + a few caps | 3 isolators + DC/DC module + filtering |
+
+**Why A:** it breaks the loop right where it enters (the USB cable), keeps NeatAmp, the ADAU1466 and the
+TAS3251 on one quiet ground, and keeps the DAC's clocks off any isolator. The power question behind B
+("the DSP is then powered safely") is covered too: on NeatAmp the DSP is powered from CN1 on the same
+ground as the amplifier, and USB power isn't used at all while JP1/JP2 are open. The only cost of A is
+the two jumpers for standalone mode, where isolation isn't needed anyway.
+
+Implementation notes for A:
+
+- Order: CN4 → ESD → **ISOUSB211 side 1** (D+/D−, VBUS-powered) ‖ barrier ‖ **side 2** → XU316 pins 29/28.
+  CN4 GND/shield, the CC resistors, the VBUS protection and side 1 sit on a separate **`GND_USB`**
+  copper area with ≥ 2 mm gap to GND (no planes crossing under the isolator).
+- **JP2** (solder jumper or 2-pin header) joins `GND_USB` to GND, **JP1** connects `USB_5V` to the
+  power mux. Both open on NeatAmp, both closed when standalone. Silkscreen the two modes.
+- Optional: 1–4.7 nF Y-rated cap across the barrier (GND_USB ↔ GND) for EMC if the first board needs it.
+- **On the schematic (U10 ISOUSB211DPR, LCSC C5772877)**, wired as TI datasheet SLLSFC5D Fig. 8-6
+  (no external regulators):
+
+  | U10 pins | Side | Connection |
+  |---|---|---|
+  | VBUS1 1, VCC1 5 | 1 (PC) | `USB_5V` (CN4 VBUS after PTC/TVS/ferrite, still to be added); C13 4.7 µF |
+  | V3P3V1 2 | 1 | internal 3.3 V LDO output `ISO1_3V3`; C14 100 nF |
+  | V1P8V1 4, 11 | 1 | internal 1.8 V LDO output `ISO1_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C15–C20) |
+  | GND1 3, 12 | 1 | `GND_USB` |
+  | UD− 7, UD+ 8 | 1 | `USB_C_DM`, `USB_C_DP` to CN4 |
+  | EQ10 9, EQ11 10 | 1 | `GND_USB`: no equalisation, the traces are short (datasheet 7.3.9) |
+  | CDPENZ1 13 | 1 | `ISO1_3V3` (high: no charging-port advertising, this is a device) |
+  | V2OK 6, NC 14 | 1 | open |
+  | VBUS2 28, V3P3V2 27, VCC2 24 | 2 (XU316) | 3.3V; C21 1 µF + C22 100 nF |
+  | V1P8V2 18, 25 | 2 | internal LDO output `ISO2_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C23–C28) |
+  | GND2 17, 26 | 2 | GND |
+  | DD+ 21, DD− 22 | 2 | `USB_DP`, `USB_DM` → U5 pins 29 / 28 |
+  | V1OK 23 | 2 | `VBUS_DET` → U5 X0D11 pin 7 |
+  | EQ20 20, EQ21 19 | 2 | GND |
+  | CDPENZ2 16 | 2 | 3.3V |
+  | NC 15 | 2 | open |
+
+- **Heat:** with both 1.8 V rails from the internal LDOs U10 dissipates up to ≈ 0.96 W (datasheet
+  8.2.3), +42 °C over ambient (fine up to 107 °C ambient). Give it copper on both sides. If it runs
+  hot, feed VCC2 + V1P8V2 from `+1V8` instead (datasheet config 2 on side 2).
+- **Layout:** the datasheet asks for > 8.15 mm creepage/clearance side 1 ↔ side 2 for the full rating;
+  for ground-loop breaking alone the package width is enough, but keep `GND_USB` and GND copper apart
+  under the chip. Smallest caps closest to the pins.
+- **Still to add on side 1:** the VBUS chain (CN4 VBUS → PTC → TVS → ferrite → `USB_5V`), the two CC
+  5.1 kΩ resistors to `GND_USB`, ESD on `USB_C_DP`/`USB_C_DM` (e.g. PESD5V0C1USF, as in the
+  datasheet), JP1, JP2. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF so far).
+- The **optical input** (U6) is already galvanically isolated: playing from a PC over TOSLINK has no loop at all.
+
 ---
 
 ## Open items
@@ -289,3 +473,5 @@ Tracked in the **[DSP board hardware review](../../hw_review_DSP_board.md#open-i
 | [D5](../../hw_review_DSP_board.md#d5) | XU316 power pins, USB-C, I²S/I²C pins, ADAU1466 wiring, ERC | Open |
 | [D6](../../hw_review_DSP_board.md#d6) | Layout rules | Open |
 | [D7](../../hw_review_DSP_board.md#d7) | Bench tests for the first board | Open |
+| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, power mux, JP1) | Open |
+| [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | U10 ISOUSB211 + decoupling on the schematic; JP2, ESD, VBUS chain open |
