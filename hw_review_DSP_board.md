@@ -42,7 +42,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 - [ ] D5. **Remaining schematic:**
   - **Checked against the XMOS USB Audio reference schematic (2026-12-01, XMS0021 1V1, kept local, not in git).** Pin-level list: [README – XU316: what the schematic still needs](KiCADv10/DSP_Board/README.md#xu316-what-the-schematic-still-needs).
-  - [ ] XU316 power pins: 12 × VDD + PLL_AVDD (pin 22, 0 Ω/ferrite option) on `+0V9` with 7 × 100 nF + 22 µF; VDDIOL/R/T (8/38/52) and USB_VDD33 (30) on 3.3V with 4 × 100 nF; exposed pad (pin 65) to GND.
+  - [ ] XU316 power pins: 12 × VDD + PLL_AVDD (pin 22, 0 Ω/ferrite option) on `+0V9` with 7 × 100 nF + 22 µF; VDDIOL/R/T (8/38/52) and USB_VDD33 (30) on 3.3V with 4 × 100 nF; exposed pad (pin 65) to GND. **Ferrites (2026-12-01), same parts as the main board:** L3 BLM18KG601SN1D + C29 1 µF on PLL_AVDD (`XU_PLL_AVDD`), L4/L5 BLM18KG601SN1D 3.3V → ADAU1466 AVDD (pin 7) / PVDD (pin 15) (`ADAU_AVDD`/`ADAU_PVDD`), L2 BLM31PG121SN1L CN4 VBUS (`USB_VBUS`) → `USB_5V`. Pin decoupling for AVDD/PVDD still open.
   - [ ] USB-C CN4: A6+B6 → USB_DP (pin 29), A7+B7 → USB_DM (pin 28), no series R; CC1/CC2 5.1 kΩ each to GND; SBU open; low-cap ESD array; VBUS: PTC → TVS → ferrite. VBUS_DET divider on X0D11 (pin 7) only if self-powered without the isolator.
   - [ ] XU316 I²S master to the ADAU1466 (3.3 V right-side pins): MCLK from the application PLL X1D11/APLLOUT (pin 14) looped into X0D35 (pin 41), BCLK X0D36 (43), LRCLK X0D37 (44), SDATA X0D38 (45), optional SDIN X0D39 (47); 0 Ω + footprint for a fallback MCLK oscillator.
   - [ ] ADAU1466: supplies (VDRIVE → GND, DVDD from U2), PLL filter, crystal or MCLK, RESET (supervisor or DSP_RESET), SELFBOOT EEPROM, serial ports to CN3, SPDIF_IN from U6.

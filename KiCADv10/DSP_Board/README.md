@@ -245,7 +245,7 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 | U5 pins | Net | Decoupling (reference count in brackets) |
 |---|---|---|
 | VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | **7 × 100 nF** spread around the chip + **22 µF** bulk at U3's output |
-| PLL_AVDD 22 | `+0V9` | The reference ties it straight to 0V9. Keep our ferrite + 1 µF as an option (0 Ω fit first) |
+| PLL_AVDD 22 | `+0V9` via **L3** BLM18KG601SN1D (600 Ω, as main-board L15) + **C29** 1 µF → `XU_PLL_AVDD` | Done. The reference ties it straight to 0V9; L3 can be swapped for 0 Ω if not needed |
 | VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | **4 × 100 nF** together with USB_VDD33 (one per pin) |
 | USB_VDD33 30 | 3.3V | (see above) |
 | VDDIOB18 17, 26 / USB_VDD18 31 | `+1V8` | Done: C9, C10 100 nF, C11 1 µF |
@@ -270,7 +270,7 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 - **ESD:** a low-capacitance (< 1 pF) TVS array on D+/D− and VBUS, next to CN4 (the reference uses
   an NUP4114; a USBLC6-2SC6 does the same).
 - **VBUS input** (reference order): 100 nF at the connector → **PTC fuse** → **5 V TVS** to GND →
-  **ferrite** (≈ 220 Ω, ≥ 1.4 A) → 100 nF → `USB_5V`. The reference fuse is 0.35 A because that board
+  **ferrite L2 BLM31PG121SN1L** (C85841, 120 Ω, 20 mΩ, 3.5 A; same part as main-board L6, already on the schematic: `USB_VBUS` → L2 → `USB_5V`) → 100 nF → `USB_5V`. The reference fuse is 0.35 A because that board
   draws little; for [standalone power](#standalone-operation-powered-from-usb-c) use ≈ 0.5 A hold.
 - **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Done through the
   isolator: U10 **V1OK** (pin 23, high when side 1 is powered, i.e. the PC's VBUS is present, 3.3 V
