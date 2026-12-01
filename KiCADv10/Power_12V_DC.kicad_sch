@@ -3396,17 +3396,6 @@
 		)
 		(uuid "4742c4b7-8568-4599-aa47-bb41542f9292")
 	)
-	(text "LMQ66410 → 13.2V\nLC/ferrite filter\nlow-noise TPS7A49 / TPS7A47 / LT1763 / TLV767 / TPS7A26 → 12V_GVDD\nlocal decoupling at TAS pins"
-		(exclude_from_sim no)
-		(at 22.352 186.436 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "576805a9-6d71-462a-ac6b-3edd4312c63f")
-	)
 	(text "ANY-OUT: 6P4V1 + 3P2V + 0P8V + 0P2V tied to GND\nVOUT = 1.4 V + 6.4 V + 3.2 V + 0.8 V + 0.2 V = 12.0 V"
 		(exclude_from_sim no)
 		(at 104.14 168.91 0)
@@ -3417,17 +3406,6 @@
 			(justify left bottom)
 		)
 		(uuid "9c0e6c0d-9256-4a46-a1aa-be240a18dc8b")
-	)
-	(text "For PCB use:\nJLC04162H-7628 - sufficient\nJLC04162H-3313 - better"
-		(exclude_from_sim no)
-		(at 22.352 168.656 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7edd834-b1f9-4baa-9a9b-df718d0024c9")
 	)
 	(text "13.2 V BUCK  (LMQ66430)"
 		(exclude_from_sim no)
@@ -3451,6 +3429,26 @@
 			(justify left bottom)
 		)
 		(uuid "fba785cd-0e92-4bb4-9535-19079099d6ee")
+	)
+	(text_box "R55: limits current into U2 EN if ENABLE_12V is high while 13.2 V is absent (abs max EN <= IN + 0.4 V). R7 holds EN low (GVDD off) until the ESP32 enables it after GOOD_13.2V. EN high = 3.3 V x R7/(R7+R55) = 3.0 V (>= 2.0 V)."
+		(exclude_from_sim no)
+		(at 41.91 142.24 0)
+		(size 49.53 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dot)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a497c76f-d042-4856-955d-0124d8157ced")
 	)
 	(junction
 		(at 111.76 38.1)
@@ -3870,7 +3868,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 114.3) (xy 73.66 114.3)
+			(xy 68.58 107.95) (xy 72.39 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4150,6 +4148,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 107.95) (xy 83.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38547e0c-61b1-4b0c-8d6a-dde2a32bd552")
+	)
+	(wire
+		(pts
 			(xy 102.87 127) (xy 91.44 127)
 		)
 		(stroke
@@ -4230,7 +4238,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 114.3) (xy 83.82 114.3)
+			(xy 80.01 107.95) (xy 83.82 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5310,7 +5318,7 @@
 	)
 	(global_label "ENABLE_12V"
 		(shape input)
-		(at 69.85 114.3 180)
+		(at 68.58 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5320,7 +5328,7 @@
 		)
 		(uuid "044063d5-acdb-4b27-a3d1-750e0cb72b6f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.85 114.3 0)
+			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11136,7 +11144,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 114.3 270)
+		(at 76.2 107.95 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11146,7 +11154,7 @@
 		(dnp no)
 		(uuid "a58e8177-46f0-44e5-a826-2fecf7e76609")
 		(property "Reference" "R55"
-			(at 76.2 111.76 0)
+			(at 74.93 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11157,7 +11165,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 78.74 111.76 0)
+			(at 77.47 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11168,7 +11176,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0603"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11179,7 +11187,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11190,7 +11198,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11209,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11212,7 +11220,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11231,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11234,7 +11242,7 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11245,7 +11253,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "R0603"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11256,7 +11264,7 @@
 			)
 		)
 		(property "EasyEDA Device" "0603WAF1002T5E"
-			(at 77.47 114.3 0)
+			(at 76.2 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

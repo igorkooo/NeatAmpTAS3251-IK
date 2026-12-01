@@ -13,6 +13,129 @@
 		(comment 3 "Redrawn in KiCad 10 after Schematic.pdf p.2; netlist verified with tools/netcmp.py")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -219,128 +342,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2073,7 +2074,7 @@
 	)
 	(text "VOUT = 1.0 V x (1 + R8/R9) = 1.0 V x (1 + 49.9k/12.4k) = 5.02 V (before D5)\n+5V = 5.02 V - V_F(SS34) = approx. 4.6 V  (see review P2-3)"
 		(exclude_from_sim no)
-		(at 144.78 132.08 0)
+		(at 160.528 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2081,17 +2082,6 @@
 			(justify left bottom)
 		)
 		(uuid "3db6eca0-8503-4fbd-8ee3-464176eae58e")
-	)
-	(text "LMQ66430 → 5V_PVDD\n└── USB-C VBUS\n    └── ideal diode / power mux"
-		(exclude_from_sim no)
-		(at 31.75 118.872 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "809c188e-5294-47c8-90aa-ebdc75c952f5")
 	)
 	(text "Keep in FPWM mode"
 		(exclude_from_sim no)
@@ -2115,6 +2105,17 @@
 			(justify left bottom)
 		)
 		(uuid "d2e91168-4c52-41be-a37b-e8174aea4f62")
+	)
+	(text "CN6 = DSP board power (review A24 / P2-10): 5V_PVDD = U3 output BEFORE D5 (~5.0 V regulated),\nso D5 only carries the ESP32 side. Pins 1-2 +5V, pins 3-4 GND; XH keyed housing = polarity protection.\nBudget ~0.4 A typ / ~0.8 A max. DSP board: own bucks from this input (AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V,\nLDO 1.8 V), input bulk 47-100 uF + ceramics, soft-start. With USB-C only, CN6 is off: firmware keeps\nI2S / DSP_RESET / DSP_SELFBOOT low or hi-Z until PVDD is present (no back-powering through I/O pins)."
+		(exclude_from_sim no)
+		(at 160.528 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9d07cf3-bbaa-42bc-9208-0bdcb60f900f")
 	)
 	(junction
 		(at 73.66 68.58)
@@ -2183,22 +2184,34 @@
 		(uuid "35a8baba-a89e-43b5-84e0-3775bca47654")
 	)
 	(junction
-		(at 193.04 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a5fd803-d2fc-470f-a8e4-d6cb448540e2")
-	)
-	(junction
 		(at 152.4 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a4e2e75-7875-48d9-a7c5-c8243258d41d")
 	)
 	(junction
+		(at 200.66 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "509751a4-6566-4ad7-95f6-f09f66d7f13b")
+	)
+	(junction
 		(at 121.92 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "528aedc7-c581-4b7e-a026-941f29df2956")
+	)
+	(junction
+		(at 177.8 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6122e97e-73a5-470d-8749-91a167a6a7bb")
+	)
+	(junction
+		(at 200.66 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "623aba29-2059-4a01-983f-103866dc5ff6")
 	)
 	(junction
 		(at 238.76 111.76)
@@ -2225,22 +2238,22 @@
 		(uuid "6af57986-094a-4bb9-b8d6-530b84087234")
 	)
 	(junction
-		(at 85.09 68.58)
+		(at 86.36 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f7874af-aa59-4bc2-9ab6-c6370f7a2d4b")
+	)
+	(junction
+		(at 187.96 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73afc07b-41c2-46e0-9781-1d8bbcffeeef")
 	)
 	(junction
 		(at 101.6 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7960fc90-9de5-4abf-be52-65b62e139707")
-	)
-	(junction
-		(at 193.04 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8aa6d059-74f7-4c76-bb88-00eae5c2201a")
 	)
 	(junction
 		(at 129.54 58.42)
@@ -2261,12 +2274,6 @@
 		(uuid "a955bf35-14b7-4db1-905c-38ef2c9c332c")
 	)
 	(junction
-		(at 182.88 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3c05044-44d2-433c-bb96-06e03cf3d5ca")
-	)
-	(junction
 		(at 251.46 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2277,6 +2284,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bff5ca9e-84ec-454e-9de7-9d107b880e2f")
+	)
+	(junction
+		(at 187.96 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2dc76b6-9605-4361-b177-131354dcd890")
+	)
+	(junction
+		(at 187.96 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9bd0e71-febf-45d5-a322-2b3d88564324")
 	)
 	(junction
 		(at 238.76 99.06)
@@ -2291,24 +2310,20 @@
 		(uuid "eb70f3c1-1c0f-4abd-901e-3d1fc17f8524")
 	)
 	(junction
-		(at 182.88 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef51a278-00c8-4baf-9357-6e20bf67bc51")
-	)
-	(junction
 		(at 111.76 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f638657c-1378-41ae-a5fb-01ce3f54548e")
 	)
+	(junction
+		(at 200.66 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6f54582-c53b-4069-8ee2-c25a4aa81d8c")
+	)
 	(no_connect
 		(at 119.38 73.66)
 		(uuid "288ff11d-acbf-4632-9178-40e71991c86c")
-	)
-	(no_connect
-		(at 119.38 83.82)
-		(uuid "2a4d2629-f756-490e-84c9-02c0e3f0880a")
 	)
 	(no_connect
 		(at 88.9 78.74)
@@ -2321,6 +2336,10 @@
 	(no_connect
 		(at 119.38 81.28)
 		(uuid "b5c2bcbd-a22d-470a-8cf7-cdea507e2867")
+	)
+	(no_connect
+		(at 119.38 83.82)
+		(uuid "efe74511-4897-4e47-8d64-801e756fae30")
 	)
 	(no_connect
 		(at 88.9 71.12)
@@ -2338,7 +2357,17 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 68.58) (xy 88.9 68.58)
+			(xy 187.96 115.57) (xy 187.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005a8607-ef03-46aa-a138-086ca3f1c1ec")
+	)
+	(wire
+		(pts
+			(xy 86.36 68.58) (xy 88.9 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2368,7 +2397,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 68.58) (xy 85.09 68.58)
+			(xy 73.66 68.58) (xy 86.36 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2405,6 +2434,16 @@
 			(type default)
 		)
 		(uuid "0a224b33-6242-4ba9-88e4-ee15d7921b70")
+	)
+	(wire
+		(pts
+			(xy 238.76 96.52) (xy 238.76 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b16e3c9-a9ae-4e26-913e-212967ffd399")
 	)
 	(wire
 		(pts
@@ -2448,6 +2487,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 116.84) (xy 200.66 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "136b4037-2483-42f3-908e-85de4c69deb4")
+	)
+	(wire
+		(pts
 			(xy 73.66 83.82) (xy 73.66 91.44)
 		)
 		(stroke
@@ -2458,16 +2507,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 99.06) (xy 193.04 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1611b963-ad44-4369-8fc5-f855067cdb5f")
-	)
-	(wire
-		(pts
 			(xy 33.02 68.58) (xy 33.02 76.2)
 		)
 		(stroke
@@ -2475,6 +2514,26 @@
 			(type default)
 		)
 		(uuid "162cca12-d60d-49f3-b1cd-964d9b542ed3")
+	)
+	(wire
+		(pts
+			(xy 200.66 99.06) (xy 200.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ba4c031-2c1d-42ec-a324-d58d5ba93776")
+	)
+	(wire
+		(pts
+			(xy 200.66 116.84) (xy 205.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20310497-99f2-449c-93a1-87806aa2fb25")
 	)
 	(wire
 		(pts
@@ -2498,7 +2557,27 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 68.58) (xy 85.09 73.66)
+			(xy 200.66 111.76) (xy 205.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "224c5499-b12e-4871-8a0e-ec34f186c624")
+	)
+	(wire
+		(pts
+			(xy 187.96 99.06) (xy 187.96 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248ba0a1-ccf2-4dfe-a62b-46dfe45e6bcb")
+	)
+	(wire
+		(pts
+			(xy 86.36 68.58) (xy 86.36 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2508,7 +2587,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 73.66) (xy 88.9 73.66)
+			(xy 86.36 73.66) (xy 88.9 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2535,6 +2614,26 @@
 			(type default)
 		)
 		(uuid "2a569860-ad67-4e67-8df3-0215004ae769")
+	)
+	(wire
+		(pts
+			(xy 200.66 114.3) (xy 200.66 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bec50db-fdc8-43cc-92f4-232fea85eab8")
+	)
+	(wire
+		(pts
+			(xy 187.96 124.46) (xy 187.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "315b448c-e6a7-49dd-9a8a-f8199257124f")
 	)
 	(wire
 		(pts
@@ -2578,13 +2677,33 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 106.68) (xy 238.76 111.76)
+			(xy 177.8 107.95) (xy 177.8 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44f660e9-7f56-4b0f-af5e-d9c0a3002ddf")
+	)
+	(wire
+		(pts
+			(xy 238.76 109.22) (xy 238.76 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "47e81b4b-212c-46a8-b93e-4151c82073c7")
+	)
+	(wire
+		(pts
+			(xy 187.96 121.92) (xy 177.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4892ec88-7519-4f53-b6c1-6d66e69cf084")
 	)
 	(wire
 		(pts
@@ -2608,6 +2727,26 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 121.92) (xy 162.56 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ee22deb-a79a-4a4b-a946-b515a422242f")
+	)
+	(wire
+		(pts
+			(xy 251.46 101.6) (xy 251.46 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5088ebb2-4f47-4e69-88bd-3e63701f3cb6")
+	)
+	(wire
+		(pts
 			(xy 43.18 91.44) (xy 53.34 91.44)
 		)
 		(stroke
@@ -2615,6 +2754,26 @@
 			(type default)
 		)
 		(uuid "51f14252-ca97-4dc0-9370-9d16d7038ef5")
+	)
+	(wire
+		(pts
+			(xy 187.96 99.06) (xy 200.66 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "541d5195-f9d8-455d-8e02-5d40202199a1")
+	)
+	(wire
+		(pts
+			(xy 119.38 78.74) (xy 129.54 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5921cfe0-b0b3-45fb-9a25-5b4e4f93ec8c")
 	)
 	(wire
 		(pts
@@ -2628,13 +2787,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 76.2) (xy 182.88 83.82)
+			(xy 187.96 105.41) (xy 187.96 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "63da2804-0fd4-42cc-9273-9a92deeb9ed6")
+		(uuid "5c4d8138-1da1-4792-862e-5ffa05b2f924")
 	)
 	(wire
 		(pts
@@ -2648,16 +2807,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 91.44) (xy 193.04 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6977e19e-67c0-4418-a5fc-ccbd4e4f9e9a")
-	)
-	(wire
-		(pts
 			(xy 152.4 106.68) (xy 152.4 111.76)
 		)
 		(stroke
@@ -2668,33 +2817,13 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 76.2) (xy 193.04 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a2e0ef7-98a5-4b44-a5f7-59ff43a2509c")
-	)
-	(wire
-		(pts
-			(xy 251.46 106.68) (xy 251.46 111.76)
+			(xy 251.46 109.22) (xy 251.46 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6ba1127e-82a3-4f2a-a690-e5fd84e4ce36")
-	)
-	(wire
-		(pts
-			(xy 152.4 99.06) (xy 182.88 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f6ddb62-b9d7-4e2f-a982-fe106f4b4566")
 	)
 	(wire
 		(pts
@@ -2725,6 +2854,16 @@
 			(type default)
 		)
 		(uuid "762b74c7-60e6-4d75-b271-bedb1c67cac9")
+	)
+	(wire
+		(pts
+			(xy 177.8 115.57) (xy 177.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "774536c2-d192-4d9b-afb1-6ac8d9b59154")
 	)
 	(wire
 		(pts
@@ -2788,23 +2927,23 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 99.06) (xy 200.66 99.06)
+			(xy 177.8 105.41) (xy 187.96 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "899bd0f3-c660-45b0-bd09-bad863040eea")
+	)
+	(wire
+		(pts
+			(xy 152.4 99.06) (xy 187.96 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8a5eb885-031e-4021-94de-22da74a02a56")
-	)
-	(wire
-		(pts
-			(xy 182.88 76.2) (xy 193.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ac05a69-0288-4b8c-941e-f8227dc38c30")
 	)
 	(wire
 		(pts
@@ -2818,33 +2957,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 91.44) (xy 182.88 99.06)
+			(xy 200.66 114.3) (xy 205.74 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "951283cd-1f5a-4fc2-bbe3-aac20d3eab0d")
-	)
-	(wire
-		(pts
-			(xy 119.38 76.2) (xy 182.88 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99a526dc-39d6-4f28-80af-971231d6dfd5")
-	)
-	(wire
-		(pts
-			(xy 193.04 76.2) (xy 208.28 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99c306c9-5b0f-48cb-81c9-0489cbe55684")
+		(uuid "94b3b22d-3c43-4fcb-8376-d1f9e724c02e")
 	)
 	(wire
 		(pts
@@ -2868,7 +2987,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 106.68) (xy 226.06 111.76)
+			(xy 226.06 109.22) (xy 226.06 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2915,6 +3034,16 @@
 			(type default)
 		)
 		(uuid "b87c88b9-ec1f-47db-9c38-2c16a106fff3")
+	)
+	(wire
+		(pts
+			(xy 238.76 101.6) (xy 238.76 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb8af74c-3b44-40c1-b0f2-a3080f52f473")
 	)
 	(wire
 		(pts
@@ -2968,6 +3097,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 101.6) (xy 226.06 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ab4c72-8ecd-4bd7-84f5-b14562459b01")
+	)
+	(wire
+		(pts
 			(xy 91.44 111.76) (xy 101.6 111.76)
 		)
 		(stroke
@@ -2978,6 +3117,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 99.06) (xy 212.09 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db39e175-878a-46c3-92bd-1b0d3532bd74")
+	)
+	(wire
+		(pts
 			(xy 53.34 91.44) (xy 63.5 91.44)
 		)
 		(stroke
@@ -2985,6 +3134,16 @@
 			(type default)
 		)
 		(uuid "dcf771af-b521-42a5-a543-29086fc39805")
+	)
+	(wire
+		(pts
+			(xy 119.38 66.04) (xy 120.65 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f83a83-041a-4019-8cfc-9da98163c4cc")
 	)
 	(wire
 		(pts
@@ -3008,16 +3167,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 78.74) (xy 129.54 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f00f9dd1-0ef0-40f4-9f87-9432329734ef")
-	)
-	(wire
-		(pts
 			(xy 121.92 106.68) (xy 121.92 111.76)
 		)
 		(stroke
@@ -3025,6 +3174,16 @@
 			(type default)
 		)
 		(uuid "f0a892b0-0024-464e-a180-c594b92eeafc")
+	)
+	(wire
+		(pts
+			(xy 200.66 109.22) (xy 205.74 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5c0e42e-bdbf-43c8-8433-9c6d51323751")
 	)
 	(wire
 		(pts
@@ -3038,6 +3197,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 76.2) (xy 162.56 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a258ce-d487-4f86-b464-1f1839bca824")
+	)
+	(wire
+		(pts
 			(xy 43.18 68.58) (xy 53.34 68.58)
 		)
 		(stroke
@@ -3048,6 +3217,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 121.92) (xy 162.56 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcc06db0-e77e-4ae9-922e-f6a30a9a9092")
+	)
+	(wire
+		(pts
 			(xy 101.6 106.68) (xy 101.6 111.76)
 		)
 		(stroke
@@ -3055,6 +3234,16 @@
 			(type default)
 		)
 		(uuid "fe30bbc5-41f5-46e5-9a15-31bd71439fcb")
+	)
+	(wire
+		(pts
+			(xy 88.9 81.28) (xy 90.17 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe7466e4-b636-4f4f-9708-1c89690184da")
 	)
 	(label "U3_PG"
 		(at 137.16 68.58 0)
@@ -3077,7 +3266,7 @@
 		(uuid "ab39ace5-cf29-4f5b-9f21-71a96b73a81e")
 	)
 	(label "U3_VOUT_FB"
-		(at 144.78 76.2 0)
+		(at 162.56 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3087,155 +3276,8 @@
 		(uuid "e3ddd788-3cb3-451a-ac66-f96d1638b0f4")
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 182.88 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "0e514754-b3e0-4098-935e-9a2c5e479b57")
-		(property "Reference" "C23"
-			(at 185.42 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10pF"
-			(at 185.42 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200414/C513314_0189C030B5330A9F51F644C5673490BF.pdf"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Capacitance: Tolerance:±5% Tolerance:±5% Voltage Rated: Temperature Coefficient:"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C513314"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "04025A100JAT2A"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Kyocera AVX"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Extended Part"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0402"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "04025A100JAT2A"
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7b47a1a-6b40-42ee-81d5-3421b82219af")
-		)
-		(pin "2"
-			(uuid "cef67906-ea9d-4818-b5e8-8ff851a48d6a")
-		)
-		(instances
-			(project "NeatAmp"
-				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 238.76 99.06 0)
+		(at 238.76 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3245,7 +3287,7 @@
 		(dnp no)
 		(uuid "13bdd802-95c3-4218-966d-69c79b29b06e")
 		(property "Reference" "#FLG06"
-			(at 238.76 99.06 0)
+			(at 238.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3256,7 +3298,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 238.76 94.742 0)
+			(at 238.76 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3266,7 +3308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 99.06 0)
+			(at 238.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,7 +3319,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 99.06 0)
+			(at 238.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3288,7 +3330,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.76 99.06 0)
+			(at 238.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3312,7 +3354,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 208.28 80.01 180)
+		(at 187.96 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3322,7 +3364,7 @@
 		(dnp no)
 		(uuid "2305fce6-ce20-40ba-a8cc-6fe96f9915c0")
 		(property "Reference" "R9"
-			(at 210.82 78.74 0)
+			(at 190.5 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3333,7 +3375,7 @@
 			)
 		)
 		(property "Value" "12.4kΩ"
-			(at 210.82 81.28 0)
+			(at 190.5 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3344,7 +3386,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0603"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3397,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C22865.html"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +3408,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistor Resistance:12.4kΩ Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3377,7 +3419,7 @@
 			)
 		)
 		(property "LCSC" "C22865"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3388,7 +3430,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1242T5E"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3399,7 +3441,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3410,7 +3452,7 @@
 			)
 		)
 		(property "JLC Class" "Verify at JLC"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3421,7 +3463,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "R0603"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3432,7 +3474,7 @@
 			)
 		)
 		(property "EasyEDA Device" "0603WAF1242T5E"
-			(at 208.28 80.01 0)
+			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3528,6 +3570,82 @@
 			(project "NeatAmp"
 				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
 					(reference "#PWR0081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NeatAmp:PWR_GND")
+		(at 200.66 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3797074a-226b-42e4-a841-0b179e748c46")
+		(property "Reference" "#PWR0252"
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "729d05ee-76a3-46bb-86a0-1e6629266118")
+		)
+		(instances
+			(project "NeatAmp"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
+					(reference "#PWR0252")
 					(unit 1)
 				)
 			)
@@ -4052,7 +4170,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 88.9 81.28 270)
+		(at 90.17 81.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4062,7 +4180,7 @@
 		(dnp no)
 		(uuid "4d7528f1-7604-4428-b386-d57fd28338b8")
 		(property "Reference" "#PWR0078"
-			(at 88.9 81.28 0)
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4073,7 +4191,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 81.28 0)
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4202,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 81.28 0)
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4213,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 81.28 0)
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4106,7 +4224,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 81.28 0)
+			(at 90.17 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4276,7 +4394,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 208.28 83.82 0)
+		(at 187.96 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4286,7 +4404,7 @@
 		(dnp no)
 		(uuid "554c1901-d85f-49c0-8c71-bf8ba0a7542c")
 		(property "Reference" "#PWR0083"
-			(at 208.28 83.82 0)
+			(at 187.96 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4415,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 87.63 0)
+			(at 187.96 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4307,7 +4425,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 83.82 0)
+			(at 187.96 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4318,7 +4436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 83.82 0)
+			(at 187.96 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +4447,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 83.82 0)
+			(at 187.96 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5083,6 +5201,153 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 187.96 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77704e02-824c-47d5-af49-920769e21dc4")
+		(property "Reference" "R8"
+			(at 190.5 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "49.9kΩ"
+			(at 190.5 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23184.html"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Type:Thick Film Resistor Resistance:49.9kΩ Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C23184"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4992T5E"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLC Class" "Verify at JLC"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Footprint" "R0603"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Device" "0603WAF4992T5E"
+			(at 187.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b4ca8c1-f90c-44eb-b89c-af74a189e6c7")
+		)
+		(pin "2"
+			(uuid "0be761a2-6243-4638-9853-536fb50e189a")
+		)
+		(instances
+			(project "NeatAmp"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 121.92 111.76 0)
 		(unit 1)
@@ -5383,6 +5648,153 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 177.8 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "86483324-3b6b-4a8b-9d6e-198213c41216")
+		(property "Reference" "C23"
+			(at 180.34 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 180.34 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0402"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200414/C513314_0189C030B5330A9F51F644C5673490BF.pdf"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Capacitance: Tolerance:±5% Tolerance:±5% Voltage Rated: Temperature Coefficient:"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C513314"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "04025A100JAT2A"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Kyocera AVX"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLC Class" "Extended Part"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Footprint" "C0402"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Device" "04025A100JAT2A"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31ccc631-a317-4ae2-b740-29fdcad78751")
+		)
+		(pin "2"
+			(uuid "5ada0afc-28c7-48b4-b5fa-211028a55ed7")
+		)
+		(instances
+			(project "NeatAmp"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 91.44 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -5605,153 +6017,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 193.04 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e7a5925-bfa1-438c-8702-ee794b681de7")
-		(property "Reference" "R8"
-			(at 195.58 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "49.9kΩ"
-			(at 195.58 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0603"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C23184.html"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Type:Thick Film Resistor Resistance:49.9kΩ Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C23184"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4992T5E"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Verify at JLC"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "R0603"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "0603WAF4992T5E"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9819cf1d-fe65-4cd9-8286-b92cb7be236b")
-		)
-		(pin "2"
-			(uuid "eae96d96-4e7a-4001-b64f-053436588aad")
-		)
-		(instances
-			(project "NeatAmp"
-				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "NeatAmp:D_Schottky_1A2K")
 		(at 215.9 99.06 180)
 		(unit 1)
@@ -5898,7 +6163,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 119.38 66.04 90)
+		(at 120.65 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5908,7 +6173,7 @@
 		(dnp no)
 		(uuid "a8f97961-939f-41ff-bcb3-71a165528087")
 		(property "Reference" "#PWR0079"
-			(at 119.38 66.04 0)
+			(at 120.65 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5919,7 +6184,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 66.04 0)
+			(at 120.65 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,7 +6195,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 66.04 0)
+			(at 120.65 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5941,7 +6206,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 66.04 0)
+			(at 120.65 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5952,7 +6217,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 66.04 0)
+			(at 120.65 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6122,7 +6387,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 251.46 102.87 0)
+		(at 251.46 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6132,17 +6397,6 @@
 		(dnp no)
 		(uuid "b57aab45-75b6-46e1-bd61-091f668eafa4")
 		(property "Reference" "C106"
-			(at 254 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF"
 			(at 254 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6153,8 +6407,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "47uF"
+			(at 254 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "easyeda2kicad:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6165,7 +6430,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/VZH470M1HTR-0607L/3158589.html"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6176,7 +6441,7 @@
 			)
 		)
 		(property "Description" "Capacitance:47uF Tolerance:±20% Tolerance:±20% Voltage Rating:50V Diameter:6.3mm Height - Seated (Max):7.7mm Operating Temperature:-55℃~+105℃ Operating Temperature:-55℃~+105℃"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6187,7 +6452,7 @@
 			)
 		)
 		(property "LCSC" "C2902971"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6198,7 +6463,7 @@
 			)
 		)
 		(property "MPN" "VZH470M1HTR-0607L"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +6474,7 @@
 			)
 		)
 		(property "Manufacturer" "Lelon(立隆)"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6220,7 +6485,7 @@
 			)
 		)
 		(property "JLC Class" "Extended Part"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,7 +6496,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6242,7 +6507,7 @@
 			)
 		)
 		(property "EasyEDA Device" "VZH470M1HTR-0607L"
-			(at 251.46 102.87 0)
+			(at 251.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6268,6 +6533,158 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 210.82 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb48a561-9500-48d9-abbf-88b824e0fb73")
+		(property "Reference" "CN6"
+			(at 214.884 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B4B-XH-A(LF)(SN)"
+			(at 205.74 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-B4B-XH-A-LF-SN_C144395.html"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "DSP board power out: JST XH 1x4P 2.5 mm TH, 3 A/pin. Pins 1-2 = 5V_PVDD (U3 out, before D5, ~5.0 V), pins 3-4 = GND. Max ~0.8 A load."
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C144395"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "B4B-XH-A(LF)(SN)"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLC Class" "Extended Part"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Footprint" "CONN-TH_B4B-XH-A-LF-SN"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "EasyEDA Device" "B4B-XH-A(LF)(SN)"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81565d57-cf5e-4e42-a2ed-a6e26d32bf05")
+		)
+		(pin "2"
+			(uuid "fba113e3-3b3d-4cc2-924a-4d90e4e7bfb2")
+		)
+		(pin "3"
+			(uuid "05fd005c-4ece-48d6-9b71-afc9b31a1ca9")
+		)
+		(pin "4"
+			(uuid "428653bd-d3ab-48d1-b939-947e1d78e4c8")
+		)
+		(instances
+			(project "NeatAmp"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
+					(reference "CN6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 83.82 91.44 180)
 		(unit 1)
@@ -6279,7 +6696,7 @@
 		(dnp no)
 		(uuid "bbeabd61-4963-452d-84a0-f275ae798fac")
 		(property "Reference" "L4"
-			(at 86.36 90.17 0)
+			(at 85.09 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6290,7 +6707,7 @@
 			)
 		)
 		(property "Value" "4.7uH"
-			(at 86.36 92.71 0)
+			(at 85.09 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6710,7 +7127,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 226.06 102.87 180)
+		(at 226.06 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6720,17 +7137,6 @@
 		(dnp no)
 		(uuid "d03de621-2e7e-4456-8a41-b6cfde3dbe17")
 		(property "Reference" "C104"
-			(at 228.6 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100nF"
 			(at 228.6 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,8 +7147,19 @@
 				(justify right)
 			)
 		)
+		(property "Value" "100nF"
+			(at 228.6 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6753,7 +7170,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6764,7 +7181,7 @@
 			)
 		)
 		(property "Description" "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6775,7 +7192,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +7203,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +7214,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6808,7 +7225,7 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6819,7 +7236,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "C0402"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6830,7 +7247,7 @@
 			)
 		)
 		(property "EasyEDA Device" "CL05B104KB54PNC"
-			(at 226.06 102.87 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7156,7 +7573,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 238.76 102.87 0)
+		(at 238.76 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7166,17 +7583,6 @@
 		(dnp no)
 		(uuid "eeb6f905-94b1-4776-94d4-2a0655f1db15")
 		(property "Reference" "C105"
-			(at 241.3 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF"
 			(at 241.3 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7187,8 +7593,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "47uF"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "easyeda2kicad:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7199,7 +7616,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/VZH470M1HTR-0607L/3158589.html"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7210,7 +7627,7 @@
 			)
 		)
 		(property "Description" "Capacitance:47uF Tolerance:±20% Tolerance:±20% Voltage Rating:50V Diameter:6.3mm Height - Seated (Max):7.7mm Operating Temperature:-55℃~+105℃ Operating Temperature:-55℃~+105℃"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7221,7 +7638,7 @@
 			)
 		)
 		(property "LCSC" "C2902971"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7232,7 +7649,7 @@
 			)
 		)
 		(property "MPN" "VZH470M1HTR-0607L"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7243,7 +7660,7 @@
 			)
 		)
 		(property "Manufacturer" "Lelon(立隆)"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7254,7 +7671,7 @@
 			)
 		)
 		(property "JLC Class" "Extended Part"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7265,7 +7682,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7276,7 +7693,7 @@
 			)
 		)
 		(property "EasyEDA Device" "VZH470M1HTR-0607L"
-			(at 238.76 102.87 0)
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7486,342 +7903,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 210.82 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb48a561-9500-48d9-abbf-88b824e0fb73")
-		(property "Reference" "CN6"
-			(at 209.54999999999998 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "B4B-XH-A(LF)(SN)"
-			(at 213.35999999999999 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-B4B-XH-A-LF-SN_C144395.html"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "DSP board power out: JST XH 1x4P 2.5 mm TH, 3 A/pin. Pins 1-2 = 5V_PVDD (U3 out, before D5, ~5.0 V), pins 3-4 = GND. Max ~0.8 A load."
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C144395"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "B4B-XH-A(LF)(SN)"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Extended Part"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "CONN-TH_B4B-XH-A-LF-SN"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "B4B-XH-A(LF)(SN)"
-			(at 210.82 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81565d57-cf5e-4e42-a2ed-a6e26d32bf05")
-		)
-		(pin "2"
-			(uuid "fba113e3-3b3d-4cc2-924a-4d90e4e7bfb2")
-		)
-		(pin "3"
-			(uuid "05fd005c-4ece-48d6-9b71-afc9b31a1ca9")
-		)
-		(pin "4"
-			(uuid "428653bd-d3ab-48d1-b939-947e1d78e4c8")
-		)
-		(instances
-			(project "NeatAmp"
-				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
-					(reference "CN6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 203.2 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3797074a-226b-42e4-a841-0b179e748c46")
-		(property "Reference" "#PWR0252"
-			(at 203.2 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 203.2 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "729d05ee-76a3-46bb-86a0-1e6629266118")
-		)
-		(instances
-			(project "NeatAmp"
-				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
-					(reference "#PWR0252")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 200.66 99.06) (xy 212.09 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db39e175-878a-46c3-92bd-1b0d3532bd74")
-	)
-	(wire
-		(pts
-			(xy 200.66 99.06) (xy 200.66 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ba4c031-2c1d-42ec-a324-d58d5ba93776")
-	)
-	(wire
-		(pts
-			(xy 200.66 109.22) (xy 205.74 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5c0e42e-bdbf-43c8-8433-9c6d51323751")
-	)
-	(wire
-		(pts
-			(xy 200.66 111.76) (xy 205.74 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "224c5499-b12e-4871-8a0e-ec34f186c624")
-	)
-	(wire
-		(pts
-			(xy 203.2 114.3) (xy 205.74 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94b3b22d-3c43-4fcb-8376-d1f9e724c02e")
-	)
-	(wire
-		(pts
-			(xy 203.2 116.84) (xy 205.74 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20310497-99f2-449c-93a1-87806aa2fb25")
-	)
-	(wire
-		(pts
-			(xy 203.2 114.3) (xy 203.2 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bec50db-fdc8-43cc-92f4-232fea85eab8")
-	)
-	(wire
-		(pts
-			(xy 203.2 116.84) (xy 203.2 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "136b4037-2483-42f3-908e-85de4c69deb4")
-	)
-	(junction
-		(at 200.66 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6f54582-c53b-4069-8ee2-c25a4aa81d8c")
-	)
-	(junction
-		(at 200.66 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "509751a4-6566-4ad7-95f6-f09f66d7f13b")
-	)
-	(junction
-		(at 203.2 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "623aba29-2059-4a01-983f-103866dc5ff6")
-	)
-	(text "CN6 = DSP board power (review A24 / P2-10): 5V_PVDD = U3 output BEFORE D5 (~5.0 V regulated),\nso D5 only carries the ESP32 side. Pins 1-2 +5V, pins 3-4 GND; XH keyed housing = polarity protection.\nBudget ~0.4 A typ / ~0.8 A max. DSP board: own bucks from this input (AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V,\nLDO 1.8 V), input bulk 47-100 uF + ceramics, soft-start. With USB-C only, CN6 is off: firmware keeps\nI2S / DSP_RESET / DSP_SELFBOOT low or hi-Z until PVDD is present (no back-powering through I/O pins)."
-		(exclude_from_sim no)
-		(at 144.78 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9d07cf3-bbaa-42bc-9208-0bdcb60f900f")
 	)
 )
