@@ -49,7 +49,7 @@ ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ 
 
 | | |
 |---|---|
-| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), single A3 sheet |
+| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), four top-level sheets feeding one PCB: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch`, `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch`. Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET is a global label |
 | Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper, JLC rules 0.1 mm min track/space |
 | Outline | L-shape, 71.3 × 71.0 mm (≥ 70 × 70 mm for JLC Standard PCBA), top-left corner R 4.572 mm |
 | Mounting | 4 × M3 standoffs (15–20 mm) at main-board MH2/MH5/MH6/MH7. Same XY coordinates as `NeatAmp.kicad_pcb` |
@@ -99,7 +99,7 @@ All rails are made on this board from +5V_IN ([D2](../../hw_review_DSP_board.md#
 
 ### XU316 1.8 V rail and reset
 
-Added 2026-11-30 on the right of the sheet (LDO) and between U5 and CN4 (supervisor).
+U8 LDO with C6–C8 is on the **Power DC** sheet; the U9 supervisor and the C9–C11 decoupling are on the **USB Audio XU316** sheet.
 
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
@@ -160,7 +160,7 @@ pins (1.8 V) for anything that talks to the ADAU1466.
 
 ## XU316 boot flash, crystal and JTAG
 
-Added to the schematic on 2026-11-30 (right half of the sheet, connected to U5 by net labels).
+On the **USB Audio XU316** sheet, connected to U5 by net labels.
 
 | Ref | Part | LCSC | Function |
 |---|---|---|---|

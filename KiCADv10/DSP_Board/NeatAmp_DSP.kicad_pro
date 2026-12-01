@@ -859,18 +859,18 @@
         "uuid": "59d97e0d-9fd2-4c25-8670-f1881c68671c"
       },
       {
-        "filename": "dsp.kicad_sch",
-        "name": "DSP",
+        "filename": "DSP_ADAU1466.kicad_sch",
+        "name": "DSP ADAU1466",
         "uuid": "9b127a6f-fcad-44e2-9f4e-d9af913ff362"
       },
       {
-        "filename": "power.kicad_sch",
-        "name": "Power",
+        "filename": "Power_DC.kicad_sch",
+        "name": "Power DC",
         "uuid": "a6c56bee-b168-4096-9723-2e00c0835c39"
       },
       {
-        "filename": "usbc.kicad_sch",
-        "name": "USBC",
+        "filename": "USB_Audio_XU316.kicad_sch",
+        "name": "USB Audio XU316",
         "uuid": "bee4e1e9-07d5-4ca8-9515-20605b7f5151"
       }
     ],
@@ -884,15 +884,15 @@
     ],
     [
       "9b127a6f-fcad-44e2-9f4e-d9af913ff362",
-      "DSP"
+      "DSP ADAU1466"
     ],
     [
       "a6c56bee-b168-4096-9723-2e00c0835c39",
-      "Power"
+      "Power DC"
     ],
     [
       "bee4e1e9-07d5-4ca8-9515-20605b7f5151",
-      "USBC"
+      "USB Audio XU316"
     ]
   ],
   "text_variables": {},

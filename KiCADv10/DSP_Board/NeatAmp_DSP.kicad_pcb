@@ -231,9 +231,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/4f2e0e6c-f9dc-4721-8cab-7c45163a8923")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/8495c408-325c-413d-8c70-6f250028a2d2")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -512,9 +512,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/29f0b64f-8c50-4964-a14d-b54912792a47")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/7da75b38-487d-47de-9b12-6505cb1718b8")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -809,8 +809,8 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8d93b78f-f666-483e-b7cc-4bce8cabc8c1")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1256,9 +1256,9 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
-		(path "/a5125390-dfab-4d2e-ab49-290d780ef044")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/dcf8bce2-482e-43f3-8ee4-33d59e59ebc6")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1902,9 +1902,9 @@
 			)
 		)
 		(property ki_fp_filters "*SOIC*5.3x5.3mm*P1.27mm*")
-		(path "/7239fb6e-ea23-4dbd-bc30-265d4c7b263c")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/45f3f7a1-1dc9-4c4d-92f3-efbc1a56cef3")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2347,9 +2347,9 @@
 				)
 			)
 		)
-		(path "/6c46da68-f00f-4bae-8a3d-9f3d3a6a2341")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/0670c670-ad36-4734-8ee9-aca2f9dd4360")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2924,8 +2924,8 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/edf1381c-e459-4e18-8228-fbca3dd5ef67")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3176,9 +3176,9 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/d4edccc1-678b-40c0-b07b-1cd4399e4b87")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/334b6ad8-9f52-4ac5-a816-5c0b80387007")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3475,9 +3475,9 @@
 			)
 		)
 		(property ki_fp_filters "Crystal*")
-		(path "/b03728b7-785a-451e-af86-71d952a0ca9b")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/0e30fd13-0a16-436a-a75c-da906c31c93e")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3668,9 +3668,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/7523d5c5-f358-4f78-98c1-09ef6e3c849c")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/ef2681fd-2777-4046-b98e-316e5a7f755f")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3917,9 +3917,9 @@
 				)
 			)
 		)
-		(path "/603a59d9-0f37-48d0-9f5e-8808f9c23e16")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/811f8cf9-c9d1-4ec3-a929-bd1663c47cda")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4161,9 +4161,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/e199db0e-bfdd-4035-a293-c12ad3124414")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/2b0126f4-894f-4b9e-89a8-4d133518a50b")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4442,9 +4442,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/c86a6bef-3e0d-44d4-b969-04707110cedc")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/bb8e281c-5f44-4003-98da-b28b4853dc70")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4723,9 +4723,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/dcfa540e-e430-4a72-8afc-d2be806a1490")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/36fe1cde-dbc1-44e3-b522-b1d25b3ab18c")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5016,9 +5016,9 @@
 				)
 			)
 		)
-		(path "/34a50c29-58b1-41de-90f5-d29496ce1617")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/fe4b186a-a1a8-4bc8-8266-ca2a978107c3")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5885,8 +5885,8 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/0acc341b-d54f-4325-a989-7856f2287795")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6429,9 +6429,9 @@
 			)
 		)
 		(property ki_fp_filters "SOT?23*")
-		(path "/4023653c-63bb-4f06-95ee-cf9da1a44680")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/c06f525c-cd7e-4c0e-8e77-8ddcc52a6eb3")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6843,9 +6843,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/2feaac65-8a0c-4de5-b802-17eb616799d6")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/30aad6ef-3e55-4146-886a-8f9c6659f35b")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7092,9 +7092,9 @@
 				)
 			)
 		)
-		(path "/b2fc4218-c7a3-459d-8548-1ced731bc230")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/01fac33e-5039-4228-a1e1-572c29486d64")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7349,9 +7349,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/02df73e2-54b5-4963-a69b-9debcbb91544")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/c93815db-3356-4912-bf20-e2208c2e6ab0")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7683,9 +7683,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/8afcef95-472c-4bc1-91b7-a12f1314d7e2")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/de4e99f2-3561-47b5-b727-666b66271df8")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7907,9 +7907,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/3b36c6ab-7467-49eb-86c6-19fcf80f6568")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/9eeb1357-9e04-4ee4-add8-4323e97dcde3")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8188,9 +8188,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/e46829d6-a06d-498f-a5da-f58514c8de3c")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/298f12d7-0713-4a5f-905c-513d8002bb92")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8469,9 +8469,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/eb2cd89e-3a91-485e-b0d3-d0d9697f4ffa")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/434fc9a1-a117-48bc-bc2a-330168d88208")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8706,9 +8706,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/3efe4a32-41d3-4804-b041-b143c5f98b17")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/f1c2fe6d-96c9-428d-9024-c5aa642acb20")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8987,9 +8987,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/28527433-da16-4397-ba76-5a60e353c4d7")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/300848f3-8bfa-4f52-a17b-c9d73cbe55db")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9224,9 +9224,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/835dd9fd-ad18-4592-bd25-686895494d7e")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/65dd5f1a-62c1-4c25-a100-8c9558e6cd21")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9518,8 +9518,8 @@
 			)
 		)
 		(path "/2510e51a-413f-4a95-bfce-b7a8657068a8")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10475,9 +10475,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/920468f3-eece-494f-81cb-994e0cacad49")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/424a8cb5-2c3c-45e4-adfc-de336ffe1bee")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10880,8 +10880,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/883ed29a-2f95-46dc-aae6-e60ada311dd5")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11172,9 +11172,9 @@
 				)
 			)
 		)
-		(path "/ce410c2a-958d-45be-8984-b0b0b635f05a")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/2fa4c2d7-1ee3-4974-962f-5bd24b2c15cb")
+		(sheetname "/Power DC/")
+		(sheetfile "Power_DC.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11523,8 +11523,8 @@
 			)
 		)
 		(path "/3c06339d-75e7-402a-8ec1-33c36d594d5a")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(sheetname "/DSP ADAU1466/")
+		(sheetfile "DSP_ADAU1466.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11775,9 +11775,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/d2a6092a-47c6-447f-a3f3-8ffd8f5c04a5")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/733a2f66-31ae-4290-9b43-0f70e4a9dbe6")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12071,9 +12071,9 @@
 			)
 		)
 		(property ki_fp_filters "SOT?23*")
-		(path "/72fd48a9-5514-4d4b-b3fd-e8a0c687b053")
-		(sheetname "/")
-		(sheetfile "NeatAmp_DSP.kicad_sch")
+		(path "/aa494452-1dfc-466b-a9af-16d763ca6ca3")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
 			(unit
 				(name "A")
