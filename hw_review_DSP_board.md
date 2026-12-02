@@ -28,7 +28,9 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d2"></a>
 
-- [ ] D2. **Own regulators from +5V_IN (was A24, DSP side):** AP63203 (3.3 V), 2 × AP63201 (1.2 V, 0.9 V), LDO (1.8 V), sequenced through EN. Parts U1–U3 placed (2026-11-27); 1.8 V LDO done ([D4](#d4)). Still to do: inductors, FB dividers, EN chain, input bulk 47–100 µF + ceramics at CN1, output caps; label the U3 output `+0V9`. Design: [power architecture](#power-architecture).
+- [ ] D2. **Own regulators from +5V_IN (was A24, DSP side):** AP63203 (3.3 V), 2 × AP63201 (1.2 V, 0.9 V), LDO (1.8 V), sequenced through EN. Parts U1–U3 placed (2026-11-27); 1.8 V LDO done ([D4](#d4)). Design: [power architecture](#power-architecture).
+  - [x] **Schematic done 2026-12-02** (Power DC sheet, now A3): L6–L8 **SLO0630H6R8MTT 6.8 µH shielded (C207841, = amp L5)**; FB U2 49.9 k/100 k → 1.199 V, U3 12.4 k/100 k → 0.899 V, Cff 100 pF; EN U2/U3 from 3.3V via 10 k/10 k (on at ≈ 2.36 V); U1 EN = VIN; BST 100 nF; per buck 10 µF + 100 nF at VIN; out 4 × 10 µF (3.3V, +1V2) / 6 × 10 µF (+0V9) + 100 nF; C58 47 µF bulk at CN1; outputs labelled `+1V2` / `+0V9`. **No new LCSC part.** Netlist checked, Power DC ERC: only pin-type warnings of the easyeda2kicad AP63201 symbol and `+1V2` not driven (no PWR_FLAG, same as 3.3V). → [README](KiCADv10/DSP_Board/README.md#buck-converters-u1u3-2026-12-02)
+  - [ ] PCB: Update PCB from Schematic (C30–C58, L6–L8, R7–R14), place per the README layout rules. `+1V2` still has no load until ADAU1466 DVDD is wired (D5).
 
 <a id="d3"></a>
 
@@ -121,14 +123,14 @@ For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board
 
 | Rail | Loads | Converter | Setting | Load (typ / max) |
 |---|---|---|---|---|
-| 3.3 V | ADAU1466 IOVDD (+ AVDD/PVDD via ferrite or small LDO); XU316 VDDIOL/R/T, USB_VDD33; QSPI flash, oscillator | **AP63203** | L 3.9 µH, C_OUT 2 × 22 µF | ~0.3 A / ~0.35 A |
-| 1.2 V | ADAU1466 DVDD (VDRIVE → GND, no PNP) | **AP63201** | R1 30.9 k / R2 62 k → 1.199 V (Table 1); L 2.2 µH; C_OUT 2 × 22 µF | 0.22–0.33 A / 0.49 A (0.92 A hot worst case) |
-| 0.9 V | XU316 VDD | **AP63201** | R1 7.68 k / R2 61.9 k → 0.899 V; L 2.2 µH; C_OUT ≥ 3 × 22 µF + ≥ 8 × 100 nF at the pins | 0.3 A / 1.0 A |
+| 3.3 V | ADAU1466 IOVDD (+ AVDD/PVDD via ferrite or small LDO); XU316 VDDIOL/R/T, USB_VDD33; QSPI flash, oscillator | **AP63203** | L 6.8 µH (EVM value), C_OUT 4 × 10 µF | ~0.3 A / ~0.35 A |
+| 1.2 V | ADAU1466 DVDD (VDRIVE → GND, no PNP) | **AP63201** | ~~R1 30.9 k / R2 62 k~~ **49.9 k / 100 k** → 1.199 V (BOM values); L 6.8 µH; C_OUT 4 × 10 µF | 0.22–0.33 A / 0.49 A (0.92 A hot worst case) |
+| 0.9 V | XU316 VDD | **AP63201** | ~~R1 7.68 k / R2 61.9 k~~ **12.4 k / 100 k** → 0.899 V (BOM values); L 6.8 µH; C_OUT 6 × 10 µF + ≥ 8 × 100 nF at the pins | 0.3 A / 1.0 A |
 | 0.9 V PLL | XU316 PLL_AVDD | from 0.9 V via 600 Ω ferrite + 1 µF (XMOS) | | ≤ 5 mA |
 | 1.8 V | XU316 VDDIOB18, OTP_VCC, USB_VDD18 | LDO from 3.3 V | | ~50 mA |
 
 - **0.9 V accuracy:** XU316 VDD must stay within 0.855–0.945 V (±5 %), abs. max 1.05 V. Reference ±1 % plus 1 % resistors (the divider error counts only ~11 % at this ratio) gives about ±1.3 % DC, which leaves ~3.5 % for ripple and load steps. The core current steps by several hundred mA, so the output caps and the 500 kHz loop response matter: measure the dip on the first DSP board. If it's too large, add capacitance or use a faster (1–2 MHz) adjustable buck for this one rail.
-- **Ripple:** with 2.2 µH at 500 kHz, ΔI_L ≈ 0.66 A (0.9 V) and 0.81 A (1.2 V), i.e. 30–40 % of 2 A, as the datasheet designs for.
+- **Ripple:** ~~with 2.2 µH at 500 kHz, ΔI_L ≈ 0.66 A (0.9 V) and 0.81 A (1.2 V)~~. **Chosen 2026-12-02: 6.8 µH** (the part already in the BOM): ΔI_L ≈ 0.22 A (0.9 V) and 0.27 A (1.2 V) at 5 V in, ≈ 22–30 % of the real max load rather than of 2 A. That means lower output ripple; the drop-in 4.7 µH SLO0630H4R7MTT is the fallback if the 0.9 V load step is slow (D7).
 - **Input current at 4.6 V:** about **0.45 A typical, 0.7–0.8 A heavy** (~80–85 % efficiency). That's less than feeding the same board from the amp's 3.3V with linear core regulators (~0.8–1.0 A at 4.6 V), so it also relieves U3 and D5 (finding 5).
 - **Sequencing:**
   1. The AP63203 (3.3 V) starts first (EN tied to VIN, 4 ms soft-start).

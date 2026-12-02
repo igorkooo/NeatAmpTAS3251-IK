@@ -104,7 +104,33 @@ All rails are made on this board from +5V_IN ([D2](../../hw_review_DSP_board.md#
   VDDIOB18 last.
 - **0.9 V accuracy:** XU316 VDD must stay within 0.855–0.945 V (abs. max 1.05 V). Check the
   load-step dip on the first board.
-- **Input:** 47–100 µF bulk + ceramics at CN1. The bucks' 4 ms soft-start limits inrush.
+- **Input:** C58 47 µF bulk at CN1, plus 10 µF + 100 nF at each buck's VIN. The bucks' 4 ms soft-start limits inrush.
+
+### Buck converters U1–U3 (2026-12-02)
+
+All on the **Power DC** sheet (now A3: U1 and U2 in the top row, U3 in the second row next to U8). Values follow the Diodes AP63203WU-EVM / AP63201WU-EVM user guides (`Datasheets/`). Every part is **already in the project BOM**, so no new LCSC part was added.
+
+| Ref | Part | LCSC | Function |
+|---|---|---|---|
+| L6, L7, L8 | Sunltech **SLO0630H6R8MTT** 6.8 µH, magnetically shielded, 7.3 × 6.6 mm, 4.5 A Isat, 54 mΩ max | C207841 | U1 / U2 / U3 inductor (same part as amp L5) |
+| C30, C38, C47 | 100 nF 50 V X7R 0402 | C307331 | VIN HF cap, right at pins 3/4 |
+| C31, C39, C48 | 10 µF 50 V X7R 1210 | C138687 | VIN cap (EVM: 10 µF) |
+| C32, C40, C49 | 100 nF 0402 | C307331 | BST–SW bootstrap (EVM: 0.1 µF) |
+| C33–C36 | 4 × 10 µF 1210 | C138687 | 3.3V output (same count as the amp's U4 after A28) |
+| C41–C44 | 4 × 10 µF 1210 | C138687 | +1V2 output (≈ 2 × 22 µF of the EVM) |
+| C50–C55 | 6 × 10 µF 1210 | C138687 | +0V9 output (≥ 3 × 22 µF, see power architecture) |
+| C37, C45, C56 | 100 nF 0402 | C307331 | Output HF cap |
+| R9 / R10 | 49.9 kΩ / 100 kΩ 1 % 0603 | C23184 / C25803 | U2 FB: 0.8 × (1 + 49.9/100) = **1.199 V** |
+| R13 / R14 | 12.4 kΩ / 100 kΩ 1 % 0603 | C22865 / C25803 | U3 FB: 0.8 × (1 + 12.4/100) = **0.899 V** |
+| C46, C57 | 100 pF C0G 0402 | C1546 | Feed-forward across R9 / R13 (EVM table: 100 pF) |
+| R7/R8, R11/R12 | 10 kΩ / 10 kΩ 1 % 0603 | C25804 | U2 / U3 EN from 3.3V: on at 3.3V ≈ 2.36 V (EN 1.18 V rising), off at ≈ 2.2 V |
+| C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | +5V_IN bulk at CN1 (same part as amp C5/C24/C40) |
+
+- **U1** (AP63203, fixed 3.3 V): FB pin to 3.3V, EN tied to VIN, so it starts as soon as +5V_IN passes UVLO.
+- **Why 6.8 µH on all three:** it's the AP63203 EVM's own value and the amp's L5, so no new part. On the 500 kHz AP63201 at 5 V in it gives ΔI_L ≈ 0.27 A on 1.2 V (≈ 30 % of the 0.92 A worst case) and ≈ 0.22 A on 0.9 V (≈ 22 % of 1 A). That's at or slightly below the usual 30–50 % but fine for peak-current mode; it means lower output ripple (≈ 1–2 mV with these caps) and still more than 0.6 A/µs of slew. If the 0.9 V load-step test (D7) is poor, **SLO0630H4R7MTT 4.7 µH** (same series and footprint) is the drop-in.
+- **Shielded inductors:** SLO0630H is a molded, magnetically shielded iron-powder inductor, so little stray field reaches the XU316 crystal, the USB pair or the optical receiver. Still keep it away from Y1 and keep the SW copper small.
+- **Cff:** with R13/R14 the divider ratio is only 1.125, so C57 adds just a few degrees of phase. It's fitted for consistency with the EVM table and can be DNP.
+- **Layout:** the 100 nF input cap goes right at VIN/GND, the SW node and BST loop stay short, and FB is sensed at the output caps through the divider placed next to the pin, away from SW/L (same rules as the amp's U4, main review A28).
 
 ### XU316 1.8 V rail and reset
 
