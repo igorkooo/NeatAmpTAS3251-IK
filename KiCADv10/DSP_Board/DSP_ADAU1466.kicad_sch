@@ -3596,7 +3596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0402"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 35.56 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4446,7 +4446,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:L0603"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 50.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -4728,7 +4728,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:L0603"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 50.8 144.78 0)
 			(hide yes)
 			(show_name no)

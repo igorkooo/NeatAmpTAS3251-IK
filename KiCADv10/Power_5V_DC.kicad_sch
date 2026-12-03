@@ -3385,7 +3385,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:R0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3684,7 +3684,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1206"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 43.18 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3831,7 +3831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 121.92 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4054,7 +4054,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1206"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 73.66 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4278,7 +4278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1206"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4501,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 101.6 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4648,7 +4648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1206"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 63.5 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4795,7 +4795,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0402"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 152.4 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5086,7 +5086,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1206"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 53.34 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5233,7 +5233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:R0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.96 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5456,7 +5456,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:R0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5679,7 +5679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0402"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 177.8 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5826,7 +5826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 91.44 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6864,7 +6864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7011,7 +7011,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 111.76 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7158,7 +7158,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0402"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7305,7 +7305,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C1210"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
