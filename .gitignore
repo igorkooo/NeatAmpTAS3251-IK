@@ -129,3 +129,6 @@ EasyEDA-Pro/export/
 
 # Third-party reference material that must not be published (licence / legal)
 Datasheets/XMS0021-XD-SWDAC-316-SCHEMATIC-1V1-A.pdf
+
+# EasyEDA Pro local backups
+EasyEDA-Pro/*_backup/
