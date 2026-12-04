@@ -266,17 +266,17 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 | 64 Mbit W25Q64JV | 16 Mbit W25Q16JV | Room for a factory image plus a DFU upgrade image |
 | C3/C4 22 pF | 12 pF | Load caps belong to the crystal: ours is a 12 pF-load part (C70590), theirs a low-CL Murata |
 
-### 1. Supply pins of U5 (not wired yet)
+### 1. Supply pins of U5 (wired)
 
 | U5 pins | Net | Decoupling (reference count in brackets) |
 |---|---|---|
-| VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | **7 × 100 nF** spread around the chip + **22 µF** bulk at U3's output |
+| VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | Done: C79–C85 7 × 100 nF around the chip + C86 10 µF 0805 at U5; 6 × 10 µF at U3's output |
 | PLL_AVDD 22 | `+0V9` via **L3** BLM18KG601SN1D (600 Ω, as main-board L15) + **C29** 1 µF → `XU_PLL_AVDD` | Done. The reference ties it straight to 0V9; L3 can be swapped for 0 Ω if not needed |
-| VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | **4 × 100 nF** together with USB_VDD33 (one per pin) |
+| VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | Done: C87–C90 4 × 100 nF (one per pin, with USB_VDD33) + C91 10 µF 0805 |
 | USB_VDD33 30 | 3.3V | (see above) |
 | VDDIOB18 17, 26 / USB_VDD18 31 | `+1V8` | Done: C9, C10 100 nF, C11 1 µF |
-| GND 65 (exposed pad) | GND | Via array into the GND plane |
-| NC 25 | – | Leave open |
+| GND 65 (exposed pad) | GND | Done. 9 × 0.3 mm thermal vias (3 × 3, 1.1 mm pitch) in `NeatAmp_custom:QFN-60_..._XU316-1024_ThermalVias` |
+| NC 25 | – | Open (no-connect flag) |
 
 ### 2. USB-C CN4 → XU316 USB
 

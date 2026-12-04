@@ -5137,7 +5137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LFCSP-72_L10.0-W10.0-P0.50-LS10.2-BL-EP5.3"
+		(property "Footprint" "NeatAmp_custom:LFCSP-72_L10.0-W10.0-P0.50-LS10.2-BL-EP5.3_ThermalVias"
 			(at 148.59 149.86 0)
 			(hide yes)
 			(show_name no)
