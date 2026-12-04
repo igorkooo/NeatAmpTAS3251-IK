@@ -3314,7 +3314,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3325,7 +3325,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3347,7 +3347,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3358,7 +3358,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3380,7 +3380,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3391,7 +3391,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3402,7 +3402,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3550,7 +3550,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3561,7 +3561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3572,7 +3572,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3583,7 +3583,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3594,7 +3594,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3616,7 +3616,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3627,7 +3627,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3638,7 +3638,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3937,7 +3937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3948,7 +3948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3959,7 +3959,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3970,7 +3970,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3981,7 +3981,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4003,7 +4003,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4014,7 +4014,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4025,7 +4025,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4173,7 +4173,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4184,7 +4184,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4195,7 +4195,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4206,7 +4206,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4217,7 +4217,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4239,7 +4239,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4250,7 +4250,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4261,7 +4261,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4480,7 +4480,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4491,7 +4491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4502,7 +4502,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4513,7 +4513,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4524,7 +4524,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4546,7 +4546,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4557,7 +4557,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4568,7 +4568,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +4799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4810,7 +4810,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4821,7 +4821,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4832,7 +4832,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4843,7 +4843,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4865,7 +4865,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4876,7 +4876,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4887,7 +4887,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4952,7 +4952,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4974,7 +4974,7 @@
 				)
 			)
 		)
-		(property "Description" "+1V8 bulk (XU316 datasheet: >= 10 uF per supply)"
+		(property "Description" "+1V8 bulk (XU316 datasheet: >= 10 uF per supply) | 10 uF 25 V X5R 0805"
 			(at 232.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4985,7 +4985,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 232.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4996,7 +4996,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 232.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6788,7 +6788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6799,7 +6799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6810,7 +6810,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6821,7 +6821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6832,7 +6832,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6854,7 +6854,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6865,7 +6865,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6876,7 +6876,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 139.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6941,7 +6941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6952,7 +6952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6963,7 +6963,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6974,7 +6974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6985,7 +6985,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7007,7 +7007,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7018,7 +7018,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7029,7 +7029,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7497,7 +7497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7508,7 +7508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7519,7 +7519,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7530,7 +7530,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7541,7 +7541,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7563,7 +7563,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7574,7 +7574,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7585,7 +7585,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8537,7 +8537,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8548,7 +8548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8559,7 +8559,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8570,7 +8570,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8581,7 +8581,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8603,7 +8603,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +8614,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8625,7 +8625,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8690,7 +8690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8701,7 +8701,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8712,7 +8712,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8723,7 +8723,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8734,7 +8734,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8756,7 +8756,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8767,7 +8767,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8778,7 +8778,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9293,7 +9293,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9304,7 +9304,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9315,7 +9315,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9326,7 +9326,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9337,7 +9337,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9359,7 +9359,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9370,7 +9370,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9381,7 +9381,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9918,7 +9918,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9929,7 +9929,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9940,7 +9940,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9951,7 +9951,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9962,7 +9962,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9984,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9995,7 +9995,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10006,7 +10006,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10571,7 +10571,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10582,7 +10582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10593,7 +10593,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +10604,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C13585"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10615,7 +10615,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10637,7 +10637,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10648,7 +10648,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C1206"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10659,7 +10659,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL31A106KBHNNNE"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11866,7 +11866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11877,7 +11877,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11888,7 +11888,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11899,7 +11899,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11910,7 +11910,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11932,7 +11932,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11943,7 +11943,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11954,7 +11954,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12671,7 +12671,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12682,7 +12682,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12693,7 +12693,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12704,7 +12704,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12715,7 +12715,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12737,7 +12737,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12748,7 +12748,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12759,7 +12759,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13143,7 +13143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13154,7 +13154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL32B106KBJNNNE/150006.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13165,7 +13165,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
+		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13176,7 +13176,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C15850"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13187,7 +13187,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13209,7 +13209,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended Part"
+		(property "JLC Class" "Basic Part"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13220,7 +13220,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1210"
+		(property "EasyEDA Footprint" "C0805"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13231,7 +13231,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL32B106KBJNNNE"
+		(property "EasyEDA Device" "CL21A106KAYNNNE"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
