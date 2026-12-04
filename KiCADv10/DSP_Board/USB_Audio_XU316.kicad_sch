@@ -19670,6 +19670,68 @@
 		)
 		(uuid "02b5c076-2276-486b-86ea-66208d6c5270")
 	)
+	(wire
+		(pts
+			(xy 50.8 142.24) (xy 40.64 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "965ef59f-0032-453d-b2c6-570258ed7425")
+	)
+	(global_label "XU_PRESET0"
+		(shape output)
+		(at 40.64 142.24 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64721999-146f-4f86-a16e-1a395503c249")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 144.78) (xy 40.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88f757c-4804-4eda-9f61-347bed71d2f6")
+	)
+	(global_label "XU_PRESET1"
+		(shape output)
+		(at 40.64 144.78 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "15d8f055-460f-47b6-a494-2b723a93ee2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "4")

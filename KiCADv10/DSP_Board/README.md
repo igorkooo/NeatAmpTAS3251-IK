@@ -33,6 +33,8 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 - [Connectors](#connectors)
 - [Power](#power)
   - [XU316 1.8 V rail and reset](#xu316-18-v-rail-and-reset)
+- [ADAU1466 boot, control and reset](#adau1466-boot-control-and-reset)
+- [DSP split: ADAU1466 presets, XU316 room correction](#dsp-split-adau1466-presets-xu316-room-correction)
 - [XU316 overview](#xu316-overview)
 - [XU316 boot flash, crystal and JTAG](#xu316-boot-flash-crystal-and-jtag)
 - [XU316: what the schematic still needs](#xu316-what-the-schematic-still-needs)
@@ -166,6 +168,60 @@ How the reset works:
 - **To do:** the U3 (0.9 V) output isn't wired yet. Give it the net label `+0V9` when the bucks are wired.
 
 ---
+
+## ADAU1466 boot, control and reset
+
+(2026-12-04) Two ways to load the DSP program, chosen by DSP_SELFBOOT (CN2 pin 6, U4 pin 34):
+
+| Mode | DSP_SELFBOOT | Who loads the program |
+|---|---|---|
+| NeatAmp (first application) | ESP32 drives it **low** | ESP32 over I²C (DSP_SDA/SCL → U4 pins 30/31, address 0x38: ADDR0/1 pins 33/32 to GND) |
+| Standalone | R17 10 k pull-up → **high** | U4 itself, from U11 at every rising edge of RESET |
+
+- **U11 M95M01-R** (ST, 1 Mbit SPI EEPROM, LCSC C111166) on the ADAU1466 SPI master port
+  (pins 26–29). Same type and size as the 25AA1024 on EVAL-ADAU1466Z. R16 pulls SS_M/MP0
+  high, which selects SPI (not I²C) self-boot and keeps U11 deselected.
+- **No programming connector.** SigmaStudio writes U11 *through the DSP*: "Self-boot Memory →
+  Write Latest Compilation through DSP" loads a small program into U4, which copies the image
+  out of its master port (UG-1135 p. 22). SigmaStudio only needs a link to the I²C slave port;
+  on NeatAmp that can be the ESP32 as a SigmaStudio TCP/IP server (community firmware exists
+  for ADAU1401/1701; ADAU1466 needs checking).
+- The XU316 does **not** touch the ADAU control port: XMOS lib_i2c (v6.4.1) still does not
+  support multi-master arbitration, so it cannot share the bus with the ESP32.
+- **U12 TPS3808G01** holds U4 RESET (pin 24, R18 pull-up) low until +1V2 > 1.12 V
+  (0.405 V × (1 + R19 12 k / R20 6.8 k); DVDD min 1.14 V) and 20 ms after (CT open).
+  DSP_RESET from the ESP32 goes to its MR, like U9 for the XU316. +1V2 starts after 3.3 V,
+  so IOVDD/AVDD/PVDD are already up when RESET is released.
+- With DSP_SELFBOOT now pulled up, the ESP32 must drive it low *before* releasing DSP_RESET
+  when it wants to boot the DSP itself.
+
+## DSP split: ADAU1466 presets, XU316 room correction
+
+(2026-12-04) Goal: a configurable DSP even without NeatAmp, without SigmaStudio for everyday changes.
+
+| Layer | Runs on | Changed how often | Changed with | Stored in |
+|---|---|---|---|---|
+| Speaker: crossover, driver EQ, delays, limiters | ADAU1466 | rarely (per speaker build) | SigmaStudio (through the DSP to U11) | U11 EEPROM |
+| 4 presets (e.g. flat / night / loudness / bypass) | ADAU1466, selected by XU_PRESET1:0 | anytime | PC app → XU316 → MP6/MP7 | preset index in XU316 flash |
+| Room correction (PEQ list or FIR from REW) | XU316, before I²S | per room / per move | PC app over USB (vendor or HID requests) | XU316 QSPI flash (W25Q64, 8 MB) |
+| Volume | XU316 (USB host volume) | anytime | PC / phone volume | – |
+| NeatAmp only: live ADAU parameters | ADAU1466 | anytime | ESP32 over I²C (SigmaStudio-exported addresses, safeload) | ESP32 |
+
+- **ADAU1466 budget:** 294.912 MHz / 48 kHz = 6144 instructions per sample. A stereo 2–3-way
+  crossover with driver EQ uses a small part of it; 10–20 PEQ biquads of IIR room correction per
+  channel would also fit. Long FIR room correction (thousands of taps per channel) would not fit
+  next to the crossover - that is what the XU316 is for.
+- **XU316 budget:** the vector unit does 8 × 32-bit MACs per instruction; one hardware thread
+  (≥ 120 MHz with 5+ threads busy) gives roughly 1 GMAC/s, ≈ 20 k taps per sample at 48 kHz.
+  XMOS USB audio (lib_xua) leaves free threads on both tiles.
+- **Heat is not a limit:** XU316-C24 VDD worst case 750 mW (datasheet, budgetary), U5 sits on 9
+  thermal vias into the 4-layer GND planes → a few tens of °C rise at most. U3 is rated 2 A.
+- **SigmaStudio preset project:** configure MP6/MP7 as GPIO inputs, read them with GPIO input
+  cells, and use the 2-bit index to switch the preset paths or parameter sets. Programmed once
+  into U11.
+- **Not possible standalone:** live edits of ADAU parameters (no I²C master on the DSP board,
+  see [ADAU1466 boot, control and reset](#adau1466-boot-control-and-reset)). Anything that has to
+  change often goes on the XU316 side, or becomes a preset.
 
 ## XU316 overview
 
@@ -318,6 +374,8 @@ doesn't need the XU316's MCLK.
 | SDATA out | **45** X0D38 | 1O | `XU_SDATA` → ADAU1466 SDATA_IN0 |
 | SDATA in (optional, USB recording) | 47 X0D39 | 1P | `XU_SDIN` ← ADAU1466 SDATA_OUT |
 | Status LED (optional) | 46 X0D40 | 8D4 | LED + 680 Ω to GND |
+| Preset select bit 0 | **9** X1D00 | 1A | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
+| Preset select bit 1 | **10** X1D01 | 1B | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
 
 - **MCLK without an oscillator:** the reference board feeds a fixed 24 MHz oscillator into X0D35.
   The xcore.ai's own **application PLL** can make both 24.576 MHz (48 kHz family) and 22.5792 MHz
