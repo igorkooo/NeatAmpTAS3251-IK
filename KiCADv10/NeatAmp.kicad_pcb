@@ -61654,77 +61654,6 @@
 		(mid 63.053107 27.372107)
 		(end 66.286 26.033)
 		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "1e9e81af-8e6a-4ea4-a652-a0bb2835fe50")
-	)
-	(gr_line
-		(start 61.714 97)
-		(end 61.714 30.605)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "8c19ca21-2f9f-45f9-a03b-7e32e49e3030")
-	)
-	(gr_line
-		(start 66.286 26.033)
-		(end 133 26.033)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "3dde6816-2fd6-4cfa-a57d-23d0c4197408")
-	)
-	(gr_line
-		(start 111.337921 54.732611)
-		(end 111.337921 106.932611)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "f511b8f5-9076-41e6-b9dc-00530b629d00")
-	)
-	(gr_line
-		(start 111.4 97)
-		(end 111.4 146.686)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "997c05f5-5e38-4f99-851b-941c591f50d6")
-	)
-	(gr_line
-		(start 133 26.033)
-		(end 133 44.8)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "d688ef41-db1a-4294-bc27-54ba309b9417")
-	)
-	(gr_line
-		(start 133 44.8)
-		(end 111.4 44.8)
-		(stroke
-			(width 0.3)
-			(type dash)
-		)
-		(layer "Dwgs.User")
-		(uuid "d63cbd6b-bb5e-4648-8000-148bb266c3ac")
-	)
-	(gr_arc
-		(start 61.714 30.605)
-		(mid 63.053107 27.372107)
-		(end 66.286 26.033)
-		(stroke
 			(width 0.1)
 			(type default)
 		)
@@ -61816,7 +61745,180 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "DSP board outline (DSP_Board/NeatAmp_DSP.kicad_pcb)\non M3 standoffs 15-20 mm at MH2/MH5/MH6/MH7"
+	(gr_arc
+		(start 61.714 30.605)
+		(mid 63.053107 27.372107)
+		(end 66.286 26.033)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6caa3e1a-3c3d-4a45-ae5a-d777de065511")
+	)
+	(gr_line
+		(start 66.286 26.033)
+		(end 133 26.033)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "a7ecb81d-4aca-4f6c-905b-b858f77c002c")
+	)
+	(gr_line
+		(start 133 26.033)
+		(end 133 44.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "8824a539-4f0c-413b-87cf-26b4360aa2d5")
+	)
+	(gr_line
+		(start 133 44.8)
+		(end 111.4 44.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "a66fc68d-e67a-438c-93eb-c760dd7711d9")
+	)
+	(gr_line
+		(start 111.4 44.8)
+		(end 111.4 150.366)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f2b93aa9-1554-4804-b096-d8ffae34d730")
+	)
+	(gr_line
+		(start 111.4 150.366)
+		(end 89.4 150.366)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "b3e46ac1-2019-4fb3-a000-4e3d4d1a888d")
+	)
+	(gr_line
+		(start 89.4 150.366)
+		(end 89.4 137.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "22f1eb20-e1e5-44fb-948d-0d9ce85b508a")
+	)
+	(gr_line
+		(start 89.4 137.5)
+		(end 77 137.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6c1136b3-230b-43e4-bd7e-78b08b820aec")
+	)
+	(gr_line
+		(start 77 137.5)
+		(end 77 150.366)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "bce0d74b-f016-4c54-8358-1ca6bde89e7c")
+	)
+	(gr_line
+		(start 77 150.366)
+		(end 66.286 150.366)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ccd7a2d8-8a8c-4e26-82ba-c5af92136e14")
+	)
+	(gr_arc
+		(start 66.286 150.366)
+		(mid 63.053107 149.026893)
+		(end 61.714 145.794)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e180be67-aca7-484f-a820-7be16a30c991")
+	)
+	(gr_line
+		(start 61.714 145.794)
+		(end 61.714 142.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5220246e-e0bb-4918-afb7-bb7865b0d96c")
+	)
+	(gr_line
+		(start 61.714 142.2)
+		(end 74 142.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d0313127-3616-47d6-ad8e-74842f363c4f")
+	)
+	(gr_line
+		(start 74 142.2)
+		(end 74 127.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ad028912-c4c0-407c-b759-e7715e45f003")
+	)
+	(gr_line
+		(start 74 127.8)
+		(end 61.714 127.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f449db65-5182-4beb-b4ad-0793a5d47960")
+	)
+	(gr_line
+		(start 61.714 127.8)
+		(end 61.714 30.605)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ef9ccb58-3dd4-43d8-8156-2e322828afa1")
+	)
+	(gr_circle
+		(center 89.606 117.828)
+		(end 99.606 117.828)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "6bdf3388-fb26-4841-b98b-83802a832706")
+	)
+	(gr_text "DSP board outline (DSP_Board/NeatAmp_DSP.kicad_pcb)\non M3 standoffs 15-20 mm at MH2/MH3/MH5/MH6/MH7"
 		(at 61.5 24 0)
 		(layer "Dwgs.User")
 		(uuid "5ad80807-dbae-421e-a696-7db0a6660600")

@@ -2049,7 +2049,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
+	(text "Power in from amp CN6 (+13.2V, ~0.15 A typ / 0.25 A max). Input range 5-13.2 V (AP6320x: 3.8-32 V). Pins 1-2 +VIN, 3-4 GND. Straight XH cable pin 1 -> pin 1."
 		(exclude_from_sim no)
 		(at 15.748 88.392 0)
 		(effects
@@ -2060,7 +2060,7 @@
 		)
 		(uuid "0f25c43e-cd3e-439d-92fa-4238de6e9ddf")
 	)
-	(text "U3 AP63201 (adj., FB divider)\n+5V_IN -> +0V9: XU316 VDD core,\nPLL_AVDD via ferrite"
+	(text "U3 AP63201 (adj., FB divider)\n+VIN -> +0V9: XU316 VDD core,\nPLL_AVDD via ferrite"
 		(exclude_from_sim no)
 		(at 53.848 194.31 0)
 		(effects
@@ -2071,7 +2071,7 @@
 		)
 		(uuid "2d4865c1-cb13-4442-bb3f-dad3f894ddf3")
 	)
-	(text "U1 AP63203 (fixed 3.3 V, 2 A)\n+5V_IN -> 3.3V: ADAU1466 IOVDD/AVDD/PVDD,\nXU316 VDDIO + USB_VDD33, U8 input"
+	(text "U1 AP63203 (fixed 3.3 V, 2 A)\n+VIN -> 3.3V: ADAU1466 IOVDD/AVDD/PVDD,\nXU316 VDDIO + USB_VDD33, U8 input"
 		(exclude_from_sim no)
 		(at 68.58 83.82 0)
 		(effects
@@ -2082,7 +2082,7 @@
 		)
 		(uuid "69bd71c7-2de3-441b-b0e4-4c6a47e12a9f")
 	)
-	(text "All rails from +5V_IN (CN1, from amp CN6; C58 47 uF bulk). U1 EN tied to VIN, starts first; U2/U3 EN from 3.3V via 10k/10k (on above ~2.4 V),\nso IOVDD/VDDIO come before DVDD/VDD. L6-L8 SLO0630H6R8MTT 6.8 uH, magnetically shielded (C207841, same as amp L5).\nFB (V_FB 0.8 V +-1 %, 1 % resistors): U2 49.9k/100k -> 1.199 V, U3 12.4k/100k -> 0.899 V. Cff 100 pF per Diodes EVM table.\nLayout: 100 nF right at VIN/GND pins, SW node and BST loop short, FB divider sensed at the output caps and kept away from SW/L."
+	(text "All rails from +VIN (CN1, from amp CN6; C58 47 uF bulk). U1 EN tied to VIN, starts first; U2/U3 EN from 3.3V via 10k/10k (on above ~2.4 V),\nso IOVDD/VDDIO come before DVDD/VDD. L6-L8 SLO0630H6R8MTT 6.8 uH, magnetically shielded (C207841, same as amp L5).\nFB (V_FB 0.8 V +-1 %, 1 % resistors): U2 49.9k/100k -> 1.199 V, U3 12.4k/100k -> 0.899 V. Cff 100 pF per Diodes EVM table.\nLayout: 100 nF right at VIN/GND pins, SW node and BST loop short, FB divider sensed at the output caps and kept away from SW/L."
 		(exclude_from_sim no)
 		(at 25.4 31.75 0)
 		(effects
@@ -2105,7 +2105,7 @@
 		)
 		(uuid "af5fd4be-a7e5-431e-8f63-5a2be8565c7c")
 	)
-	(text "U2 AP63201 (adj., FB divider)\n+5V_IN -> +1V2: ADAU1466 DVDD core"
+	(text "U2 AP63201 (adj., FB divider)\n+VIN -> +1V2: ADAU1466 DVDD core"
 		(exclude_from_sim no)
 		(at 40.64 141.732 0)
 		(effects
@@ -3081,7 +3081,7 @@
 		)
 		(uuid "f5554517-7e14-42e8-aa44-505f1d89105d")
 	)
-	(label "+5V_IN"
+	(label "+VIN"
 		(at 30.48 179.07 180)
 		(effects
 			(font
@@ -3121,7 +3121,7 @@
 		)
 		(uuid "9e8ef71b-91d4-4d20-a226-75e1471e370c")
 	)
-	(label "+5V_IN"
+	(label "+VIN"
 		(at 53.34 63.5 180)
 		(effects
 			(font
@@ -3141,7 +3141,7 @@
 		)
 		(uuid "f37465c6-b8d5-4a55-86d9-47cbf1e40755")
 	)
-	(label "+5V_IN"
+	(label "+VIN"
 		(at 21.59 124.46 180)
 		(effects
 			(font
@@ -3204,7 +3204,7 @@
 				)
 			)
 		)
-		(property "Description" "0.9 V buck from +5V_IN (adj., 500 kHz, CCM): XU316 VDD core + PLL_AVDD (via ferrite)"
+		(property "Description" "0.9 V buck from +VIN (adj., 500 kHz, CCM): XU316 VDD core + PLL_AVDD (via ferrite)"
 			(at 59.69 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -4195,7 +4195,7 @@
 				)
 			)
 		)
-		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5262,7 +5262,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3 V buck from +5V_IN (fixed 3.3 V, 2 A, 1.1 MHz): IOVDD/AVDD/PVDD ADAU1466, VDDIO + USB_VDD33 XU316, 1.8 V LDO input"
+		(property "Description" "3.3 V buck from +VIN (fixed 3.3 V, 2 A, 1.1 MHz): IOVDD/AVDD/PVDD ADAU1466, VDDIO + USB_VDD33 XU316, 1.8 V LDO input"
 			(at 83.82 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5561,7 +5561,7 @@
 				)
 			)
 		)
-		(property "Description" "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
+		(property "Description" "Power in from amp CN6 (+13.2V, ~0.15 A typ / 0.25 A max). Input range 5-13.2 V (AP6320x: 3.8-32 V). Pins 1-2 +VIN, 3-4 GND. Straight XH cable pin 1 -> pin 1."
 			(at 20.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8559,7 +8559,7 @@
 				)
 			)
 		)
-		(property "Description" "+5V_IN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8863,7 +8863,7 @@
 				)
 			)
 		)
-		(property "Description" "1.2 V buck from +5V_IN (adj., 500 kHz, CCM): ADAU1466 DVDD core, VDRIVE -> GND (review P2-10)"
+		(property "Description" "1.2 V buck from +VIN (adj., 500 kHz, CCM): ADAU1466 DVDD core, VDRIVE -> GND (review P2-10)"
 			(at 50.8 121.92 0)
 			(hide yes)
 			(show_name no)

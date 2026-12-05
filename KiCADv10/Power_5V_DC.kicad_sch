@@ -444,7 +444,8 @@
 			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -456,7 +457,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -610,7 +612,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
+						(xy -1.778 2.286)
+						(xy -0.762 2.286)
 					)
 					(stroke
 						(width 0)
@@ -622,7 +625,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
+						(xy -1.27 2.794)
+						(xy -1.27 1.778)
 					)
 					(stroke
 						(width 0)
@@ -1093,7 +1097,12 @@
 			(symbol "D_Schottky_1A2K_0_1"
 				(polyline
 					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -1105,7 +1114,10 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1117,7 +1129,8 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy 1.27 0)
+						(xy -1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -1583,7 +1596,8 @@
 			(symbol "PWR_+5V_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1595,7 +1609,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27)
+						(xy 0 0)
+						(xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1696,7 +1711,8 @@
 			(symbol "PWR_3.3V_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1708,7 +1724,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27)
+						(xy 0 0)
+						(xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1809,7 +1826,12 @@
 			(symbol "PWR_GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1910,7 +1932,8 @@
 			(symbol "PWR_PVDDLMQ_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1922,7 +1945,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27)
+						(xy 0 0)
+						(xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2058,7 +2082,12 @@
 			(symbol "PWR_FLAG_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
 					)
 					(stroke
 						(width 0)
@@ -2066,6 +2095,121 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NeatAmp:PWR_+13.2V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+13.2V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_+13.2V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_+13.2V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+13.2V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -2106,7 +2250,7 @@
 		)
 		(uuid "d2e91168-4c52-41be-a37b-e8174aea4f62")
 	)
-	(text "CN6 = DSP board power (review A24 / P2-10): 5V_PVDD = U3 output BEFORE D5 (~5.0 V regulated),\nso D5 only carries the ESP32 side. Pins 1-2 +5V, pins 3-4 GND; XH keyed housing = polarity protection.\nBudget ~0.4 A typ / ~0.8 A max. DSP board: own bucks from this input (AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V,\nLDO 1.8 V), input bulk 47-100 uF + ceramics, soft-start. With USB-C only, CN6 is off: firmware keeps\nI2S / DSP_RESET / DSP_SELFBOOT low or hi-Z until PVDD is present (no back-powering through I/O pins)."
+	(text "CN6 = DSP board power (review A24 / P2-10, changed 2026-12-05): pins 1-2 = +13.2V from U1 (Power 12V DC,\nbefore the L3 ferrite to the GVDD LDO), pins 3-4 GND; XH keyed housing = polarity protection.\nBudget ~0.15 A typ / ~0.25 A max at 13.2 V. DSP board: own bucks (AP63203 3.3 V, 2x AP63201 1.2 V / 0.9 V,\nLDO 1.8 V) from a 5-13.2 V input, so U3/+5V only feed the ESP32 side and the DAC. With USB-C only,\nCN6 is off: firmware keeps I2S / DSP_RESET / DSP_SELFBOOT low or hi-Z until PVDD is present."
 		(exclude_from_sim no)
 		(at 160.528 160.02 0)
 		(effects
@@ -2315,12 +2459,6 @@
 		(color 0 0 0 0)
 		(uuid "f638657c-1378-41ae-a5fb-01ce3f54548e")
 	)
-	(junction
-		(at 200.66 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6f54582-c53b-4069-8ee2-c25a4aa81d8c")
-	)
 	(no_connect
 		(at 119.38 73.66)
 		(uuid "288ff11d-acbf-4632-9178-40e71991c86c")
@@ -2347,7 +2485,8 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 106.68) (xy 132.08 111.76)
+			(xy 132.08 106.68)
+			(xy 132.08 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2357,7 +2496,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 115.57) (xy 187.96 121.92)
+			(xy 187.96 115.57)
+			(xy 187.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2367,7 +2507,8 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 68.58) (xy 88.9 68.58)
+			(xy 86.36 68.58)
+			(xy 88.9 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2377,7 +2518,8 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 66.04) (xy 132.08 68.58)
+			(xy 132.08 66.04)
+			(xy 132.08 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2387,7 +2529,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 68.58) (xy 63.5 68.58)
+			(xy 53.34 68.58)
+			(xy 63.5 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2397,7 +2540,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 68.58) (xy 86.36 68.58)
+			(xy 73.66 68.58)
+			(xy 86.36 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2407,7 +2551,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 68.58) (xy 73.66 76.2)
+			(xy 73.66 68.58)
+			(xy 73.66 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2417,7 +2562,8 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 68.58) (xy 33.02 68.58)
+			(xy 27.94 68.58)
+			(xy 33.02 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2427,7 +2573,8 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 111.76) (xy 142.24 111.76)
+			(xy 132.08 111.76)
+			(xy 142.24 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2437,7 +2584,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 96.52) (xy 238.76 99.06)
+			(xy 238.76 96.52)
+			(xy 238.76 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2447,7 +2595,8 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 83.82) (xy 33.02 91.44)
+			(xy 33.02 83.82)
+			(xy 33.02 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2457,7 +2606,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 68.58) (xy 63.5 76.2)
+			(xy 63.5 68.58)
+			(xy 63.5 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2467,7 +2617,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 68.58) (xy 53.34 76.2)
+			(xy 53.34 68.58)
+			(xy 53.34 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2477,7 +2628,8 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 99.06) (xy 121.92 99.06)
+			(xy 111.76 99.06)
+			(xy 121.92 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2487,7 +2639,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 116.84) (xy 200.66 119.38)
+			(xy 200.66 116.84)
+			(xy 200.66 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2497,7 +2650,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 83.82) (xy 73.66 91.44)
+			(xy 73.66 83.82)
+			(xy 73.66 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2507,7 +2661,8 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 68.58) (xy 33.02 76.2)
+			(xy 33.02 68.58)
+			(xy 33.02 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2517,17 +2672,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 99.06) (xy 200.66 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ba4c031-2c1d-42ec-a324-d58d5ba93776")
-	)
-	(wire
-		(pts
-			(xy 200.66 116.84) (xy 205.74 116.84)
+			(xy 200.66 116.84)
+			(xy 205.74 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2537,7 +2683,8 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 68.58) (xy 132.08 68.58)
+			(xy 119.38 68.58)
+			(xy 132.08 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2547,7 +2694,8 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 95.25) (xy 83.82 99.06)
+			(xy 83.82 95.25)
+			(xy 83.82 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2557,7 +2705,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 111.76) (xy 205.74 111.76)
+			(xy 200.66 111.76)
+			(xy 205.74 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2567,7 +2716,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 99.06) (xy 187.96 105.41)
+			(xy 187.96 99.06)
+			(xy 187.96 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2577,7 +2727,8 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 68.58) (xy 86.36 73.66)
+			(xy 86.36 68.58)
+			(xy 86.36 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2587,7 +2738,8 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 73.66) (xy 88.9 73.66)
+			(xy 86.36 73.66)
+			(xy 88.9 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2597,7 +2749,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 91.44) (xy 73.66 91.44)
+			(xy 63.5 91.44)
+			(xy 73.66 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2607,7 +2760,8 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 111.76) (xy 121.92 111.76)
+			(xy 111.76 111.76)
+			(xy 121.92 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2617,7 +2771,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 114.3) (xy 200.66 116.84)
+			(xy 200.66 114.3)
+			(xy 200.66 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2627,7 +2782,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 124.46) (xy 187.96 121.92)
+			(xy 187.96 124.46)
+			(xy 187.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2637,7 +2793,8 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 106.68) (xy 111.76 111.76)
+			(xy 111.76 106.68)
+			(xy 111.76 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2647,7 +2804,8 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 68.58) (xy 43.18 68.58)
+			(xy 33.02 68.58)
+			(xy 43.18 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2657,7 +2815,8 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 83.82) (xy 43.18 91.44)
+			(xy 43.18 83.82)
+			(xy 43.18 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2667,7 +2826,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 83.82) (xy 53.34 91.44)
+			(xy 53.34 83.82)
+			(xy 53.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2677,7 +2837,8 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 107.95) (xy 177.8 105.41)
+			(xy 177.8 107.95)
+			(xy 177.8 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2687,7 +2848,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 109.22) (xy 238.76 111.76)
+			(xy 238.76 109.22)
+			(xy 238.76 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2697,7 +2859,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 121.92) (xy 177.8 121.92)
+			(xy 187.96 121.92)
+			(xy 177.8 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2707,7 +2870,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 83.82) (xy 83.82 83.82)
+			(xy 88.9 83.82)
+			(xy 83.82 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2717,7 +2881,8 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 106.68) (xy 142.24 111.76)
+			(xy 142.24 106.68)
+			(xy 142.24 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2727,7 +2892,8 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 121.92) (xy 162.56 121.92)
+			(xy 177.8 121.92)
+			(xy 162.56 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2737,7 +2903,8 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 101.6) (xy 251.46 99.06)
+			(xy 251.46 101.6)
+			(xy 251.46 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2747,7 +2914,8 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 91.44) (xy 53.34 91.44)
+			(xy 43.18 91.44)
+			(xy 53.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2757,17 +2925,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 99.06) (xy 200.66 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "541d5195-f9d8-455d-8e02-5d40202199a1")
-	)
-	(wire
-		(pts
-			(xy 119.38 78.74) (xy 129.54 78.74)
+			(xy 119.38 78.74)
+			(xy 129.54 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2777,7 +2936,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 99.06) (xy 251.46 99.06)
+			(xy 238.76 99.06)
+			(xy 251.46 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2787,7 +2947,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 105.41) (xy 187.96 107.95)
+			(xy 187.96 105.41)
+			(xy 187.96 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2797,7 +2958,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 111.76) (xy 251.46 111.76)
+			(xy 238.76 111.76)
+			(xy 251.46 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2807,7 +2969,8 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 106.68) (xy 152.4 111.76)
+			(xy 152.4 106.68)
+			(xy 152.4 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2817,7 +2980,8 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 109.22) (xy 251.46 111.76)
+			(xy 251.46 109.22)
+			(xy 251.46 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2827,7 +2991,8 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 99.06) (xy 238.76 99.06)
+			(xy 226.06 99.06)
+			(xy 238.76 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2837,7 +3002,8 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 111.76) (xy 132.08 111.76)
+			(xy 121.92 111.76)
+			(xy 132.08 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2847,7 +3013,8 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 58.42) (xy 132.08 58.42)
+			(xy 129.54 58.42)
+			(xy 132.08 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2857,7 +3024,8 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 115.57) (xy 177.8 121.92)
+			(xy 177.8 115.57)
+			(xy 177.8 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2867,7 +3035,8 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 99.06) (xy 142.24 99.06)
+			(xy 132.08 99.06)
+			(xy 142.24 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2877,7 +3046,8 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 99.06) (xy 261.62 99.06)
+			(xy 251.46 99.06)
+			(xy 261.62 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2887,7 +3057,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 71.12) (xy 127 58.42)
+			(xy 127 71.12)
+			(xy 127 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2897,7 +3068,8 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 99.06) (xy 101.6 99.06)
+			(xy 91.44 99.06)
+			(xy 101.6 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2907,7 +3079,8 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 106.68) (xy 91.44 111.76)
+			(xy 91.44 106.68)
+			(xy 91.44 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2917,7 +3090,8 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 111.76) (xy 152.4 111.76)
+			(xy 142.24 111.76)
+			(xy 152.4 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2927,7 +3101,8 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 105.41) (xy 187.96 105.41)
+			(xy 177.8 105.41)
+			(xy 187.96 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2937,7 +3112,8 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 99.06) (xy 187.96 99.06)
+			(xy 152.4 99.06)
+			(xy 187.96 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2947,7 +3123,8 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 99.06) (xy 91.44 99.06)
+			(xy 83.82 99.06)
+			(xy 91.44 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2957,7 +3134,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 114.3) (xy 205.74 114.3)
+			(xy 200.66 114.3)
+			(xy 205.74 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2967,7 +3145,8 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 71.12) (xy 127 71.12)
+			(xy 119.38 71.12)
+			(xy 127 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2977,7 +3156,8 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 68.58) (xy 43.18 76.2)
+			(xy 43.18 68.58)
+			(xy 43.18 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2987,7 +3167,8 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 109.22) (xy 226.06 111.76)
+			(xy 226.06 109.22)
+			(xy 226.06 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2997,7 +3178,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 58.42) (xy 129.54 58.42)
+			(xy 127 58.42)
+			(xy 129.54 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3007,7 +3189,8 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 99.06) (xy 111.76 99.06)
+			(xy 101.6 99.06)
+			(xy 111.76 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3017,7 +3200,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 63.5 91.44)
+			(xy 63.5 83.82)
+			(xy 63.5 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3027,7 +3211,8 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 91.44) (xy 43.18 91.44)
+			(xy 33.02 91.44)
+			(xy 43.18 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3037,7 +3222,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 101.6) (xy 238.76 99.06)
+			(xy 238.76 101.6)
+			(xy 238.76 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3047,7 +3233,8 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 99.06) (xy 152.4 99.06)
+			(xy 142.24 99.06)
+			(xy 152.4 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3057,7 +3244,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 68.58) (xy 73.66 68.58)
+			(xy 63.5 68.58)
+			(xy 73.66 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3067,7 +3255,8 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 111.76) (xy 111.76 111.76)
+			(xy 101.6 111.76)
+			(xy 111.76 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3077,7 +3266,8 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 111.76) (xy 238.76 111.76)
+			(xy 226.06 111.76)
+			(xy 238.76 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3087,7 +3277,8 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 99.06) (xy 132.08 99.06)
+			(xy 121.92 99.06)
+			(xy 132.08 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3097,7 +3288,8 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 101.6) (xy 226.06 99.06)
+			(xy 226.06 101.6)
+			(xy 226.06 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3107,7 +3299,8 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 111.76) (xy 101.6 111.76)
+			(xy 91.44 111.76)
+			(xy 101.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3117,17 +3310,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 99.06) (xy 212.09 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db39e175-878a-46c3-92bd-1b0d3532bd74")
-	)
-	(wire
-		(pts
-			(xy 53.34 91.44) (xy 63.5 91.44)
+			(xy 53.34 91.44)
+			(xy 63.5 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3137,7 +3321,8 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 66.04) (xy 120.65 66.04)
+			(xy 119.38 66.04)
+			(xy 120.65 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3147,7 +3332,8 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 99.06) (xy 226.06 99.06)
+			(xy 219.71 99.06)
+			(xy 226.06 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3157,7 +3343,8 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 83.82) (xy 83.82 87.63)
+			(xy 83.82 83.82)
+			(xy 83.82 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3167,7 +3354,8 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 106.68) (xy 121.92 111.76)
+			(xy 121.92 106.68)
+			(xy 121.92 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3177,7 +3365,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 109.22) (xy 205.74 109.22)
+			(xy 200.66 109.22)
+			(xy 205.74 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3187,7 +3376,8 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 68.58) (xy 147.32 68.58)
+			(xy 132.08 68.58)
+			(xy 147.32 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3197,7 +3387,8 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 76.2) (xy 162.56 76.2)
+			(xy 119.38 76.2)
+			(xy 162.56 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3207,7 +3398,8 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 68.58) (xy 53.34 68.58)
+			(xy 43.18 68.58)
+			(xy 53.34 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3217,7 +3409,8 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 121.92) (xy 162.56 76.2)
+			(xy 162.56 121.92)
+			(xy 162.56 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3227,7 +3420,8 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 106.68) (xy 101.6 111.76)
+			(xy 101.6 106.68)
+			(xy 101.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3237,7 +3431,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 81.28) (xy 90.17 81.28)
+			(xy 88.9 81.28)
+			(xy 90.17 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6586,7 +6781,7 @@
 				)
 			)
 		)
-		(property "Description" "DSP board power out: JST XH 1x4P 2.5 mm TH, 3 A/pin. Pins 1-2 = 5V_PVDD (U3 out, before D5, ~5.0 V), pins 3-4 = GND. Max ~0.8 A load."
+		(property "Description" "DSP board power out: JST XH 1x4P 2.5 mm TH, 3 A/pin. Pins 1-2 = +13.2V (U1 out, Power 12V DC sheet), pins 3-4 = GND. ~0.15 A typ / 0.25 A max."
 			(at 210.82 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7899,6 +8094,115 @@
 			(project "NeatAmp"
 				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 99.06)
+			(xy 212.09 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52ec051e-28d4-4f94-8841-7b3f75fab656")
+	)
+	(wire
+		(pts
+			(xy 200.66 109.22)
+			(xy 200.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b367f37-8c28-40c9-ba23-d944e3ba45a6")
+	)
+	(wire
+		(pts
+			(xy 200.66 109.22)
+			(xy 195.58 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef0844f-3eba-4082-a425-97af524de6a2")
+	)
+	(symbol
+		(lib_id "NeatAmp:PWR_+13.2V")
+		(at 195.58 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4776ee46-2545-4e58-af44-584dbeb6c10d")
+		(property "Reference" "#PWR0253"
+			(at 195.58 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+13.2V"
+			(at 195.58 105.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "251fe63d-57f8-429d-9e21-5aee884af6d3")
+		)
+		(instances
+			(project "NeatAmp"
+				(path "/59d97e0d-9fd2-4c25-8670-f1881c68671c/988faa9c-4a7c-42eb-be46-0b06c4e58228"
+					(reference "#PWR0253")
 					(unit 1)
 				)
 			)

@@ -181,7 +181,7 @@ wrong way round) and stay at 20–24 V PVDD until the PVDD bypass rework (A8) is
 ## DSP board
 
 The ADAU1466 DSP and the XU316 USB audio interface sit on a separate 4-layer board stacked on
-the main board on four M3 standoffs. It connects through **CN6** (power from 5V_PVDD), **CN7**
+the main board on five M3 standoffs. It connects through **CN6** (power from +13.2V), **CN7**
 (I²C, DSP_RESET, DSP_SELFBOOT) and **CN8** (I²S to the TAS3251), and makes all its own rails.
 Everything about it (connectors, power, XU316 boot flash/crystal/JTAG, programming, USB audio
 firmware, clocking, open items) is in the **[DSP board README](KiCADv10/DSP_Board/README.md)**.
@@ -231,7 +231,8 @@ The supply is a multi-rail design. The noisy, high-current steps use 2.2 MHz buc
 and the sensitive rails get an LDO after the buck.
 
 ```text
-                 ┌─ U1 LMQ66430 buck ─→ +13.2V ─ FB ─→ U2 TPS7A4701 LDO ─→ 12V_GVDD (TAS3251 gate drive)
+                 ┌─ U1 LMQ66430 buck ─→ +13.2V ─┬─ FB ─→ U2 TPS7A4701 LDO ─→ 12V_GVDD (TAS3251 gate drive)
+                 │                              └─ CN6 ─→ DSP board (5–13.2 V input, own rails)
 35 V PSU ─ F1 ─ Q1 ─→ PVDD ─┤
    (CN1)        (D2 TVS)    ├─ U3 LMQ66430 buck ─→ 5 V ─ D5 ─┐
                  │          │                                ├─→ +5V ─┬─ U4 AP63203 buck ─→ 3.3V (digital)
@@ -242,7 +243,7 @@ and the sensitive rails get an LDO after the buck.
 | Rail | Voltage | Source | Feeds |
 |---|---|---|---|
 | PVDD | 35 V | External PSU via F1, Q1 | TAS3251 output stage, both bucks |
-| +13.2V | 13.2 V | U1 LMQ66430 buck | U2 LDO input (GOOD_13.2V = U1 power-good) |
+| +13.2V | 13.2 V | U1 LMQ66430 buck | U2 LDO input (GOOD_13.2V = U1 power-good); DSP board via CN6 (≈ 0.15–0.25 A) |
 | 12V_GVDD | 12.0 V | U2 TPS7A4701 LDO | TAS3251 GVDD_A/B. Enabled by the ESP32 (ENABLE_12V) |
 | +5V (**≈ 4.6 V**) | 4.4–4.8 V | U3 buck 5.02 V (via D5) or USB-C (via D3) | 3.3 V buck, analog LDO, status LEDs, I²S connector |
 | 3.3V | 3.3 V | U4 AP63203 buck | ESP32-S3, TAS3251 DAC_DVDD, ADAU1466 digital |
@@ -341,8 +342,10 @@ USB-C charger that advertises ≥ 1.5 A.
 
 - **3.3V digital, U4 AP63203:** fixed 3.3 V, 2 A buck from +5V, always on (L5 6.8 µH,
   1.1 MHz). Feeds the ESP32-S3 and TAS3251 DAC_DVDD (~0.55 A peak). The DSP board would
-  leave U4 with no margin, so it takes its power from **CN6** (5V_PVDD) and makes its own
-  rails ([DSP board README](KiCADv10/DSP_Board/README.md#power), budget in
+  leave U4 with no margin, so it takes its power from **CN6** and makes its own
+  rails. Since 2026-12-05 CN6 carries **+13.2V** (U1) instead of 5V_PVDD (U3): the DSP's load steps
+  stay off the rail that feeds U4 and the DAC LDO, and U3 drops from ≈ 1 A to ≈ 0.5 A
+  ([why](KiCADv10/DSP_Board/README.md#input-voltage-5132-v)) ([DSP board README](KiCADv10/DSP_Board/README.md#power), budget in
   [P2-10](hw_review_2026-11-06.md#p2-10)).
 - **+3.3VA analog, U5 TPS7A2033:** ultra-low-noise LDO (7 µVrms) for TAS3251 DAC_AVDD
   only. From V1.3 it is fed through **L15** (600 Ω ferrite bead) with **C77** 10 µF on the
