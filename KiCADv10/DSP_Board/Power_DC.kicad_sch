@@ -2139,12 +2139,7 @@
 		(color 0 0 0 0)
 		(uuid "0f0d40a3-6ce3-49a7-a5de-bfd17edce9fc")
 	)
-	(junction
-		(at 154.94 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1129813a-278c-4dd2-8e95-18dee9cd797f")
-	)
+
 	(junction
 		(at 26.67 124.46)
 		(diameter 0)
@@ -2217,24 +2212,14 @@
 		(color 0 0 0 0)
 		(uuid "4d68d07e-1ad9-4b94-a3f4-cc789cdcdf40")
 	)
-	(junction
-		(at 144.78 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f6a6c01-ae67-4c22-a3c3-ca4264803849")
-	)
+
 	(junction
 		(at 58.42 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "516a556e-ed85-42ef-bff1-ba8cdf7557bb")
 	)
-	(junction
-		(at 139.7 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "56e10592-1f26-4b17-9ca4-1ad5e8e5114c")
-	)
+
 	(junction
 		(at 134.62 60.96)
 		(diameter 0)
@@ -2259,18 +2244,8 @@
 		(color 0 0 0 0)
 		(uuid "6055fb0c-7957-4143-9199-e3d8008a003a")
 	)
-	(junction
-		(at 118.11 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "759af905-d48d-4fa1-a981-9bc35dee2ac9")
-	)
-	(junction
-		(at 149.86 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8532a949-4156-43d9-852c-cf99421b63c7")
-	)
+
+
 	(junction
 		(at 224.79 107.95)
 		(diameter 0)
@@ -2284,7 +2259,7 @@
 		(uuid "8e5834c4-1a49-424a-99a2-b6a7cc48a94a")
 	)
 	(junction
-		(at 163.83 60.96)
+		(at 143.51 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "945ac29d-3be6-42ee-8e16-3a60c2d26be4")
@@ -2302,7 +2277,7 @@
 		(uuid "a3671872-d69a-4a90-844d-d0d277659f25")
 	)
 	(junction
-		(at 160.02 176.53)
+		(at 129.54 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a580de22-f6bc-4195-aa9e-f19efc0ab751")
@@ -2319,12 +2294,7 @@
 		(color 0 0 0 0)
 		(uuid "ba0a54db-2dc4-424b-b847-8a7f207bac8f")
 	)
-	(junction
-		(at 129.54 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8c54711-8371-4bbc-b80f-0e36f2018377")
-	)
+
 	(junction
 		(at 71.12 63.5)
 		(diameter 0)
@@ -2338,17 +2308,12 @@
 		(uuid "dee58ab6-c224-4df4-b17f-753c63f33850")
 	)
 	(junction
-		(at 128.27 121.92)
+		(at 107.95 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df49e651-93a6-4c03-9309-3236a1950292")
 	)
-	(junction
-		(at 107.95 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9115235-9740-4916-91eb-ea400c660f24")
-	)
+
 	(junction
 		(at 119.38 176.53)
 		(diameter 0)
@@ -2613,7 +2578,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 121.92) (xy 128.27 121.92)
+			(xy 85.09 121.92) (xy 107.95 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2663,7 +2628,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 176.53) (xy 160.02 176.53)
+			(xy 93.98 176.53) (xy 129.54 176.53)
 		)
 		(stroke
 			(width 0)
@@ -2803,7 +2768,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 60.96) (xy 163.83 60.96)
+			(xy 119.38 60.96) (xy 143.51 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3314,7 +3279,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3325,7 +3290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3336,7 +3301,7 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3347,7 +3312,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3358,7 +3323,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3380,7 +3345,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3391,7 +3356,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3402,7 +3367,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 35.56 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -3517,159 +3482,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 144.78 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0963c72d-9ef3-4a25-8895-a7fff4514318")
-		(property "Reference" "C35"
-			(at 147.32 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 147.32 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C13585"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL31A106KBHNNNE"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C1206"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
-			(at 144.78 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80f519ce-11d0-49fc-9de0-14bb94ccc0c7")
-		)
-		(pin "2"
-			(uuid "ece3a46a-e65e-439e-9cae-ec99c56a3d0c")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:L")
 		(at 81.28 121.92 90)
@@ -3904,159 +3717,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 129.54 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "14710fad-8668-420d-9b4b-d7fb01825ec2")
-		(property "Reference" "C53"
-			(at 132.08 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 132.08 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 129.54 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5da958f-7925-4d6e-82e7-c18660e9415e")
-		)
-		(pin "2"
-			(uuid "e3566a6d-165a-42df-a8b7-28ef2561686a")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C53")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C53")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 124.46 68.58 0)
@@ -4173,7 +3834,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4184,7 +3845,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4195,7 +3856,7 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4206,7 +3867,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4217,7 +3878,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4239,7 +3900,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4250,7 +3911,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4261,7 +3922,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4469,7 +4130,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 137.16 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,7 +4152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C12891"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4502,7 +4163,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "3.3V buck output (U1), 22 uF 25 V X5R 1206 (JLC basic)"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4513,7 +4174,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C12891"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4524,7 +4185,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4568,7 +4229,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL31A226KAHNNNE"
 			(at 134.62 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4600,89 +4261,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 144.78 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "23dec993-d870-4f05-92ed-e8d007aac30e")
-		(property "Reference" "#PWR259"
-			(at 144.78 75.692 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 144.78 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ef350cb-8b30-466c-9e9a-e9ae0f5adfb7")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR259")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR259")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 96.52 66.04 0)
@@ -4788,7 +4367,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 101.6 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4810,7 +4389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4821,7 +4400,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4832,7 +4411,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4843,7 +4422,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4887,7 +4466,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5126,89 +4705,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 139.7 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "2ec02263-952a-4ca7-a8ee-75ad07b914d8")
-		(property "Reference" "#PWR284"
-			(at 139.7 191.262 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 187.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1b38788-e629-461c-bac8-8d3d0f505bbd")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR284")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR284")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:AP63203WU-7")
 		(at 83.82 60.96 0)
@@ -5787,7 +5284,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 128.27 129.54 0)
+		(at 107.95 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5797,7 +5294,7 @@
 		(dnp no)
 		(uuid "377c4117-2bd8-4ea2-acd2-146074752a1d")
 		(property "Reference" "#PWR271"
-			(at 128.27 136.652 0)
+			(at 107.95 136.652 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5808,7 +5305,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 133.096 0)
+			(at 107.95 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5818,7 +5315,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 129.54 0)
+			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +5326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 129.54 0)
+			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +5337,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 129.54 0)
+			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5951,89 +5448,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 154.94 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "484eed8b-0a60-431e-81d2-157a4e53211d")
-		(property "Reference" "#PWR260"
-			(at 154.94 75.692 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 154.94 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3c06541-4150-45a9-be51-a04b8af633a7")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR260")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR260")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_3.3V")
 		(at 21.59 154.94 0)
@@ -6755,312 +6170,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 139.7 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b4969a3-d353-49db-adfb-13df35084459")
-		(property "Reference" "C54"
-			(at 142.24 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 142.24 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 139.7 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18ed83f2-0f55-438d-8bd7-f63afc5a1f1f")
-		)
-		(pin "2"
-			(uuid "b86bdf6b-81c0-4434-bdae-d30bc6ec05c3")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C54")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 149.86 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b8c17c1-8f13-40b8-8ad6-b2812ae8d12b")
-		(property "Reference" "C55"
-			(at 152.4 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 152.4 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 149.86 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f093102a-1113-41b3-98fa-a8292f534985")
-		)
-		(pin "2"
-			(uuid "cb9b8431-1f92-428b-9518-60a9d31d26c4")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 35.56 186.69 0)
@@ -7383,7 +6494,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_+0V9")
-		(at 160.02 176.53 0)
+		(at 129.54 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7393,7 +6504,7 @@
 		(dnp no)
 		(uuid "64a0bc78-81df-46c7-bbd3-c7b1a4d5f71e")
 		(property "Reference" "#PWR279"
-			(at 160.02 169.418 0)
+			(at 129.54 169.418 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7404,7 +6515,7 @@
 			)
 		)
 		(property "Value" "+0V9"
-			(at 160.02 172.974 0)
+			(at 129.54 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7414,7 +6525,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 176.53 0)
+			(at 129.54 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7425,7 +6536,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 176.53 0)
+			(at 129.54 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7436,7 +6547,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 176.53 0)
+			(at 129.54 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7486,7 +6597,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 90.17 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7508,7 +6619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7519,7 +6630,7 @@
 				)
 			)
 		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+1V2 buck output (U2), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7530,7 +6641,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7541,7 +6652,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7585,7 +6696,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 87.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8091,7 +7202,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 163.83 68.58 0)
+		(at 143.51 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8101,7 +7212,7 @@
 		(dnp no)
 		(uuid "7820062f-efe7-4347-9d9b-73b1af51e4b6")
 		(property "Reference" "#PWR261"
-			(at 163.83 75.692 0)
+			(at 143.51 75.692 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8112,7 +7223,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 72.136 0)
+			(at 143.51 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8122,7 +7233,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 68.58 0)
+			(at 143.51 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8133,7 +7244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 68.58 0)
+			(at 143.51 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8144,7 +7255,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 163.83 68.58 0)
+			(at 143.51 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8537,7 +7648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8548,7 +7659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8559,7 +7670,7 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8570,7 +7681,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8581,7 +7692,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8603,7 +7714,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +7725,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8625,7 +7736,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 26.67 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8657,159 +7768,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 118.11 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d76ea36-c62b-44c0-88ad-6d4838bb49ee")
-		(property "Reference" "C44"
-			(at 120.65 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 120.65 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 118.11 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23951a26-f23c-403a-a5e7-298187f96832")
-		)
-		(pin "2"
-			(uuid "7a7e42c7-8d92-4a44-987c-a222fbe44375")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C44")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C44")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "easyeda2kicad:AP63201WU-7")
 		(at 50.8 121.92 0)
@@ -9282,7 +8241,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 111.76 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9304,7 +8263,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9315,7 +8274,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9326,7 +8285,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9337,7 +8296,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9381,7 +8340,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9415,7 +8374,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_+1V2")
-		(at 128.27 121.92 0)
+		(at 107.95 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9425,7 +8384,7 @@
 		(dnp no)
 		(uuid "9655586e-607f-4ed8-8a7e-b88258a6aad3")
 		(property "Reference" "#PWR266"
-			(at 128.27 114.808 0)
+			(at 107.95 114.808 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9436,7 +8395,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 128.27 118.364 0)
+			(at 107.95 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9446,7 +8405,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 121.92 0)
+			(at 107.95 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9457,7 +8416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 121.92 0)
+			(at 107.95 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,7 +8427,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 121.92 0)
+			(at 107.95 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9885,159 +8844,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 154.94 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ecfdec8-8860-41d4-b403-991a8eda23f1")
-		(property "Reference" "C36"
-			(at 157.48 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 157.48 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C13585"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL31A106KBHNNNE"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C1206"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
-			(at 154.94 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2aa4ece-e4f4-457c-a3bc-9592141dac0d")
-		)
-		(pin "2"
-			(uuid "dad16911-1d0c-46fe-9e3c-78ac0889985c")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:C")
 		(at 187.96 111.76 0)
@@ -10372,89 +9179,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 107.95 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "a7b4f213-17bd-49bd-acba-505bc0bc80fe")
-		(property "Reference" "#PWR269"
-			(at 107.95 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 107.95 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.95 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 107.95 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3299bb4b-3da6-4796-bda9-f8c1814099b2")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR269")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR269")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 36.83 132.08 0)
@@ -10560,7 +9285,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 127 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10582,7 +9307,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C12891"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10593,7 +9318,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "3.3V buck output (U1), 22 uF 25 V X5R 1206 (JLC basic)"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +9329,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C12891"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10615,7 +9340,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10659,7 +9384,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL31A226KAHNNNE"
 			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11082,7 +9807,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 128.27 125.73 0)
+		(at 107.95 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11092,7 +9817,7 @@
 		(dnp no)
 		(uuid "b0a6cb9c-4325-4ef0-b4c0-3033a96381cb")
 		(property "Reference" "C45"
-			(at 130.81 124.46 0)
+			(at 110.49 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11103,7 +9828,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 130.81 127 0)
+			(at 110.49 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11114,7 +9839,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11125,7 +9850,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11136,7 +9861,7 @@
 			)
 		)
 		(property "Description" "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11147,7 +9872,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11158,7 +9883,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11169,7 +9894,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11180,7 +9905,7 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11191,7 +9916,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "C0402"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11202,7 +9927,7 @@
 			)
 		)
 		(property "EasyEDA Device" "CL05B104KB54PNC"
-			(at 128.27 125.73 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11388,7 +10113,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 160.02 180.34 0)
+		(at 129.54 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11398,7 +10123,7 @@
 		(dnp no)
 		(uuid "b9d10c57-c0c8-4713-827f-1747f10b16d1")
 		(property "Reference" "C56"
-			(at 162.56 179.07 0)
+			(at 132.08 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11409,7 +10134,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 162.56 181.61 0)
+			(at 132.08 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11420,7 +10145,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11431,7 +10156,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11442,7 +10167,7 @@
 			)
 		)
 		(property "Description" "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11453,7 +10178,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11464,7 +10189,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11475,7 +10200,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11486,7 +10211,7 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11497,7 +10222,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "C0402"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11508,7 +10233,7 @@
 			)
 		)
 		(property "EasyEDA Device" "CL05B104KB54PNC"
-			(at 160.02 180.34 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11539,172 +10264,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 149.86 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "bb4b4c34-e0e3-4536-a616-180ab6a04ad7")
-		(property "Reference" "#PWR285"
-			(at 149.86 191.262 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 149.86 187.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a5e0bd22-dac1-4936-90d7-1b40331b5aa0")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR285")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR285")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 129.54 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "beaad29f-1009-43e7-8add-a9a77e6a4feb")
-		(property "Reference" "#PWR283"
-			(at 129.54 191.262 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 187.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fed6920b-4292-4971-bb52-f2034771565a")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR283")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR283")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
 	(symbol
 		(lib_id "Regulator_Linear:TLV75518PDBV")
 		(at 209.55 110.49 0)
@@ -11855,7 +10416,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 100.33 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11877,7 +10438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11888,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+1V2 buck output (U2), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11899,7 +10460,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11910,7 +10471,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11954,7 +10515,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12305,89 +10866,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 118.11 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "cae7bf3b-7920-4476-9044-1b4f9968361d")
-		(property "Reference" "#PWR270"
-			(at 118.11 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 118.11 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "929bbf3e-604d-4f1c-aaa0-737f2642e7bc")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR270")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "#PWR270")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 21.59 170.18 0)
@@ -12557,7 +11036,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_3.3V")
-		(at 163.83 60.96 0)
+		(at 143.51 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12567,7 +11046,7 @@
 		(dnp no)
 		(uuid "d6da5f1c-15d9-43db-a995-eb7450888f06")
 		(property "Reference" "#PWR256"
-			(at 163.83 53.848 0)
+			(at 143.51 53.848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12578,7 +11057,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 163.83 57.404 0)
+			(at 143.51 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12588,7 +11067,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 60.96 0)
+			(at 143.51 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12599,7 +11078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 60.96 0)
+			(at 143.51 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12610,7 +11089,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 163.83 60.96 0)
+			(at 143.51 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12660,7 +11139,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 121.92 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12682,7 +11161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12693,7 +11172,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12704,7 +11183,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12715,7 +11194,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12759,7 +11238,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12793,7 +11272,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 160.02 184.15 0)
+		(at 129.54 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12803,7 +11282,7 @@
 		(dnp no)
 		(uuid "d7d8a456-2882-4e46-ab83-e80496932c34")
 		(property "Reference" "#PWR286"
-			(at 160.02 191.262 0)
+			(at 129.54 191.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12814,7 +11293,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 187.706 0)
+			(at 129.54 187.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12824,7 +11303,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 184.15 0)
+			(at 129.54 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12835,7 +11314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 184.15 0)
+			(at 129.54 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12846,7 +11325,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 184.15 0)
+			(at 129.54 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13110,159 +11589,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 107.95 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dab3bb70-819f-442f-bec6-9f357ceee8da")
-		(property "Reference" "C43"
-			(at 110.49 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 110.49 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8f8187a8-5118-4e6e-b118-ecca69a2b028")
-		)
-		(pin "2"
-			(uuid "87bd564d-032b-4009-b9be-6896818db779")
-		)
-		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 41.91 73.66 0)
@@ -13502,7 +11829,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 163.83 64.77 0)
+		(at 143.51 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13512,7 +11839,7 @@
 		(dnp no)
 		(uuid "ec790b25-b6f4-4abd-80dd-40ff96f716f1")
 		(property "Reference" "C37"
-			(at 166.37 63.5 0)
+			(at 146.05 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13523,7 +11850,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 166.37 66.04 0)
+			(at 146.05 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13534,7 +11861,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13545,7 +11872,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13556,7 +11883,7 @@
 			)
 		)
 		(property "Description" "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13567,7 +11894,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13578,7 +11905,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13589,7 +11916,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13600,7 +11927,7 @@
 			)
 		)
 		(property "JLC Class" "Basic Part"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13611,7 +11938,7 @@
 			)
 		)
 		(property "EasyEDA Footprint" "C0402"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13622,7 +11949,7 @@
 			)
 		)
 		(property "EasyEDA Device" "CL05B104KB54PNC"
-			(at 163.83 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

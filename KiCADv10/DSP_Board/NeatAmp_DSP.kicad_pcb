@@ -2680,7 +2680,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2692,7 +2692,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2703,7 +2703,7 @@
 				)
 			)
 		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+1V2 buck output (U2), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2714,7 +2714,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2727,7 +2727,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2779,7 +2779,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6062,7 +6062,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6074,7 +6074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6085,7 +6085,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6096,7 +6096,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6109,7 +6109,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6161,7 +6161,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8753,231 +8753,6 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric"
-		(layer "F.Cu")
-		(uuid "3e5822e4-5b7e-4310-beed-4004aafe210d")
-		(at 140.119853 146.664718 -90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "capacitor")
-		(property "Reference" "C35"
-			(at 3.120686 0.086169 180)
-			(layer "F.SilkS")
-			(uuid "5e4df4cb-68c8-489f-884e-1a6c3a249f75")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.85 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "be0f61bc-9b11-42fb-b297-d4ae245dcbf0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb2c4a4e-a549-4975-9777-dd4dff0089d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "75562a94-40a9-4166-83f4-3a57db173980")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C13585"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8ffc0c22-3f06-41f3-b733-20eaf58d85a0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL31A106KBHNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb2fc300-a747-4863-b431-807ddf17f3c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e0c5ba11-a2f1-4547-93e3-7acb74bd3728")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "012cfc25-3113-4ae4-9823-011abee27576")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C1206"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e02519fe-bc44-43d1-a970-9bcf4f717b5b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "61c5d683-1eea-4f86-abc5-b57944587447")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/0963c72d-9ef3-4a25-8895-a7fff4514318")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e6c8a0c9-3f94-44ad-bb5a-e1b142a5aab7")
-		)
-		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4fff583b-99c6-48d6-bd39-027eafdb6dae")
-		)
-		(fp_rect
-			(start -2.3 -1.15)
-			(end 2.3 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "9fe96ca9-b20c-42bc-9be1-8f875f02dcf4")
-		)
-		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "94848dac-2ee9-4316-be1b-d3da399e0677")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "a1819e91-6bb6-4aa4-8184-13e91b549b80")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.475 0 270)
-			(size 1.15 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.217391)
-			(net "3.3V")
-			(pintype "passive")
-			(uuid "6df904df-feb9-4faf-a72e-b5dd05cee1ea")
-		)
-		(pad "2" smd roundrect
-			(at 1.475 0 270)
-			(size 1.15 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.217391)
-			(net "GND")
-			(pintype "passive")
-			(uuid "12fe330b-3446-4195-bc62-40a2ec371183")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 		(layer "F.Cu")
 		(uuid "403ebfbd-3b5b-46c7-afde-829aef75778e")
@@ -11423,231 +11198,6 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
-		(layer "F.Cu")
-		(uuid "541641d4-f53f-45c3-82bd-4fcf99c9346e")
-		(at 100.3 94.75 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
-		(tags "capacitor")
-		(property "Reference" "C54"
-			(at 0 -1.68 90)
-			(layer "F.SilkS")
-			(uuid "491fdf1e-d35d-479f-8c86-5f6ecfa4bef4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.68 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "07cbf0cf-11f3-4f14-a02b-e23182ffde9a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ab5becc7-bdc7-4cff-8f32-0b229d0129b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f2cb26a9-f51a-4ac1-9fec-4196f53504f8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "323ffd20-9cc0-44cc-908e-b9d0d3ceb4d2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3e35fe21-277d-4090-a555-19dd72df0e08")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c14aa88a-1cbd-464c-980a-980ea49b6323")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "408599e7-e458-44f6-b85b-7a3d856c019e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "063053eb-8481-4d70-aac1-54c4da84a41d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cbbd0d01-bfbc-47b2-a6b5-e05c3afff912")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/5b4969a3-d353-49db-adfb-13df35084459")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "915d4b31-3008-4cdd-8961-da9c23a31b9c")
-		)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "198b8570-4055-4e4d-b073-56798022cb7b")
-		)
-		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "402afa9c-1073-464a-bcab-dd49ae9da495")
-		)
-		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "a0ca56ab-4f2b-4c02-8e52-d4935880bc70")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "0e395f9c-4b2f-4e7d-99dd-034ff29544a3")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+0V9")
-			(pintype "passive")
-			(uuid "c55f07e0-9b3a-425c-98a3-58934d5771f1")
-		)
-		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "634ee983-7fbc-4a00-8c6b-87e86d29384a")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "easyeda2kicad:IND-SMD_L3.0-W3.0"
 		(layer "F.Cu")
 		(uuid "55a4eb12-a8a0-48f1-81b4-b933e616c35c")
@@ -11927,7 +11477,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11939,7 +11489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11950,7 +11500,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11961,7 +11511,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11974,7 +11524,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12026,7 +11576,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12307,14 +11857,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "5803ee33-a111-41ff-91a7-2b761448c2c9")
 		(at 86.81 51.8 -90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C39"
-			(at 0 -1.85 270)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "ccebed4f-ae0d-49df-8e2b-8dbc1645d337")
 			(effects
@@ -12325,9 +11875,8 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.85 270)
+			(at 0 2.3 90)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "10bbd648-f569-4cae-b3e8-47450143f6c4")
 			(effects
 				(font
@@ -12336,8 +11885,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
-			(at 0 0 270)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a724f1d-827b-4e1d-b4b6-3b785e800672")
@@ -12347,8 +11896,8 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
-			(at 0 0 270)
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "38d7bd0b-154d-4581-8185-f69ec28fcf38")
@@ -12358,12 +11907,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a051971a-daa9-4b7f-8f37-8b31a857e898")
+			(uuid "badf07e2-d914-4264-b0a6-ed062bdbf6f9")
 			(effects
 				(font
 					(size 1 1)
@@ -12371,12 +11920,12 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0f7797b2-c4a9-4791-9351-8e701bd31c70")
+			(uuid "a84ae679-1788-4cae-b215-d0647aaea57b")
 			(effects
 				(font
 					(size 1 1)
@@ -12389,7 +11938,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6906ab80-9286-48cb-aa1b-e5cc8fb427f7")
+			(uuid "cae0c2bc-3c92-4960-ad24-db229e8eefde")
 			(effects
 				(font
 					(size 1 1)
@@ -12397,12 +11946,12 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "772dbb3f-ae8c-4020-94b8-2ca4ab53db4f")
+			(uuid "24332d49-abef-40aa-9a8a-13940ce7ef10")
 			(effects
 				(font
 					(size 1 1)
@@ -12410,12 +11959,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19660d03-e80e-44a3-b00b-3081264f3dc6")
+			(uuid "0859c930-709f-4b3c-b9be-3955b096c7cc")
 			(effects
 				(font
 					(size 1 1)
@@ -12423,12 +11972,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "beba67da-3571-4560-8ddb-f3f49b33ec9e")
+			(uuid "097800e7-25cd-4e2d-8452-e68f29836715")
 			(effects
 				(font
 					(size 1 1)
@@ -12449,18 +11998,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d1f907c2-1915-4d58-b12e-937f3b4a01a6")
-		)
-		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -12468,9 +12007,19 @@
 			(layer "F.SilkS")
 			(uuid "33bf6393-2014-462e-a074-78c189c24e18")
 		)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d1f907c2-1915-4d58-b12e-937f3b4a01a6")
+		)
 		(fp_rect
-			(start -2.3 -1.15)
-			(end 2.3 1.15)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -12480,8 +12029,8 @@
 			(uuid "4fa394b9-f9c2-4d69-b8f5-781c09d67ca8")
 		)
 		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -12491,7 +12040,7 @@
 			(uuid "8e66d6ee-5578-48b3-b8ec-382df2daa3ae")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "09f7ca6c-73af-4d33-981e-4a6275731af4")
 			(effects
@@ -12503,7 +12052,7 @@
 		)
 		(pad "1" smd roundrect
 			(at -1.475 0 270)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "/Power DC/+VIN")
@@ -12512,7 +12061,7 @@
 		)
 		(pad "2" smd roundrect
 			(at 1.475 0 270)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "GND")
@@ -12520,7 +12069,7 @@
 			(uuid "00c70b31-cc51-47ed-bbac-250554716c38")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13667,7 +13216,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13679,7 +13228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C12891"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13690,7 +13239,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "3.3V buck output (U1), 22 uF 25 V X5R 1206 (JLC basic)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13701,7 +13250,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C12891"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13714,7 +13263,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13766,7 +13315,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL31A226KAHNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13864,231 +13413,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
-		(layer "F.Cu")
-		(uuid "60363f3f-e41f-4da5-97aa-085e00fa7ae8")
-		(at 102.39 52.13 -90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
-		(tags "capacitor")
-		(property "Reference" "C44"
-			(at 0 -1.68 270)
-			(layer "F.SilkS")
-			(uuid "1c28c2aa-5fe0-4cfe-9763-53ff0e9f230a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.68 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "db359d32-0926-43a1-91ec-67f0b4ee8341")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "906daf18-a858-4507-bee8-afc7e760d277")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0327815d-cb41-47a5-9900-d77b39eddc64")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5df0151f-0596-4d90-bd45-8c8c41eba8ff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "620d660b-3c1d-4a75-8638-55ae150a2d92")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ba76536c-b025-4c23-aa87-b4eecc15f446")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "87a1f3fd-35ef-4f77-889c-0eb6ac918240")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "93c231ea-fd35-49e5-a9f8-51198c8bc1be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "09d5db87-e223-4477-91ee-16d317f42da8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/7d76ea36-c62b-44c0-88ad-6d4838bb49ee")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7a72fc94-7d36-4a9c-8b9b-b4fa0bd0a3dc")
-		)
-		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "cbeb6cfd-222f-4316-b9a1-1e1c4fa44a6a")
-		)
-		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "b9a0cb56-d01d-48ed-b694-7b97006040be")
-		)
-		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "516c03b4-35a9-4b6b-b337-065aebddc3bc")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(uuid "6d748a12-295d-4e56-9ebb-197f119266b5")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.95 0 270)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+1V2")
-			(pintype "passive")
-			(uuid "a3256dd9-d5f1-4302-98ea-85fd8105885f")
-		)
-		(pad "2" smd roundrect
-			(at 0.95 0 270)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "d94f2134-5569-4fec-9c8d-76f9936cece3")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17450,231 +16774,6 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
-		(layer "F.Cu")
-		(uuid "7fe3c855-b01b-4109-8643-1522a87221e7")
-		(at 98.2 94.75 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
-		(tags "capacitor")
-		(property "Reference" "C53"
-			(at 0 -1.68 90)
-			(layer "F.SilkS")
-			(uuid "2a94619c-5d60-4ed2-b723-2a89153b4c3c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.68 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f9a615eb-ad89-4ae2-820b-5f7c36ab0a0e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8713cc60-f41a-4d9e-a3e5-86095703a310")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2bb3522-b569-4185-8a1a-332c04eb2022")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3d096a68-29c0-4b29-846e-89d31052dec5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8160d5f2-47d1-4a8f-a4e6-36158228918a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "469c7440-6169-421b-a675-493b69824cfb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb68df45-e6bd-4d11-9cfb-873718ce21f7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "73f47c0b-9ffc-44b3-9a4d-7885201555a8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "154a9edb-df79-4f98-b3a4-b984e7f39118")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/14710fad-8668-420d-9b4b-d7fb01825ec2")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1a299a34-04bf-406a-92e6-75a48e8a7059")
-		)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "cd680b1d-f096-4ce7-97ca-1775af86c286")
-		)
-		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "d178d521-9936-40b0-a2bd-3da1ec02ef65")
-		)
-		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "07e8dff8-4581-4fd3-b704-ee280ed5982a")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "5ca5df2a-b5e9-4e1e-a3b1-6cd220205b13")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+0V9")
-			(pintype "passive")
-			(uuid "93877990-bc98-4f40-9cec-f9dd88d6fc9b")
-		)
-		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "07d41fdb-c479-4171-b474-965d9cf633d9")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "81a838d3-d9a9-439e-9257-058765e3e7fd")
@@ -20825,7 +19924,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20837,7 +19936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20848,7 +19947,7 @@
 				)
 			)
 		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+1V2 buck output (U2), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20859,7 +19958,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20872,7 +19971,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20924,7 +20023,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23980,14 +23079,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "b15102dc-4a40-4f0c-8f26-64c78081ee61")
 		(at 127.064192 146.486567 -90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C31"
-			(at 3.135822 0.034288 180)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "c9642656-ee67-4b5c-bd02-fd4d6aa629e3")
 			(effects
@@ -23998,9 +23097,8 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.85 90)
+			(at 0 2.3 90)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "bedca939-6cac-4992-bc95-aba0d9548231")
 			(effects
 				(font
@@ -24009,7 +23107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24020,7 +23118,7 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24031,12 +23129,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2116d00-e184-42b5-a813-fb15e81283d9")
+			(uuid "fbe4d0f4-ce20-4547-b85a-3f8ba5975402")
 			(effects
 				(font
 					(size 1 1)
@@ -24044,12 +23142,12 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1bb76aaa-d6bd-434f-8560-ea0af0043855")
+			(uuid "465c10c6-a8f3-485d-a4f3-5f0fcfb800aa")
 			(effects
 				(font
 					(size 1 1)
@@ -24062,7 +23160,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88bb113b-bd6d-4a40-ac64-ff31b93ccd5e")
+			(uuid "ea6a04d4-a4d1-43ee-869b-18e3e57c76d7")
 			(effects
 				(font
 					(size 1 1)
@@ -24070,12 +23168,12 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1ae990f-b3ae-4130-9ac3-ea6b9b223f1c")
+			(uuid "739907eb-655a-45e0-92e5-a5565f2649b6")
 			(effects
 				(font
 					(size 1 1)
@@ -24083,12 +23181,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f134e725-37cb-4887-affc-031edb963a74")
+			(uuid "b2ac1936-2cd6-4113-9194-b5a6e1b9bf2f")
 			(effects
 				(font
 					(size 1 1)
@@ -24096,12 +23194,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "882deab9-12ca-4aa2-b0c8-fadb1e71a76e")
+			(uuid "e4a6945f-60a8-46c0-834f-552a433be369")
 			(effects
 				(font
 					(size 1 1)
@@ -24122,18 +23220,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0aff457f-618d-460f-85c2-f961c5448faa")
-		)
-		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -24141,9 +23229,19 @@
 			(layer "F.SilkS")
 			(uuid "dffb05be-8cf2-41b9-8843-ca6eb8b3b1ed")
 		)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0aff457f-618d-460f-85c2-f961c5448faa")
+		)
 		(fp_rect
-			(start -2.3 -1.15)
-			(end 2.3 1.15)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -24153,8 +23251,8 @@
 			(uuid "0aa0ea05-1173-42ad-9814-f914ff192ccd")
 		)
 		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -24176,7 +23274,7 @@
 		)
 		(pad "1" smd roundrect
 			(at -1.475 0 270)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "/Power DC/+VIN")
@@ -24185,7 +23283,7 @@
 		)
 		(pad "2" smd roundrect
 			(at 1.475 0 270)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "GND")
@@ -24193,7 +23291,7 @@
 			(uuid "d79f5c3e-7dc4-45ed-a2d8-d662871b5ad8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26143,231 +25241,6 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric"
-		(layer "F.Cu")
-		(uuid "c6795309-a578-4723-aa6e-ac9975f85c54")
-		(at 142.63906 146.70154 -90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "capacitor")
-		(property "Reference" "C36"
-			(at -3.034143 -0.015547 180)
-			(layer "F.SilkS")
-			(uuid "51185d14-7cc1-4fcb-8643-71ee3e2524e3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.85 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4ee5db04-b7cd-44a6-9486-35da48bc8dbb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "78275536-a713-4bd7-bddc-2479d5abe188")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d4a17df2-28cf-42b3-8933-758164c25cf0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C13585"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80e200a5-f92a-4d6d-b518-a0fb6e2a1ca1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL31A106KBHNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7f9d076b-cad4-4f30-8eab-4972fad398da")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "668cfd24-a15b-4e01-8a45-9df8c672cbdd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "69c7af67-1bea-4b36-89f9-946e5fe939a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C1206"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f1785c76-f181-4a89-ac56-e1776c75040f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dfebd317-1b9f-4ff3-8737-13c2d5da7fbd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/9ecfdec8-8860-41d4-b403-991a8eda23f1")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "98e6a5a0-8c13-4371-8b47-1dab78e7d6fc")
-		)
-		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "26374458-63e9-45df-9130-4780d6a07bf6")
-		)
-		(fp_rect
-			(start -2.3 -1.15)
-			(end 2.3 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "569c2f83-1c43-4b3b-9914-4fd82b4d683c")
-		)
-		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "c7cb19dd-2dd5-4ab8-b3c8-c2599c27d2d0")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "20aba66a-ec70-4461-b9b6-75be9365b2bd")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.475 0 270)
-			(size 1.15 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.217391)
-			(net "3.3V")
-			(pintype "passive")
-			(uuid "310c635f-0964-456a-b455-ea3c4f540274")
-		)
-		(pad "2" smd roundrect
-			(at 1.475 0 270)
-			(size 1.15 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.217391)
-			(net "GND")
-			(pintype "passive")
-			(uuid "1c414ddd-2b45-4944-89f1-6c66af0777e9")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "easyeda2kicad:SSOP-28_L10.3-W7.5-P0.65-LS10.3-BL"
 		(layer "F.Cu")
 		(uuid "c6c5d556-5e84-40f8-b145-471714d2d531")
@@ -26916,7 +25789,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26928,7 +25801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C12891"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26939,7 +25812,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V buck output (U1), 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "3.3V buck output (U1), 22 uF 25 V X5R 1206 (JLC basic)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26950,7 +25823,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C12891"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26963,7 +25836,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27015,7 +25888,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL31A226KAHNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29571,231 +28444,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
-		(layer "F.Cu")
-		(uuid "d6bf8aa2-b534-4d3f-beb8-2ad12f520aa5")
-		(at 102.4 94.75 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
-		(tags "capacitor")
-		(property "Reference" "C55"
-			(at 0 -1.68 90)
-			(layer "F.SilkS")
-			(uuid "b3da0e70-a13f-4fef-bb1a-d3cd45f9f4f3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.68 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3fa4db1c-3be7-4004-ad48-2a914a34cd9b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bdbe193c-66af-4894-8af1-fd2cf16f22d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8b44da1d-5a75-4322-98a1-a2ca72be7aaf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "566b6cc2-2cea-46c4-9ec2-654f8b62d383")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dea9ec5f-5845-4bff-a97f-a69223321a1a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "431a7077-0f6b-4b8e-89e9-f96618cb7be9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fefbd08b-169e-4da2-88f1-fb7658fc707a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "01ba6768-5ade-4ef4-8e96-1a2135a69d1f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "031268db-b311-465f-8ebd-3b6e5d1116e4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/5b8c17c1-8f13-40b8-8ad6-b2812ae8d12b")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bba57c35-2235-4a0e-837a-85e793776c7a")
-		)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "87426de7-83cf-486c-88a9-20c4791a45af")
-		)
-		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "08aa3f71-38c0-404b-9d83-91dc6cc68c16")
-		)
-		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "f8ff7339-a3fc-445f-b5e7-a0eaba760716")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "e0ca0978-67d1-40ec-8d0a-9d56418f8281")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+0V9")
-			(pintype "passive")
-			(uuid "ecc0c512-7248-49b3-859b-706773bf3a25")
-		)
-		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "4f15da35-a9d8-4586-99db-308bfb94bc6f")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32778,231 +31426,6 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
-		(layer "F.Cu")
-		(uuid "e2f4aa6a-0985-4aa1-b409-f5e74bcff9f0")
-		(at 99.89 52.13 -90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
-		(tags "capacitor")
-		(property "Reference" "C43"
-			(at 0 -1.68 270)
-			(layer "F.SilkS")
-			(uuid "0f8fc1c2-7820-4264-be9f-d696fdd1b48e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0 1.68 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "35e51e8c-d786-4a27-995f-1fae76fd2bb5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c0227071-cbf9-471b-90d9-d4d13f615075")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+1V2 buck output (U2), 10 uF 25 V X5R 0805 (JLC basic)"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7b706c48-9e93-408b-8920-e03b275b00be")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f5bc2519-19f1-4a2d-b149-1a26ba00d658")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8105b0b-11b8-40e5-9b8c-5ca8e909a391")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d242b8ee-0316-454c-bd42-4986a434062c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bad3ef46-f4b8-40b2-af56-d3ed3571bbd4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Footprint" "C0805"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9450a68c-977b-4454-a444-5e231a7d56ba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "131ee2ad-3181-4a7a-ba38-857567571867")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(path "/dab3bb70-819f-442f-bec6-9f357ceee8da")
-		(sheetname "/Power DC/")
-		(sheetfile "Power_DC.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "54af2190-039c-45ef-b8db-71c75662612e")
-		)
-		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5721b0cb-ac74-4dd2-b364-e0c99bc0c6de")
-		)
-		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "27897557-0bdc-4b6b-b892-7a061c9f96e1")
-		)
-		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "e4faf5f8-a6a7-4bc2-ad45-837fc8568412")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(uuid "7ea53a38-0893-440b-97aa-4875f01deef7")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.95 0 270)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+1V2")
-			(pintype "passive")
-			(uuid "4335965d-b876-4a54-9dfe-fcb9d97aa7ef")
-		)
-		(pad "2" smd roundrect
-			(at 0.95 0 270)
-			(size 1 1.45)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "97092761-5fdf-4dc1-8e7a-08c8597277a9")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e550b80e-8101-4431-a6af-d8365e32bac7")
@@ -34364,14 +32787,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "eee101ed-4a98-4d8e-b2a0-7c5a070b2d0e")
 		(at 109.9 88.5 90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C48"
-			(at 0 -1.85 90)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "e7967f16-a021-426c-92f9-44e8df99894e")
 			(effects
@@ -34382,9 +32805,8 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.85 90)
+			(at 0 2.3 90)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "475ee939-312b-4ae9-96b5-3e8232750878")
 			(effects
 				(font
@@ -34393,7 +32815,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138687"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34404,7 +32826,7 @@
 				)
 			)
 		)
-		(property "Description" "+VIN buck input, 10 uF 50 V X5R 1206 (JLC basic)"
+		(property "Description" "+VIN buck input, 10 uF 50 V X7R 1210 (JLC extended, as amp C79)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34415,12 +32837,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C138687"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f382246c-b2b9-4a62-87d8-865b40bf291d")
+			(uuid "52bb40b4-e49c-4bef-b871-e50a0219c8fc")
 			(effects
 				(font
 					(size 1 1)
@@ -34428,12 +32850,12 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "CL32B106KBJNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7abc9e55-5960-445a-9a13-6ea8d0433841")
+			(uuid "83a95923-8a53-4ab2-b1bb-1e878555f07a")
 			(effects
 				(font
 					(size 1 1)
@@ -34446,7 +32868,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed5d9aac-14ca-4757-9135-a07270153c37")
+			(uuid "609963c6-a23f-45f4-bb0f-129d57f6f5bc")
 			(effects
 				(font
 					(size 1 1)
@@ -34454,12 +32876,12 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic Part"
+		(property "JLC Class" "Extended Part"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91d3d81e-a5e9-4d7f-b00a-ecd469d035b2")
+			(uuid "fbe21432-4105-417e-9a68-d7d072c57047")
 			(effects
 				(font
 					(size 1 1)
@@ -34467,12 +32889,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Footprint" "C1206"
+		(property "EasyEDA Footprint" "C1210"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a35fa86-829e-4de9-9bb0-e1e8b51168f4")
+			(uuid "f38edf94-5533-4b37-88fb-f85d14142636")
 			(effects
 				(font
 					(size 1 1)
@@ -34480,12 +32902,12 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL31A106KBHNNNE"
+		(property "EasyEDA Device" "CL32B106KBJNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58e3610f-e30f-41cd-bed4-e8038db0f424")
+			(uuid "f387828c-3cda-42ff-bcb7-e70338643c2d")
 			(effects
 				(font
 					(size 1 1)
@@ -34506,8 +32928,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -34516,8 +32938,8 @@
 			(uuid "c3ce9932-5f3f-4b96-8af0-91b5d286e1f4")
 		)
 		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -34526,8 +32948,8 @@
 			(uuid "0d955932-93ea-43a7-98dd-cdd1be66339c")
 		)
 		(fp_rect
-			(start -2.3 -1.15)
-			(end 2.3 1.15)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -34537,8 +32959,8 @@
 			(uuid "a11e76a3-a242-48b6-a261-cbcf3a2cd499")
 		)
 		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -34560,7 +32982,7 @@
 		)
 		(pad "1" smd roundrect
 			(at -1.475 0 90)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "/Power DC/+VIN")
@@ -34569,7 +32991,7 @@
 		)
 		(pad "2" smd roundrect
 			(at 1.475 0 90)
-			(size 1.15 1.8)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
 			(net "GND")
@@ -34577,7 +32999,7 @@
 			(uuid "6dcf225d-0ffe-4650-a18a-9e16ceb6164c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36388,7 +34810,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36400,7 +34822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15850"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C45783"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36411,7 +34833,7 @@
 				)
 			)
 		)
-		(property "Description" "+0V9 buck output (U3), 10 uF 25 V X5R 0805 (JLC basic)"
+		(property "Description" "+0V9 buck output (U3), 22 uF 25 V X5R 0805 (JLC basic)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36422,7 +34844,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C45783"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36435,7 +34857,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36487,7 +34909,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "CL21A106KAYNNNE"
+		(property "EasyEDA Device" "CL21A226MAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

@@ -133,9 +133,9 @@ For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board
 
 | Rail | Loads | Converter | Setting | Load (typ / max) |
 |---|---|---|---|---|
-| 3.3 V | ADAU1466 IOVDD (+ AVDD/PVDD via ferrite or small LDO); XU316 VDDIOL/R/T, USB_VDD33; QSPI flash, oscillator | **AP63203** | L 6.8 µH (EVM value), C_OUT 4 × 10 µF | ~0.3 A / ~0.35 A |
-| 1.2 V | ADAU1466 DVDD (VDRIVE → GND, no PNP) | **AP63201** | ~~R1 30.9 k / R2 62 k~~ **49.9 k / 100 k** → 1.199 V (BOM values); L 6.8 µH; C_OUT 4 × 10 µF | 0.22–0.33 A / 0.49 A (0.92 A hot worst case) |
-| 0.9 V | XU316 VDD | **AP63201** | ~~R1 7.68 k / R2 61.9 k~~ **12.4 k / 100 k** → 0.899 V (BOM values); L 6.8 µH; C_OUT 6 × 10 µF + ≥ 8 × 100 nF at the pins | 0.3 A / 1.0 A |
+| 3.3 V | ADAU1466 IOVDD (+ AVDD/PVDD via ferrite or small LDO); XU316 VDDIOL/R/T, USB_VDD33; QSPI flash, oscillator | **AP63203** | L 6.8 µH (EVM value), C_OUT ~~4 × 10 µF~~ **2 × 22 µF 1206** (2026-12-05) | ~0.3 A / ~0.35 A |
+| 1.2 V | ADAU1466 DVDD (VDRIVE → GND, no PNP) | **AP63201** | ~~R1 30.9 k / R2 62 k~~ **49.9 k / 100 k** → 1.199 V (BOM values); L 6.8 µH; C_OUT ~~4 × 10 µF~~ **2 × 22 µF 0805** (2026-12-05) | 0.22–0.33 A / 0.49 A (0.92 A hot worst case) |
+| 0.9 V | XU316 VDD | **AP63201** | ~~R1 7.68 k / R2 61.9 k~~ **12.4 k / 100 k** → 0.899 V (BOM values); L 6.8 µH; C_OUT ~~6 × 10 µF~~ **3 × 22 µF 0805** (2026-12-05) + ≥ 8 × 100 nF at the pins | 0.3 A / 1.0 A |
 | 0.9 V PLL | XU316 PLL_AVDD | from 0.9 V via 600 Ω ferrite + 1 µF (XMOS) | | ≤ 5 mA |
 | 1.8 V | XU316 VDDIOB18, OTP_VCC, USB_VDD18 | LDO from 3.3 V | | ~50 mA |
 

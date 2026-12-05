@@ -254,17 +254,17 @@ Effect on the main board (both bucks are 3 A LMQ66430s from 35 V):
 
 ### Buck converters U1–U3 (2026-12-02)
 
-All on the **Power DC** sheet (now A3: U1 and U2 in the top row, U3 in the second row next to U8). Values follow the Diodes AP63203WU-EVM / AP63201WU-EVM user guides (`Datasheets/`). Every part is **already in the project BOM**, so no new LCSC part was added.
+All on the **Power DC** sheet (now A3: U1 and U2 in the top row, U3 in the second row next to U8). Values follow the Diodes AP63203WU-EVM / AP63201WU-EVM user guides (`Datasheets/`). Changed 2026-12-05: the output caps are now **22 µF** (2 / 2 / 3 per rail instead of 4 / 4 / 6 × 10 µF) to save board space, and the VIN caps are 1210 X7R. The two 22 µF parts (C12891, C45783) are JLC basic parts and new in the project BOM; all other parts were already in it.
 
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
 | L6, L7, L8 | Sunltech **SLO0630H6R8MTT** 6.8 µH, magnetically shielded, 7.3 × 6.6 mm, 4.5 A Isat, 54 mΩ max | C207841 | U1 / U2 / U3 inductor (same part as amp L5) |
 | C30, C38, C47 | 100 nF 50 V X7R 0402 | C307331 | VIN HF cap, right at pins 3/4 |
-| C31, C39, C48 | 10 µF 50 V X7R 1210 | C138687 | VIN cap (EVM: 10 µF) |
+| C31, C39, C48 | 10 µF 50 V X7R 1210 | C138687 | VIN cap (EVM: 10 µF). 1210 X7R instead of the 1206 X5R basic part (C13585) because it keeps more of its capacitance at 13.2 V DC bias. Extended part, as amp C79 |
 | C32, C40, C49 | 100 nF 0402 | C307331 | BST–SW bootstrap (EVM: 0.1 µF) |
-| C33–C36 | 4 × 10 µF 1210 | C138687 | 3.3V output (same count as the amp's U4 after A28) |
-| C41–C44 | 4 × 10 µF 1210 | C138687 | +1V2 output (≈ 2 × 22 µF of the EVM) |
-| C50–C55 | 6 × 10 µF 1210 | C138687 | +0V9 output (≥ 3 × 22 µF, see power architecture) |
+| C33, C34 | 2 × 22 µF 25 V X5R 1206 (CL31A226KAHNNNE) | C12891 | 3.3V output, ≈ 26–28 µF effective at 3.3 V (datasheet: 22–68 µF) |
+| C41, C42 | 2 × 22 µF 25 V X5R 0805 (CL21A226MAQNNNE) | C45783 | +1V2 output (EVM: 2 × 22 µF). Datasheet Eq. 10 needs ≈ 18 µF for a 0.5 A step with 60 mV allowed |
+| C50–C52 | 3 × 22 µF 25 V X5R 0805 (CL21A226MAQNNNE) | C45783 | +0V9 output. **Keep 3, not the EVM's 2:** XU316 VDD allows only ±5 %, and Eq. 10 needs ≈ 46 µF for a 0.5 A core step within 31 mV |
 | C37, C45, C56 | 100 nF 0402 | C307331 | Output HF cap |
 | R9 / R10 | 49.9 kΩ / 100 kΩ 1 % 0603 | C23184 / C25803 | U2 FB: 0.8 × (1 + 49.9/100) = **1.199 V** |
 | R13 / R14 | 12.4 kΩ / 100 kΩ 1 % 0603 | C22865 / C25803 | U3 FB: 0.8 × (1 + 12.4/100) = **0.899 V** |
