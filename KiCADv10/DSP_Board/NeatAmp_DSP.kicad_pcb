@@ -856,7 +856,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/0400cf49-3508-40da-9a46-f22ff7436fbd")
+		(path "/f0cf51f7-f602-41de-a73e-28970b0f6ef4")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -1202,7 +1202,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/7da75b38-487d-47de-9b12-6505cb1718b8")
+		(path "/ed2e888d-f59c-4eb9-87b1-349eec5b6aa0")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -1871,7 +1871,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "10e77eea-88ff-47c1-8c63-8cb5d79314c6")
-		(at 91.703252 39.45352 -90)
+		(at 133.453252 146.95352 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C37"
@@ -2568,7 +2568,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/5eee2f42-d996-4245-8ae6-61df2b48e90b")
+		(path "/997afeb4-092b-4f07-ac68-786a2038fe12")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -3138,7 +3138,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/34a70c7a-7239-448e-914a-2470140075a7")
+		(path "/6e9bff73-d38d-4ad1-bee4-fb80b5ec0aeb")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -3259,7 +3259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C18080.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3270,7 +3270,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax S/PDIF in (pin 1 centre, pin 2 shell; shell floats, isolated by T1)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3278,18 +3278,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C18080"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c14ca3d3-1971-4dc1-a66a-b36fc545f023")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3341,9 +3329,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/87f68ef2-ac63-4914-92a7-4bac63c9a9d7")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3535,6 +3530,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/SPDIF_RX_HOT")
+			(pinfunction "In_1")
+			(pintype "passive")
 			(uuid "c0514bd3-73b5-404a-ac55-d71a23190a2f")
 		)
 		(pad "2" thru_hole oval
@@ -3544,6 +3541,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/SPDIF_RX_SH")
+			(pinfunction "Ext_2")
+			(pintype "passive")
 			(uuid "6d6dab71-9ed9-4f65-9a87-47700b4f5463")
 		)
 		(embedded_fonts no)
@@ -4257,7 +4256,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/292aeadd-b7c0-4c4b-b789-ea4ad3838fae")
+		(path "/63f7a225-d271-4e24-8b78-f4b8cca2a6ab")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -6349,7 +6348,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/f2e9d6d4-6c86-461b-8157-fe008b0e5cec")
+		(path "/44a4c66b-c4d7-4e29-96ea-99c49591f8ce")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -6861,7 +6860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6872,7 +6871,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "U13 VCC decoupling, at pins 2-3"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6880,18 +6879,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d1f6e5ca-8b53-4508-bb7f-01ebae073262")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -6943,9 +6930,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7302c954-eb48-4c0e-8a9a-31e14c80f97e")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7007,6 +7001,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/OPT_TX_VCC")
+			(pintype "passive")
 			(uuid "e962fbc5-5fcc-4555-a10b-10f86a772b43")
 		)
 		(pad "2" smd roundrect
@@ -7015,6 +7010,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "e39597b9-cba2-4cd3-843b-1ab234f18203")
 		)
 		(embedded_fonts no)
@@ -8288,7 +8284,7 @@
 	(footprint "easyeda2kicad:CONN-TH_B4B-XH-A-LF-SN"
 		(layer "F.Cu")
 		(uuid "3dbfcdbf-08f1-418e-a11a-d290088a8cd4")
-		(at 79 29.5)
+		(at 120.75 137)
 		(property "Reference" "CN1"
 			(at 7.81 -2.555 0)
 			(layer "F.SilkS")
@@ -8324,7 +8320,7 @@
 				)
 			)
 		)
-		(property "Description" "Power in from amp CN6 (5V_PVDD ~5.0 V, max ~0.8 A). Pins 1-2 +5V, 3-4 GND. Straight XH cable pin 1 -> pin 1."
+		(property "Description" "Power in from amp CN6 (+13.2V, ~0.15 A typ / 0.25 A max). Input range 5-13.2 V (AP6320x: 3.8-32 V). Pins 1-2 +VIN, 3-4 GND. Straight XH cable pin 1 -> pin 1."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8662,7 +8658,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/63b6ce3d-770b-4054-8a76-072eb5426d6f")
+		(path "/44cd2ebc-b921-4e23-b8a0-8813be68e7d5")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -8760,7 +8756,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "3e5822e4-5b7e-4310-beed-4004aafe210d")
-		(at 98.369853 39.164718 -90)
+		(at 140.119853 146.664718 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C35"
@@ -9072,7 +9068,7 @@
 			)
 		)
 		(property ki_fp_filters "Crystal*")
-		(path "/0e30fd13-0a16-436a-a75c-da906c31c93e")
+		(path "/909d360f-142a-4299-81b6-17a7a9047f29")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -9216,7 +9212,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9227,7 +9223,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax S/PDIF out driver (keeps U4 SPDIFOUT lightly loaded)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9235,18 +9231,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2862740"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d214203f-4b2e-478a-af69-b6ead3c632b9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -9301,6 +9285,12 @@
 		(path "/64f74c5c-716c-434c-8f61-79fdd22e5efe")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9422,6 +9412,8 @@
 			(size 0.6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U14-NC-Pad1)")
+			(pinfunction "NC_1")
+			(pintype "unspecified+no_connect")
 			(uuid "9cce5e69-de9b-4d7c-8699-e683bcbd8695")
 		)
 		(pad "2" smd rect
@@ -9429,6 +9421,8 @@
 			(size 0.6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_OUT")
+			(pinfunction "A_2")
+			(pintype "unspecified")
 			(uuid "da56ed10-9c5b-4747-94f0-3ea23cbeebef")
 		)
 		(pad "3" smd rect
@@ -9436,6 +9430,8 @@
 			(size 0.6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "unspecified")
 			(uuid "96af681b-2e81-4315-8b23-45f8ded6ccab")
 		)
 		(pad "4" smd rect
@@ -9443,6 +9439,8 @@
 			(size 0.6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/COAX_TX_DRV")
+			(pinfunction "Y_4")
+			(pintype "unspecified")
 			(uuid "e788e2f1-4b01-4dba-b680-4a31c83d99a1")
 		)
 		(pad "5" smd rect
@@ -9450,6 +9448,8 @@
 			(size 0.6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3.3V")
+			(pinfunction "VCC_5")
+			(pintype "unspecified")
 			(uuid "cc65ab8d-8f6b-4bce-8c88-ba617022b120")
 		)
 		(embedded_fonts no)
@@ -9468,7 +9468,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "428c9684-85a0-4761-9cda-e8f04c81c447")
-		(at 84.8 43.4 90)
+		(at 82 50.52 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C46"
@@ -9993,7 +9993,7 @@
 			)
 		)
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
-		(path "/b0bf557f-4f9d-4797-b6b9-850953c8fdb0")
+		(path "/b2a0039f-e4e7-471b-9b28-e466fce6cf51")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -10166,7 +10166,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/ef2681fd-2777-4046-b98e-316e5a7f755f")
+		(path "/affb578b-e0da-42b0-9a3a-801eeaaca786")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -10887,7 +10887,7 @@
 	(footprint "easyeda2kicad:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
 		(layer "F.Cu")
 		(uuid "51ea6cae-3e39-4977-b44d-316482ba813f")
-		(at 79.5 36.5 180)
+		(at 121.25 144 180)
 		(property "Reference" "C58"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -11675,7 +11675,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C83420.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11686,7 +11686,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "U13 VCC filter (same as U6 L1)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11694,18 +11694,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C83420"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dbfd7b00-05ae-46a3-8d32-411077299815")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -11757,9 +11745,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/074c1262-aa93-4083-9732-755de392509d")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11889,6 +11884,8 @@
 			(size 1.1 3.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3.3V")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "889cd5a4-0a38-45f9-abdd-474e124c2328")
 		)
 		(pad "2" smd rect
@@ -11896,6 +11893,8 @@
 			(size 1.1 3.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/OPT_TX_VCC")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "9d07b296-4132-4f1d-8c68-d58516e2d40f")
 		)
 		(embedded_fonts no)
@@ -13331,7 +13330,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/ba57c4be-cfe2-47e8-a3b4-048e1594ef64")
+		(path "/d3921ce4-f06a-477c-85d7-65e68240ceaa")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -13429,7 +13428,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5d8df0f9-c797-4dc1-bd96-23ebcbb7f619")
-		(at 90.963819 36.211951 -90)
+		(at 132.713819 143.711951 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C32"
@@ -13654,7 +13653,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "5fe22ab8-891b-447d-961c-432964ab20f7")
-		(at 93.38906 39.150101 -90)
+		(at 135.13906 146.650101 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C33"
@@ -14858,7 +14857,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/36fe1cde-dbc1-44e3-b522-b1d25b3ab18c")
+		(path "/32734ea1-356d-4326-8d06-8020e6ca24ba")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -15041,7 +15040,7 @@
 				)
 			)
 		)
-		(path "/fe4b186a-a1a8-4bc8-8266-ca2a978107c3")
+		(path "/463cbd18-a12d-4c81-a341-80d96499aaa9")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -16775,7 +16774,7 @@
 	(footprint "easyeda2kicad:XFMR-SMD_H1102NLT"
 		(layer "F.Cu")
 		(uuid "73a274ab-ca32-47b0-9eed-e0f2426c7f73")
-		(at 102 131 180)
+		(at 102 132.82 180)
 		(property "Reference" "T1"
 			(at 0 -8.318 180)
 			(layer "F.SilkS")
@@ -16798,7 +16797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C18584.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16809,7 +16808,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1:1 isolation for coax S/PDIF, 1.5 kVrms: TX channel (1-3 / 14-16) = coax OUT, RX channel (6-8 / 9-11) = coax IN. CTs open"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16817,18 +16816,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C18584"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "acdbd10c-5987-4acd-b2f4-040207b03371")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -16883,6 +16870,14 @@
 		(path "/c7c467a6-771e-4ff8-a774-d9f848cab1bf")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "16" "15" "14" "13" "12" "11" "10"
+					"9"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17034,6 +17029,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/COAX_TX_AC")
+			(pinfunction "1_1")
+			(pintype "unspecified")
 			(uuid "b18f67fe-17ac-47ac-b3f3-2d88445e0837")
 		)
 		(pad "2" smd rect
@@ -17041,6 +17038,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad2)")
+			(pinfunction "2_2")
+			(pintype "unspecified+no_connect")
 			(uuid "039a8896-450a-42f7-87f3-593401c5866a")
 		)
 		(pad "3" smd rect
@@ -17048,6 +17047,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "3_3")
+			(pintype "unspecified")
 			(uuid "835392cf-2782-422a-9032-77bc6585ca11")
 		)
 		(pad "4" smd rect
@@ -17055,6 +17056,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad4)")
+			(pinfunction "4_4")
+			(pintype "unspecified+no_connect")
 			(uuid "3f5325c3-f758-44a6-a066-2c7f8a570047")
 		)
 		(pad "5" smd rect
@@ -17062,6 +17065,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad5)")
+			(pinfunction "5_5")
+			(pintype "unspecified+no_connect")
 			(uuid "3d64400e-97a3-47a6-b995-04827a0d9caf")
 		)
 		(pad "6" smd rect
@@ -17069,6 +17074,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/COAX_RX")
+			(pinfunction "6_6")
+			(pintype "unspecified")
 			(uuid "f1cd25ed-d57d-4380-83d6-f2f772cb11bb")
 		)
 		(pad "7" smd rect
@@ -17076,6 +17083,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad7)")
+			(pinfunction "7_7")
+			(pintype "unspecified+no_connect")
 			(uuid "6461c2cf-46cf-4ab0-a9c9-f816848062b6")
 		)
 		(pad "8" smd rect
@@ -17083,6 +17092,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "8_8")
+			(pintype "unspecified")
 			(uuid "ba20f1df-bceb-4424-a76c-295f9a1f3f7d")
 		)
 		(pad "9" smd rect
@@ -17090,6 +17101,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_RX_SH")
+			(pinfunction "9_9")
+			(pintype "unspecified")
 			(uuid "3fcbfdac-31ca-42e6-bf3e-cd7815dc76ef")
 		)
 		(pad "10" smd rect
@@ -17097,6 +17110,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad10)")
+			(pinfunction "10_10")
+			(pintype "unspecified+no_connect")
 			(uuid "666b572f-3f49-4a13-91c3-dc132f621b5c")
 		)
 		(pad "11" smd rect
@@ -17104,6 +17119,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_RX_HOT")
+			(pinfunction "11_11")
+			(pintype "unspecified")
 			(uuid "eb640205-c72f-47a0-9368-90f0fccfcd1a")
 		)
 		(pad "12" smd rect
@@ -17111,6 +17128,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad12)")
+			(pinfunction "12_12")
+			(pintype "unspecified+no_connect")
 			(uuid "9c181f11-f63c-43be-a67d-5e72665d5074")
 		)
 		(pad "13" smd rect
@@ -17118,6 +17137,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad13)")
+			(pinfunction "13_13")
+			(pintype "unspecified+no_connect")
 			(uuid "4eea82c2-fb73-43ca-a580-df4eb561c428")
 		)
 		(pad "14" smd rect
@@ -17125,6 +17146,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_TX_SH")
+			(pinfunction "14_14")
+			(pintype "unspecified")
 			(uuid "0a819371-61ef-4b07-be3c-ef40e8d34180")
 		)
 		(pad "15" smd rect
@@ -17132,6 +17155,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(T1-Pad15)")
+			(pinfunction "15_15")
+			(pintype "unspecified+no_connect")
 			(uuid "1f5f7f01-afaf-4c8f-9fc4-bf715a304188")
 		)
 		(pad "16" smd rect
@@ -17139,6 +17164,8 @@
 			(size 0.76 1.66)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_TX_HOT")
+			(pinfunction "16_16")
+			(pintype "unspecified")
 			(uuid "e00538e0-7631-4223-890d-11d341cc0b3e")
 		)
 		(embedded_fonts no)
@@ -17725,7 +17752,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/90098974-a439-446c-8c14-86d212863575")
+		(path "/03646c96-8e95-4c86-a536-75abed2c7c52")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -18246,7 +18273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18257,7 +18284,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "U15 VCC decoupling"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18265,18 +18292,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "456b563b-0fec-45f5-87b1-4ee58c4a3a81")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -18328,9 +18343,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/105efd68-4860-4e61-9ad0-32fc73a4b5ae")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18392,6 +18414,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3.3V")
+			(pintype "passive")
 			(uuid "6cb19557-0200-483f-962f-03cbcf6b2a51")
 		)
 		(pad "2" smd roundrect
@@ -18400,6 +18423,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "7bc21590-d197-4731-8e26-bee9a89580d1")
 		)
 		(embedded_fonts no)
@@ -18717,7 +18741,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/1e23aa8d-af54-4b7b-b349-304788505471")
+		(path "/818f4e36-36f0-4aa9-9921-f9fade241da3")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -19354,7 +19378,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/0ece15d2-aa7f-4389-86bf-11a12adc9201")
+		(path "/bb4710e8-9738-41e2-b2bd-51311e56ce00")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -19871,7 +19895,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/bd32df2b-3a14-4ad5-89c9-6227af7e2549")
+		(path "/6622088c-335f-4aa1-a3dd-be495e3f80b0")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -19994,7 +20018,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/FCC0402B103K500AT/5746982.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20005,7 +20029,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CN7 shell to GND, RF only (no DC/mains path)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20013,18 +20037,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "398c997b-90d8-43f0-a511-0b28f9b60ee7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -20076,9 +20088,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/ad66dc00-caaf-422b-9dc0-3d9dbfbc1f1e")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20140,6 +20159,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_RX_SH")
+			(pintype "passive")
 			(uuid "4c4bd4a5-e4e0-42d9-86ab-b54c96c61d37")
 		)
 		(pad "2" smd roundrect
@@ -20148,6 +20168,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "c94a3de0-52f4-471d-beaf-a336946a0dd4")
 		)
 		(embedded_fonts no)
@@ -20362,7 +20383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g3157.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20373,7 +20394,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "S/PDIF input select: S low = B1 (optical U6), S high = B2 (coax). S from U4 MP9"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20381,18 +20402,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C10426"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e113039c-18b7-49d7-9aa0-d753b80891d6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -20447,6 +20456,12 @@
 		(path "/de60e30d-136f-4ab7-afda-e514b8818fa9")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20558,6 +20573,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_COAX")
+			(pinfunction "B2_1")
+			(pintype "unspecified")
 			(uuid "1ff561cb-2d53-4ace-964f-0f08b2cea5c8")
 		)
 		(pad "2" smd rect
@@ -20565,6 +20582,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "unspecified")
 			(uuid "4d7bc3f2-b2bd-458b-9e83-81217897aacb")
 		)
 		(pad "3" smd rect
@@ -20572,6 +20591,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_OPT")
+			(pinfunction "B1_3")
+			(pintype "unspecified")
 			(uuid "d3a507cf-9e16-4b9e-b7cc-bf7f16afdbbf")
 		)
 		(pad "4" smd rect
@@ -20579,6 +20600,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_IN")
+			(pinfunction "A_4")
+			(pintype "unspecified")
 			(uuid "8886e895-ab6e-4fea-90c6-5a31e07c8e8d")
 		)
 		(pad "5" smd rect
@@ -20586,6 +20609,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3.3V")
+			(pinfunction "VCC_5")
+			(pintype "unspecified")
 			(uuid "a551f2f1-2f2a-49ef-97b3-14a3acade8a9")
 		)
 		(pad "6" smd rect
@@ -20593,6 +20618,8 @@
 			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/DSP ADAU1466/SPDIF_SEL")
+			(pinfunction "S_6")
+			(pintype "unspecified")
 			(uuid "fdcc967e-8338-46b6-90e7-2f96b8912015")
 		)
 		(embedded_fonts no)
@@ -21513,7 +21540,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/86555cc9-ccd2-43dd-beb2-a1849942c1e8")
+		(path "/57580e08-2613-4e89-a2d8-959dd65265df")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -21809,7 +21836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22775.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21820,7 +21847,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax out shunt (see R24)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21828,18 +21855,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "13c699fe-d68a-472d-a921-54d38fa2e286")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -21891,9 +21906,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/4c1bc9ea-8aa4-479f-8992-777b619ceaee")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21955,6 +21977,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_TX")
+			(pintype "passive")
 			(uuid "0b979baf-fea1-485c-bd63-5e8a953cafe5")
 		)
 		(pad "2" smd roundrect
@@ -21963,6 +21986,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "5962c66b-9d1d-4c78-94c5-3c1bd771c932")
 		)
 		(embedded_fonts no)
@@ -22004,7 +22028,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C18080.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22015,7 +22039,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax S/PDIF out (pin 1 centre, pin 2 shell; shell floats, isolated by T1)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22023,18 +22047,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C18080"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d0e70e2e-9996-4da4-891b-2e30e6280b1c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -22086,9 +22098,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/d4394412-8d67-48dc-be73-007a5b01359e")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22280,6 +22299,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/SPDIF_TX_HOT")
+			(pinfunction "In_1")
+			(pintype "passive")
 			(uuid "4a484356-451f-4adc-ab5a-a22d9e3b4b2c")
 		)
 		(pad "2" thru_hole oval
@@ -22289,6 +22310,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/SPDIF_TX_SH")
+			(pinfunction "Ext_2")
+			(pintype "passive")
 			(uuid "ae48a91f-f6ff-4439-a4c2-9c712f876452")
 		)
 		(embedded_fonts no)
@@ -22382,7 +22405,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/da7f02b2-5bd0-4bd7-8b12-44993fc4eae4")
+		(path "/95ab4b22-19be-4703-89a6-45aed02d413b")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -22555,7 +22578,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/30aad6ef-3e55-4146-886a-8f9c6659f35b")
+		(path "/ec4ea5d8-ebc0-4c3a-88e4-5c6566570708")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -23343,7 +23366,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/c93815db-3356-4912-bf20-e2208c2e6ab0")
+		(path "/3b12aa4d-4d1d-4842-8727-4a56dfcb7075")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -23960,7 +23983,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "b15102dc-4a40-4f0c-8f26-64c78081ee61")
-		(at 85.314192 38.986567 -90)
+		(at 127.064192 146.486567 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C31"
@@ -24210,7 +24233,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/FCC0402B103K500AT/5746982.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24221,7 +24244,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CN6 shell to GND, RF only (no DC/mains path)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24229,18 +24252,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "972fcb15-0399-4530-a07c-09ae20dc7c5c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -24292,9 +24303,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/d4d9405f-2801-4431-a428-5a76920f8534")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24356,6 +24374,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_TX_SH")
+			(pintype "passive")
 			(uuid "9e850fd3-57b9-4398-9a1e-2a9bf95ad92f")
 		)
 		(pad "2" smd roundrect
@@ -24364,6 +24383,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "768aa66e-f0f3-4f15-af37-abedee54f1a3")
 		)
 		(embedded_fonts no)
@@ -25124,7 +25144,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/d795217e-f908-4aec-b690-55c7c2ceab8f")
+		(path "/6f780dc8-3d20-4226-b971-9f37e34a4f56")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -26028,7 +26048,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/fa313af9-71ce-4d2a-a21f-8a2d56826f2c")
+		(path "/2c160bce-e902-4712-b8b1-05419c4072da")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -26126,7 +26146,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "c6795309-a578-4723-aa6e-ac9975f85c54")
-		(at 100.88906 39.20154 -90)
+		(at 142.63906 146.70154 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C36"
@@ -26882,7 +26902,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "c71b3628-7308-4d9d-bb63-2f09acf9f9d8")
-		(at 95.88906 39.171725 -90)
+		(at 137.63906 146.671725 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C34"
@@ -27132,7 +27152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23350.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27143,7 +27163,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax out: 240R series + 100R shunt = 71R source, 0.5 Vpp into 75R"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27151,18 +27171,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e4416603-86dc-442f-8d70-13d0d0dd82af")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -27214,9 +27222,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/2d07ee43-90ac-4cbd-bee5-18b4bff52569")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27278,6 +27293,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_TX_DRV")
+			(pintype "passive")
 			(uuid "a15d7a5f-ac71-4682-94cb-29a283ee6e7a")
 		)
 		(pad "2" smd roundrect
@@ -27286,6 +27302,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_TX")
+			(pintype "passive")
 			(uuid "d6371ae7-5482-42a9-b0d3-1d96c3d586f4")
 		)
 		(embedded_fonts no)
@@ -28757,7 +28774,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/434fc9a1-a117-48bc-bc2a-330168d88208")
+		(path "/7337422e-f691-4d25-b9a9-41656f1009ad")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -28880,7 +28897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28891,7 +28908,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "U14 VCC decoupling"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28899,18 +28916,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d23a1d30-fcff-4892-bc39-9cf3617005c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -28962,9 +28967,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/ce09ddc8-5881-45e8-8e51-0d9305a01abb")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29026,6 +29038,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3.3V")
+			(pintype "passive")
 			(uuid "1f9b69a1-1cb7-4e2d-881d-27dbe6f90061")
 		)
 		(pad "2" smd roundrect
@@ -29034,6 +29047,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "79a61595-40ab-464e-a450-e0db1399f58b")
 		)
 		(embedded_fonts no)
@@ -29127,7 +29141,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/f1c2fe6d-96c9-428d-9024-c5aa642acb20")
+		(path "/f96d972e-f759-415d-a53d-c8c64773ee2f")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -29300,7 +29314,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/300848f3-8bfa-4f52-a17b-c9d73cbe55db")
+		(path "/bc20936f-4080-4991-a3ce-a69cf6113f8f")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -29473,7 +29487,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/65dd5f1a-62c1-4c25-a100-8c9558e6cd21")
+		(path "/d4539cb7-11c6-467c-b06a-01c4629398f0")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -30952,7 +30966,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30963,7 +30977,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "S/PDIF out series R, at U4 pin 5"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30971,18 +30985,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3741387f-b89f-450b-b1f1-e7feccebcf29")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -31034,9 +31036,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/8313b466-c082-4f98-8085-ad621307f385")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31098,6 +31107,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_OUT_DSP")
+			(pintype "passive")
 			(uuid "7420af58-2dfe-41ca-b72d-325fb41814a6")
 		)
 		(pad "2" smd roundrect
@@ -31106,6 +31116,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_OUT")
+			(pintype "passive")
 			(uuid "cf44d1e3-4f21-4e17-b6bf-5858f90e0e68")
 		)
 		(embedded_fonts no)
@@ -31199,7 +31210,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/e3191655-02a2-4143-8f00-ccf7e1370d99")
+		(path "/ad256731-0bc3-41fe-ab23-39c5bea36ba4")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -31372,7 +31383,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/424a8cb5-2c3c-45e4-adfc-de336ffe1bee")
+		(path "/956f817b-fbfc-4a94-b8bc-6420a2993fb2")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -31495,7 +31506,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31506,7 +31517,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax in AC coupling: U4 SPDIFIN biases itself to IOVDD/2"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31514,18 +31525,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b1063b24-20bf-4973-8768-527be7583b2e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -31577,9 +31576,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/4b121f36-bf5e-4469-93e9-3f545bd4d184")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31641,6 +31647,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_RX")
+			(pintype "passive")
 			(uuid "4befa48c-2d60-46cb-8451-02eefba32287")
 		)
 		(pad "2" smd roundrect
@@ -31649,6 +31656,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_COAX")
+			(pintype "passive")
 			(uuid "271aaeae-140a-49c3-bb88-bbc1caa25be9")
 		)
 		(embedded_fonts no)
@@ -31764,7 +31772,7 @@
 	(footprint "easyeda2kicad:IND-SMD_L7.1-W6.6"
 		(layer "F.Cu")
 		(uuid "dc8c1481-0ddb-4832-b747-d7395d311371")
-		(at 89.954114 31.885284 180)
+		(at 131.704114 139.385284 180)
 		(property "Reference" "L6"
 			(at -3.896694 -2.751083 0)
 			(layer "F.SilkS")
@@ -32675,7 +32683,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/df54904f-4341-418f-8d85-3a2992a33f4a")
+		(path "/d039afea-6355-4900-b307-1efe09d694b8")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -33023,7 +33031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33034,7 +33042,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "SPDIF_SEL pull-down: optical selected until MP9 drives it"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33042,18 +33050,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b956f396-6926-4e06-a91f-cf62e3f531e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -33105,9 +33101,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/e2c0d167-30bd-4f67-bbfb-cf00b111b648")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33169,6 +33172,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/SPDIF_SEL")
+			(pintype "passive")
 			(uuid "67ba1c75-6559-40b1-9ee4-f41cc0da2faf")
 		)
 		(pad "2" smd roundrect
@@ -33177,6 +33181,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "91d5d111-7c30-422c-ae29-dde2d8de12cc")
 		)
 		(embedded_fonts no)
@@ -33269,7 +33274,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/e8b2ab99-4489-4194-be4c-ba6b038eb2ca")
+		(path "/3ad10084-dfe3-4b6a-89ca-f54e6e89f533")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -33367,7 +33372,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e6c90270-c616-45e8-8ac0-9a8aeac7cf1b")
-		(at 88.565925 39.257248)
+		(at 130.315925 146.757248)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C30"
@@ -33617,7 +33622,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4275.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33628,7 +33633,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax in 75R termination (T1 is 1:1)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33636,18 +33641,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "260887fe-6692-4237-b6f4-d067b5944e37")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -33699,9 +33692,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/5843f5d3-c97a-41cc-baac-05f3f349258e")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33763,6 +33763,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_RX")
+			(pintype "passive")
 			(uuid "78fe954d-9610-41b4-b7e3-f3d74e3db354")
 		)
 		(pad "2" smd roundrect
@@ -33771,6 +33772,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "9832c3f8-1629-43ec-b613-5a850b116a11")
 		)
 		(embedded_fonts no)
@@ -33789,7 +33791,7 @@
 	(footprint "easyeda2kicad:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
 		(layer "F.Cu")
 		(uuid "ea580c6b-b376-4ec4-aa9f-bd7c230dbde2")
-		(at 88.503252 36.92352 -90)
+		(at 130.253252 144.42352 -90)
 		(property "Reference" "U1"
 			(at 2.213778 -1.7 180)
 			(layer "F.SilkS")
@@ -35183,7 +35185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17296340.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35194,7 +35196,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Optical S/PDIF output (TOSLINK Tx, 25 Mbps, 2.7-5 V); pins 4/5 = shell/fixing pins to GND"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35202,18 +35204,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C17296340"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d76a1954-d028-4a55-b463-59f80e245c0c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -35268,6 +35258,12 @@
 		(path "/6ba1effb-104f-4946-85b5-2513e729a69d")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35434,6 +35430,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/SPDIF_OUT")
+			(pinfunction "Vin_1")
+			(pintype "unspecified")
 			(uuid "a8ef4b93-48bf-45bd-9eb2-93ec21135583")
 		)
 		(pad "2" thru_hole circle
@@ -35443,6 +35441,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DSP ADAU1466/OPT_TX_VCC")
+			(pinfunction "VCC_2")
+			(pintype "unspecified")
 			(uuid "95707178-a82f-4958-9888-04ccc55dcb35")
 		)
 		(pad "3" thru_hole circle
@@ -35452,6 +35452,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "unspecified")
 			(uuid "4d0e6dba-3050-4327-ade9-bb36bd341c73")
 		)
 		(pad "4" thru_hole circle
@@ -35461,6 +35463,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "NC_4")
+			(pintype "unspecified")
 			(uuid "db644a47-0ace-4a23-b249-f1408eb3bf54")
 		)
 		(pad "5" thru_hole circle
@@ -35470,6 +35474,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "NC_5")
+			(pintype "unspecified")
 			(uuid "2e72fec8-38a9-4a99-8184-a4f9a8e9c472")
 		)
 		(embedded_fonts no)
@@ -36270,7 +36276,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/733a2f66-31ae-4290-9b43-0f70e4a9dbe6")
+		(path "/8432088b-a5dc-4467-8efb-17d20bf1aa5a")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -36681,7 +36687,7 @@
 			)
 		)
 		(property ki_fp_filters "SOT?23*")
-		(path "/aa494452-1dfc-466b-a9af-16d763ca6ca3")
+		(path "/29719e53-0dfd-4313-bf5a-d15e7c540046")
 		(sheetname "/USB Audio XU316/")
 		(sheetfile "USB_Audio_XU316.kicad_sch")
 		(units
@@ -37181,7 +37187,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -37192,7 +37198,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Coax out DC block into T1"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -37200,18 +37206,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a8f4d5be-1681-42d6-850e-7c8de7965fef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -37263,9 +37257,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a3163cc6-f8ab-4ac2-b035-783aedd34eb3")
 		(sheetname "/DSP ADAU1466/")
 		(sheetfile "DSP_ADAU1466.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37327,6 +37328,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_TX")
+			(pintype "passive")
 			(uuid "f6c46dd5-7448-45b4-9684-9336ae9f267a")
 		)
 		(pad "2" smd roundrect
@@ -37335,6 +37337,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/DSP ADAU1466/COAX_TX_AC")
+			(pintype "passive")
 			(uuid "30b1cd83-d8a4-4301-bcd4-41b96ca03a41")
 		)
 		(embedded_fonts no)
@@ -37736,10 +37739,10 @@
 		(layer "Edge.Cuts")
 		(uuid "3e29458c-fcf3-45b1-a137-80ae37c7c7a7")
 	)
-	(gr_text "CN1 PWR <- CN6"
-		(at 110.5 33 0)
+	(gr_text "CN3 I2S -> CN8"
+		(at 118.15856 43.260262 0)
 		(layer "F.SilkS")
-		(uuid "58d1d84c-e786-4a78-8541-f28012a51521")
+		(uuid "6566cc7d-4f0c-41fe-bc9b-b8ac44190642")
 		(effects
 			(font
 				(size 1.2 1.2)
@@ -37747,10 +37750,10 @@
 			)
 		)
 	)
-	(gr_text "CN3 I2S -> CN8"
-		(at 118.15856 43.260262 0)
+	(gr_text "CN1 PWR <- CN6"
+		(at 152.25 140.5 0)
 		(layer "F.SilkS")
-		(uuid "6566cc7d-4f0c-41fe-bc9b-b8ac44190642")
+		(uuid "58d1d84c-e786-4a78-8541-f28012a51521")
 		(effects
 			(font
 				(size 1.2 1.2)
@@ -37770,7 +37773,7 @@
 		)
 	)
 	(gr_text "NeatAmp DSP\nV0.1 (c) 2026."
-		(at 91.5 148.5 0)
+		(at 76 136 0)
 		(layer "F.SilkS")
 		(uuid "0f737b8f-3c70-4c63-ad46-ccd54bd61d1c")
 		(effects
