@@ -89,8 +89,10 @@ The lower part now covers the main board down to its bottom edge, so it has thre
 - **MH5** (new, 2026-12-05) sits on main MH3 at (65.702, 146.277), in the new bottom-left corner. The 7 mm
   pad keeps ≈ 0.5 mm to the left and bottom edges and ≈ 0.6 mm to the SW notch.
 - Main CN7 (the DSP control connector) is now fully under the DSP board. The XH plug still fits with
-  15–20 mm standoffs, as before. U13 and CN6 on the DSP board sit above it, and their THT leads
-  stick out ≈ 3 mm below the DSP board. Check the clearance to the XH plug on the first assembly.
+  15–20 mm standoffs, as before. Check the clearance to the XH plug on the first assembly.
+- The S/PDIF panel parts U13, CN6 and CN7 sit on the **top edge** (x 69.7–101.1), between MH1 and MH2. CN6/CN7
+  are above main U6 (ESP32-S3 module, ≈ 3.2 mm tall); their THT leads stick out ≈ 3 mm below the DSP board,
+  which leaves ≈ 9 mm with 15 mm standoffs. T1 sits next to CN7 (x 104.9–112.1), above main CN9/CN10/CN5.
 - Size for JLC: 71.3 × 124.3 mm. Under the main board's D2/U8/U9/Q1/F1 there are only low SMD parts.
 
 ## Connectors
@@ -105,11 +107,12 @@ CN1–CN3 are JST XH, wired with straight cables (pin 1 → pin 1).
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×5 1.27 mm | — | XU316 JTAG (xSYS2) for the XTAG4 debugger |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
-| U13, TOSLINK transmitter | — | Optical S/PDIF out (PLT237/T10WH, C17296340), left edge |
-| CN6, RCA | — | Coax S/PDIF out (BOOMELE AV-5, C18080), left edge |
-| CN7, RCA | — | Coax S/PDIF in (BOOMELE AV-5, C18080), left edge |
+| U13, TOSLINK transmitter | — | Optical S/PDIF out (PLT237/T10WH, C17296340), top edge |
+| CN6, RCA | — | Coax S/PDIF out (BOOMELE AV-5, C18080), top edge |
+| CN7, RCA | — | Coax S/PDIF in (BOOMELE AV-5, C18080), top edge |
 
-The panel connectors U6, CN4, U13, CN6 and CN7 are all on the left edge (main board's left edge too).
+U6 and CN4 are on the left edge (main board's left edge too). The S/PDIF out/in parts U13, CN6 and CN7 are on the
+top edge (main board's top edge too), with the RCA barrels and the optical port through the panel.
 
 ⚠️ CN2 and CN3 are both 6-pin XH. On the main board CN8 pin 2 is +5V, so a swapped cable
 would put 5 V where 3.3 V is expected. That is why CN2 pin 2 and CN3 pin 2 are left
