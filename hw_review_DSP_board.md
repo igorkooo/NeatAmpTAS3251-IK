@@ -18,7 +18,8 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
   - **Board:** 4 layers, 1.6 mm, **1 oz** outer copper (main board is 2 oz), JLC rules 0.1 mm min track/space.
   - **Coordinates:** the same XY coordinates as the main board, so its MH1/MH2/MH3 sit exactly over main MH2 (corner), MH5 (mid-top) and MH6 (middle). The duplicate "MH2" references on the main board were renamed MH5/MH6.
   - **4 standoffs (2026-11-27):** a 4th hole was added for stability, DSP **MH4 = main MH7 at (65.6, 92.5)** (bottom-left; placed at 65.5 in KiCad, moved 0.1 mm right so the 7 mm pad keeps the 0.3 mm edge clearance on both boards). MH6 / DSP MH3 moved from x 86 to **(103, 92.5)** for a wider base. DSP CN2 moved from x 72 to **80** to clear MH4. Top-left corner rounded with R 4.572 mm, same as the main board (also on the main board's Dwgs.User outline).
-  - **Outline (L-shape):** **71.3 × 71.0 mm** (enlarged 2026-11-26 to meet JLC Standard PCBA ≥ 70 × 70 mm). Top band x 61.7–133.0, y 26.0–44.8 (1 mm above the heatsink); lower part x 61.7–111.4, y 44.8–97.0 (2 mm left of the heatsink, ~1 mm above C4, the 18 mm 2200 µF can). MH6 moved to (86, 92.5). The edge overlaps the top ~6 mm of CN7 (the XH plug still fits underneath with 15–20 mm standoffs).
+  - **Outline extended (2026-12-05):** the lower part (x 61.7–111.4) now runs down to the main board's bottom edge (y 150.4): **71.3 × 124.3 mm**, bottom-left corner R 4.572 mm, **5th standoff MH5 = main MH3 (65.702, 146.277)**. Cut-outs: Ø 20 mm hole for C4 (18 × 40 mm can), notch to the left edge for SW1/SW2, notch to the bottom edge for the CN1 screw terminal. Main-board Dwgs.User outline updated. → [README](KiCADv10/DSP_Board/README.md#outline-cut-outs)
+  - **Outline (L-shape, before 2026-12-05):** **71.3 × 71.0 mm** (enlarged 2026-11-26 to meet JLC Standard PCBA ≥ 70 × 70 mm). Top band x 61.7–133.0, y 26.0–44.8 (1 mm above the heatsink); lower part x 61.7–111.4, y 44.8–97.0 (2 mm left of the heatsink, ~1 mm above C4, the 18 mm 2200 µF can). MH6 moved to (86, 92.5). The edge overlaps the top ~6 mm of CN7 (the XH plug still fits underneath with 15–20 mm standoffs).
   - **Connectors:** CN1 power (to amp CN6), CN2 control (to amp CN7), CN3 I²S (to amp CN8), wired with straight XH cables, pin 1 to pin 1. CN3 pin 2 (amp +5V) is not connected (A26).
   - **On the main board:** the DSP outline is drawn on Dwgs.User for placement checks.
   - **Schematic parts placed, not wired yet (2026-11-27):** U1 AP63203WU-7 3.3 V (C780769), U2 AP63201WU-7 1.2 V for ADAU1466 DVDD (C2071044), U3 AP63201WU-7 0.9 V for XU316 VDD (C2071044), U4 ADAU1466WBCPZ300RL (C654414, LFCSP-72), U5 XU316-1024-QF60B-C24 (C6617472, QFN-60), CN4 USB-C TYPE-C-31-M-12 (C165948, same part and hand-edited footprint as amp CN14) for XU316 USB. Sheet is A3. Still to add: 1.8 V LDO, inductors, FB dividers, caps, crystals, wiring.
@@ -28,7 +29,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d2"></a>
 
-- [ ] D2. **Own regulators from +5V_IN (was A24, DSP side):** AP63203 (3.3 V), 2 × AP63201 (1.2 V, 0.9 V), LDO (1.8 V), sequenced through EN. Parts U1–U3 placed (2026-11-27); 1.8 V LDO done ([D4](#d4)). Design: [power architecture](#power-architecture).
+- [ ] D2. **Own regulators from +VIN (5–13.2 V; was +5V_IN, from main +13.2V since 2026-12-05; was A24, DSP side):** AP63203 (3.3 V), 2 × AP63201 (1.2 V, 0.9 V), LDO (1.8 V), sequenced through EN. Parts U1–U3 placed (2026-11-27); 1.8 V LDO done ([D4](#d4)). Design: [power architecture](#power-architecture).
   - [x] **Schematic done 2026-12-02** (Power DC sheet, now A3): L6–L8 **SLO0630H6R8MTT 6.8 µH shielded (C207841, = amp L5)**; FB U2 49.9 k/100 k → 1.199 V, U3 12.4 k/100 k → 0.899 V, Cff 100 pF; EN U2/U3 from 3.3V via 10 k/10 k (on at ≈ 2.36 V); U1 EN = VIN; BST 100 nF; per buck 10 µF + 100 nF at VIN; out 4 × 10 µF (3.3V, +1V2) / 6 × 10 µF (+0V9) + 100 nF; C58 47 µF bulk at CN1; outputs labelled `+1V2` / `+0V9`. **No new LCSC part.** Netlist checked, Power DC ERC: only pin-type warnings of the easyeda2kicad AP63201 symbol and `+1V2` not driven (no PWR_FLAG, same as 3.3V). → [README](KiCADv10/DSP_Board/README.md#buck-converters-u1u3-2026-12-02)
   - [ ] PCB: Update PCB from Schematic (C30–C58, L6–L8, R7–R14), place per the README layout rules. `+1V2` still has no load until ADAU1466 DVDD is wired (D5).
 
@@ -75,13 +76,22 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d8"></a>
 
-- [ ] D8. **Standalone power from USB-C (2026-12-01):** the board must also work alone as a USB-C → I²S converter, powered from CN4. VBUS: 100 nF → PTC (≈ 0.5 A hold) → 5 V TVS → ferrite → `USB_5V` → JP1 → power mux (e.g. TPS2116, NeatAmp input preferred, slew-limited) or Schottky OR → `+5V_SYS` feeds U1–U3 (rename from `+5V_IN`). NeatAmp 5 V must never back-feed VBUS; keep bulk caps behind the mux slew control (USB ≈ 10 µF limit). Budget ≈ 0.4 A at 5 V → USB 2.0 port OK with little margin, `bMaxPower` 500 mA. → [README](KiCADv10/DSP_Board/README.md#standalone-operation-powered-from-usb-c)
+- [ ] D8. **Standalone power from USB-C (2026-12-01):** the board must also work alone as a USB-C → I²S converter, powered from CN4. VBUS: 100 nF → PTC (≈ 0.5 A hold) → 5 V TVS → ferrite → `USB_5V` → JP1 → slew-controlled load switch (e.g. TPS22918) → **Schottky OR** (SS34 on each input) → `+VIN_SYS` feeds U1–U3 (rename from `+VIN`). **Changed 2026-12-05:** with the NeatAmp input now 13.2 V the TPS2116 mux (≤ 5.5 V) is out; the diode OR is enough because 13.2 V always wins, D_B blocks back-feed into VBUS and D_A blocks USB → main +13.2V. Keep C58 and the buck input caps behind the load switch (USB ≈ 10 µF limit). Budget ≈ 0.4 A at 5 V → USB 2.0 port OK with little margin, `bMaxPower` 500 mA. → [README](KiCADv10/DSP_Board/README.md#standalone-operation-powered-from-usb-c)
 
 <a id="d9"></a>
 
 - [ ] D9. **USB ground loop (2026-12-01):** on NeatAmp the PC ground (USB) and the amp ground (earthed PSU) meet on this board. **Decision proposal: isolate the USB with a TI ISOUSB211** (USB 2.0 isolator incl. High Speed 480 Mbps; side 1 from VBUS, side 2 from 3.3V, no isolated DC/DC needed) and keep CN1/CN2/CN3 non-isolated. Rejected alternative: isolating I²S/I²C/power to the amp (isolated 2 W DC/DC + 3 isolators, isolator jitter on the TAS3251 MCLK/BCLK, DC/DC noise across the barrier). `GND_USB` island for CN4/ESD/CC/VBUS/isolator side 1 with ≥ 2 mm gap; JP2 joins GND_USB to GND for standalone mode (with JP1). Optional Y-cap across the barrier for EMC. → [README](KiCADv10/DSP_Board/README.md#ground-loop-and-galvanic-isolation)
   - [x] Decision taken: U10 **ISOUSB211DPR (C5772877)** added to the USB sheet as datasheet Fig. 8-6 (internal LDOs), with C13–C28 decoupling, EQ pins to ground, CDPENZ high. CN4 D+/D− → `USB_C_DP/DM` → U10 → `USB_DP/DM` → U5 pins 29/28; CN4 GND → `GND_USB` (new `NeatAmp:PWR_GND_USB` symbol); U10 V1OK → `VBUS_DET` → U5 X0D11 pin 7 (VBUS detection, no divider). Netlist checked (2026-12-01).
   - [ ] Still open: CN4 VBUS → PTC → TVS → ferrite → `USB_5V`, CC 5.1 kΩ ×2, ESD on `USB_C_DP/DM`, CN4 shield, JP1/JP2; U10 thermal (≈ 0.96 W worst case) and creepage in layout.
+
+<a id="d10"></a>
+
+- [ ] D10. **S/PDIF in/out, optical + coax (2026-12-05):** on the DSP ADAU1466 sheet. Out: U4 SPDIFOUT → R15 → U11 PLT237/T10WH (C17296340) and U12 SN74LVC1G34 (C840096) → R16/R17 240/100 Ω (71 Ω, 0.5 Vpp into 75 Ω) → C61 → T1 TX → CN6 RCA. In: CN7 RCA → T1 RX → R18 75 Ω → C64 → U13 SN74LVC1G3157 (C10426) B2; U6 optical → B1; U13 A → U4 SPDIFIN; select = U4 MP7 (`SPDIF_SEL`, R19 pull-down = optical). T1 Pulse H1102NLT (C18584), 1.5 kVrms, isolates both RCA shells (C62/C63 10 nF to GND for RF only). Footprints placed on the left edge (U11, CN6, CN7 under MH4) with the rest roughly placed; DRC: no new errors. ADAU1466 limits (18–192 kHz S/PDIF, BCLK ≤ 24.576 MHz) in the [README](KiCADv10/DSP_Board/README.md#adau1466-audio-io-limits).
+  - [x] PCB updated from the schematic (F8) and checked 2026-12-05: 115 symbols ↔ footprints, values, footprint links and all pad nets match; DRC has no new errors (silk warnings only at the edge connectors). Note: `kicad-cli pcb drc --schematic-parity` reports every footprint as "extra" with this multi-top-level-sheet project. That's a CLI limitation, so check parity in the GUI.
+  - [ ] Firmware: set SPDIF_TX_PIN (0xF798) bit 4 = 1 (SPDIFOUT pull-down) so U11/U12 never see a mid-rail input.
+  - [ ] Layout: route the S/PDIF nets short over GND; keep GND copper off T1's cable side and the RCA shells (except C62/C63).
+  - [ ] Bench: coax out 0.5 Vpp ± 20 % into 75 Ω; coax in locks from 0.2 Vpp; optical and coax at 44.1/48/96/192 kHz; MP7 switching; no hum with a coax cable to an earthed device.
+  - [ ] Optional: 100 nF between U13 A and SPDIFIN (datasheet asks for AC coupling; the optical path is DC-coupled today).
 
 ---
 
@@ -110,7 +120,7 @@ Supply data used for the power budget (main review [P2-10](hw_review_2026-11-06.
 ## Power architecture (A24, proposal 2026-11-25)
 
 
-For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board's **5V_PVDD (≈ 5.0 V) through CN6** (main review, [CN6](hw_review_2026-11-06.md#p2-10)). The original idea was +5V through U11 pin 2.
+For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board through CN6: **+13.2V since 2026-12-05** (before: 5V_PVDD ≈ 5.0 V; see [DSP README → input voltage](KiCADv10/DSP_Board/README.md#input-voltage-5132-v)) (main review, [CN6](hw_review_2026-11-06.md#p2-10)). The original idea was +5V through U11 pin 2. The budget figures below were made for a 5 V input; the board's power is the same, so at 13.2 V the input currents are ≈ 2.6× lower.
 
 **Principle:** one buck per high-current rail, **each fed directly from the 4.6 V input**. Don't make 3.3 V first and then the cores linearly from it (that just moves the U4 problem onto the DSP board). Never connect two buck outputs to the same rail: these converters don't share current. Several bucks on the same *input* line is fine; give each its own 10 µF input cap.
 

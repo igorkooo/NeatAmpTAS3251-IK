@@ -77,3 +77,9 @@ easyeda2kicad --full --lcsc_id=C6617472 --output libs/easyeda2kicad --overwrite 
 easyeda2kicad --full --lcsc_id=C17427482 --output libs/easyeda2kicad --overwrite || echo 'FAILED C17427482'
 easyeda2kicad --full --lcsc_id=C83420 --output libs/easyeda2kicad --overwrite || echo 'FAILED C83420'
 easyeda2kicad --full --lcsc_id=C5772877 --output libs/easyeda2kicad --overwrite || echo 'FAILED C5772877'
+# DSP board S/PDIF in/out (2026-12-05). RCA CN6/CN7 = BOOMELE AV-5 (C18080): its EasyEDA symbol is
+# broken, so it uses Connector:Conn_Coaxial + NeatAmp_custom:RCA_AV-5_Pin1Center (pads renumbered).
+easyeda2kicad --full --lcsc_id=C17296340 --output libs/easyeda2kicad --overwrite || echo 'FAILED C17296340'
+easyeda2kicad --full --lcsc_id=C18584 --output libs/easyeda2kicad --overwrite || echo 'FAILED C18584'
+easyeda2kicad --full --lcsc_id=C10426 --output libs/easyeda2kicad --overwrite || echo 'FAILED C10426'
+easyeda2kicad --full --lcsc_id=C840096 --output libs/easyeda2kicad --overwrite || echo 'FAILED C840096'

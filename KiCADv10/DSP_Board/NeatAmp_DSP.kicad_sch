@@ -2653,7 +2653,7 @@
 		)
 		(uuid "510da527-1e62-4252-9290-ef4da20b5809")
 	)
-	(text "SHEETS\n1  NeatAmp_DSP       - this overview\n2  DSP ADAU1466      - U4 ADAU1466, U6 optical S/PDIF input, CN2 control (amp CN7), CN3 I2S (amp CN8)\n3  Power DC          - CN1 power in (amp CN6), U1 3.3 V, U2 +1V2, U3 +0V9 bucks, U8 +1V8 LDO\n4  USB Audio XU316   - U5 XU316, CN4 USB-C, U7 QSPI flash, Y1 24 MHz, CN5 JTAG, U9 reset"
+	(text "SHEETS\n1  NeatAmp_DSP       - this overview\n2  DSP ADAU1466      - U4 ADAU1466, S/PDIF in (U6 optical, CN7 coax) and out (U11 optical, CN6 coax), CN2 control (amp CN7), CN3 I2S (amp CN8)\n3  Power DC          - CN1 power in (amp CN6), U1 3.3 V, U2 +1V2, U3 +0V9 bucks, U8 +1V8 LDO\n4  USB Audio XU316   - U5 XU316, CN4 USB-C, U7 QSPI flash, Y1 24 MHz, CN5 JTAG, U9 reset"
 		(exclude_from_sim no)
 		(at 25.4 63.5 0)
 		(effects
@@ -2675,7 +2675,7 @@
 		)
 		(uuid "5ca18ee1-ae74-4364-9c4f-bf0239462f75")
 	)
-	(text "POWER RAILS (global power symbols, shared by all sheets)\n+5V_IN (CN1, from amp CN6 5V_PVDD, max ~0.8 A) -> U1 -> 3.3V -> U8 -> +1V8\n+5V_IN -> U2 -> +1V2 (ADAU1466 DVDD)     +5V_IN -> U3 -> +0V9 (XU316 VDD)\nSequencing via EN: 3.3 V first, then +1V2 / +0V9 (XU316 reset held by U9 until +0V9 is valid)."
+	(text "POWER RAILS (global power symbols, shared by all sheets)\n+VIN 5-13.2 V (CN1, from amp CN6 +13.2V, max ~0.25 A) -> U1 -> 3.3V -> U8 -> +1V8\n+VIN -> U2 -> +1V2 (ADAU1466 DVDD)     +VIN -> U3 -> +0V9 (XU316 VDD)\nSequencing via EN: 3.3 V first, then +1V2 / +0V9 (XU316 reset held by U9 until +0V9 is valid)."
 		(exclude_from_sim no)
 		(at 25.4 127 0)
 		(effects

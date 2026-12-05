@@ -5,7 +5,9 @@ A small 4-layer board stacked on the NeatAmp V1.3 main board. It carries:
 - **ADAU1466** (Analog Devices SigmaDSP): EQ, crossover, volume, ASRC, S/PDIF receiver.
 - **XU316-1024-QF60B** (XMOS xcore.ai): a **USB-C → I²S bridge** (USB Audio Class 2.0 device, no DAC on this
   board). It sends I²S to the ADAU1466.
-- An **optical S/PDIF input** (PLR237/T10BK) into the ADAU1466.
+- **S/PDIF in and out, each optical and coax** ([details](#spdif-input-and-output)): in = U6 PLR237/T10BK
+  optical or CN7 RCA coax (selected by U13), out = U11 PLT237/T10WH optical and CN6 RCA coax. Both coax
+  jacks are isolated by a pulse transformer (T1).
 
 The ADAU1466 then sends I²S to the TAS3251 on the main board through CN3 → main CN8.
 
@@ -31,7 +33,10 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 - [Signal flow](#signal-flow)
 - [Board](#board)
 - [Connectors](#connectors)
+- [S/PDIF input and output](#spdif-input-and-output)
+  - [ADAU1466 audio I/O limits](#adau1466-audio-io-limits)
 - [Power](#power)
+  - [Input voltage 5–13.2 V](#input-voltage-5132-v)
   - [XU316 1.8 V rail and reset](#xu316-18-v-rail-and-reset)
 - [XU316 overview](#xu316-overview)
 - [XU316 boot flash, crystal and JTAG](#xu316-boot-flash-crystal-and-jtag)
@@ -50,7 +55,9 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 ```text
 PC / phone ── USB-C (CN4) ──→ XU316 (USB Audio 2.0) ── I²S/TDM ──┐
                                                                  ├─→ ADAU1466 DSP ── I²S ── CN3 ──→ main CN8 ──→ TAS3251
-Optical S/PDIF (U6 PLR237) ───────────── SPDIF_IN ───────────────┘
+Optical S/PDIF (U6 PLR237) ──┐                                   │        │
+                             ├─ U13 select ── SPDIF_IN ──────────┘        └─ SPDIFOUT ─┬─→ U11 PLT237 optical out
+Coax RCA CN7 ── T1 ── 75 Ω ──┘   (MP7)                                                 └─→ U12 ── T1 ── CN6 coax RCA out
 ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ ADAU1466 (and later XU316 control)
 ```
 
@@ -60,35 +67,138 @@ ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ 
 |---|---|
 | Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), four top-level sheets feeding one PCB: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch`, `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch`. Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET is a global label |
 | Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper, JLC rules 0.1 mm min track/space |
-| Outline | L-shape, 71.3 × 71.0 mm (≥ 70 × 70 mm for JLC Standard PCBA), top-left corner R 4.572 mm |
-| Mounting | 4 × M3 standoffs (15–20 mm) at main-board MH2/MH5/MH6/MH7. Same XY coordinates as `NeatAmp.kicad_pcb` |
+| Outline | 71.3 × 124.3 mm (2026-12-05): top band x 61.7–133.0 / y 26.0–44.8, lower part x 61.7–111.4 down to the main board's bottom edge (y 150.4). Top-left and bottom-left corners R 4.572 mm, same as the main board. Cut-outs for main-board parts that must stay reachable or that are too tall, see [Outline cut-outs](#outline-cut-outs) |
+| Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb` |
 | Assembly | Top side only. The bottom faces the main board, so no parts there |
 
 The DSP outline is drawn on the main board's Dwgs.User layer for placement checks.
 
+### Outline cut-outs
+
+The lower part now covers the main board down to its bottom edge, so it has three openings
+(main-board coordinates, the DSP board uses the same XY):
+
+| Cut-out | Main-board part | Size | Why |
+|---|---|---|---|
+| Round hole Ø 20 mm, centre (86.225, 107.059) | C4, 2200 µF / 63 V, Ø 18 × 40 mm | 1 mm radial clearance | The can is taller than the 15–20 mm standoffs, it passes through the DSP board |
+| Notch open to the left edge, x 61.7–74.0, y 127.8–142.2 | SW1 reset, SW2 user button (PTS645) | 12.3 × 14.4 mm | Buttons stay reachable with the DSP board fitted |
+| Notch open to the bottom edge, x 77.0–89.4, y 137.5–150.4 | CN1 power screw terminal (MKDS3, 36 V in) | 12.4 × 12.9 mm | Screwdriver and wire access to CN1 |
+
+- **MH5** (new, 2026-12-05) sits on main MH3 at (65.702, 146.277), in the new bottom-left corner. The 7 mm
+  pad keeps ≈ 0.5 mm to the left and bottom edges and ≈ 0.6 mm to the SW notch.
+- Main CN7 (the DSP control connector) is now fully under the DSP board. The XH plug still fits with
+  15–20 mm standoffs, as before. U11, CN6 and CN7 on the DSP board sit above it, and their THT leads
+  stick out ≈ 3 mm below the DSP board. Check the clearance to the XH plug on the first assembly.
+- Size for JLC: 71.3 × 124.3 mm. Under the main board's D2/U8/U9/Q1/F1 there are only low SMD parts.
+
 ## Connectors
 
-All JST XH, wired with straight cables (pin 1 → pin 1).
+CN1–CN3 are JST XH, wired with straight cables (pin 1 → pin 1).
 
 | DSP | Main board | Pins |
 |---|---|---|
-| CN1, XH 4-pin | CN6 | 1–2 +5V_IN (main 5V_PVDD, ≈ 5.0 V, up to ~0.8 A), 3–4 GND |
+| CN1, XH 4-pin | CN6 | 1–2 +VIN (main **+13.2V**, ≈ 0.15 A typ / 0.25 A max), 3–4 GND. The board accepts 5–13.2 V ([why 13.2 V](#input-voltage-5132-v)) |
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
 | CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251) |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×5 1.27 mm | — | XU316 JTAG (xSYS2) for the XTAG4 debugger |
+| U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
+| U11, TOSLINK transmitter | — | Optical S/PDIF out (PLT237/T10WH, C17296340), left edge |
+| CN6, RCA | — | Coax S/PDIF out (BOOMELE AV-5, C18080), left edge |
+| CN7, RCA | — | Coax S/PDIF in (BOOMELE AV-5, C18080), left edge |
+
+The panel connectors U6, CN4, U11, CN6 and CN7 are all on the left edge (main board's left edge too).
 
 ⚠️ CN2 and CN3 are both 6-pin XH. On the main board CN8 pin 2 is +5V, so a swapped cable
 would put 5 V where 3.3 V is expected. That is why CN2 pin 2 and CN3 pin 2 are left
 unconnected on this board (review A26). Label the cables anyway.
 
 **Back-powering:** while the main board's PVDD is off, this board is unpowered (CN1 comes
-from 5V_PVDD). The ESP32 firmware must then keep I²S, DSP_RESET and DSP_SELFBOOT low or
+from main +13.2V). The ESP32 firmware must then keep I²S, DSP_RESET and DSP_SELFBOOT low or
 high-Z, or it feeds the chips through their I/O protection diodes.
+
+## S/PDIF input and output
+
+Added 2026-12-05 on the **DSP ADAU1466** sheet (lower half). The ADAU1466 has one S/PDIF receiver
+(SPDIFIN, pin 4) and one transmitter (SPDIFOUT, pin 5). Each gets an optical and a coax connector.
+
+```text
+OUT:  U4 SPDIFOUT ─ R15 22 Ω ─┬─→ U11 PLT237/T10WH (optical, TOSLINK)
+                              └─→ U12 74LVC1G34 ─ R16 240 Ω ─┬─ C61 100 nF ─ T1 1-3 ║ 16-14 ─ CN6 RCA
+                                                  R17 100 Ω ─┘ (to GND)
+IN:   CN7 RCA ─ T1 11-9 ║ 6-8 ─ R18 75 Ω (to GND) ─ C64 100 nF ─ U13 B2 ┐
+      U6 PLR237/T10BK (optical) ──────────────────────────────── U13 B1 ┴─ U13 A ─→ U4 SPDIFIN
+      U13 S = SPDIF_SEL = U4 MP7, R19 10 kΩ pull-down: low = optical, high = coax
+```
+
+| Ref | Part | LCSC | Function |
+|---|---|---|---|
+| U11 | Everlight **PLT237/T10WH**, TOSLINK transmitter, 25 Mb/s NRZ, 2.7–5 V | C17296340 | Optical out. Pins 4/5 (shell/fixing) to GND |
+| L9, C59 | 47 µH (as L1) + 100 nF | C83420, C307331 | U11 VCC filter, C59 right at the module pins (same as U6 L1/C1) |
+| R15 | 22 Ω 0402 | C25092 | Series R at U4 pin 5, damps the edge into U11 and U12 |
+| U12 | TI **SN74LVC1G34DBVR** buffer, SOT-23-5 | C840096 | Drives the coax network (≈ 7 mA), so SPDIFOUT only sees two CMOS inputs |
+| R16 / R17 | 240 Ω / 100 Ω 1 % 0603 | C23350 / C22775 | Source R = 240 ‖ 100 = **71 Ω** (75 Ω ± 5 %), 3.3 V × 100/340 = 0.97 V open → **0.50 Vpp into 75 Ω** (IEC 60958-3: 0.5 V ± 20 %) |
+| C61 | 100 nF 0402 | C307331 | DC block, so no DC flows through the transformer |
+| T1 | Pulse **H1102NLT**, 1:1 10/100BASE-T magnetics, 1.5 kVrms, SOIC-16 | C18584 | TX channel (1-2-3 ↔ 16-15-14) = coax out, RX channel (6-7-8 ↔ 11-10-9) = coax in. Centre taps open |
+| CN6 / CN7 | BOOMELE **AV-5** RCA jack, right angle, THT | C18080 | Coax out / in. Footprint `NeatAmp_custom:RCA_AV-5_Pin1Center` (pad 1 = centre pin, pad 2 = shell) |
+| C62 / C63 | 10 nF 0402 | C5137480 | RCA shell to GND, for RF only |
+| R18 | 75 Ω 1 % 0603 | C4275 | Coax in termination (T1 is 1:1, so 75 Ω on either side) |
+| C64 | 100 nF 0402 | C307331 | AC coupling into U13 / SPDIFIN |
+| U13 | TI **SN74LVC1G3157DBVR** SPDT analog switch, SOT-23-6 | C10426 | Selects optical (B1) or coax (B2) for the single S/PDIF receiver |
+| R19, C60, C65 | 10 kΩ, 100 nF, 100 nF | C25804, C307331 | SPDIF_SEL pull-down, U12 / U13 decoupling |
+
+How it works:
+
+- **Coax in needs no slicer.** SPDIFIN is a comparator centred at IOVDD/2 (self-biased) that needs only
+  **≥ 200 mVpp** with an AC coupling cap (datasheet p. 74). C64 does the coupling and level shift, so the
+  0.5 Vpp coax signal goes through U13 straight into the pin.
+- **Optical in stays DC-coupled** through U13 (U6 swings 0–3.3 V around the IOVDD/2 threshold), as before.
+  The datasheet asks for an AC coupling cap on SPDIFIN in general: if the optical input misbehaves, add
+  100 nF between U13 A and U4 pin 4 (it then serves both inputs).
+- **Selection:** `SPDIF_SEL` comes from U4 **MP7** (set as GPIO output in SigmaStudio, or written over I²C by
+  the ESP32). R19 keeps it low, so the optical input works out of reset and while the DSP is unprogrammed.
+- **Ground loop:** both RCA shells are only connected to T1's cable-side windings. They float with respect
+  to the board GND (T1 1.5 kVrms) except through C62/C63 (10 nF, RF only). So a coax cable to another
+  device closes **no DC or mains-frequency loop**, the same as TOSLINK. The H1102NLT is LAN magnetics
+  (350 µH OCL, built-in common-mode chokes). At 75 Ω its low-frequency corner is ≈ 34 kHz, far below
+  S/PDIF's ≥ 1.4 MHz content. No dedicated S/PDIF transformer (Murata DA101C etc.) was stocked at LCSC.
+- **Power and heat:** the additions draw ≈ 50 mW from 3.3V (≈ 15 mA): U11 ≈ 10 mA (≈ 33 mW), and the coax
+  driver ≈ 16 mW, mostly in R16/R17. They see a 340 Ω DC path while U12 is high, which is 50 % of the time
+  with S/PDIF. R18 dissipates ≈ 1 mW of the incoming signal; U12 and U13 dissipate < 2 mW. That is ≈ 2–3 % of
+  the board's ≈ 2 W, so it causes no noticeable heating. R16 (≈ 11 mW) uses about 11 % of an 0603's rating.
+- **Idle state of SPDIFOUT:** with the transmitter disabled (SPDIF_TX_EN = 0) the ADAU1466 still sends
+  zero data, so U11/U12 keep toggling. The pin is "internally biased to IOVDD/2" when unused. To avoid a
+  mid-rail level on U11/U12's inputs, set **SPDIF_TX_PIN (0xF798) bit 4 SPDIF_TX_PULL = 1** (internal
+  pull-down) in the DSP program. To save the ≈ 50 mW when S/PDIF out isn't needed, power the transmitter
+  down (POWER_ENABLE1 0xF051 bit 2 = 0) with the pull-down on.
+- **Layout:** keep U4 pin 5 → R15 → U11/U12 short. Route COAX_TX / COAX_RX and the RCA nets as 75 Ω-ish short
+  traces over GND. Keep GND copper away from the cable side of T1 (pins 9–16) and the RCA shells,
+  except at C62/C63.
+
+### ADAU1466 audio I/O limits
+
+From `Datasheets/adau1462-1466.pdf` (Rev. C):
+
+| Interface | Limit |
+|---|---|
+| S/PDIF transmitter / receiver | **18–192 kHz**, 2 channels, 16/20/24-bit words. Consumer format (IEC 60958-3), **not AES3** (Table 10, p. 74) |
+| S/PDIF receiver input | Comparator at IOVDD/2, ≥ 200 mVpp, AC coupled; jitter tolerance 0.25 UI p-p above 8 kHz |
+| Serial ports (I²S/TDM) | 4 in + 4 out, up to **48 channels of 32-bit I/O at up to 192 kHz**; fS 6–192 kHz, **BCLK ≤ 24.576 MHz** (Table 8). E.g. TDM4 at 192 kHz, TDM8 at 96 kHz, TDM16 at 48 kHz (32-bit slots) |
+| ASRCs | 8 stereo (16 channels), ratio 1:8 to 7.75:1, 139 dB dynamic range |
+| DSP core | 294.912 MHz, 6144 instructions per sample at 48 kHz (1536 at 192 kHz) |
+
+- **Highest S/PDIF rate is 192 kHz / 24 bit stereo.** On the wire that is 12.288 Mb/s, biphase-mark coded
+  to 24.576 Mbaud (shortest pulse 40.7 ns).
+- **The optical parts set the practical limit:** U6 and U11 are rated **25 Mb/s NRZ**, so 192 kHz is
+  inside the spec but with almost no margin (U6 pulse-width distortion ±25 ns). 96 kHz has 2× margin.
+  For reliable 192 kHz between boxes, use the coax link.
+- **Multichannel:** S/PDIF carries 2 channels of PCM, or compressed Dolby Digital / DTS 5.1 (IEC 61937)
+  as data. The ADAU1466 can't decode Dolby/DTS, so it could only pass such a stream through (S/PDIF Rx → Tx
+  with SPDIFTX_INPUT, no processing). For multichannel PCM between two ADAU1466 boards use TDM, not S/PDIF.
 
 ## Power
 
-All rails are made on this board from +5V_IN ([D2](../../hw_review_DSP_board.md#d2), [power architecture](../../hw_review_DSP_board.md#power-architecture)).
+All rails are made on this board from **+VIN, 5–13.2 V** (CN1; [D2](../../hw_review_DSP_board.md#d2), [power architecture](../../hw_review_DSP_board.md#power-architecture)).
 
 | Rail | Regulator | Loads | Load (typ / max) |
 |---|---|---|---|
@@ -105,6 +215,37 @@ All rails are made on this board from +5V_IN ([D2](../../hw_review_DSP_board.md#
 - **0.9 V accuracy:** XU316 VDD must stay within 0.855–0.945 V (abs. max 1.05 V). Check the
   load-step dip on the first board.
 - **Input:** C58 47 µF bulk at CN1, plus 10 µF + 100 nF at each buck's VIN. The bucks' 4 ms soft-start limits inrush.
+
+### Input voltage 5–13.2 V
+
+Changed 2026-12-05: on NeatAmp the board is fed from the main board's **+13.2V** (U1 LMQ66430 output,
+tapped before the L3 ferrite that feeds the GVDD LDO). Before, it was fed from 5V_PVDD (U3). Standalone it runs from
+USB 5 V ([standalone](#standalone-operation-powered-from-usb-c)). No DSP-board part had to change:
+
+| Check | 5 V in | 13.2 V in |
+|---|---|---|
+| AP63203 / AP63201 input range 3.8–32 V | ✓ | ✓ |
+| Input caps C30/C31, C38/C39, C47/C48, C58: 50 V | ✓ | ✓ |
+| U1 EN tied to VIN (abs. max VIN + 0.3 V) | ✓ | ✓ |
+| 0.9 V buck on-time at 500 kHz: 0.9/VIN × 2 µs | 360 ns | 136 ns, **t_ON(min) = 80 ns** (AP63201 datasheet): ✓ 1.7× margin |
+| Inductor ripple, 6.8 µH: 3.3 V (1.1 MHz) / 1.2 V / 0.9 V (500 kHz) | 0.15 / 0.27 / 0.22 A | 0.33 / 0.32 / 0.25 A, all far below the 4.5 A Isat |
+| CN1 current (≈ 2.0 W typ / 3.3 W max in) | 0.4 / 0.65 A | **0.15 / 0.25 A** |
+
+Effect on the main board (both bucks are 3 A LMQ66430s from 35 V):
+
+| Main rail | DSP on 5V_PVDD (before) | DSP on +13.2V (now) |
+|---|---|---|
+| U3 5 V (ESP32 via U4, DAC_DVDD, +3.3VA DAC analog LDO, LEDs) | ≈ 0.9–1.2 A | ≈ 0.5 A |
+| U1 13.2 V (TAS3251 GVDD + VDD ≈ 90 mA via the TPS7A4701 LDO) | ≈ 0.1 A | ≈ 0.25–0.35 A |
+
+- **Main gain: noise, not efficiency.** The DSP's load steps (XU316 core up to 1 A at 0.9 V, ADAU1466
+  program changes) no longer disturb the rail that feeds the ESP32 and the DAC's digital and analog LDO
+  supplies. On 13.2 V they only reach the GVDD LDO, behind the L3 ferrite and the TPS7A4701 (a quiet,
+  high-PSRR LDO). Gate drive is far less sensitive than the DAC supplies.
+- **Heat stays about the same:** 35 → 13.2 V on U1 is more efficient than 35 → 5 V on U3 (which runs at its
+  minimum on-time). The DSP's own bucks lose a little more from 13.2 V (≈ +0.2 W on this board). The total is
+  within about ±0.1 W, but ≈ 0.3 W moves from main U3 to U1 and this board.
+- U3 and U1 both get headroom. The cable carries 2.6× less current, so XH contact and cable drop no longer matter.
 
 ### Buck converters U1–U3 (2026-12-02)
 
@@ -124,9 +265,9 @@ All on the **Power DC** sheet (now A3: U1 and U2 in the top row, U3 in the secon
 | R13 / R14 | 12.4 kΩ / 100 kΩ 1 % 0603 | C22865 / C25803 | U3 FB: 0.8 × (1 + 12.4/100) = **0.899 V** |
 | C46, C57 | 100 pF C0G 0402 | C1546 | Feed-forward across R9 / R13 (EVM table: 100 pF) |
 | R7/R8, R11/R12 | 10 kΩ / 10 kΩ 1 % 0603 | C25804 | U2 / U3 EN from 3.3V: on at 3.3V ≈ 2.36 V (EN 1.18 V rising), off at ≈ 2.2 V |
-| C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | +5V_IN bulk at CN1 (same part as amp C5/C24/C40) |
+| C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | +VIN bulk at CN1 (same part as amp C5/C24/C40) |
 
-- **U1** (AP63203, fixed 3.3 V): FB pin to 3.3V, EN tied to VIN, so it starts as soon as +5V_IN passes UVLO.
+- **U1** (AP63203, fixed 3.3 V): FB pin to 3.3V, EN tied to VIN, so it starts as soon as +VIN passes UVLO.
 - **Why 6.8 µH on all three:** it's the AP63203 EVM's own value and the amp's L5, so no new part. On the 500 kHz AP63201 at 5 V in it gives ΔI_L ≈ 0.27 A on 1.2 V (≈ 30 % of the 0.92 A worst case) and ≈ 0.22 A on 0.9 V (≈ 22 % of 1 A). That's at or slightly below the usual 30–50 % but fine for peak-current mode; it means lower output ripple (≈ 1–2 mV with these caps) and still more than 0.6 A/µs of slew. If the 0.9 V load-step test (D7) is poor, **SLO0630H4R7MTT 4.7 µH** (same series and footprint) is the drop-in.
 - **Shielded inductors:** SLO0630H is a molded, magnetically shielded iron-powder inductor, so little stray field reaches the XU316 crystal, the USB pair or the optical receiver. Still keep it away from Y1 and keep the SW copper small.
 - **Cff:** with R13/R14 the divider ratio is only 1.125, so C57 adds just a few degrees of phase. It's fitted for consistency with the EVM table and can be DNP.
@@ -405,17 +546,19 @@ Goal: the DSP board also works on its own (USB-C → I²S converter, e.g. CN3 to
 only from USB-C. On NeatAmp it keeps running from CN1.
 
 ```text
-CN1 +5V_IN (NeatAmp) ──────────────────────────────┐
-                                                   ├─ power mux / OR ─→ +5V_SYS ─→ U1, U2, U3 (bucks)
-CN4 VBUS ─ PTC ─ TVS ─ ferrite ─ USB_5V ─ [JP1] ───┘
+CN1 +VIN 13.2 V (NeatAmp) ─────────────────── D_A SS34 ──┐
+                                                         ├─→ +VIN_SYS (C58 bulk) ─→ U1, U2, U3 (bucks)
+CN4 VBUS ─ PTC ─ TVS ─ ferrite ─ USB_5V ─ [JP1] ─ load switch ─ D_B SS34 ──┘
 ```
 
-- **Rename the bucks' input** from `+5V_IN` to `+5V_SYS` (output of the mux).
-- **Power mux:** a priority power mux such as **TI TPS2116** (1.6–5.5 V, NeatAmp input preferred,
-  controlled output slew), or two Schottky diodes (≈ 0.3 V drop is fine, the bucks need ≥ 3.8 V).
-  Either way the NeatAmp 5 V can **never back-feed the PC's VBUS** (USB rule).
-- **Inrush:** USB allows ≈ 10 µF directly on VBUS. The 47–100 µF bulk planned at the buck inputs must
-  sit behind the mux's slew-rate control (or a load switch), not directly on VBUS.
+- **Diode OR instead of a power mux (2026-12-05):** with the NeatAmp input at 13.2 V, a TPS2116-type mux
+  (max 5.5 V) can't be used. Two Schottky diodes are simpler here: when NeatAmp is on, 13.2 V always wins
+  (D_B blocks, so **no back-feed into the PC's VBUS**); USB alone never feeds main +13.2V (D_A blocks).
+  Losses: ≈ 0.1 W in D_A at 0.25 A; USB path 5 V − 0.4 V ≈ 4.6 V, still above the bucks' 3.8 V.
+  SS34 (C8678) is already used on the main board (D3/D5).
+- **Rename the bucks' input** from `+VIN` to `+VIN_SYS` (after the diodes) when this is drawn.
+- **Inrush:** USB allows ≈ 10 µF directly on VBUS. C58 (47 µF) and the buck input caps sit behind D_B, so
+  the USB path needs a slew-controlled **load switch** (e.g. TI TPS22918, 5.5 V, adjustable rise time) after JP1.
 - **Current budget from USB:** 3.3 V ≈ 0.3 A, 1.2 V ≈ 0.3 A, 0.9 V ≈ 0.3 A, 1.8 V ≈ 0.05 A →
   ≈ 1.7 W out, **≈ 0.4 A at 5 V** with ~85 % efficiency. That fits a USB 2.0 port (500 mA) with little
   margin; USB 3 and USB-C ports give 900 mA–1.5 A. Measure it on the first board (D7) and set
@@ -434,7 +577,7 @@ amplifier. The loop has to be broken **once**, at one of two places:
 | Power across the barrier | None: side 1 runs from the PC's VBUS, side 2 from this board's 3.3 V | The whole DSP board (≈ 2 W) through the DC/DC module |
 | Audio clocks to the TAS3251 | Untouched (same ground, no isolator in the clock path) | MCLK/BCLK cross an isolator: added jitter straight into the DAC clocks |
 | Noise | Low: only the USB data path crosses | The DC/DC module's switching and its barrier capacitance (tens of pF) couple noise across |
-| Standalone mode | Close **JP1** (VBUS → mux) and **JP2** (USB GND ↔ GND); the isolator then just passes data through | Works without jumpers (DSP side is already the "USB side") |
+| Standalone mode | Close **JP1** (VBUS → load switch → diode OR) and **JP2** (USB GND ↔ GND); the isolator then just passes data through | Works without jumpers (DSP side is already the "USB side") |
 | Cost / size | 1 SSOP-28 + a few caps | 3 isolators + DC/DC module + filtering |
 
 **Why A:** it breaks the loop right where it enters (the USB cable), keeps NeatAmp, the ADAU1466 and the
@@ -449,7 +592,7 @@ Implementation notes for A:
   CN4 GND/shield, the CC resistors, the VBUS protection and side 1 sit on a separate **`GND_USB`**
   copper area with ≥ 2 mm gap to GND (no planes crossing under the isolator).
 - **JP2** (solder jumper or 2-pin header) joins `GND_USB` to GND, **JP1** connects `USB_5V` to the
-  power mux. Both open on NeatAmp, both closed when standalone. Silkscreen the two modes.
+  diode OR (via the load switch). Both open on NeatAmp, both closed when standalone. Silkscreen the two modes.
 - Optional: 1–4.7 nF Y-rated cap across the barrier (GND_USB ↔ GND) for EMC if the first board needs it.
 - **On the schematic (U10 ISOUSB211DPR, LCSC C5772877)**, wired as TI datasheet SLLSFC5D Fig. 8-6
   (no external regulators):
@@ -482,7 +625,8 @@ Implementation notes for A:
 - **Still to add on side 1:** the VBUS chain (CN4 VBUS → PTC → TVS → ferrite → `USB_5V`), the two CC
   5.1 kΩ resistors to `GND_USB`, ESD on `USB_C_DP`/`USB_C_DM` (e.g. PESD5V0C1USF, as in the
   datasheet), JP1, JP2. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF so far).
-- The **optical input** (U6) is already galvanically isolated: playing from a PC over TOSLINK has no loop at all.
+- The **optical input and output** (U6, U11) are galvanically isolated: playing from a PC over TOSLINK has no loop at all.
+  The **coax input and output** (CN7, CN6) are isolated by T1, see [S/PDIF input and output](#spdif-input-and-output).
 
 ---
 
@@ -499,5 +643,6 @@ Tracked in the **[DSP board hardware review](../../hw_review_DSP_board.md#open-i
 | [D5](../../hw_review_DSP_board.md#d5) | XU316 power pins, USB-C, I²S/I²C pins, ADAU1466 wiring, ERC | Open |
 | [D6](../../hw_review_DSP_board.md#d6) | Layout rules | Open |
 | [D7](../../hw_review_DSP_board.md#d7) | Bench tests for the first board | Open |
-| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, power mux, JP1) | Open |
+| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, diode OR + load switch, JP1) | Open (plan changed for the 13.2 V input) |
 | [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | U10 ISOUSB211 + decoupling on the schematic; JP2, ESD, VBUS chain open |
+| [D10](../../hw_review_DSP_board.md#d10) | S/PDIF in/out, optical + coax; board extended to the main bottom edge | Schematic done; PCB updated from the schematic and checked (2026-12-05): all 115 parts, values and pad nets match; routing and bench tests open |
