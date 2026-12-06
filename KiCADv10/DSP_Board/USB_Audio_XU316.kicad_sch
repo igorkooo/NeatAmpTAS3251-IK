@@ -5064,7 +5064,18 @@
 		)
 		(uuid "c118db0c-a8dd-41c0-953f-fd9f17bf614a")
 	)
-	(text "XU316 U5 (USB Audio Class 2.0) with USB-C CN4, QSPI boot flash U7, 24 MHz crystal Y1, JTAG CN5 and reset supervisor U9.\nI2S to the ADAU1466 (DSP ADAU1466 sheet) to be wired. Supplies: 3.3V, +1V8, +0V9 from the Power DC sheet."
+	(text "xSCOPE (XL0, datasheet G.4): X1D19/X1D18 out via R29/R28 43R (place at U5),\nX1D17/X1D16 in. CN5-11 VREF_LINK = 3.3V (VDDIOR) + C101. CN5-20 NC."
+		(exclude_from_sim no)
+		(at 256.54 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc6efb52-90fe-4c1b-81d0-2da4479799f4")
+	)
+	(text "XU316 U5 (USB Audio Class 2.0) with USB-C CN4, QSPI boot flash U7, 24 MHz crystal Y1, JTAG CN5 and reset supervisor U9.\nI2S to the ADAU1466 via R30-R32. Supplies: 3.3V, +1V8, +0V9 from the Power DC sheet."
 		(exclude_from_sim no)
 		(at 25.4 27.94 0)
 		(effects
@@ -5111,7 +5122,7 @@
 	)
 	(text "CN5 = full xSYS2 2x10 1.27 mm (datasheet G.4, XTAG4 J4 pinout), fits the XTAG4 20-way cable;\nJTAG VREF (pin 1) = +1V8, 1.8 V XTAG4 only. xSCOPE on XL0, VREF_LINK (pin 11) = 3.3V."
 		(exclude_from_sim no)
-		(at 267.97 150.876 0)
+		(at 256.286 80.518 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5196,6 +5207,12 @@
 		(uuid "1512ff80-66a6-4873-863a-5a542f214dac")
 	)
 	(junction
+		(at 220.98 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1540e9d7-414f-416c-8e8e-cfbb877541a9")
+	)
+	(junction
 		(at 140.97 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5206,6 +5223,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ba80163-4699-4903-b166-9e3bacb828da")
+	)
+	(junction
+		(at 208.28 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f595c80-6eab-4c23-918f-99a92b3e83b6")
 	)
 	(junction
 		(at 125.73 67.31)
@@ -5346,6 +5369,12 @@
 		(uuid "a24cb370-af3c-4e5a-b047-e1aeeebad1d1")
 	)
 	(junction
+		(at 220.98 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a41aa093-506a-43d1-9218-0cddfed9f369")
+	)
+	(junction
 		(at 267.97 224.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5472,6 +5501,12 @@
 		(uuid "e3758d65-b04a-4b54-b43d-7a7cb97c7b80")
 	)
 	(junction
+		(at 208.28 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e894fdc8-83de-4430-8fa1-2c38bf551a74")
+	)
+	(junction
 		(at 48.26 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5482,6 +5517,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ebd0bffc-c6e3-450b-a650-a695e3e60aaa")
+	)
+	(junction
+		(at 220.98 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebeeed28-d510-4119-bd24-ba89d03b383f")
 	)
 	(junction
 		(at 191.77 224.79)
@@ -5550,6 +5591,10 @@
 	(no_connect
 		(at 125.73 200.66)
 		(uuid "90a034e8-de60-4451-b7dd-4ba3c9b2874d")
+	)
+	(no_connect
+		(at 236.22 93.98)
+		(uuid "bb88f5a9-3dff-4fc1-9912-1abccad2fac7")
 	)
 	(wire
 		(pts
@@ -5653,6 +5698,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 88.9) (xy 238.76 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f8e79d3-af10-4b9e-9538-99953a3d3a37")
+	)
+	(wire
+		(pts
 			(xy 267.97 217.17) (xy 280.67 217.17)
 		)
 		(stroke
@@ -5700,6 +5755,16 @@
 			(type default)
 		)
 		(uuid "1571b81c-e408-4529-b04a-3c98a8570b0a")
+	)
+	(wire
+		(pts
+			(xy 205.74 78.74) (xy 208.28 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15872d9e-7db7-47e0-9293-35fddcaad34c")
 	)
 	(wire
 		(pts
@@ -5880,6 +5945,16 @@
 			(type default)
 		)
 		(uuid "24ffebc8-2c4b-4548-94d2-45f6b3360d60")
+	)
+	(wire
+		(pts
+			(xy 223.52 91.44) (xy 220.98 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264012f8-4fc5-437d-bc73-3577ca7bf081")
 	)
 	(wire
 		(pts
@@ -6183,6 +6258,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 86.36) (xy 238.76 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "477ba351-97f4-422b-8733-d8685b664612")
+	)
+	(wire
+		(pts
 			(xy 217.17 217.17) (xy 229.87 217.17)
 		)
 		(stroke
@@ -6230,6 +6315,16 @@
 			(type default)
 		)
 		(uuid "4bbf1f11-789c-4639-8950-4431884484e9")
+	)
+	(wire
+		(pts
+			(xy 240.03 185.42) (xy 264.16 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db6a7c6-6171-429f-950e-1dce3923d542")
 	)
 	(wire
 		(pts
@@ -6393,7 +6488,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 137.16) (xy 194.31 137.16)
+			(xy 204.47 139.7) (xy 194.31 139.7)
 		)
 		(stroke
 			(width 0)
@@ -6490,6 +6585,16 @@
 			(type default)
 		)
 		(uuid "677902be-fc20-454d-9648-c43bcd696784")
+	)
+	(wire
+		(pts
+			(xy 223.52 93.98) (xy 220.98 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69361d85-b656-4d26-b3dc-9b3aa853ed47")
 	)
 	(wire
 		(pts
@@ -6663,6 +6768,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 78.74) (xy 220.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "749c9007-e546-4d4d-8103-23e67771c799")
+	)
+	(wire
+		(pts
 			(xy 134.62 121.92) (xy 134.62 138.43)
 		)
 		(stroke
@@ -6700,6 +6815,16 @@
 			(type default)
 		)
 		(uuid "797f6a73-611a-403c-8259-d2ec49b5fbd8")
+	)
+	(wire
+		(pts
+			(xy 240.03 187.96) (xy 245.11 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad46fbc-3c3f-4935-a4ac-98acb9c38d0f")
 	)
 	(wire
 		(pts
@@ -6763,6 +6888,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 83.82) (xy 223.52 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8522be49-0404-4306-aa10-b2c1e32990db")
+	)
+	(wire
+		(pts
 			(xy 236.22 78.74) (xy 238.76 78.74)
 		)
 		(stroke
@@ -6770,6 +6905,16 @@
 			(type default)
 		)
 		(uuid "852c1eb6-3000-48a3-b7f8-f7b345c34571")
+	)
+	(wire
+		(pts
+			(xy 271.78 182.88) (xy 276.86 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b8b9a6-4562-4d82-8cda-112aa50a4550")
 	)
 	(wire
 		(pts
@@ -6984,6 +7129,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 91.44) (xy 220.98 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ac757f-13b9-4f1e-ba54-5eaf4a927c21")
+	)
+	(wire
+		(pts
 			(xy 120.65 224.79) (xy 120.65 222.25)
 		)
 		(stroke
@@ -7104,6 +7259,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 86.36) (xy 220.98 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5da4a5c-46f5-474c-9457-3b735e8c9a43")
+	)
+	(wire
+		(pts
 			(xy 125.73 180.34) (xy 161.29 180.34)
 		)
 		(stroke
@@ -7121,6 +7286,16 @@
 			(type default)
 		)
 		(uuid "b88a9b70-ae0d-4e08-941f-8eed8cb466fa")
+	)
+	(wire
+		(pts
+			(xy 271.78 185.42) (xy 276.86 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba9914ae-8e87-495c-af3a-ecf141d28e13")
 	)
 	(wire
 		(pts
@@ -7404,6 +7579,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 91.44) (xy 238.76 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8c2f314-0c9a-4ad6-af64-aeb41ad4e60e")
+	)
+	(wire
+		(pts
 			(xy 124.46 123.19) (xy 124.46 121.92)
 		)
 		(stroke
@@ -7411,6 +7596,16 @@
 			(type default)
 		)
 		(uuid "d8e67410-ab82-401a-9cc9-85c32fb0db27")
+	)
+	(wire
+		(pts
+			(xy 220.98 93.98) (xy 220.98 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da1ce107-05fb-4b2b-860b-a31d90683edc")
 	)
 	(wire
 		(pts
@@ -7454,6 +7649,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 88.9) (xy 220.98 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddbaaf12-4c75-4caf-a40b-98a6b72c21ff")
+	)
+	(wire
+		(pts
 			(xy 125.73 182.88) (xy 204.47 182.88)
 		)
 		(stroke
@@ -7461,6 +7666,26 @@
 			(type default)
 		)
 		(uuid "dddeda05-8c5f-444b-a305-5ab57e2e3980")
+	)
+	(wire
+		(pts
+			(xy 223.52 86.36) (xy 220.98 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe8ec4f-50a8-4d76-815f-501c2719f0a7")
+	)
+	(wire
+		(pts
+			(xy 236.22 83.82) (xy 238.76 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1b44399-78d4-4baf-8638-3ea7dca144c9")
 	)
 	(wire
 		(pts
@@ -7491,6 +7716,26 @@
 			(type default)
 		)
 		(uuid "e245e2f7-3670-4173-b03b-e58ef82ba54c")
+	)
+	(wire
+		(pts
+			(xy 223.52 88.9) (xy 220.98 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e626db72-0da5-454b-a96b-7de639111075")
+	)
+	(wire
+		(pts
+			(xy 240.03 182.88) (xy 264.16 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e62467-e86b-4e82-a881-6c1e6bda8a16")
 	)
 	(wire
 		(pts
@@ -7574,6 +7819,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 193.04) (xy 245.11 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea565b40-62df-45e8-b107-7118978c4ef4")
+	)
+	(wire
+		(pts
 			(xy 69.85 190.5) (xy 69.85 187.96)
 		)
 		(stroke
@@ -7614,7 +7869,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 134.62) (xy 194.31 134.62)
+			(xy 204.47 127) (xy 194.31 127)
 		)
 		(stroke
 			(width 0)
@@ -7722,6 +7977,16 @@
 		)
 		(uuid "07040830-0422-4ae0-a1f3-1952bcee21c7")
 	)
+	(label "XU_XL_UP0"
+		(at 276.86 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c921967-5479-446a-8292-ff9f4b2d2dc4")
+	)
 	(label "ISO2_1V8"
 		(at 151.13 222.25 180)
 		(effects
@@ -7742,6 +8007,26 @@
 		)
 		(uuid "1ed0c1ad-569d-4e10-8cbf-ae176fde9248")
 	)
+	(label "XU_XL_UP1"
+		(at 238.76 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23535a7b-de77-42b8-8cdd-6184a37e78af")
+	)
+	(label "XU_XL_UP1"
+		(at 276.86 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "243d8874-c39b-4dc8-b01c-3017ad742cb1")
+	)
 	(label "XU_TDI"
 		(at 238.76 78.74 0)
 		(effects
@@ -7752,6 +8037,26 @@
 		)
 		(uuid "2a21721a-f9c8-48d4-aa75-ec79e505c3af")
 	)
+	(label "XU_XL_DN1"
+		(at 245.11 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2afd3ff7-7ba6-4daf-aaa8-4b34de67e9eb")
+	)
+	(label "XU_XL_DN0"
+		(at 238.76 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37b0d7c5-1a2e-4a76-b96a-bd0bd61c4d41")
+	)
 	(label "QSPI_D0"
 		(at 113.03 80.01 180)
 		(effects
@@ -7761,6 +8066,16 @@
 			(justify right bottom)
 		)
 		(uuid "3c39b802-8d6c-433d-bc2b-fae021363095")
+	)
+	(label "XU_XL0_OUT0"
+		(at 245.11 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e990774-74c1-4c35-9238-28958bee12a8")
 	)
 	(label "XU_TDO"
 		(at 201.93 162.56 180)
@@ -7861,6 +8176,16 @@
 			(justify left bottom)
 		)
 		(uuid "7a85821c-88f0-4f99-89ab-90bf7fb8e951")
+	)
+	(label "XU_XL_DN1"
+		(at 238.76 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83944b9b-6414-4f95-be18-f9977e62acfd")
 	)
 	(label "QSPI_D1"
 		(at 201.93 114.3 180)
@@ -7981,6 +8306,16 @@
 			(justify left bottom)
 		)
 		(uuid "b53e5fdc-fa2e-4c3d-9722-f44f6cfb8dc5")
+	)
+	(label "XU_XL_UP0"
+		(at 238.76 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9d143fe-beb6-41c5-86ec-2afe87b4c448")
 	)
 	(label "QSPI_D1"
 		(at 113.03 82.55 180)
@@ -8152,6 +8487,26 @@
 		)
 		(uuid "f7722d35-f677-4ab0-ac04-95d8b4434e9c")
 	)
+	(label "XU_XL0_OUT1"
+		(at 245.11 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8a16b4e-f4cc-42d8-870a-03f986047bda")
+	)
+	(label "XU_XL_DN0"
+		(at 245.11 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe591f54-20ae-4258-8e68-e067c8812486")
+	)
 	(label "VBUS_DET"
 		(at 130.81 180.34 0)
 		(effects
@@ -8164,7 +8519,7 @@
 	)
 	(global_label "XU_PRESET0"
 		(shape output)
-		(at 194.31 134.62 180)
+		(at 194.31 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8174,7 +8529,7 @@
 		)
 		(uuid "30d52044-a11f-4243-ab85-bb7b27c6fef4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.31 134.62 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8187,7 +8542,7 @@
 	)
 	(global_label "XU_PRESET1"
 		(shape output)
-		(at 194.31 137.16 180)
+		(at 194.31 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8197,7 +8552,7 @@
 		)
 		(uuid "4aac7dbd-c392-4b2b-855a-d02539c4805a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.31 137.16 0)
+			(at 194.31 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8233,408 +8588,233 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 78.74) (xy 208.28 78.74)
+			(xy 204.47 144.78) (xy 199.39 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15872d9e-7db7-47e0-9293-35fddcaad34c")
+		(uuid "b742c817-995c-40c7-b349-1bfefdac0517")
 	)
-	(wire
-		(pts
-			(xy 208.28 78.74) (xy 220.98 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "749c9007-e546-4d4d-8103-23e67771c799")
-	)
-	(junction
-		(at 208.28 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f595c80-6eab-4c23-918f-99a92b3e83b6")
-	)
-	(wire
-		(pts
-			(xy 223.52 83.82) (xy 210.82 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8522be49-0404-4306-aa10-b2c1e32990db")
-	)
-	(wire
-		(pts
-			(xy 210.82 83.82) (xy 205.74 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b78575a5-9e35-4d4a-91cb-c3c3c77f8070")
-	)
-	(junction
-		(at 210.82 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e894fdc8-83de-4430-8fa1-2c38bf551a74")
-	)
-	(wire
-		(pts
-			(xy 223.52 86.36) (xy 220.98 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfe8ec4f-50a8-4d76-815f-501c2719f0a7")
-	)
-	(wire
-		(pts
-			(xy 223.52 88.9) (xy 220.98 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e626db72-0da5-454b-a96b-7de639111075")
-	)
-	(wire
-		(pts
-			(xy 223.52 91.44) (xy 220.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "264012f8-4fc5-437d-bc73-3577ca7bf081")
-	)
-	(wire
-		(pts
-			(xy 223.52 93.98) (xy 220.98 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69361d85-b656-4d26-b3dc-9b3aa853ed47")
-	)
-	(wire
-		(pts
-			(xy 220.98 86.36) (xy 220.98 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5da4a5c-46f5-474c-9457-3b735e8c9a43")
-	)
-	(wire
-		(pts
-			(xy 220.98 88.9) (xy 220.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddbaaf12-4c75-4caf-a40b-98a6b72c21ff")
-	)
-	(wire
-		(pts
-			(xy 220.98 91.44) (xy 220.98 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6ac757f-13b9-4f1e-ba54-5eaf4a927c21")
-	)
-	(wire
-		(pts
-			(xy 220.98 93.98) (xy 220.98 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da1ce107-05fb-4b2b-860b-a31d90683edc")
-	)
-	(junction
-		(at 220.98 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a41aa093-506a-43d1-9218-0cddfed9f369")
-	)
-	(junction
-		(at 220.98 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1540e9d7-414f-416c-8e8e-cfbb877541a9")
-	)
-	(junction
-		(at 220.98 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ebeeed28-d510-4119-bd24-ba89d03b383f")
-	)
-	(wire
-		(pts
-			(xy 236.22 83.82) (xy 238.76 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1b44399-78d4-4baf-8638-3ea7dca144c9")
-	)
-	(label "XU_XL_DN1"
-		(at 238.76 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "83944b9b-6414-4f95-be18-f9977e62acfd")
-	)
-	(wire
-		(pts
-			(xy 236.22 86.36) (xy 238.76 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "477ba351-97f4-422b-8733-d8685b664612")
-	)
-	(label "XU_XL_DN0"
-		(at 238.76 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "37b0d7c5-1a2e-4a76-b96a-bd0bd61c4d41")
-	)
-	(wire
-		(pts
-			(xy 236.22 88.9) (xy 238.76 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f8e79d3-af10-4b9e-9538-99953a3d3a37")
-	)
-	(label "XU_XL_UP0"
-		(at 238.76 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b9d143fe-beb6-41c5-86ec-2afe87b4c448")
-	)
-	(wire
-		(pts
-			(xy 236.22 91.44) (xy 238.76 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8c2f314-0c9a-4ad6-af64-aeb41ad4e60e")
-	)
-	(label "XU_XL_UP1"
-		(at 238.76 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23535a7b-de77-42b8-8cdd-6184a37e78af")
-	)
-	(no_connect
-		(at 236.22 93.98)
-		(uuid "bb88f5a9-3dff-4fc1-9912-1abccad2fac7")
-	)
-	(wire
-		(pts
-			(xy 240.03 193.04) (xy 245.11 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea565b40-62df-45e8-b107-7118978c4ef4")
-	)
-	(label "XU_XL_DN1"
-		(at 245.11 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2afd3ff7-7ba6-4daf-aaa8-4b34de67e9eb")
-	)
-	(wire
-		(pts
-			(xy 240.03 187.96) (xy 245.11 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ad46fbc-3c3f-4935-a4ac-98acb9c38d0f")
-	)
-	(label "XU_XL_DN0"
-		(at 245.11 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe591f54-20ae-4258-8e68-e067c8812486")
-	)
-	(wire
-		(pts
-			(xy 240.03 185.42) (xy 245.11 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4db6a7c6-6171-429f-950e-1dce3923d542")
-	)
-	(label "XU_XL0_OUT0"
-		(at 245.11 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3e990774-74c1-4c35-9238-28958bee12a8")
-	)
-	(wire
-		(pts
-			(xy 240.03 182.88) (xy 245.11 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6e62467-e86b-4e82-a881-6c1e6bda8a16")
-	)
-	(label "XU_XL0_OUT1"
-		(at 245.11 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8a16b4e-f4cc-42d8-870a-03f986047bda")
-	)
-	(wire
-		(pts
-			(xy 265.43 83.82) (xy 267.97 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1f32af1-457a-46a8-8b45-a856a6b9c3e8")
-	)
-	(label "XU_XL0_OUT0"
-		(at 265.43 83.82 180)
+	(label "XU_BCLK_U5"
+		(at 199.39 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "e2dcdb0c-3a7f-4020-b696-394a12f257ba")
+		(uuid "69ffce89-8296-401b-a69e-e7b4dbed8c42")
 	)
 	(wire
 		(pts
-			(xy 275.59 83.82) (xy 278.13 83.82)
+			(xy 204.47 137.16) (xy 199.39 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ba9914ae-8e87-495c-af3a-ecf141d28e13")
+		(uuid "947536c9-797a-4727-b5ca-dd63a5379af4")
 	)
-	(label "XU_XL_UP0"
-		(at 278.13 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0c921967-5479-446a-8292-ff9f4b2d2dc4")
-	)
-	(wire
-		(pts
-			(xy 265.43 91.44) (xy 267.97 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ff921cb-d8bc-4b73-be1c-9fdb9944cd23")
-	)
-	(label "XU_XL0_OUT1"
-		(at 265.43 91.44 180)
+	(label "XU_LRCLK_U5"
+		(at 199.39 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "92daadf1-ed2f-4f9c-bd15-8f1b038af991")
+		(uuid "bb92a017-1991-4582-95d0-a3cd614b4d9d")
 	)
 	(wire
 		(pts
-			(xy 275.59 91.44) (xy 278.13 91.44)
+			(xy 204.47 134.62) (xy 199.39 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "85b8b9a6-4562-4d82-8cda-112aa50a4550")
+		(uuid "b4aa31bc-991a-4c1a-bb18-bbbffb17b1db")
 	)
-	(label "XU_XL_UP1"
-		(at 278.13 91.44 0)
+	(label "XU_SDATA_U5"
+		(at 199.39 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "243d8874-c39b-4dc8-b01c-3017ad742cb1")
+		(uuid "786a7a42-445c-47a6-9eca-89ee1e38a4af")
 	)
-	(text "xSCOPE (XL0, datasheet G.4): X1D19/X1D18 out via R29/R28 43R (place at U5),\nX1D17/X1D16 in. CN5-11 VREF_LINK = 3.3V (VDDIOR) + C101. CN5-20 NC."
+	(wire
+		(pts
+			(xy 318.77 106.68) (xy 321.31 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "833dca21-1b82-4239-b10a-9755434f6a3b")
+	)
+	(label "XU_BCLK_U5"
+		(at 318.77 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eeebaf23-ccf3-4264-8b42-db4bfb2ae463")
+	)
+	(wire
+		(pts
+			(xy 328.93 106.68) (xy 331.47 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c1c846-e9c4-42de-a1d2-f784b4f20f0a")
+	)
+	(global_label "XU_BCLK"
+		(shape output)
+		(at 331.47 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75696b95-891f-46ff-a771-c16b24689021")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 331.47 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 318.77 114.3) (xy 321.31 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbc66688-528a-470e-9bf5-2c97bf1d6b2e")
+	)
+	(label "XU_LRCLK_U5"
+		(at 318.77 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b2762cff-f78f-4b0a-96fd-6facf75f3f0c")
+	)
+	(wire
+		(pts
+			(xy 328.93 114.3) (xy 331.47 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cac3692b-a0aa-4edb-9031-6ab88d7d6b9f")
+	)
+	(global_label "XU_LRCLK"
+		(shape output)
+		(at 331.47 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8223cffc-f7bc-4f8a-853f-ce718c9b834b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 331.47 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 318.77 121.92) (xy 321.31 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec96685a-0b1a-4cc0-812b-270e9a8c37ab")
+	)
+	(label "XU_SDATA_U5"
+		(at 318.77 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb0da47d-c37b-49ae-8728-54b63166f975")
+	)
+	(wire
+		(pts
+			(xy 328.93 121.92) (xy 331.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5e8b34-c352-4f47-bcda-8c6b9d2a7a6a")
+	)
+	(global_label "XU_SDATA"
+		(shape output)
+		(at 331.47 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7bb414b7-a392-4e89-a515-32ea468ebd48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 331.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(text "I2S to the ADAU1466 (XU316 = I2S master, audio I/O on tile 1):\nBCLK pin 13 X1D10 (1C), LRCLK pin 10 X1D01 (1B), SDATA pin 9 X1D00 (1A).\nMCLK = application PLL on pin 14 X1D11, read inside tile 1 on port 1D (no loop-back).\nR30-R32 22R at U5. Presets: XU_PRESET0 pin 6 X0D00, XU_PRESET1 pin 11 X1D09."
 		(exclude_from_sim no)
-		(at 256.54 76.2 0)
+		(at 300.99 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "cc6efb52-90fe-4c1b-81d0-2da4479799f4")
+		(uuid "ec1dd468-c5ac-4417-99d8-8b1ec7f7bb9a")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -14283,6 +14463,89 @@
 		)
 	)
 	(symbol
+		(lib_id "NeatAmp:PWR_GND")
+		(at 208.28 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8f27928f-107e-4123-baa2-8dd6bc65a9b3")
+		(property "Reference" "#PWR0421"
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c03b107f-a198-4020-bd83-dff3ae6dd765")
+		)
+		(instances
+			(project "USB_Audio_XU316"
+				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+					(reference "#PWR0421")
+					(unit 1)
+				)
+			)
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
+					(reference "#PWR0421")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 160.02 228.6 0)
 		(unit 1)
@@ -15644,6 +15907,109 @@
 			(project "USB_Audio_XU316"
 				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
 					(reference "#PWR0326")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 267.97 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a70b9bde-d31e-4524-ad19-2d3c88c43555")
+		(property "Reference" "R29"
+			(at 264.414 181.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43Ω"
+			(at 274.828 181.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 267.97 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "xSCOPE XL0 output series 43R (datasheet G.4), place close to U5"
+			(at 267.97 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C270600"
+			(at 267.97 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF430JTCE"
+			(at 267.97 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e110bc25-d7cb-414a-b067-fb0cd3666099")
+		)
+		(pin "2"
+			(uuid "6d6e7f41-ac4f-4a3e-9e7a-f5861af656e8")
+		)
+		(instances
+			(project "USB_Audio_XU316"
+				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -17119,6 +17485,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 267.97 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c628c461-2bbd-4866-9902-25044e4a3970")
+		(property "Reference" "R28"
+			(at 264.668 184.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43Ω"
+			(at 274.828 184.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 267.97 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "xSCOPE XL0 output series 43R (datasheet G.4), place close to U5"
+			(at 267.97 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C270600"
+			(at 267.97 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF430JTCE"
+			(at 267.97 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ecdfc5f-9fa7-4add-9ce6-0caadba2fe40")
+		)
+		(pin "2"
+			(uuid "9539edac-b4c2-4ab3-8f2b-e366da4d1d3e")
+		)
+		(instances
+			(project "USB_Audio_XU316"
+				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 153.67 175.26 0)
 		(unit 1)
@@ -17452,6 +17921,115 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 208.28 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d01adda0-b3a1-4dc0-86ea-45c3d1146eb4")
+		(property "Reference" "C101"
+			(at 210.82 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 210.82 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CN5 VREF_LINK (pin 11, 3.3V = VDDIOR) decoupling (datasheet G.4)"
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bb043f3-47cf-4fde-b834-fa0321a8cc03")
+		)
+		(pin "2"
+			(uuid "727cfc90-0e5c-4ebd-a547-04589999a1f6")
+		)
+		(instances
+			(project "USB_Audio_XU316"
+				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 255.27 220.98 0)
 		(unit 1)
 		(body_style 1)
@@ -17631,6 +18209,84 @@
 			(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NeatAmp:PWR_3.3V")
+		(at 208.28 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d201d2ed-b0b7-402c-bd76-2a5891e1f76b")
+		(property "Reference" "#PWR0422"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3V"
+			(at 205.994 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "982a88ab-c4a6-4dc9-91be-64373c8ecf71")
+		)
+		(instances
+			(project "USB_Audio_XU316"
+				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+					(reference "#PWR0422")
 					(unit 1)
 				)
 			)
@@ -19722,8 +20378,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 210.82 87.63 0)
+		(lib_id "Device:R")
+		(at 325.12 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19731,31 +20387,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d01adda0-b3a1-4dc0-86ea-45c3d1146eb4")
-		(property "Reference" "C101"
-			(at 213.36 86.36 0)
+		(uuid "8c8e54a5-1826-4d3d-825c-ea65141e5331")
+		(property "Reference" "R30"
+			(at 325.12 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 213.36 88.9 0)
+		(property "Value" "22Ω"
+			(at 325.12 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 210.82 87.63 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 325.12 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19766,7 +20420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 87.63 0)
+			(at 325.12 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19776,8 +20430,8 @@
 				)
 			)
 		)
-		(property "Description" "CN5 VREF_LINK (pin 11, 3.3V = VDDIOR) decoupling (datasheet G.4)"
-			(at 210.82 87.63 0)
+		(property "Description" "I2S BCLK series R to ADAU1466, place at U5 pin 13"
+			(at 325.12 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19787,8 +20441,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
-			(at 210.82 87.63 0)
+		(property "LCSC" "C25092"
+			(at 325.12 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19798,8 +20452,8 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 210.82 87.63 0)
+		(property "MPN" "0402WGF220JTCE"
+			(at 325.12 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19810,182 +20464,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3bb043f3-47cf-4fde-b834-fa0321a8cc03")
+			(uuid "13cbe92b-0a19-495e-837c-9fe7e1cd4f5a")
 		)
 		(pin "2"
-			(uuid "727cfc90-0e5c-4ebd-a547-04589999a1f6")
+			(uuid "ab8ebd75-423a-4f7b-8c4d-c61b2f2029f9")
 		)
 		(instances
 			(project "USB_Audio_XU316"
 				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C101")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
-					(reference "C101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 210.82 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "8f27928f-107e-4123-baa2-8dd6bc65a9b3")
-		(property "Reference" "#PWR0421"
-			(at 210.82 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 210.82 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c03b107f-a198-4020-bd83-dff3ae6dd765")
-		)
-		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR0421")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
-					(reference "#PWR0421")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_3.3V")
-		(at 205.74 83.82 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "d201d2ed-b0b7-402c-bd76-2a5891e1f76b")
-		(property "Reference" "#PWR0422"
-			(at 205.74 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 201.93 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "982a88ab-c4a6-4dc9-91be-64373c8ecf71")
-		)
-		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR0422")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -19993,7 +20480,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 271.78 83.82 90)
+		(at 325.12 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20001,31 +20488,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c628c461-2bbd-4866-9902-25044e4a3970")
-		(property "Reference" "R28"
-			(at 270.51 81.28 0)
+		(uuid "d90ba0ba-041d-4356-8560-9e8a124f95be")
+		(property "Reference" "R31"
+			(at 325.12 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "43Ω"
-			(at 273.05 81.28 0)
+		(property "Value" "22Ω"
+			(at 325.12 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 271.78 83.82 0)
+			(at 325.12 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20036,7 +20521,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 83.82 0)
+			(at 325.12 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20046,8 +20531,8 @@
 				)
 			)
 		)
-		(property "Description" "xSCOPE XL0 output series 43R (datasheet G.4), place close to U5"
-			(at 271.78 83.82 0)
+		(property "Description" "I2S LRCLK series R to ADAU1466, place at U5 pin 10"
+			(at 325.12 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20057,8 +20542,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C270600"
-			(at 271.78 83.82 0)
+		(property "LCSC" "C25092"
+			(at 325.12 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20068,8 +20553,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF430JTCE"
-			(at 271.78 83.82 0)
+		(property "MPN" "0402WGF220JTCE"
+			(at 325.12 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20080,15 +20565,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ecdfc5f-9fa7-4add-9ce6-0caadba2fe40")
+			(uuid "ed387c07-760a-4e72-91ac-d924dae0c92d")
 		)
 		(pin "2"
-			(uuid "9539edac-b4c2-4ab3-8f2b-e366da4d1d3e")
+			(uuid "b4616fa7-5617-486d-8c8f-dbfadbcfd881")
 		)
 		(instances
 			(project "USB_Audio_XU316"
 				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "R28")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -20096,7 +20581,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 271.78 91.44 90)
+		(at 325.12 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20104,31 +20589,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a70b9bde-d31e-4524-ad19-2d3c88c43555")
-		(property "Reference" "R29"
-			(at 270.51 88.9 0)
+		(uuid "fe4494ee-1c31-4698-b070-a2a88f8f0bc9")
+		(property "Reference" "R32"
+			(at 325.12 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "43Ω"
-			(at 273.05 88.9 0)
+		(property "Value" "22Ω"
+			(at 325.12 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 271.78 91.44 0)
+			(at 325.12 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20139,7 +20622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 91.44 0)
+			(at 325.12 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20149,8 +20632,8 @@
 				)
 			)
 		)
-		(property "Description" "xSCOPE XL0 output series 43R (datasheet G.4), place close to U5"
-			(at 271.78 91.44 0)
+		(property "Description" "I2S SDATA series R to ADAU1466, place at U5 pin 9"
+			(at 325.12 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20160,8 +20643,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C270600"
-			(at 271.78 91.44 0)
+		(property "LCSC" "C25092"
+			(at 325.12 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20171,8 +20654,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF430JTCE"
-			(at 271.78 91.44 0)
+		(property "MPN" "0402WGF220JTCE"
+			(at 325.12 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20183,15 +20666,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e110bc25-d7cb-414a-b067-fb0cd3666099")
+			(uuid "cf9a7d5d-a936-4184-a1c7-8fa2225a6422")
 		)
 		(pin "2"
-			(uuid "6d6e7f41-ac4f-4a3e-9e7a-f5861af656e8")
+			(uuid "1bc0703a-40e8-41f0-9264-3fd0b0c6f256")
 		)
 		(instances
 			(project "USB_Audio_XU316"
 				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "R29")
+					(reference "R32")
 					(unit 1)
 				)
 			)

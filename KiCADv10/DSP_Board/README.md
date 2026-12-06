@@ -527,33 +527,37 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
   logic on the XU316 side) → `VBUS_DET` → U5 **X0D11 (pin 7)**. No divider needed. (Without U10 it would
   be a 15 kΩ / 22 kΩ divider from VBUS.) The firmware must read X0D11 as its VBUS input.
 
-### 3. MCLK and I²S to the ADAU1466 (3.3 V right-side pins)
+### 3. MCLK and I²S to the ADAU1466 (tile 1, pins facing U4)
 
 As a USB → I²S bridge the XU316 is the I²S **master**. The ADAU1466 takes the stream on a serial
 input in slave mode through its ASRC ([clocking](#clocking-between-xu316-and-adau1466)), so the ADAU1466
 doesn't need the XU316's MCLK.
 
+The audio I/O runs on **tile 1** (XUD/USB on tile 0, as in the XMOS USB Audio reference firmware). The pins
+were picked for routing: pins 9–14 face U4 on the PCB, and their order (13, 10, 9) matches
+BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cross.
+
 | Signal | U5 pin | Port | Net |
 |---|---|---|---|
-| MCLK out (application PLL) | **14** X1D11 / APLLOUT | – | `XU_MCLK` |
-| MCLK in (loop back for the audio clock block) | **41** X0D35 | 1L | `XU_MCLK` (same net as pin 14) |
-| BCLK out | **43** X0D36 | 1M | `XU_BCLK` → ADAU1466 BCLK_IN0 |
-| LRCLK out | **44** X0D37 | 1N | `XU_LRCLK` → ADAU1466 LRCLK_IN0 |
-| SDATA out | **45** X0D38 | 1O | `XU_SDATA` → ADAU1466 SDATA_IN0 |
-| SDATA in (optional, USB recording) | 47 X0D39 | 1P | `XU_SDIN` ← ADAU1466 SDATA_OUT |
-| Status LED (optional) | 46 X0D40 | 8D4 | LED + 680 Ω to GND |
-| Preset select bit 0 | **9** X1D00 | 1A | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
-| Preset select bit 1 | **10** X1D01 | 1B | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
+| MCLK (application PLL) | **14** X1D11 / APLLOUT | 1D, tile 1 | Read inside tile 1 on port 1D (datasheet §7.2), no loop-back wire. Pin left open |
+| BCLK out | **13** X1D10 | 1C, tile 1 | `XU_BCLK_U5` → R30 22 Ω → `XU_BCLK` → ADAU1466 BCLK_IN0 (57) |
+| LRCLK out | **10** X1D01 | 1B, tile 1 | `XU_LRCLK_U5` → R31 22 Ω → `XU_LRCLK` → ADAU1466 LRCLK_IN0 (58) |
+| SDATA out | **9** X1D00 | 1A, tile 1 | `XU_SDATA_U5` → R32 22 Ω → `XU_SDATA` → ADAU1466 SDATA_IN0 (59) |
+| SDATA in (optional, USB recording) | 32 X1D13 or 39 X1D22 | 1F / 1G, tile 1 | not wired |
+| Preset select bit 0 | **6** X0D00 | 1A, tile 0 | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
+| Preset select bit 1 | **11** X1D09 | 4A3, tile 1 | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
 
-- **MCLK without an oscillator:** the reference board feeds a fixed 24 MHz oscillator into X0D35.
-  The xcore.ai's own **application PLL** can make both 24.576 MHz (48 kHz family) and 22.5792 MHz
-  (44.1 kHz family) on APLLOUT; looping it back into X0D35 is how XMOS's multichannel board does it
-  (MCLK_DIR = application PLL). Put a **0 Ω + footprint for a 3.3 V oscillator** on `XU_MCLK` as a
-  fallback if jitter measurements ask for it.
-- Add 22–33 Ω series resistors at the XU316 end of BCLK/LRCLK/SDATA (and MCLK if it leaves the chip
-  area) to tame edges on the way to the ADAU1466.
-- Pin numbers and port names must match the firmware's `.xn` file ([firmware](#usb-audio-to-i2s-firmware)).
+| Ref | Part | LCSC | Function |
+|---|---|---|---|
+| R30, R31, R32 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | BCLK / LRCLK / SDATA series resistors, at U5 |
+
+- **Which pins can move:** every I²S signal needs its own **1-bit port**, all on the audio tile; the presets
+  are static, so any free 3.3 V GPIO works (also a bit of a wider port, like 4A3). Fixed: QSPI boot pins
+  (boot ROM), JTAG, xSCOPE XL0 (X1D16–19), APLLOUT (X1D11), and the 1.8 V bottom-side pins.
+- **MCLK fallback:** if jitter measurements ever ask for a crystal oscillator, feed it into a free tile-1
+  1-bit port and change `PORT_MCLK_IN` in the `.xn` file.
 - Unused GPIOs: leave open, as the reference does. No pull-ups on X0D04–X0D06 (boot straps).
+- Pin numbers and port names must match the firmware's `.xn` file ([firmware](#usb-audio-to-i2s-firmware)).
 
 
 ## Programming the XU316
@@ -588,8 +592,10 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
 
 1. **Board file (`.xn`):** chip type, crystal (24 MHz), flash, and the port names used, e.g.
    `PORT_I2S_DAC0`, `PORT_I2S_BCLK`, `PORT_I2S_LRCLK`, `PORT_MCLK_IN` mapped to the pins chosen
-   for the ADAU1466 link: MCLK in X0D35 (1L), BCLK X0D36 (1M), LRCLK X0D37 (1N), DAC0 X0D38 (1O),
-   optional ADC0 X0D39 (1P); MCLK made by the application PLL on X1D11/APLLOUT.
+   for the ADAU1466 link, all on tile 1: `PORT_MCLK_IN` XS1_PORT_1D (APLLOUT, internal),
+   `PORT_I2S_BCLK` 1C (X1D10), `PORT_I2S_LRCLK` 1B (X1D01), `PORT_I2S_DAC0` 1A (X1D00);
+   optional `PORT_I2S_ADC0` 1F (X1D13). Presets: tile 0 1A (X0D00) and tile 1 4A bit 3 (X1D09).
+   `AUDIO_IO_TILE` = 1, `XUD_TILE` = 0.
 2. **Build defines (`xua_conf.h` / CMake):**
 
    ```c

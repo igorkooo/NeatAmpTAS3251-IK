@@ -4454,17 +4454,6 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center -3.8 -5.715)
-			(end -3.45 -5.715)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "F.SilkS")
-			(uuid "ca7fa40d-c04f-4ff6-8b96-3cdd7b2f327c")
-		)
 		(fp_line
 			(start -1.815 6.46)
 			(end 1.815 6.46)
@@ -4534,6 +4523,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "45aa27d2-42ec-4779-9d27-65baae617151")
+		)
+		(fp_circle
+			(center -3.8 -5.715)
+			(end -3.45 -5.715)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "ca7fa40d-c04f-4ff6-8b96-3cdd7b2f327c")
 		)
 		(fp_rect
 			(start -4.29 -6.85)
@@ -14159,14 +14159,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6505e1a6-b646-4138-a155-524f8578a890")
 		(at 91.425 82.92)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R28"
-			(at 0 -1.43 0)
+			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(uuid "76a8dc41-08b5-4b3c-b055-69f499ce5e4e")
 			(effects
@@ -14177,7 +14177,7 @@
 			)
 		)
 		(property "Value" "43Ω"
-			(at 0 1.43 0)
+			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "f4e19983-fefb-49ae-bd40-98f6044f66d1")
 			(effects
@@ -14209,12 +14209,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C424527"
+		(property "LCSC" "C270600"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2744f546-b20f-4e7d-88e6-438689f8bd38")
+			(uuid "061f9ff0-de29-4ee6-a0c2-e172955b0941")
 			(effects
 				(font
 					(size 1 1)
@@ -14222,12 +14222,12 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X430JTL"
+		(property "MPN" "0402WGF430JTCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c208d06-f962-4b0b-ac9e-1108cd671b57")
+			(uuid "5dfaee6e-0ce0-4551-b8b9-5eac1cc3377d")
 			(effects
 				(font
 					(size 1 1)
@@ -14248,18 +14248,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.237258 -0.5225)
-			(end 0.237258 -0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c03d0766-d7a7-48e9-9770-404a7a2787b3")
-		)
-		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -14267,9 +14257,19 @@
 			(layer "F.SilkS")
 			(uuid "9969e095-6cc6-4460-a247-f0fa6a0975ea")
 		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c03d0766-d7a7-48e9-9770-404a7a2787b3")
+		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -14279,8 +14279,8 @@
 			(uuid "5843e314-3529-4a44-b0f4-e62ed35d2df6")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -14295,14 +14295,14 @@
 			(uuid "92d65f96-4d18-4558-9726-4af58afd25e4")
 			(effects
 				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
+					(size 0.26 0.26)
+					(thickness 0.04)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
-			(size 0.8 0.95)
+			(at -0.51 0)
+			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB Audio XU316/XU_XL0_OUT0")
@@ -14310,8 +14310,8 @@
 			(uuid "f91be840-481f-4d41-bbaf-7b83e7f3fead")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
-			(size 0.8 0.95)
+			(at 0.51 0)
+			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB Audio XU316/XU_XL_UP0")
@@ -14319,7 +14319,7 @@
 			(uuid "3ceb198b-623d-4b05-bcaf-1984f84c8f9c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15167,7 +15167,7 @@
 			(at -3.5 -0.8 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U5-X0D00-Pad6)")
+			(net "XU_PRESET0")
 			(pinfunction "X0D00_6")
 			(pintype "unspecified")
 			(uuid "e6933202-3cd8-41a9-9f8d-45648c092972")
@@ -15194,7 +15194,7 @@
 			(at -3.5 0.4 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "XU_PRESET0")
+			(net "/USB Audio XU316/XU_SDATA_U5")
 			(pinfunction "X1D00_9")
 			(pintype "unspecified")
 			(uuid "113acbb1-9622-403b-9c5b-0c511205fa32")
@@ -15203,7 +15203,7 @@
 			(at -3.5 0.8 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "XU_PRESET1")
+			(net "/USB Audio XU316/XU_LRCLK_U5")
 			(pinfunction "X1D01_10")
 			(pintype "unspecified")
 			(uuid "405d970e-4ea3-4f74-aeb1-945980f08d2a")
@@ -15212,7 +15212,7 @@
 			(at -3.5 1.2 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U5-X1D09-Pad11)")
+			(net "XU_PRESET1")
 			(pinfunction "X1D09_11")
 			(pintype "unspecified")
 			(uuid "cbb5d339-5db0-419e-a876-7c086559f977")
@@ -15230,7 +15230,7 @@
 			(at -3.5 2 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U5-X1D10-Pad13)")
+			(net "/USB Audio XU316/XU_BCLK_U5")
 			(pinfunction "X1D10_13")
 			(pintype "unspecified")
 			(uuid "59610e03-9b5d-485d-b036-c448ae2c6525")
@@ -23877,14 +23877,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b16aaac4-27a6-4cef-952d-9918f755fedb")
 		(at 91.425 85.43)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R29"
-			(at 0 -1.43 0)
+			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(uuid "37d7377e-e0c7-463d-a0ff-29297f146273")
 			(effects
@@ -23895,7 +23895,7 @@
 			)
 		)
 		(property "Value" "43Ω"
-			(at 0 1.43 0)
+			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "c296ea31-e8b9-44b2-8604-4c2dc2dfad15")
 			(effects
@@ -23927,12 +23927,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C424527"
+		(property "LCSC" "C270600"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a669a6da-3873-4589-a930-29ec50ce7dd7")
+			(uuid "a95137f5-f832-4c10-9e1d-06e05701a58e")
 			(effects
 				(font
 					(size 1 1)
@@ -23940,12 +23940,12 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X430JTL"
+		(property "MPN" "0402WGF430JTCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c5331586-0577-4cbe-89dd-01d6fd8e1a08")
+			(uuid "0f94f12c-a9f3-42d1-b2c9-9587b282f20a")
 			(effects
 				(font
 					(size 1 1)
@@ -23966,8 +23966,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.237258 -0.5225)
-			(end 0.237258 -0.5225)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -23976,8 +23976,8 @@
 			(uuid "7d5ce1fb-456f-41ad-9cfd-731b5133e059")
 		)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -23986,8 +23986,8 @@
 			(uuid "d3166342-868a-427a-bb87-cd0e2d3b38e5")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -23997,8 +23997,8 @@
 			(uuid "25a4ace8-23cc-4369-aef5-f4a58ca62855")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -24013,14 +24013,14 @@
 			(uuid "9eb87f2d-605e-4dbd-9823-6c56c4fbb732")
 			(effects
 				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
+					(size 0.26 0.26)
+					(thickness 0.04)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
-			(size 0.8 0.95)
+			(at -0.51 0)
+			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB Audio XU316/XU_XL0_OUT1")
@@ -24028,8 +24028,8 @@
 			(uuid "7349b4fa-3082-4ec8-9368-afd2227c04bd")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
-			(size 0.8 0.95)
+			(at 0.51 0)
+			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB Audio XU316/XU_XL_UP1")
@@ -24037,7 +24037,7 @@
 			(uuid "f043c9d0-9a4e-4bd8-abf7-b5e95aa3a2b1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29978,7 +29978,7 @@
 			(at -4.95 -3.25)
 			(size 0.85 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U4-BCLK_IN0-Pad57)")
+			(net "XU_BCLK")
 			(pinfunction "BCLK_IN0_57")
 			(pintype "unspecified")
 			(uuid "8775ca31-473e-44eb-8d9e-6cdf5a29484c")
@@ -29987,7 +29987,7 @@
 			(at -4.95 -2.75)
 			(size 0.85 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U4-LRCLK_IN0{slash}MP10-Pad58)")
+			(net "XU_LRCLK")
 			(pinfunction "LRCLK_IN0/MP10_58")
 			(pintype "unspecified")
 			(uuid "7f766902-4a32-4347-a015-b0c706d76476")
@@ -29996,7 +29996,7 @@
 			(at -4.95 -2.25)
 			(size 0.85 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U4-SDATA_IN0-Pad59)")
+			(net "XU_SDATA")
 			(pinfunction "SDATA_IN0_59")
 			(pintype "unspecified")
 			(uuid "4ab2c7c9-551a-4f68-b9f5-5f1e5a50c33f")
@@ -34155,6 +34155,178 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "f1dfd5eb-7d59-49b5-8bca-482d351414ae")
+		(at 85.955 102.975)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R32"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "52a7c38c-5809-4e43-9e67-ceb88c8acd7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "22e7a8aa-7311-4c9c-b71d-1b4076df3016")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09bb74d1-3f59-4580-b072-c36c0c87c737")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S SDATA series R to ADAU1466, place at U5 pin 9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab5860b3-b20e-46b2-93a2-aa275bca8017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25092"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c7221cc-2a97-40b6-bb10-dc954d5d7993")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a89f9f6-7595-4176-b47d-5dede9b9fe4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/fe4494ee-1c31-4698-b070-a2a88f8f0bc9")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "49cae8cc-8ec3-4209-a4a9-413d89fac9c7")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b0bcc9c-1c62-4431-8a9d-5108a605c50f")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a19b0254-f250-4cbd-ac69-61d2935874c1")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1891c607-ff20-46c7-9fff-78d465cbd3a6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1916b46f-98f5-4591-b48b-0e750c2f4cdf")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/USB Audio XU316/XU_SDATA_U5")
+			(pintype "passive")
+			(uuid "e481774e-b78c-45a7-a332-bd3413474d72")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "XU_SDATA")
+			(pintype "passive")
+			(uuid "b85170b5-1a91-4bd9-b007-65cd38bbd5da")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f25e3eac-2bf8-4690-839d-9a98aeb5e524")
@@ -35379,6 +35551,178 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "f81a9378-8fb0-482b-888b-5bb05ba450d4")
+		(at 85.955 98.995)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R30"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "2c6043be-00f4-4720-8550-6477267fcfdd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "646dd130-3f65-4ee2-8ec0-083c3232d972")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98727cae-fd63-46bd-a9df-ba829aa4f7e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S BCLK series R to ADAU1466, place at U5 pin 13"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c04e5f7-1d06-48b4-8c2f-7a03c4c58975")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25092"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da8db9cb-4963-4dad-8345-20946a8e73c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fc52b8b-f59d-4683-9b9d-53cd0ee7d833")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/8c8e54a5-1826-4d3d-825c-ea65141e5331")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "12fed89a-6cf1-4ae8-bc59-55706371f2c7")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a17c684d-f2e6-4cde-aa46-5810e64b5995")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8f2e1b35-fa3a-4749-8402-e59025713286")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "59c43f7b-c64e-4dbd-b97a-9d17661b5055")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5a7ca179-0624-4920-884c-ca2f4b3d424d")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/USB Audio XU316/XU_BCLK_U5")
+			(pintype "passive")
+			(uuid "39b9f664-9cf2-45e4-b165-cec37ba7cd28")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "XU_BCLK")
+			(pintype "passive")
+			(uuid "9924ee8c-2b59-4194-a910-853f9d27ca18")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f8ea081c-cdd8-42de-8c19-879f24694830")
@@ -36315,6 +36659,178 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "fe634b28-e367-4262-b84a-5aa400df3ddb")
+		(at 85.955 100.985)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R31"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "856ed012-3023-4ce9-a6e5-9ad76561a656")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "1ffef6b5-357b-4f6a-ba62-3b9baba756f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19ade065-13fd-439f-b15b-a78c6e28169c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S LRCLK series R to ADAU1466, place at U5 pin 10"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cf1cf17-54c7-49e6-ab5a-b7885a07ad4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25092"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63481131-a788-4184-878c-616a855139ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2439d0e-0dd2-48b4-a73e-afa9cd6052f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/d90ba0ba-041d-4356-8560-9e8a124f95be")
+		(sheetname "/USB Audio XU316/")
+		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c62f197d-b137-4ff6-9c9d-006139f45b0d")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2ee1e698-08ba-4128-98ce-2840dd8db91e")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a3bb44f8-a03c-4f0d-aa20-861dd9b62a9d")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "fb17b019-b5ce-463e-af8a-8e837163df9b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "dddb68b5-61db-4d1a-8d5b-d851add476f6")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/USB Audio XU316/XU_LRCLK_U5")
+			(pintype "passive")
+			(uuid "a20cae30-bc74-4cc4-a757-b57234892960")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "XU_LRCLK")
+			(pintype "passive")
+			(uuid "b42ca2b3-4a21-4c39-bc0f-31185380dee7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
