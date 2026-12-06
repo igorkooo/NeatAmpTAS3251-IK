@@ -105,7 +105,7 @@ CN1–CN3 are JST XH, wired with straight cables (pin 1 → pin 1).
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
 | CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251) |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
-| CN5, 2×5 1.27 mm | — | XU316 JTAG (xSYS2) for the XTAG4 debugger |
+| CN5, 2×10 1.27 mm | — | XU316 xSYS2 (JTAG + xSCOPE) for the XTAG4 debugger, [cable](#debug-cable) |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
 | U13, TOSLINK transmitter | — | Optical S/PDIF out (PLT237/T10WH, C17296340), top edge |
 | CN6, RCA | — | Coax S/PDIF out (BOOMELE AV-5, C18080), top edge |
@@ -406,8 +406,10 @@ On the **USB Audio XU316** sheet, connected to U5 by net labels.
 | R3 | 680 Ω 0402 | C25130 | Crystal drive resistor Rd (XOUT → crystal) |
 | R2 | 1 MΩ 0603 | C22935 | Crystal feedback resistor Rf (XIN ↔ XOUT) |
 | C3, C4 | 22 pF C0G 0402 | C1555 | Crystal load caps |
-| CN5 | HX PZ1.27-2x5P TP, 2×5 1.27 mm SMD vertical header | C41376037 | xSYS2 JTAG-only header for the XTAG4 |
-| C5 | 100 nF 0402 | C307331 | CN5 VREF (+1V8) decoupling |
+| CN5 | HX PZ1.27-2x10P TP, 2×10 1.27 mm SMD vertical header | C41376042 | Full xSYS2 header for the XTAG4 (JTAG + xSCOPE) |
+| C5 | 100 nF 0402 | C307331 | CN5 VREF_JTAG (pin 1, +1V8) decoupling |
+| C101 | 100 nF 0402 | C307331 | CN5 VREF_LINK (pin 11, 3.3 V) decoupling |
+| R28, R29 | 43 Ω 1 % 0402, UNI-ROYAL 0402WGF430JTCE | C270600 | xSCOPE link outputs X1D18/X1D19 series resistors, close to U5 |
 
 The crystal network follows datasheet §7.3 (Rd 680 Ω, Rf 1 MΩ, 22 pF for 12 pF crystals). USB
 requires a **12 or 24 MHz** reference. Instead of Y1, a 1.8 V oscillator can drive XIN
@@ -432,21 +434,43 @@ requires a **12 or 24 MHz** reference. Instead of Y1, a 1.8 V oscillator can dri
 - The flash must be in normal SPI mode at reset (not QPI). xflash sets the QE bit when it
   programs the flash.
 
-### JTAG header CN5 (xSYS2, datasheet appendix G.3)
+### Debug header CN5 (full xSYS2, datasheet appendix G.4)
 
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
-| 1 | VREF = +1V8 (VDDIOB18) | 2 | TMS |
+| 1 | VREF_JTAG = +1V8 (VDDIOB18), C5 | 2 | TMS |
 | 3 | GND | 4 | TCK |
 | 5 | GND | 6 | TDO |
 | 7 | GND | 8 | TDI |
 | 9 | GND | 10 | RST_N |
+| 11 | VREF_LINK = 3.3 V (VDDIOR), C101 | 12 | XL_DN1 → X1D16 (XL0 in 1) |
+| 13 | GND | 14 | XL_DN0 → X1D17 (XL0 in 0) |
+| 15 | GND | 16 | XL_UP0 ← R28 43 Ω ← X1D18 (XL0 out 0) |
+| 17 | GND | 18 | XL_UP1 ← R29 43 Ω ← X1D19 (XL0 out 1) |
+| 19 | GND | 20 | DEBUG_N / GPO, not connected |
 
-- Same layout as the ARM Cortex 10-pin debug header. The header isn't keyed, so mark pin 1
-  clearly on the silkscreen.
+- Pins 1–10 are the JTAG-only xSYS2 header (G.3), same pinout as the ARM Cortex 10-pin debug header.
+  Pins 11–20 add the xSCOPE link on XL0 (fast printf and live data over the debug cable).
+- The 2×10 header matches the XTAG4's own 20-way connector, so its cable plugs straight in.
+- The header isn't keyed. Pin 1 has a filled dot on the silkscreen, next to the pin-1 tick of the
+  footprint outline. Re-add it if the footprint is ever updated from the library.
 - JTAG runs at **1.8 V**. XMOS says to use only 1.8 V adapters: **XTAG4 or newer**.
-- No xSCOPE link is wired (the full 2×10 xSYS2 header would add it). Debug printing then goes
-  over JTAG, which is slower but fine for this project.
+
+### Debug cable
+
+The XTAG4 (XMOS **XA-XTAG4**) doesn't come with a target cable. You need a
+**1.27 mm (0.05") IDC ribbon cable, 2×10 = 20 positions, female–female, about 150 mm**
+(DigiKey description: *CBL ASSY 1.27MM 20POS F-F 150MM*).
+
+| Cable | Where |
+|---|---|
+| Harwin **M50-9101042** (recommended in the XTAG4 datasheet) | [DigiKey](https://www.digikey.com/en/products/detail/harwin-inc/M50-9101042/3922577), [Harwin](https://www.harwin.com/products/M50-9101042) |
+| Molex **92315-2015**, same type and length | [Mouser 1.27 mm IDC cables](https://www.mouser.com/c/wire-cable/cable-assemblies/ribbon-cables-idc-cables/?pitch=1.27+mm) |
+| Generic 2×10 1.27 mm F-F, 15 cm, 2-pack (Connectors Pro 20P-FF-15CM-2PK) | [Amazon](https://www.amazon.com/Connectors-Pro-1-27mm-Ribbon-Cable/dp/B092VLS3WJ) |
+
+LCSC / JLCPCB have no ready-made 1.27 mm 20-pin F-F cable (December 2026), only headers and a
+custom cable assembly service. Order the cable together with the XTAG4. Line up the red wire
+(pin 1) with the silkscreen dot.
 
 ## XU316: what the schematic still needs
 
@@ -462,7 +486,7 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 | Here | Reference | Why it stays |
 |---|---|---|
 | U9 supervisor drives RST_N | RST_N left open (internal power-on reset) | Our `+0V9` comes up last and DSP_RESET must reset the XU316 with the ADAU1466 |
-| CN5 xSYS2 2×5 1.27 mm header, with RST_N | 6-pin Tag-Connect, no RST_N | Plugs straight into an XTAG4; RST_N lets xflash reset the chip |
+| CN5 full xSYS2 2×10 1.27 mm header, with RST_N and xSCOPE | 6-pin Tag-Connect, no RST_N | Plugs straight into an XTAG4; RST_N lets xflash reset the chip |
 | 64 Mbit W25Q64JV | 16 Mbit W25Q16JV | Room for a factory image plus a DFU upgrade image |
 | C3/C4 22 pF | 12 pF | Load caps belong to the crystal: ours is a 12 pF-load part (C70590), theirs a low-CL Murata |
 
@@ -535,7 +559,7 @@ doesn't need the XU316's MCLK.
 ## Programming the XU316
 
 The flash U7 is empty on a new board, so the **first** programming needs JTAG. **CN5 is that JTAG
-connector** (xSYS2, 2×5 1.27 mm, already on the schematic). After that, updates can go over USB-C.
+connector** (full xSYS2, 2×10 1.27 mm, already on the schematic). After that, updates can go over USB-C.
 
 1. Install the free **XMOS XTC Tools**: `xcc` (compiler), `xrun` (load into RAM and run/debug),
    `xflash` (write the boot flash).
