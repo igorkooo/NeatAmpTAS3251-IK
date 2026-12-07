@@ -626,6 +626,10 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
   jitter measurements ask for one) and drives BCLK/LRCLK into an ADAU1466 serial input set as
   slave.
 - That input is routed through an **ADAU1466 ASRC**, so the DSP core runs on its own clock.
+  That clock is **Y2, a 12.288 MHz crystal** on XTALIN/XTALOUT (pins 21/22), as on EVAL-ADAU1466Z
+  (datasheet Fig. 14): C104/C105 27 pF C0G load caps (20 pF crystal, ≈ 7 pF stray), R41 100 Ω
+  damping resistor on XTALOUT. Keep all four next to U4 pins 21/22 on the top layer, short traces,
+  solid GND underneath; XTALOUT must not drive anything else (use CLKOUT, pin 23).
   USB audio, the optical S/PDIF input and the DSP's I²S output to the TAS3251 then never need
   to share one clock.
 - The alternative is fully synchronous: the XU316 MCLK also feeds ADAU1466 MCLKI. That avoids
