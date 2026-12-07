@@ -4351,7 +4351,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical_SMD"
+	(footprint "NeatAmp_custom:PinHeader_2x10_P1.27mm_Vertical_SMD_Pin1Dot"
 		(layer "F.Cu")
 		(uuid "271581af-0d79-4707-9c45-997493266a8c")
 		(at 72.865 104.05 -90)
