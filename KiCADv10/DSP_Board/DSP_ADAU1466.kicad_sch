@@ -6213,12 +6213,6 @@
 		(uuid "f7163bbf-9020-43d3-8f66-82f04c683e5e")
 	)
 	(junction
-		(at 186.69 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "019bf0d1-babc-45a3-8efb-56e28f2c96d6")
-	)
-	(junction
 		(at 373.38 212.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6241,6 +6235,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "228e7ec8-f0df-4b0d-8f1a-ebb8b490b65b")
+	)
+	(junction
+		(at 189.23 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b622487-b9c4-4ee9-80ed-0fc86629f173")
 	)
 	(junction
 		(at 72.39 260.35)
@@ -7264,6 +7264,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 77.47) (xy 208.28 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a18996-eff7-4a43-bdbc-e422d4a1ef15")
+	)
+	(wire
+		(pts
 			(xy 71.12 78.74) (xy 82.55 78.74)
 		)
 		(stroke
@@ -7354,7 +7364,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 99.06) (xy 208.28 107.95)
+			(xy 210.82 99.06) (xy 210.82 107.95)
 		)
 		(stroke
 			(width 0)
@@ -7954,7 +7964,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 99.06) (xy 208.28 99.06)
+			(xy 213.36 99.06) (xy 210.82 99.06)
 		)
 		(stroke
 			(width 0)
@@ -8014,7 +8024,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 100.33) (xy 189.23 100.33)
+			(xy 186.69 100.33) (xy 208.28 100.33)
 		)
 		(stroke
 			(width 0)
@@ -8214,16 +8224,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 77.47) (xy 208.28 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac255d4a-bfec-481a-b87e-b89f8feee515")
-	)
-	(wire
-		(pts
 			(xy 223.52 66.04) (xy 243.84 66.04)
 		)
 		(stroke
@@ -8354,7 +8354,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 72.39) (xy 189.23 72.39)
+			(xy 186.69 72.39) (xy 199.39 72.39)
 		)
 		(stroke
 			(width 0)
@@ -8504,6 +8504,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 80.01) (xy 196.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c511d0ca-c5ef-43ec-b173-7cdbc94ff906")
+	)
+	(wire
+		(pts
 			(xy 156.21 39.37) (xy 151.13 39.37)
 		)
 		(stroke
@@ -8571,6 +8581,16 @@
 			(type default)
 		)
 		(uuid "cc66ffee-37ab-4e59-891a-a4ef528e4de0")
+	)
+	(wire
+		(pts
+			(xy 189.23 80.01) (xy 189.23 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd79e0eb-a4ba-4e78-b55f-5b0152a927c3")
 	)
 	(wire
 		(pts
@@ -8984,7 +9004,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 107.95) (xy 208.28 107.95)
+			(xy 186.69 107.95) (xy 210.82 107.95)
 		)
 		(stroke
 			(width 0)
@@ -9603,7 +9623,7 @@
 		(uuid "de734865-9614-4d8f-babf-996e2f950bba")
 	)
 	(label "DSP_SELFBOOT"
-		(at 189.23 77.47 0)
+		(at 191.77 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13847,90 +13867,6 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 189.23 82.55 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "4000ee40-7919-4bde-ac92-9c0c91676dfc")
-		(property "Reference" "#PWR448"
-			(at 189.23 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 189.23 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 189.23 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1da4c4f-d0d2-4b18-a93b-773dfa42c9ec")
-		)
-		(instances
-			(project "DSP_ADAU1466"
-				(path "/0e77d923-e2f7-449e-add5-a76a969537f3"
-					(reference "#PWR448")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "#PWR448")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
 		(at 171.45 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -15047,7 +14983,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_+1V2")
-		(at 189.23 113.03 270)
+		(at 189.23 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15057,7 +14993,7 @@
 		(dnp no)
 		(uuid "500b6108-9732-427c-841a-cf8f30df1959")
 		(property "Reference" "#PWR450"
-			(at 189.23 119.38 0)
+			(at 195.58 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15068,7 +15004,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 191.516 112.776 270)
+			(at 195.58 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20157,7 +20093,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_+1V2")
-		(at 189.23 74.93 270)
+		(at 189.23 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20167,7 +20103,7 @@
 		(dnp no)
 		(uuid "a32a45ee-8892-4a58-90c0-2fa112244905")
 		(property "Reference" "#PWR446"
-			(at 189.23 81.28 0)
+			(at 195.58 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20178,7 +20114,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 193.04 73.66 270)
+			(at 195.58 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20917,7 +20853,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 189.23 100.33 90)
+		(at 208.28 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20927,7 +20863,7 @@
 		(dnp no)
 		(uuid "adad2180-1ed0-42b9-a157-d495725f669e")
 		(property "Reference" "#PWR449"
-			(at 189.23 106.68 0)
+			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20938,7 +20874,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 104.14 0)
+			(at 204.47 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20949,7 +20885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 100.33 0)
+			(at 208.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20960,7 +20896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 100.33 0)
+			(at 208.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20971,7 +20907,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 100.33 0)
+			(at 208.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21001,7 +20937,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 189.23 72.39 90)
+		(at 199.39 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21011,7 +20947,7 @@
 		(dnp no)
 		(uuid "ae6279bd-f07f-4b11-9b5a-549396d199a3")
 		(property "Reference" "#PWR445"
-			(at 189.23 78.74 0)
+			(at 193.04 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21022,7 +20958,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 76.2 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21033,7 +20969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 72.39 0)
+			(at 199.39 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21044,7 +20980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 72.39 0)
+			(at 199.39 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21055,7 +20991,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 72.39 0)
+			(at 199.39 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23179,7 +23115,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 189.23 80.01 90)
+		(at 196.85 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23189,7 +23125,7 @@
 		(dnp no)
 		(uuid "d3e25621-a0d4-49b5-b793-8ac79a30548f")
 		(property "Reference" "#PWR447"
-			(at 189.23 86.36 0)
+			(at 190.5 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23200,7 +23136,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 83.82 0)
+			(at 193.04 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23211,7 +23147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 80.01 0)
+			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23222,7 +23158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 80.01 0)
+			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23233,7 +23169,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 80.01 0)
+			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
