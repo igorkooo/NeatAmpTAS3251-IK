@@ -882,6 +882,11 @@
         "filename": "USB_Audio_XU316.kicad_sch",
         "name": "USB Audio XU316",
         "uuid": "bee4e1e9-07d5-4ca8-9515-20605b7f5151"
+      },
+      {
+        "filename": "USB_Isolation.kicad_sch",
+        "name": "USB Isolation",
+        "uuid": "766f21f4-e7d1-4300-8126-7f6eba9ef96f"
       }
     ],
     "used_designators": "#PWR1-15,#PWR19-26,#PWR117,#PWR160,#PWR163,#PWR175,#PWR231,#PWR249,#PWR251,C2-12,C70,C77,C79,C108-109,CN1,CN4-5,R1-7,R43-45,R52-55,TP28-29,U1-3,U5,U7-9,Y1",
@@ -911,6 +916,10 @@
     [
       "bee4e1e9-07d5-4ca8-9515-20605b7f5151",
       "USB Audio XU316"
+    ],
+    [
+      "766f21f4-e7d1-4300-8126-7f6eba9ef96f",
+      "USB Isolation"
     ]
   ],
   "text_variables": {},
