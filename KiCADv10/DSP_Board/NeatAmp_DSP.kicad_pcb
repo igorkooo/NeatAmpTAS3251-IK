@@ -25106,7 +25106,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 5.98 0)
 			)
 			(scale
 				(xyz 1 1 1)

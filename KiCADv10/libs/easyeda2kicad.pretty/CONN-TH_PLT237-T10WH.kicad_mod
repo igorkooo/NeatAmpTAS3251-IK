@@ -30,7 +30,7 @@
 	(fp_line (start 4.85 -9.75) (end 4.85 3.75) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.85 3.75) (end -4.85 3.75) (layer F.CrtYd) (width 0.05))
 	(model "libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
-		(offset (xyz 0.000 0.000 0.000))
+		(offset (xyz 0.000 5.980 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))
 	)
