@@ -557,7 +557,7 @@
 	(footprint "easyeda2kicad:OPTO-TH_PLR237-T10BK"
 		(layer "F.Cu")
 		(uuid "05af0a95-3fc2-4f71-bead-c14e65aece2f")
-		(at 69.19 57.54 -90)
+		(at 71.69 57.54 -90)
 		(property "Reference" "U6"
 			(at 0 -5.31 90)
 			(layer "F.SilkS")
@@ -15902,7 +15902,7 @@
 	(footprint "easyeda2kicad:IND-SMD_L3.0-W3.0"
 		(layer "F.Cu")
 		(uuid "6b5173c5-9301-4808-a68c-8c39bded66ee")
-		(at 75.5 66.8 90)
+		(at 77.8 66.8 90)
 		(descr "47uH ±20%")
 		(property "Reference" "L9"
 			(at 2.618552 -0.920314 180)
@@ -16153,7 +16153,7 @@
 			(uuid "6223fe78-49e6-45fb-8f48-732b9c05f86b")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26968,7 +26968,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b88a2c88-0852-43c6-b75b-ac10d4d2c5e7")
-		(at 74.030513 69.775769 -90)
+		(at 76.331 69.7758 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C94"
@@ -34070,7 +34070,7 @@
 	(footprint "easyeda2kicad:CONN-TH_PLT237-T10WH"
 		(layer "F.Cu")
 		(uuid "d8a0cc9d-c9a7-450d-ae3d-fa6b24dae030")
-		(at 69.375 68.025 90)
+		(at 71.645 68.025 90)
 		(property "Reference" "U13"
 			(at 0 -5.26 90)
 			(layer "F.SilkS")
@@ -34391,7 +34391,7 @@
 			(uuid "7befeb06-8fb3-40dc-8d83-c0c0d1cec181")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
 			(offset
 				(xyz 0 5.98 0)
 			)
