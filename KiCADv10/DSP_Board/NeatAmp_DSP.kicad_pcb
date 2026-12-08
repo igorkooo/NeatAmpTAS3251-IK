@@ -963,8 +963,8 @@
 		)
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/dd7985b1-c795-48d0-b8b5-0f3905e7c9e5")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1031,7 +1031,7 @@
 			(size 1.05 1.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.238095)
-			(net "/USB Audio XU316/USB_VBUS")
+			(net "/USB Isolation/USB_VBUS")
 			(pintype "passive")
 			(uuid "6436cae4-8ba4-4c71-8e21-7b3727ef26fa")
 		)
@@ -1040,7 +1040,7 @@
 			(size 1.05 1.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.238095)
-			(net "/USB Audio XU316/USB_5V")
+			(net "/USB Isolation/USB_5V")
 			(pintype "passive")
 			(uuid "436d469a-7a6d-48d3-8bc5-494a276d442b")
 		)
@@ -1802,193 +1802,6 @@
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
-		(uuid "0e70d530-2eee-408b-a5f4-1ff329960d59")
-		(at 74 69.98 -90)
-		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "capacitor")
-		(property "Reference" "C94"
-			(at -0.48 -2 180)
-			(layer "F.SilkS")
-			(uuid "533b757d-0c3b-4cd8-92b8-1801c7f1137f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 0 1.16 90)
-			(layer "F.Fab")
-			(uuid "7c89b95a-d216-4edc-9298-4fc7d9a990b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d43dd6e-40f7-47df-b555-090a721174f8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "U13 VCC decoupling, at pins 2-3"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0e0ee544-e83f-42e8-9c65-993261f9b20c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C307331"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c952f596-78d8-469c-9a40-b399cdb506b8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f52fac6c-8db6-472f-9ce5-013ab788a11c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8d8e57f7-8903-4443-aaa0-88f2e4f3642a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Basic Part"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8fc60572-eb5f-476b-a6f8-d43e20cd0fbf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
-		(sheetname "/DSP SPDIF/")
-		(sheetfile "DSP_SPDIF.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.107836 0.36)
-			(end 0.107836 0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "af3298cc-722a-4f7b-8af0-9e279a2982eb")
-		)
-		(fp_line
-			(start -0.107836 -0.36)
-			(end 0.107836 -0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "60e9713d-0bc1-4196-90b4-8e3d59e29954")
-		)
-		(fp_rect
-			(start -0.91 -0.46)
-			(end 0.91 0.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "b0ea00d9-2d2f-46aa-afd7-4e7c5c76783c")
-		)
-		(fp_rect
-			(start -0.5 -0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "f1462c59-dc98-4bc4-8ebf-329d8fe9e339")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "20d0567d-ae95-4ee9-9174-9e626b10833a")
-			(effects
-				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.48 0 270)
-			(size 0.56 0.62)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "/DSP SPDIF/OPT_TX_VCC")
-			(pintype "passive")
-			(uuid "9cdeb1ff-a27d-4c4c-8cf2-f12256678eb3")
-		)
-		(pad "2" smd roundrect
-			(at 0.48 0 270)
-			(size 0.56 0.62)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "a80a407a-fc27-4426-9b91-ecfc8d7f685c")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
-		(layer "F.Cu")
 		(uuid "0f727a73-bcda-417c-8f5b-bd185fe6847e")
 		(at 94.75 67.33 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -2239,8 +2052,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/8fb2b19c-29ad-4cbe-b51e-157029a2a7e9")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2307,7 +2120,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "14722a2e-41cf-4cd5-8bdc-f9d1dc5e8947")
 		)
@@ -2809,8 +2622,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/195a3b7a-e3df-4283-a764-edc3cb06abfe")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2877,7 +2690,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "bf33d941-752c-4dc8-bd5a-0770ab3ed914")
 		)
@@ -5491,8 +5304,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/49e0353e-455c-4d56-bc0a-78ae742117ee")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5559,7 +5372,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "c64f1d3b-72df-4439-9248-c42de98ea0d9")
 		)
@@ -8526,8 +8339,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/44a4c66b-c4d7-4e29-96ea-99c49591f8ce")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9136,8 +8949,8 @@
 			)
 		)
 		(path "/0670c670-ad36-4734-8ee9-aca2f9dd4360")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9358,7 +9171,7 @@
 			(at -2.4 -2.47 270)
 			(size 0.005 0.005)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_VBUS")
+			(net "/USB Isolation/USB_VBUS")
 			(pinfunction "VBUS_A4B9")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
@@ -9392,7 +9205,7 @@
 			(at -0.25 -2.47 270)
 			(size 0.3 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DP")
+			(net "/USB Isolation/USB_C_DP")
 			(pinfunction "DP1_A6")
 			(pintype "passive")
 			(uuid "b511caac-fc26-426f-baae-893d46c5b544")
@@ -9401,7 +9214,7 @@
 			(at 0.25 -2.47 270)
 			(size 0.3 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DM")
+			(net "/USB Isolation/USB_C_DM")
 			(pinfunction "DN1_A7")
 			(pintype "passive")
 			(uuid "ace31ea0-e823-4087-9d39-763a45887def")
@@ -9444,7 +9257,7 @@
 			(at 2.4 -2.47 270)
 			(size 0.005 0.005)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_VBUS")
+			(net "/USB Isolation/USB_VBUS")
 			(pinfunction "VBUS_B4A9")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
@@ -9478,7 +9291,7 @@
 			(at 0.75 -2.47 270)
 			(size 0.3 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DP")
+			(net "/USB Isolation/USB_C_DP")
 			(pinfunction "DP2_B6")
 			(pintype "passive")
 			(uuid "eb7fc82a-c694-46e5-b36b-e8cc02211d3b")
@@ -9487,7 +9300,7 @@
 			(at -0.75 -2.47 270)
 			(size 0.3 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DM")
+			(net "/USB Isolation/USB_C_DM")
 			(pinfunction "DN2_B7")
 			(pintype "passive")
 			(uuid "ea22ec26-e11d-4d81-aafa-85dc64fbfab1")
@@ -16086,6 +15899,272 @@
 			)
 		)
 	)
+	(footprint "easyeda2kicad:IND-SMD_L3.0-W3.0"
+		(layer "F.Cu")
+		(uuid "6b5173c5-9301-4808-a68c-8c39bded66ee")
+		(at 75.5 66.8 90)
+		(descr "47uH ±20%")
+		(property "Reference" "L9"
+			(at 2.618552 -0.920314 180)
+			(layer "F.SilkS")
+			(uuid "bf0b0641-fd48-4649-abc2-1f683cbda730")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "47uH"
+			(at 0 4 90)
+			(layer "F.Fab")
+			(uuid "4ce7c9cc-7277-48e7-9dc3-8bc2217f5c77")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C83420.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e81f504-40c1-452b-ba3d-86b00c839843")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U13 VCC filter (same as U6 L1)"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fefdd8f-df95-4ad4-b93c-d163cd74d687")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83420"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9699b0dc-1134-44b7-b91f-e02208889fd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SWPA3012S470MT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92bd5066-8b71-4f51-ad45-893f1f4d4f33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sunlord"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d14bba9-4d05-4287-811e-d09aeee59c6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a795011-d070-40bf-b439-cb9af99e587a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(path "/074c1262-aa93-4083-9732-755de392509d")
+		(sheetname "/DSP SPDIF/")
+		(sheetfile "DSP_SPDIF.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.52 -1.9)
+			(end 1.52 -1.89)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "26aa2c29-273d-49fd-9f4e-1297ce7b3da0")
+		)
+		(fp_line
+			(start -1.52 -1.9)
+			(end 1.52 -1.9)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5d91663a-ff96-44c3-8430-69ab1a2288c6")
+		)
+		(fp_line
+			(start -1.52 -1.89)
+			(end -1.52 -1.9)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4ea65de0-0b01-4e79-a1ea-43b7a68ee55e")
+		)
+		(fp_line
+			(start 1.52 1.89)
+			(end 1.52 1.9)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ac09a907-9f68-4bd6-9035-dfcc5d072d84")
+		)
+		(fp_line
+			(start -1.52 1.9)
+			(end -1.52 1.89)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b61238d8-ca87-4362-af71-526ec4ab8d06")
+		)
+		(fp_line
+			(start -1.52 1.9)
+			(end 1.52 1.9)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d3f0230f-589c-4050-9929-783252fe8d32")
+		)
+		(fp_circle
+			(center 1.5 -1.5)
+			(end 1.53 -1.5)
+			(stroke
+				(width 0.06)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "64eaaa90-4dbb-4da4-99a4-3a912e6c5b03")
+		)
+		(fp_line
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bb28f54b-97e2-40e1-b9c4-6c8b2fbeb00f")
+		)
+		(fp_line
+			(start -1.5 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "46bd04d8-add5-42f4-bc8d-cf4301c4285e")
+		)
+		(fp_line
+			(start 1.5 1.5)
+			(end -1.5 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3f6760ef-aa0c-4049-b550-5a127139c1a8")
+		)
+		(fp_line
+			(start -1.5 1.5)
+			(end -1.5 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7dae075d-0122-4189-9271-42d341ecd2a8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "91eadb1d-bb6e-44cb-9b31-6b61d4adf072")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 1.2 0 90)
+			(size 1.1 3.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "3.3V")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "7f45b027-270f-4786-aed2-b76163623381")
+		)
+		(pad "2" smd rect
+			(at -1.2 0 90)
+			(size 1.1 3.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/DSP SPDIF/OPT_TX_VCC")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "6223fe78-49e6-45fb-8f48-732b9c05f86b")
+		)
+		(embedded_fonts no)
+		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6beff48b-18cc-4691-810d-c5ca5b4df03a")
@@ -16585,7 +16664,7 @@
 			(at -3.5 -0.4 270)
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/VBUS_DET")
+			(net "VBUS_DET")
 			(pinfunction "X0D11_7")
 			(pintype "unspecified")
 			(uuid "9ab537be-3385-42fc-90d1-87d5a034c811")
@@ -16774,7 +16853,7 @@
 			(at 2 3.5 270)
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_DM")
+			(net "USB_DM")
 			(pinfunction "USB_DM_28")
 			(pintype "unspecified")
 			(uuid "db3a49e3-2891-4656-8067-034eefb71253")
@@ -16783,7 +16862,7 @@
 			(at 2.4 3.5 270)
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_DP")
+			(net "USB_DP")
 			(pinfunction "USB_DP_29")
 			(pintype "unspecified")
 			(uuid "03978fbf-1636-4789-9542-11047fb7c7a5")
@@ -20977,8 +21056,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/f57ddda6-6bbd-4153-a34a-659176d0d3e5")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21045,7 +21124,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "36ef2778-380a-46ef-905a-bd79edd2fed9")
 		)
@@ -21322,8 +21401,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/e3d0d13b-7e97-473c-8143-ccf764364757")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21390,7 +21469,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "32b45d78-01e2-4597-bc8e-c79d255627d5")
 		)
@@ -23483,8 +23562,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/bb3f725d-0377-4d66-918f-3b8b24993897")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23551,7 +23630,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "8f6bce1d-01db-46a1-91fd-62e3825ef4ea")
 		)
@@ -24179,8 +24258,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/95ab4b22-19be-4703-89a6-45aed02d413b")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24247,7 +24326,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_3V3")
+			(net "/USB Isolation/ISO1_3V3")
 			(pintype "passive")
 			(uuid "76ef8d9e-bec9-4b97-99c6-09659bc9623e")
 		)
@@ -24788,331 +24867,6 @@
 			)
 			(rotate
 				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "easyeda2kicad:CONN-TH_PLT237-T10WH"
-		(layer "F.Cu")
-		(uuid "a3cc02d8-8691-4e62-bc78-3575c529aa47")
-		(at 69.159713 67.978971 90)
-		(property "Reference" "U13"
-			(at 0 -5.26 90)
-			(layer "F.SilkS")
-			(uuid "b5378c2f-c43f-4a0f-8d58-a376dcdb5633")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "PLT237/T10WH"
-			(at 0 5.26 90)
-			(layer "F.Fab")
-			(uuid "38a00202-0de0-440a-b81e-9963fe2315f7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17296340.pdf"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68051d2d-f358-4202-aefa-9cf4533aad99")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optical S/PDIF output (TOSLINK Tx, 25 Mbps, 2.7-5 V); pins 4/5 = shell/fixing pins to GND"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6c26fb7d-8c05-41dd-917d-e2b49b44929a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17296340"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e1f36036-e564-48ca-b178-be96b1c87ab4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "PLT237/T10WH"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2dd9e15-fb60-4b8e-9a37-71cf33665124")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Everlight"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c75d63ff-209d-426f-bf94-69e8b7260de0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" "Extended Part"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b1a2dd9-3154-4392-a7c8-afa360fb0b2d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(sheetname "/DSP SPDIF/")
-		(sheetfile "DSP_SPDIF.kicad_sch")
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 4.85 -9.75)
-			(end 4.85 3.75)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ea7b755b-f3fe-479a-b8c6-07cd0d00e9f9")
-		)
-		(fp_line
-			(start -4.85 -9.75)
-			(end 4.85 -9.75)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5e8a8b22-c19c-4287-902f-a4bcd38a3771")
-		)
-		(fp_line
-			(start 4.85 3.75)
-			(end -4.85 3.75)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "49ef10ff-d123-4234-bee4-946b5436c729")
-		)
-		(fp_line
-			(start -4.85 3.75)
-			(end -4.85 -9.75)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4c955fea-1707-409b-8eec-1c7e6e67c762")
-		)
-		(fp_circle
-			(center 4.85 3.75)
-			(end 4.88 3.75)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "19bc831d-30f8-482b-b343-944030b44030")
-		)
-		(fp_line
-			(start 4.85 -9.75)
-			(end 4.85 3.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "093298d5-b4a7-48bf-8ae5-38c79e902b7a")
-		)
-		(fp_line
-			(start -4.85 -9.75)
-			(end 4.85 -9.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f568e86d-500e-4c07-812a-6dc0a815a6a1")
-		)
-		(fp_line
-			(start 4.85 3.75)
-			(end -4.85 3.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6f7af177-eb57-485f-bfc1-a49d43f66170")
-		)
-		(fp_line
-			(start -4.85 3.75)
-			(end -4.85 -9.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "682cc70d-7ce1-4f92-9cf5-4f89db7de78d")
-		)
-		(fp_circle
-			(center 2.54 -1.26)
-			(end 2.82 -1.26)
-			(stroke
-				(width 0.55)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "f07419b0-60bb-4772-8118-9bffe9bce011")
-		)
-		(fp_circle
-			(center -2.54 -1.26)
-			(end -2.26 -1.26)
-			(stroke
-				(width 0.55)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "6be161c8-0db0-40b3-8ab0-1bc73f01bf8e")
-		)
-		(fp_circle
-			(center 2.54 1.26)
-			(end 2.74 1.26)
-			(stroke
-				(width 0.4)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "b4ad8b80-833d-4823-83ac-4f6abe210395")
-		)
-		(fp_circle
-			(center 0 1.26)
-			(end 0.2 1.26)
-			(stroke
-				(width 0.4)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "9ced8da2-2327-4a3e-acf7-5b934cf2891d")
-		)
-		(fp_circle
-			(center -2.54 1.26)
-			(end -2.34 1.26)
-			(stroke
-				(width 0.4)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "12f8af5f-e993-4387-84e4-b2cde18d4da5")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "e786c76d-8ce3-449b-94f7-443133f801ef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 2.54 1.26 90)
-			(size 1.524 1.524)
-			(drill 0.9144)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "SPDIF_OUT")
-			(pinfunction "Vin_1")
-			(pintype "unspecified")
-			(uuid "962500a1-2d95-4567-9859-39b1487cd8e2")
-		)
-		(pad "2" thru_hole circle
-			(at 0 1.26 90)
-			(size 1.524 1.524)
-			(drill 0.9144)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "/DSP SPDIF/OPT_TX_VCC")
-			(pinfunction "VCC_2")
-			(pintype "unspecified")
-			(uuid "6ead1c7c-8e2f-4fe6-8990-a6d43db3725b")
-		)
-		(pad "3" thru_hole circle
-			(at -2.54 1.26 90)
-			(size 1.524 1.524)
-			(drill 0.9144)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "GND_3")
-			(pintype "unspecified")
-			(uuid "506d7173-4013-4669-8e97-b926bdf1868b")
-		)
-		(pad "4" thru_hole circle
-			(at 2.54 -1.26 90)
-			(size 1.524 1.524)
-			(drill 1.199998)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "NC_4")
-			(pintype "unspecified")
-			(uuid "b18c220b-8d0c-41c1-8ea6-119353baf6ce")
-		)
-		(pad "5" thru_hole circle
-			(at -2.54 -1.26 90)
-			(size 1.524 1.524)
-			(drill 1.199998)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "NC_5")
-			(pintype "unspecified")
-			(uuid "66ca573c-deda-40e1-bae4-b1a4113bad35")
-		)
-		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
-			(offset
-				(xyz 0 5.98 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 180)
 			)
 		)
 	)
@@ -27211,6 +26965,204 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "Capacitor_SMD:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "b88a2c88-0852-43c6-b75b-ac10d4d2c5e7")
+		(at 74.030513 69.775769 -90)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C94"
+			(at 0.369548 -1.307856 90)
+			(layer "F.SilkS")
+			(uuid "2822e727-956d-483c-b5c8-368d870cc672")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0 1.16 90)
+			(layer "F.Fab")
+			(uuid "03185526-505c-46dd-8857-508b1818b968")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42cf7945-d853-4b03-b152-860b60cfd2c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U13 VCC decoupling, at pins 2-3"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b1aa4b9-6a5c-477d-b1e4-ea0bb45c5a6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a81000b5-2efc-4b69-af50-5b032e5bc6d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f1daebb-ff0c-4f6b-8c3e-b4e8a01d1020")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2a36c79-a221-437c-ba7a-7b048cbed383")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic Part"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecc79044-cb12-4b61-bea1-078757c14c1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/7302c954-eb48-4c0e-8a9a-31e14c80f97e")
+		(sheetname "/DSP SPDIF/")
+		(sheetfile "DSP_SPDIF.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2d099c16-ff7f-41de-8650-fb5fefc8076d")
+		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ad8064d3-687d-452a-8b6a-f0256d1d5792")
+		)
+		(fp_rect
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e8ea084f-7232-4590-94ab-e0a9e0c58dc3")
+		)
+		(fp_rect
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "99515ebf-f56b-444c-bea2-ae5a1afc9ed6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "8da50c63-be16-426c-b651-b909effba81f")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0 270)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/DSP SPDIF/OPT_TX_VCC")
+			(pintype "passive")
+			(uuid "7f4eff54-02a5-4dce-a220-39375668ffde")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0 270)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "2c895fa5-54a1-469c-b160-a8086baea57f")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bb37f030-a309-42d0-9378-553a720f5ffa")
@@ -28033,8 +27985,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b9368de8-dfc0-4ff0-b7c2-9b3a9d5a53d9")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28101,7 +28053,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "2e5dc497-4dfb-4abc-9199-5fc58ec8aaea")
 		)
@@ -28764,8 +28716,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/2c160bce-e902-4712-b8b1-05419c4072da")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28947,8 +28899,8 @@
 			)
 		)
 		(path "/409a2966-4309-4c97-bd5d-fadc45248957")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29128,7 +29080,7 @@
 			(at -4.23 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_5V")
+			(net "/USB Isolation/USB_5V")
 			(pinfunction "VBUS1_1")
 			(pintype "unspecified")
 			(uuid "8a1724c6-fd1b-41ab-9142-db3ccc31b7e3")
@@ -29137,7 +29089,7 @@
 			(at -3.58 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO1_3V3")
+			(net "/USB Isolation/ISO1_3V3")
 			(pinfunction "V3P3V1_2")
 			(pintype "unspecified")
 			(uuid "310d0ca6-1379-4f66-9c81-052b45132418")
@@ -29155,7 +29107,7 @@
 			(at -2.28 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pinfunction "V1P8V1_4")
 			(pintype "unspecified")
 			(uuid "f29a099e-0624-4402-950e-5992664ffcdd")
@@ -29164,7 +29116,7 @@
 			(at -1.63 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_5V")
+			(net "/USB Isolation/USB_5V")
 			(pinfunction "VCC1_5")
 			(pintype "unspecified")
 			(uuid "96859563-2180-42fc-9412-633f7a7d8920")
@@ -29182,7 +29134,7 @@
 			(at -0.32 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DM")
+			(net "/USB Isolation/USB_C_DM")
 			(pinfunction "UD-_7")
 			(pintype "unspecified")
 			(uuid "1497bce8-15e9-4186-ac90-3e709ac48a6b")
@@ -29191,7 +29143,7 @@
 			(at 0.33 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_C_DP")
+			(net "/USB Isolation/USB_C_DP")
 			(pinfunction "UD+_8")
 			(pintype "unspecified")
 			(uuid "4b753366-1f53-48a1-b3ca-b6434fac9c34")
@@ -29218,7 +29170,7 @@
 			(at 2.28 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pinfunction "V1P8V1_11")
 			(pintype "unspecified")
 			(uuid "c2e82bf9-47e2-42a8-b29a-5224970dc994")
@@ -29236,7 +29188,7 @@
 			(at 3.58 4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO1_3V3")
+			(net "/USB Isolation/ISO1_3V3")
 			(pinfunction "CDPENZ1_13")
 			(pintype "unspecified")
 			(uuid "a5c85cb4-c3ad-4fba-994f-7815363719d0")
@@ -29281,7 +29233,7 @@
 			(at 2.28 -4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pinfunction "V1P8V2_18")
 			(pintype "unspecified")
 			(uuid "bebac61c-8147-4ee4-a865-a5b7c9c96d39")
@@ -29308,7 +29260,7 @@
 			(at 0.33 -4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_DP")
+			(net "USB_DP")
 			(pinfunction "DD+_21")
 			(pintype "unspecified")
 			(uuid "c6de9532-c996-4431-baf2-dd77ef8dc597")
@@ -29317,7 +29269,7 @@
 			(at -0.32 -4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/USB_DM")
+			(net "USB_DM")
 			(pinfunction "DD-_22")
 			(pintype "unspecified")
 			(uuid "3d4b033d-1151-4035-b83f-8642bccb15cb")
@@ -29326,7 +29278,7 @@
 			(at -0.98 -4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/VBUS_DET")
+			(net "VBUS_DET")
 			(pinfunction "V1OK_23")
 			(pintype "unspecified")
 			(uuid "04c72428-3598-4db8-83a2-80c5eee4fd2c")
@@ -29344,7 +29296,7 @@
 			(at -2.28 -4.8 270)
 			(size 0.364 2.015)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pinfunction "V1P8V2_25")
 			(pintype "unspecified")
 			(uuid "26e21177-d8b5-495a-801e-6536c24889e8")
@@ -34021,8 +33973,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/ad256731-0bc3-41fe-ab23-39c5bea36ba4")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34089,7 +34041,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/USB_5V")
+			(net "/USB Isolation/USB_5V")
 			(pintype "passive")
 			(uuid "a6d63083-401f-4817-985c-4cc3ba5b8d68")
 		)
@@ -34112,6 +34064,342 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "easyeda2kicad:CONN-TH_PLT237-T10WH"
+		(layer "F.Cu")
+		(uuid "d8a0cc9d-c9a7-450d-ae3d-fa6b24dae030")
+		(at 69.375 68.025 90)
+		(property "Reference" "U13"
+			(at 0 -5.26 90)
+			(layer "F.SilkS")
+			(uuid "196073dd-fe02-423f-a325-279cf3a650a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PLT237/T10WH"
+			(at 0 5.26 90)
+			(layer "F.Fab")
+			(uuid "5599f0aa-e890-4d64-99a5-e22a07c4f930")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17296340.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6b91071-8af9-494a-bc19-32e171fa628c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Optical S/PDIF output (TOSLINK Tx, 25 Mbps, 2.7-5 V); pins 4/5 = shell/fixing pins to GND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84e4f160-e345-4759-b75f-39e4277405b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17296340"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69c24758-4a03-47e1-a481-e9b0b88f25ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PLT237/T10WH"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "350e8d41-cdaf-4ce5-9140-d1837b58db25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Everlight"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d58f94d-bf1e-44cd-83c9-020c9d8b592e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended Part"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d7c561e-b6b7-429c-a1b3-ea7b35882033")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6ba1effb-104f-4946-85b5-2513e729a69d")
+		(sheetname "/DSP SPDIF/")
+		(sheetfile "DSP_SPDIF.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 4.85 -9.75)
+			(end 4.85 3.75)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4a97a267-ca97-4b99-a2bf-cb9da34756cb")
+		)
+		(fp_line
+			(start -4.85 -9.75)
+			(end 4.85 -9.75)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "36212564-9185-4542-a04d-2bbd63473c56")
+		)
+		(fp_line
+			(start 4.85 3.75)
+			(end -4.85 3.75)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "abd2d2a0-8fb1-407b-9504-84fbfda2877e")
+		)
+		(fp_line
+			(start -4.85 3.75)
+			(end -4.85 -9.75)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "72b58bd6-215f-4513-810c-57a249b8dc6c")
+		)
+		(fp_circle
+			(center 4.85 3.75)
+			(end 4.88 3.75)
+			(stroke
+				(width 0.06)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "bc93ad1a-5778-44fa-992d-91427c7f9d2d")
+		)
+		(fp_line
+			(start 4.85 -9.75)
+			(end 4.85 3.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a24da92a-624b-470f-94a4-37c35d7235de")
+		)
+		(fp_line
+			(start -4.85 -9.75)
+			(end 4.85 -9.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0b26be2e-aae4-42b7-9c16-b9b9ed3ab523")
+		)
+		(fp_line
+			(start 4.85 3.75)
+			(end -4.85 3.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "caf3d320-11ac-4f5d-8a2d-46b5e0334265")
+		)
+		(fp_line
+			(start -4.85 3.75)
+			(end -4.85 -9.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "34c03786-d1ac-4b33-b3a1-0aeda3f7418a")
+		)
+		(fp_circle
+			(center 2.54 -1.26)
+			(end 2.82 -1.26)
+			(stroke
+				(width 0.55)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "46261bd1-c8fd-49c6-8248-27bddfc16066")
+		)
+		(fp_circle
+			(center -2.54 -1.26)
+			(end -2.26 -1.26)
+			(stroke
+				(width 0.55)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ab1a5030-045d-4934-83d5-83163351bb87")
+		)
+		(fp_circle
+			(center 2.54 1.26)
+			(end 2.74 1.26)
+			(stroke
+				(width 0.4)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2db3bcf0-46e1-4883-b6e4-805b16c3eb28")
+		)
+		(fp_circle
+			(center 0 1.26)
+			(end 0.2 1.26)
+			(stroke
+				(width 0.4)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1ec02085-40f2-4d92-b550-c18627f9a8a5")
+		)
+		(fp_circle
+			(center -2.54 1.26)
+			(end -2.34 1.26)
+			(stroke
+				(width 0.4)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b7e7f5f5-2a17-4979-87c5-63204b960db3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at -5.854034 -6.14437 180)
+			(layer "F.Fab")
+			(uuid "3c7f7688-aa19-4139-83b3-9b66ddeb09b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 2.54 1.26 90)
+			(size 1.524 1.524)
+			(drill 0.9144)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "SPDIF_OUT")
+			(pinfunction "Vin_1")
+			(pintype "unspecified")
+			(uuid "7ea4e38c-48b5-4d07-8f60-439c29a8243d")
+		)
+		(pad "2" thru_hole circle
+			(at 0 1.26 90)
+			(size 1.524 1.524)
+			(drill 0.9144)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/DSP SPDIF/OPT_TX_VCC")
+			(pinfunction "VCC_2")
+			(pintype "unspecified")
+			(uuid "b2ae9672-2dd9-42ff-92c2-631d21e18ec2")
+		)
+		(pad "3" thru_hole circle
+			(at -2.54 1.26 90)
+			(size 1.524 1.524)
+			(drill 0.9144)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "unspecified")
+			(uuid "fd71b100-a641-46b5-acc2-d8b24960b8a8")
+		)
+		(pad "4" thru_hole circle
+			(at 2.54 -1.26 90)
+			(size 1.524 1.524)
+			(drill 1.199998)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "NC_4")
+			(pintype "unspecified")
+			(uuid "276d87e4-caa1-41f0-b80c-0215e62c015d")
+		)
+		(pad "5" thru_hole circle
+			(at -2.54 -1.26 90)
+			(size 1.524 1.524)
+			(drill 1.199998)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "NC_5")
+			(pintype "unspecified")
+			(uuid "7befeb06-8fb3-40dc-8d83-c0c0d1cec181")
+		)
+		(embedded_fonts no)
+		(model "libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
+			(offset
+				(xyz 0 5.98 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -35211,8 +35499,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/9cb64fc7-855b-40a9-b49d-f90ed6f40527")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -35279,7 +35567,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "f82bb99c-cc57-4295-8aed-cff82ac30293")
 		)
@@ -35384,8 +35672,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/4609cecb-a894-431a-9dd4-6031c52c6485")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -35452,7 +35740,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "e7bef591-4e6a-4551-9433-337f618a91f4")
 		)
@@ -38986,8 +39274,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5751020f-d019-41cd-b1cd-1d97232a7f34")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39054,7 +39342,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO2_1V8")
+			(net "/USB Isolation/ISO2_1V8")
 			(pintype "passive")
 			(uuid "e922afa5-d4f1-4d70-a6b0-098580b48199")
 		)
@@ -40370,261 +40658,6 @@
 			)
 		)
 	)
-	(footprint "easyeda2kicad:IND-SMD_L3.0-W3.0"
-		(layer "F.Cu")
-		(uuid "fea27dae-2da7-48fd-96b8-a6cdbdad2f9a")
-		(at 75.201713 66.7 90)
-		(descr "47uH ±20%")
-		(property "Reference" "L9"
-			(at 2.7 -1.201713 180)
-			(layer "F.SilkS")
-			(uuid "1f7c67ec-d6ad-4035-b555-94ec7d964b7e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "47uH"
-			(at 0 4 90)
-			(layer "F.Fab")
-			(uuid "b3342216-3ac4-4cdf-b67f-5b052025b4a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C83420.pdf"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "621d5dd6-65ca-4492-8254-a6b95da8d7c8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "U13 VCC filter (same as U6 L1)"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ebecb392-0e47-42de-82f2-4716473f6b57")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C83420"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6dc697df-79f7-46c2-835b-1570a2f0244e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "SWPA3012S470MT"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2eeaccea-4456-44f2-8455-eea1138307ae")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Sunlord"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8e8812f-53b4-434d-b05e-062f09b1e10c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC Class" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4903adae-5ef3-483f-983e-0304250a8515")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
-		(sheetname "/DSP SPDIF/")
-		(sheetfile "DSP_SPDIF.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 1.52 -1.9)
-			(end 1.52 -1.89)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "899917a7-9a00-4edb-9d49-74db3a546416")
-		)
-		(fp_line
-			(start -1.52 -1.9)
-			(end 1.52 -1.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "13e342c1-8697-4926-b852-5886bd54304f")
-		)
-		(fp_line
-			(start -1.52 -1.89)
-			(end -1.52 -1.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "de4c4529-11f8-4c6a-8f37-3433f7a6209f")
-		)
-		(fp_line
-			(start 1.52 1.89)
-			(end 1.52 1.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "271ce912-1bac-4998-9521-92efb85101c5")
-		)
-		(fp_line
-			(start -1.52 1.9)
-			(end -1.52 1.89)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ab39a8ab-672c-4d43-8e4c-d0d095e5c8b7")
-		)
-		(fp_line
-			(start -1.52 1.9)
-			(end 1.52 1.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "381485ce-0e67-434e-9ad5-bbd9be2aa6d1")
-		)
-		(fp_circle
-			(center 1.5 -1.5)
-			(end 1.53 -1.5)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "f48d96cc-11cc-408c-b4b9-3517e3d538de")
-		)
-		(fp_line
-			(start 1.5 -1.5)
-			(end 1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "564728e9-aec7-455d-8bf7-0f214cee7078")
-		)
-		(fp_line
-			(start -1.5 -1.5)
-			(end 1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9320acae-29c8-4580-be3e-fbf848335963")
-		)
-		(fp_line
-			(start 1.5 1.5)
-			(end -1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6402209f-be8b-4dad-856b-1408b1440da4")
-		)
-		(fp_line
-			(start -1.5 1.5)
-			(end -1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "42e71465-ed29-4e11-ab19-2007a2cb0430")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "8c1ee719-b077-44e6-9588-27308e9f857c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" smd rect
-			(at 1.2 0 90)
-			(size 1.1 3.2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "3.3V")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "5425ba7d-518e-4823-a0fb-74e30c8f24f6")
-		)
-		(pad "2" smd rect
-			(at -1.2 0 90)
-			(size 1.1 3.2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/DSP SPDIF/OPT_TX_VCC")
-			(pinfunction "2_2")
-			(pintype "passive")
-			(uuid "2b220a0a-861f-4291-8a37-7a807d2b9ed6")
-		)
-		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "fedd3c9f-ffa9-4b54-b0bd-d62090dcf470")
@@ -40704,8 +40737,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/dbb19a9c-396f-4e1b-8cbf-013542a2201b")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -40772,7 +40805,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "d663abdf-f48f-4d3d-88ac-5c60267d4aa2")
 		)
@@ -41071,8 +41104,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b1a37d56-ac53-4c3a-93af-8157a5e42126")
-		(sheetname "/USB Audio XU316/")
-		(sheetfile "USB_Audio_XU316.kicad_sch")
+		(sheetname "/USB Isolation/")
+		(sheetfile "USB_Isolation.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41139,7 +41172,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB Audio XU316/ISO1_1V8")
+			(net "/USB Isolation/ISO1_1V8")
 			(pintype "passive")
 			(uuid "0f5f5503-f99c-401d-bd3c-4f095bbd840a")
 		)
@@ -41390,7 +41423,7 @@
 		)
 	)
 	(gr_text "CN1 PWR <- CN6"
-		(at 152.25 140.5 0)
+		(at 121 149.5 0)
 		(layer "F.SilkS")
 		(uuid "58d1d84c-e786-4a78-8541-f28012a51521")
 		(effects
