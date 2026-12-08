@@ -3023,12 +3023,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "CN4")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3106,12 +3100,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3185,12 +3173,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR070")
 					(unit 1)
 				)
@@ -3298,12 +3280,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C25")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3377,12 +3353,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR063")
 					(unit 1)
 				)
@@ -3486,12 +3456,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "C21")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "C21")
 					(unit 1)
 				)
@@ -3686,12 +3650,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "U10")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3791,12 +3749,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "C22")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "C22")
 					(unit 1)
 				)
@@ -3904,12 +3856,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C20")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4013,12 +3959,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C19")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4092,12 +4032,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR073")
 					(unit 1)
 				)
@@ -4205,12 +4139,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C23")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4284,12 +4212,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR062")
 					(unit 1)
 				)
@@ -4371,12 +4293,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR050")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4450,12 +4366,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR074")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR074")
 					(unit 1)
 				)
@@ -4537,12 +4447,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4616,12 +4520,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -4729,12 +4627,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C27")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4812,12 +4704,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4891,12 +4777,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR069")
 					(unit 1)
 				)
@@ -5004,12 +4884,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C14")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5087,12 +4961,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5166,12 +5034,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR059")
 					(unit 1)
 				)
@@ -5279,12 +5141,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C24")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5384,12 +5240,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "C13")
 					(unit 1)
 				)
@@ -5497,12 +5347,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C18")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5602,12 +5446,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "C17")
 					(unit 1)
 				)
@@ -5715,12 +5553,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C15")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5794,12 +5626,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR067")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR067")
 					(unit 1)
 				)
@@ -5881,12 +5707,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5964,12 +5784,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6043,12 +5857,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR061")
 					(unit 1)
 				)
@@ -6152,12 +5960,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "C16")
 					(unit 1)
 				)
@@ -6307,12 +6109,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "L2")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6416,12 +6212,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C26")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6495,12 +6285,6 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
 					(reference "#PWR072")
 					(unit 1)
 				)
@@ -6608,12 +6392,6 @@
 					(unit 1)
 				)
 			)
-			(project "USB_Isolation"
-				(path "/88c68971-8760-4f67-936f-928fa95776c5"
-					(reference "C28")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(sheet_instances
@@ -6621,5 +6399,4 @@
 			(page "7")
 		)
 	)
-	(embedded_fonts no)
 )

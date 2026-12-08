@@ -2629,9 +2629,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b97a238c-9402-43fd-966e-d1f0f93845a5")
+		(uuid "818708eb-0aaa-423e-9cad-c42854f8d20b")
 	)
-	(text "ADAU1466 SigmaDSP + XU316 USB audio for NeatAmp V1.3. Details: DSP_Board/README.md and hw_review_DSP_board.md."
+	(text "ADAU1466 SigmaDSP + XU316 USB audio for NeatAmp V1.3; stacks on the amp board or runs standalone. Details: DSP_Board/README.md and hw_review_DSP_board.md."
 		(exclude_from_sim no)
 		(at 25.4 27.94 0)
 		(effects
@@ -2640,51 +2640,304 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ea59d7a1-4dad-4a4f-a76b-175daf0411e3")
+		(uuid "98c90e73-5c6a-4749-8ebe-395e795f4f64")
 	)
-	(text "MECHANICAL\nStacked on the main board on 4 x M3 standoffs (15-20 mm) at MH1-MH4; same XY coordinates as NeatAmp.kicad_pcb.\nBottom side: no parts (faces the main board). CN4 USB-C sits directly above the amp board USB-C (CN14)."
+	(text "SHEETS (click a sheet name to open it)"
 		(exclude_from_sim no)
-		(at 25.4 40.64 0)
+		(at 25.4 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "824e37a9-e46d-4f59-bdfb-8c2a1a941825")
+	)
+	(text "ADAU1466 SigmaDSP"
+		(exclude_from_sim no)
+		(at 27.94 41.91 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a4cb0c7-8533-40bb-8304-98a106fc5802")
+	)
+	(text "p.2  DSP ADAU1466"
+		(exclude_from_sim no)
+		(at 27.94 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#2")
+		)
+		(uuid "dd193802-d0e1-43e0-b68e-65a6756db744")
+	)
+	(text "U4 core, decoupling, PLL, Y2 12.288 MHz,\nboot EEPROM U11, reset U12, control CN2"
+		(exclude_from_sim no)
+		(at 33.02 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "510da527-1e62-4252-9290-ef4da20b5809")
+		(uuid "03551f4b-35b3-443e-b414-2fed0e56167c")
 	)
-	(text "SHEETS\n1  NeatAmp_DSP       - this overview\n2  DSP ADAU1466      - U4 ADAU1466, S/PDIF in (U6 optical, CN7 coax) and out (U11 optical, CN6 coax), CN2 control (amp CN7), CN3 I2S (amp CN8)\n3  Power DC          - CN1 power in (amp CN6), U1 3.3 V, U2 +1V2, U3 +0V9 bucks, U8 +1V8 LDO\n4  USB Audio XU316   - U5 XU316, CN4 USB-C, U7 QSPI flash, Y1 24 MHz, CN5 xSYS2 (XTAG4), U9 reset"
+	(text "p.3  DSP SPDIF"
 		(exclude_from_sim no)
-		(at 25.4 63.5 0)
+		(at 27.94 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#3")
+		)
+		(uuid "38527783-5a21-4ca4-9b17-069d5ebfe458")
+	)
+	(text "optical U6 / U13, coax CN7 / CN6 via T1,\nU14 driver, U15 input select"
+		(exclude_from_sim no)
+		(at 33.02 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "47cfab88-cfc1-40dc-a748-ab298546a536")
+		(uuid "e6e04f47-e9f0-4d65-b661-bdf00d3f09a2")
 	)
-	(text "SIGNAL FLOW\nUSB-C CN4 -> XU316 U5 (USB Audio 2.0) -> I2S -> ADAU1466 U4 <- optical S/PDIF U6\nADAU1466 U4 -> I2S -> CN3 -> amp CN8 (TAS3251)\namp ESP32 -> CN7 -> CN2: I2C (DSP_SDA/DSP_SCL), DSP_RESET (ADAU1466 + XU316 via U9), DSP_SELFBOOT"
+	(text "p.4  DSP I2S Out"
 		(exclude_from_sim no)
-		(at 25.4 96.52 0)
+		(at 27.94 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#4")
+		)
+		(uuid "6f90fdf0-641c-481b-89e9-d63a437c2154")
+	)
+	(text "CN3 / CN8 to the amps, U16 / U17 MCLK buffers"
+		(exclude_from_sim no)
+		(at 33.02 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5ca18ee1-ae74-4364-9c4f-bf0239462f75")
+		(uuid "a90ae648-face-4552-b408-6848f4939d51")
 	)
-	(text "POWER RAILS (global power symbols, shared by all sheets)\n+VIN 5-13.2 V (CN1, from amp CN6 +13.2V, max ~0.25 A) -> U1 -> 3.3V -> U8 -> +1V8\n+VIN -> U2 -> +1V2 (ADAU1466 DVDD)     +VIN -> U3 -> +0V9 (XU316 VDD)\nSequencing via EN: 3.3 V first, then +1V2 / +0V9 (XU316 reset held by U9 until +0V9 is valid)."
+	(rectangle
+		(start 25.4 38.1)
+		(end 107.95 72.39)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e7336862-004a-4372-b385-eb6772209a7f")
+	)
+	(text "XU316 USB audio"
 		(exclude_from_sim no)
-		(at 25.4 127 0)
+		(at 115.57 41.91 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c72bf12-6034-4d18-a95f-e2b7605646bb")
+	)
+	(text "p.6  USB Audio XU316"
+		(exclude_from_sim no)
+		(at 115.57 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#6")
+		)
+		(uuid "920c153c-beb5-4f31-a49b-ccac4cb01fb7")
+	)
+	(text "U5, QSPI flash U7, Y1 24 MHz, reset U9,\nJTAG / xSCOPE CN5"
+		(exclude_from_sim no)
+		(at 120.65 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c11f62fe-bba8-4920-a7dd-5d80f003b967")
+		(uuid "61f9b689-fbc9-4ba1-a4b9-524abc9f0ecb")
+	)
+	(text "p.7  USB Isolation"
+		(exclude_from_sim no)
+		(at 115.57 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#7")
+		)
+		(uuid "336178ab-40e9-448d-870e-fa3be4cfceed")
+	)
+	(text "USB-C CN4, ISOUSB211 U10 (GND_USB | GND)"
+		(exclude_from_sim no)
+		(at 120.65 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9cc26791-57a7-41e7-a485-40d367b7f6b6")
+	)
+	(rectangle
+		(start 113.03 38.1)
+		(end 195.58 72.39)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a5b96224-b242-4cb9-9950-e0f88f55d0e8")
+	)
+	(text "Shared"
+		(exclude_from_sim no)
+		(at 203.2 41.91 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "807405d4-0f8e-4ff0-ade2-13fdaaa18227")
+	)
+	(text "p.5  Power DC"
+		(exclude_from_sim no)
+		(at 203.2 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+			(href "#5")
+		)
+		(uuid "31accb05-a9d2-4bbe-bb6c-c18799c62a19")
+	)
+	(text "CN1 +VIN, U1-U3 bucks (3.3V, +1V2, +0V9),\nU8 LDO (+1V8)"
+		(exclude_from_sim no)
+		(at 208.28 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec061bbf-bf7e-431b-b4ee-3af0478f490d")
+	)
+	(rectangle
+		(start 200.66 38.1)
+		(end 284.48 72.39)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "020a963f-c2a7-4a5c-b5d5-7e15c44a5192")
+	)
+	(text "SIGNAL FLOW"
+		(exclude_from_sim no)
+		(at 25.4 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c03235ee-77e5-4998-a8d8-f57ac012ffee")
+	)
+	(text "Inputs to ADAU1466 U4 (each through its ASRCs; SigmaStudio routes any input to any output):\n   USB-C CN4 -> U10 ISOUSB211 (galvanic isolation) -> XU316 U5 (USB Audio 2.0) -> I2S XU_BCLK / XU_LRCLK / XU_SDATA -> U4 IN0\n   S/PDIF optical U6 or coax CN7 (T1) -> U15 select (SPDIF_SEL = U4 MP9) -> U4 SPDIFIN\n   Presets: XU316 XU_PRESET0/1 -> U4 MP6/MP7 (preset 0 when pulled down)\nOutputs from U4 (I2S masters, 48 kHz family from Y2 12.288 MHz):\n   OUT0 LRCK/SCLK/SDIN + MCLK (U4 CLKOUT via U16) -> CN3 -> amp CN8 (TAS3251)\n   OUT1 LRCK2/SCLK2/SDIN2 + MCLK2 (via U17) -> CN8 -> second amp / remote board\n   SPDIFOUT -> U13 optical, and U14 -> T1 -> CN6 coax (same stream on both)\nControl: amp ESP32 -> amp CN7 -> CN2: I2C DSP_SDA/DSP_SCL (U4 at 0x38; R42/R43 pull-ups for standalone use),\n   DSP_RESET (U12 -> ADAU1466, U9 -> XU316), DSP_SELFBOOT (U4 boots from the U11 SPI EEPROM when high).\nDebug: CN5 xSYS2 for XTAG4 (JTAG + xSCOPE). SigmaStudio: over the ESP32 (TCP/IP) or a USBi on CN2."
+		(exclude_from_sim no)
+		(at 25.4 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c72e0ca-213f-4642-b49e-d5efb53a331a")
+	)
+	(text "POWER RAILS"
+		(exclude_from_sim no)
+		(at 25.4 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "61d96c30-fe49-41a5-b880-cbc538417697")
+	)
+	(text "Global power symbols, shared by all sheets. +VIN 5-13.2 V from CN1 (amp CN6 +13.2V, ~0.15 A typ / 0.25 A max):\n   +VIN -> U1 AP63203 buck -> 3.3V: ADAU1466 IOVDD (AVDD / PVDD via L4 / L5), XU316 VDDIO + USB_VDD33, flash, S/PDIF, buffers\n               3.3V -> U8 TLV75518 LDO -> +1V8: XU316 VDDIOB18, USB_VDD18, JTAG VREF\n   +VIN -> U2 AP63201 buck -> +1V2: ADAU1466 DVDD (VDRIVE to GND)\n   +VIN -> U3 AP63201 buck -> +0V9: XU316 VDD core, PLL_AVDD via L3\nSequencing: U2 / U3 EN from 3.3V (R7/R8, R11/R12), so 3.3V comes first, then +1V2 / +0V9.\n   U12 holds the ADAU1466 in reset until +1V2 is valid, U9 holds the XU316 until +0V9 is valid.\nUSB side: CN4 VBUS feeds U10 side 1 (ISO1 rails on GND_USB), isolated from the board GND."
+		(exclude_from_sim no)
+		(at 25.4 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd00aa0c-7461-449c-aa8b-da9d30d1be2b")
+	)
+	(text "MECHANICAL"
+		(exclude_from_sim no)
+		(at 25.4 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a70ab7f9-cb47-418a-95d0-33d912e77044")
+	)
+	(text "Stacked on the main board on M3 standoffs (15-20 mm) at MH1-MH5; same XY coordinates as NeatAmp.kicad_pcb.\nBottom side: no parts (faces the main board). CN4 USB-C sits directly above the amp board USB-C (CN14)."
+		(exclude_from_sim no)
+		(at 25.4 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25639221-1965-44cd-b897-9d5599aaa98a")
 	)
 	(sheet_instances
 		(path "/"
