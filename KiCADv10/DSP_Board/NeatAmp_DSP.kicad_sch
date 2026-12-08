@@ -2905,7 +2905,7 @@
 		)
 		(uuid "61d96c30-fe49-41a5-b880-cbc538417697")
 	)
-	(text "Global power symbols, shared by all sheets. +VIN 5-13.2 V from CN1 (amp CN6 +13.2V, ~0.15 A typ / 0.25 A max):\n   +VIN -> U1 AP63203 buck -> 3.3V: ADAU1466 IOVDD (AVDD / PVDD via L4 / L5), XU316 VDDIO + USB_VDD33, flash, S/PDIF, buffers\n               3.3V -> U8 TLV75518 LDO -> +1V8: XU316 VDDIOB18, USB_VDD18, JTAG VREF\n   +VIN -> U2 AP63201 buck -> +1V2: ADAU1466 DVDD (VDRIVE to GND)\n   +VIN -> U3 AP63201 buck -> +0V9: XU316 VDD core, PLL_AVDD via L3\nSequencing: U2 / U3 EN from 3.3V (R7/R8, R11/R12), so 3.3V comes first, then +1V2 / +0V9.\n   U12 holds the ADAU1466 in reset until +1V2 is valid, U9 holds the XU316 until +0V9 is valid.\nUSB side: CN4 VBUS feeds U10 side 1 (ISO1 rails on GND_USB), isolated from the board GND."
+	(text "Global power symbols, shared by all sheets. +VIN 5-13.2 V from CN1 (amp CN6 +13.2V, ~0.15 A typ / 0.25 A max):\n   +VIN -> U1 AP63203 buck -> 3.3V: ADAU1466 IOVDD (AVDD / PVDD via L4 / L5), XU316 VDDIO + USB_VDD33, flash, S/PDIF, buffers\n               3.3V -> U8 TLV75518 LDO -> +1V8: XU316 VDDIOB18, USB_VDD18, JTAG VREF\n   +VIN -> U2 AP63201 buck -> +1V2: ADAU1466 DVDD (VDRIVE to GND)\n   +VIN -> U3 AP63201 buck -> +0V9: XU316 VDD core, PLL_AVDD via L3\nSequencing: U2 and U3 EN share one divider from 3.3V (R7/R8, net BUCK_EN), so 3.3V comes first, then +1V2 / +0V9.\n   U12 holds the ADAU1466 in reset until +1V2 is valid, U9 holds the XU316 until +0V9 is valid.\nUSB side: CN4 VBUS feeds U10 side 1 (ISO1 rails on GND_USB), isolated from the board GND."
 		(exclude_from_sim no)
 		(at 25.4 143.51 0)
 		(effects

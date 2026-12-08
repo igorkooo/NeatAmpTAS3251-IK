@@ -270,7 +270,7 @@ All on the **Power DC** sheet (A4: U1 and U2 in the top row, U3 in the second ro
 | R9 / R10 | 49.9 kΩ / 100 kΩ 1 % 0603 | C23184 / C25803 | U2 FB: 0.8 × (1 + 49.9/100) = **1.199 V** |
 | R13 / R14 | 12.4 kΩ / 100 kΩ 1 % 0603 | C22865 / C25803 | U3 FB: 0.8 × (1 + 12.4/100) = **0.899 V** |
 | C46, C57 | 100 pF C0G 0402 | C1546 | Feed-forward across R9 / R13 (EVM table: 100 pF) |
-| R7/R8, R11/R12 | 10 kΩ / 10 kΩ 1 % 0603 | C25804 | U2 / U3 EN from 3.3V: on at 3.3V ≈ 2.36 V (EN 1.18 V rising), off at ≈ 2.2 V |
+| R7/R8 | 10 kΩ / 10 kΩ 1 % 0603 | C25804 | One divider (net `BUCK_EN`) drives both U2 and U3 EN from 3.3V: on at 3.3V ≈ 2.36 V (EN 1.18 V rising), off at ≈ 2.2 V. The two EN inputs draw only µA, so sharing it doesn't move the thresholds. R11/R12 removed 2026-12-08 |
 | C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | +VIN bulk at CN1 (same part as amp C5/C24/C40) |
 
 - **U1** (AP63203, fixed 3.3 V): FB pin to 3.3V, EN tied to VIN, so it starts as soon as +VIN passes UVLO.
