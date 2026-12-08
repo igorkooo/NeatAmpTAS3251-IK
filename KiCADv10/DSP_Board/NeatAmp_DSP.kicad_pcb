@@ -820,7 +820,7 @@
 			(uuid "32ef9d8b-3765-4aaf-ac81-7be1c27c973f")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/OPTO-TH_PLR237-T10BK.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/OPTO-TH_PLR237-T10BK.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3129,7 +3129,7 @@
 			(uuid "9624d35c-ead2-4b1d-b1f2-12baf3e300bb")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4765,7 +4765,7 @@
 			(uuid "6d6dab71-9ed9-4f65-9a87-47700b4f5463")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_AV-5.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_AV-5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5213,7 +5213,7 @@
 			(uuid "2e91671f-2f5d-4c99-b71d-744b0e6b93b4")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6899,7 +6899,7 @@
 			(uuid "2b59ac4f-f0ef-428a-bcfd-89190594668a")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9337,7 +9337,7 @@
 			(uuid "df380cec-e210-455c-a24d-102f62d3cb43")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/USB-C_SMD-TYPE-C-31-M-12_1.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/USB-C_SMD-TYPE-C-31-M-12_1.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10132,7 +10132,7 @@
 			(uuid "52940ba5-cfa1-4337-bf4f-db808ee655ff")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/XH2.5-4A.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/XH2.5-4A.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10963,7 +10963,7 @@
 			(uuid "cc65ab8d-8f6b-4bce-8c88-ba617022b120")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12749,7 +12749,7 @@
 			(uuid "9276c3ff-eb76-4a38-a7b9-f384a7686dae")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13183,7 +13183,7 @@
 			(uuid "9d07b296-4132-4f1d-8c68-d58516e2d40f")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14696,7 +14696,7 @@
 			(uuid "b1dbed5d-b900-4209-b0d7-73fe44a1d3ef")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17317,7 +17317,7 @@
 			(uuid "ea88bfda-5f61-479e-97d6-035dff3822ac")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/QFN-60_L7.0-W7.0-P0.40-TL-EP_XU316-1024.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/QFN-60_L7.0-W7.0-P0.40-TL-EP_XU316-1024.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18162,7 +18162,7 @@
 			(uuid "d0a0d695-1fc8-43d6-8267-b3fcc93e52e0")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18572,7 +18572,7 @@
 			(uuid "e00538e0-7631-4223-890d-11d341cc0b3e")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/XFMR-SMD_L12.7-W7.1-H6.4-LS9.5-P1.27.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/XFMR-SMD_L12.7-W7.1-H6.4-LS9.5-P1.27.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20638,7 +20638,7 @@
 			(uuid "8b160acc-7b26-4281-8aa5-406781a1edf9")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22489,7 +22489,7 @@
 			(uuid "fdcc967e-8338-46b6-90e7-2f96b8912015")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23986,7 +23986,7 @@
 			(uuid "ae48a91f-f6ff-4439-a4c2-9c712f876452")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_AV-5.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_AV-5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25145,7 +25145,7 @@
 			(uuid "16b2c45b-e873-4639-887a-82b43b672f26")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26283,7 +26283,7 @@
 			(uuid "77664434-5585-4121-a368-f99309452390")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_XH2.50-LI-6P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29148,7 +29148,7 @@
 			(uuid "0373fef6-82e1-442c-8256-cf395b12be2a")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/SSOP-28_L10.3-W7.5-P0.65-LS10.3-BL.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/SSOP-28_L10.3-W7.5-P0.65-LS10.3-BL.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33529,7 +33529,7 @@
 			(uuid "b66a9df2-91d2-4f52-a079-4a9d4f3f591c")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/LFCSP-72_L10.0-W10.0-P0.50-LS10.2-BL-EP5.3.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/LFCSP-72_L10.0-W10.0-P0.50-LS10.2-BL-EP5.3.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34427,7 +34427,7 @@
 			(uuid "1955c2a5-0d50-4411-bba6-ca74cf59d695")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34719,7 +34719,7 @@
 			(uuid "c5ffc9ea-46ef-44c7-a846-ed52a25e9170")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/IND-SMD_L6.6-W7.1-H3.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36580,7 +36580,7 @@
 			(uuid "25abe7c0-5d03-4bef-a9f4-05759660f4ab")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38275,7 +38275,7 @@
 			(uuid "2e72fec8-38a9-4a99-8184-a4f9a8e9c472")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/CONN-TH_PLT237-T10WH.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38826,7 +38826,7 @@
 			(uuid "ba473168-de79-49cd-a296-97cf5a288bbe")
 		)
 		(embedded_fonts no)
-		(model "libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
+		(model "${KIPRJMOD}/../libs/easyeda2kicad.3dshapes/SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
