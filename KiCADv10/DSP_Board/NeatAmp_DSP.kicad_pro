@@ -864,6 +864,16 @@
         "uuid": "9b127a6f-fcad-44e2-9f4e-d9af913ff362"
       },
       {
+        "filename": "DSP_SPDIF.kicad_sch",
+        "name": "DSP SPDIF",
+        "uuid": "7b66215c-655a-4c40-a288-ec30c7b0d77b"
+      },
+      {
+        "filename": "DSP_I2S_Out.kicad_sch",
+        "name": "DSP I2S Out",
+        "uuid": "8dd44748-f9c8-4241-ac18-b27d588eb44f"
+      },
+      {
         "filename": "Power_DC.kicad_sch",
         "name": "Power DC",
         "uuid": "a6c56bee-b168-4096-9723-2e00c0835c39"
@@ -885,6 +895,14 @@
     [
       "9b127a6f-fcad-44e2-9f4e-d9af913ff362",
       "DSP ADAU1466"
+    ],
+    [
+      "7b66215c-655a-4c40-a288-ec30c7b0d77b",
+      "DSP SPDIF"
+    ],
+    [
+      "8dd44748-f9c8-4241-ac18-b27d588eb44f",
+      "DSP I2S Out"
     ],
     [
       "a6c56bee-b168-4096-9723-2e00c0835c39",

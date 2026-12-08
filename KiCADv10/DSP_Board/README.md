@@ -67,7 +67,7 @@ ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ 
 
 | | |
 |---|---|
-| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), four top-level sheets feeding one PCB: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch`, `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch`. Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET is a global label |
+| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), six top-level sheets feeding one PCB, all A4 except USB Audio XU316: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch` (ADAU1466 core, boot EEPROM, reset, clock, CN2), `DSP_SPDIF.kicad_sch` (S/PDIF in/out), `DSP_I2S_Out.kicad_sch` (CN3/CN8 with MCLK buffers), `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch`. Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET, the XU_* lines, SPDIF_IN/OUT/SEL, U4_CLKOUT and the I2S output lines (LRCK/SCLK/SDIN, LRCK2/SCLK2/SDIN2) are global labels. Open the schematic through `NeatAmp_DSP.kicad_pro`, never a single sheet file (that annotates against one sheet only) |
 | Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper, JLC rules 0.1 mm min track/space |
 | Outline | 71.3 × 124.3 mm (2026-12-05): top band x 61.7–133.0 / y 26.0–44.8, lower part x 61.7–111.4 down to the main board's bottom edge (y 150.4). Top-left and bottom-left corners R 4.572 mm, same as the main board. Cut-outs for main-board parts that must stay reachable or that are too tall, see [Outline cut-outs](#outline-cut-outs) |
 | Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb` |
@@ -125,7 +125,7 @@ high-Z, or it feeds the chips through their I/O protection diodes.
 
 ## S/PDIF input and output
 
-Added 2026-12-05 on the **DSP ADAU1466** sheet (lower half). The ADAU1466 has one S/PDIF receiver
+Added 2026-12-05; since 2026-12-08 on its own **DSP SPDIF** sheet (R23 stays at U4 on the DSP ADAU1466 sheet). The ADAU1466 has one S/PDIF receiver
 (SPDIFIN, pin 4) and one transmitter (SPDIFOUT, pin 5). Each gets an optical and a coax connector.
 
 ```text
@@ -255,7 +255,7 @@ Effect on the main board (both bucks are 3 A LMQ66430s from 35 V):
 
 ### Buck converters U1–U3 (2026-12-02)
 
-All on the **Power DC** sheet (now A3: U1 and U2 in the top row, U3 in the second row next to U8). Values follow the Diodes AP63203WU-EVM / AP63201WU-EVM user guides (`Datasheets/`). Changed 2026-12-05: the output caps are now **22 µF** (2 / 2 / 3 per rail instead of 4 / 4 / 6 × 10 µF) to save board space, and the VIN caps are 1210 X7R. The two 22 µF parts (C12891, C45783) are JLC basic parts and new in the project BOM; all other parts were already in it.
+All on the **Power DC** sheet (A4: U1 and U2 in the top row, U3 in the second row next to U8). Values follow the Diodes AP63203WU-EVM / AP63201WU-EVM user guides (`Datasheets/`). Changed 2026-12-05: the output caps are now **22 µF** (2 / 2 / 3 per rail instead of 4 / 4 / 6 × 10 µF) to save board space, and the VIN caps are 1210 X7R. The two 22 µF parts (C12891, C45783) are JLC basic parts and new in the project BOM; all other parts were already in it.
 
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
