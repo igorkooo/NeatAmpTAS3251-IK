@@ -8933,8 +8933,8 @@
 			(uuid "2c1e45b3-4be9-4028-ba0e-bf512feab449")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR481")
 					(unit 1)
 				)
@@ -9036,8 +9036,8 @@
 			(uuid "fbb4e53d-cc1b-464b-8b43-e11e65a5ce00")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C85")
 					(unit 1)
 				)
@@ -9214,13 +9214,7 @@
 			(uuid "4216e21a-a579-430b-bdff-4f15851febb7")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "CN4")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "CN4")
 					(unit 1)
@@ -9297,8 +9291,8 @@
 			(uuid "41f46f6b-c92b-428e-9eac-642635aa6944")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR075")
 					(unit 1)
 				)
@@ -9374,8 +9368,8 @@
 			(uuid "54f5be0f-7167-41c8-8535-ae6e8b3ddc2f")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -9452,8 +9446,8 @@
 			(uuid "8640c0f0-30b9-422a-826b-dd0aa14d595d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR471")
 					(unit 1)
 				)
@@ -9530,8 +9524,8 @@
 			(uuid "add171fb-4fc0-47df-bbcb-f259a9899e0e")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -9607,13 +9601,7 @@
 			(uuid "e9599a6e-9aa8-4ae4-afbb-e4dd5d883d7c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR011")
 					(unit 1)
@@ -9690,13 +9678,7 @@
 			(uuid "016654e9-9d19-48e7-8be6-6533f3a74be1")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR060")
 					(unit 1)
@@ -9773,8 +9755,8 @@
 			(uuid "512c7c90-6d4c-4aeb-aa0e-219b09932df3")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR038")
 					(unit 1)
 				)
@@ -9850,13 +9832,7 @@
 			(uuid "7006e774-4c8e-480a-a083-3012ebe5d69d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR070")
 					(unit 1)
@@ -9959,13 +9935,7 @@
 			(uuid "422dda99-058c-4418-947a-04b6f9d91bc4")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C25")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C25")
 					(unit 1)
@@ -10042,13 +10012,7 @@
 			(uuid "9baf8b67-eca3-4932-ae9b-db8037ce4fbf")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR063")
 					(unit 1)
@@ -10125,8 +10089,8 @@
 			(uuid "51db14ed-71c8-4082-a309-b69b42e8ce09")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0337")
 					(unit 1)
 				)
@@ -10202,8 +10166,8 @@
 			(uuid "2fce428d-23b0-44f1-b351-ce1f1022a9df")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0339")
 					(unit 1)
 				)
@@ -10327,8 +10291,8 @@
 			(uuid "7d2d6aa5-d924-420f-b1ea-6eb9004448ce")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "U9")
 					(unit 1)
 				)
@@ -10404,8 +10368,8 @@
 			(uuid "deb1add8-03ec-4c2f-8307-9a78e962aa52")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0336")
 					(unit 1)
 				)
@@ -10507,8 +10471,8 @@
 			(uuid "d2b12c2b-9f89-4fb3-a367-f1263bdba638")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C21")
 					(unit 1)
 				)
@@ -10585,8 +10549,8 @@
 			(uuid "4974192d-1b9c-4500-a483-fc8ccea4871c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR476")
 					(unit 1)
 				)
@@ -10689,8 +10653,8 @@
 			(uuid "fa4d8a66-39df-49f9-a6e8-2cf46ecb8cdb")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C4")
 					(unit 1)
 				)
@@ -10792,8 +10756,8 @@
 			(uuid "12c64e8f-be91-48ea-9231-6de3d1fa2541")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C81")
 					(unit 1)
 				)
@@ -10896,8 +10860,8 @@
 			(uuid "378251d5-6217-46d0-9584-332f1d54434e")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R2")
 					(unit 1)
 				)
@@ -10974,8 +10938,8 @@
 			(uuid "e0c19bc3-c52f-422d-af3b-d28d62fe1e9c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -11051,8 +11015,8 @@
 			(uuid "331bbef8-fa77-4561-8caa-558a280edaac")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR076")
 					(unit 1)
 				)
@@ -11241,13 +11205,7 @@
 			(uuid "9df20b3e-c8bf-408d-964f-de31c2c48c19")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "U10")
 					(unit 1)
@@ -11350,8 +11308,8 @@
 			(uuid "b64a9673-1bb9-4d9c-ac31-03c24ac3b515")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C22")
 					(unit 1)
 				)
@@ -11453,8 +11411,8 @@
 			(uuid "8a2a296f-6d1f-4661-93f9-adada1120b67")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C90")
 					(unit 1)
 				)
@@ -11583,13 +11541,7 @@
 			(uuid "0b978a54-6d40-4e13-875d-4fcde673a520")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "U7")
 					(unit 1)
@@ -11692,13 +11644,7 @@
 			(uuid "eba6938e-0ae2-45ab-ae97-706b867927a5")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C20")
 					(unit 1)
@@ -11999,8 +11945,8 @@
 			(uuid "04dcecc1-8636-487c-9795-072cbab3a49f")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "U5")
 					(unit 1)
 				)
@@ -12077,13 +12023,7 @@
 			(uuid "da077af5-8f0d-4ed3-baa3-98c9725426e2")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR012")
 					(unit 1)
@@ -12186,13 +12126,7 @@
 			(uuid "3de7b7ce-52d2-428d-b6b9-45c0a6a406ce")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C19")
 					(unit 1)
@@ -12269,13 +12203,7 @@
 			(uuid "373615a2-29e0-4458-9298-04c246710df5")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR073")
 					(unit 1)
@@ -12353,8 +12281,8 @@
 			(uuid "30f5a186-f15d-4f59-bfbd-beab253a4858")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR473")
 					(unit 1)
 				)
@@ -12456,13 +12384,7 @@
 			(uuid "71771bd3-8e40-4040-913b-cc0f3601e825")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C23")
 					(unit 1)
@@ -12565,8 +12487,8 @@
 			(uuid "6f500d33-c1e9-47c0-94d0-16d7826e4341")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C88")
 					(unit 1)
 				)
@@ -12643,8 +12565,8 @@
 			(uuid "01463e08-84a2-4143-bad5-2b920ea6eeb9")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR475")
 					(unit 1)
 				)
@@ -12746,8 +12668,8 @@
 			(uuid "c9a8307c-fa71-47aa-afa4-7e609e005694")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C91")
 					(unit 1)
 				)
@@ -12823,13 +12745,7 @@
 			(uuid "090a2daf-59d0-4c29-bcf8-172c56850f37")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR062")
 					(unit 1)
@@ -12932,8 +12848,8 @@
 			(uuid "695393a6-e839-4f45-97bd-a091c6a7ada4")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C89")
 					(unit 1)
 				)
@@ -13010,8 +12926,8 @@
 			(uuid "abc4d8cf-e64b-4a6f-83d2-634c46e42f6c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR480")
 					(unit 1)
 				)
@@ -13087,13 +13003,7 @@
 			(uuid "d250cc12-ec4b-46ee-95e7-6ced53a4121c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR050")
 					(unit 1)
@@ -13196,8 +13106,8 @@
 			(uuid "02c663b4-7736-404a-b206-64f7bbccbeac")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C87")
 					(unit 1)
 				)
@@ -13299,8 +13209,8 @@
 			(uuid "1b5d6a7a-ba99-468c-b14a-b047ab757efb")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C82")
 					(unit 1)
 				)
@@ -13376,13 +13286,7 @@
 			(uuid "4607d3be-be22-4a06-9fa3-b7fc65f8f6f2")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR05")
 					(unit 1)
@@ -13486,8 +13390,8 @@
 			(uuid "a22c72e6-5216-4d5c-83b4-d63a2739b6b7")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R4")
 					(unit 1)
 				)
@@ -13563,8 +13467,8 @@
 			(uuid "7f8c0701-027b-4c47-80d7-85387b353298")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0421")
 					(unit 1)
 				)
@@ -13641,8 +13545,8 @@
 			(uuid "49c9c3e0-72f8-4f6b-ae55-2611661cb621")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -13719,8 +13623,8 @@
 			(uuid "a13658e4-2686-409b-910e-bb9e6fb75e75")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR464")
 					(unit 1)
 				)
@@ -13797,8 +13701,8 @@
 			(uuid "d99af2d3-8309-401c-a976-52040fa80bdd")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -13875,8 +13779,8 @@
 			(uuid "f5526f03-7248-4199-9a8b-2e2e4b9ff842")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR486")
 					(unit 1)
 				)
@@ -13978,8 +13882,8 @@
 			(uuid "b8129177-23d6-4de7-a9fd-898e7689e7c7")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C83")
 					(unit 1)
 				)
@@ -14057,8 +13961,8 @@
 			(uuid "7ded9019-f1d4-4ada-a047-fd555a661160")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR466")
 					(unit 1)
 				)
@@ -14149,8 +14053,8 @@
 			(uuid "05d7f619-2e0f-4182-9287-62c20868e4c2")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C11")
 					(unit 1)
 				)
@@ -14252,13 +14156,7 @@
 			(uuid "7b40539c-9722-4f6e-9b97-c373c0b542c2")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C2")
 					(unit 1)
@@ -14336,8 +14234,8 @@
 			(uuid "80fcd9b6-f4fd-4146-83cd-2b0f5379dba8")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR479")
 					(unit 1)
 				)
@@ -14413,13 +14311,7 @@
 			(uuid "99cccf14-5f5d-4285-8927-7f948e5b9abb")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR074")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR074")
 					(unit 1)
@@ -14497,8 +14389,8 @@
 			(uuid "95b1f8bc-3a5e-4762-ad07-22de13d9074d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR477")
 					(unit 1)
 				)
@@ -14574,13 +14466,7 @@
 			(uuid "3257757d-4067-43ba-a0aa-3d942288455a")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR068")
 					(unit 1)
@@ -14657,13 +14543,7 @@
 			(uuid "80680fcf-ab16-445a-8653-afe7a37d3700")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR054")
 					(unit 1)
@@ -14741,8 +14621,8 @@
 			(uuid "d5aa1201-df76-4f24-9b45-22e897216d73")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0422")
 					(unit 1)
 				)
@@ -14842,8 +14722,8 @@
 			(uuid "ab8ebd75-423a-4f7b-8c4d-c61b2f2029f9")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R30")
 					(unit 1)
 				)
@@ -14920,8 +14800,8 @@
 			(uuid "ea865b12-a747-4304-a928-1351f0074a01")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR484")
 					(unit 1)
 				)
@@ -15023,13 +14903,7 @@
 			(uuid "88c2e50d-aee7-49f9-929d-c8bce41a80ad")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C27")
 					(unit 1)
@@ -15148,8 +15022,8 @@
 			(uuid "a5934ec7-1533-48ba-b4dd-1082a6df4ea8")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "Y1")
 					(unit 1)
 				)
@@ -15226,8 +15100,8 @@
 			(uuid "ef43b4c0-0430-4253-bf22-a9a2ab2361e4")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR478")
 					(unit 1)
 				)
@@ -15303,13 +15177,7 @@
 			(uuid "0e234efc-5e88-4aa0-87e5-ee3745cff3b8")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR057")
 					(unit 1)
@@ -15386,13 +15254,7 @@
 			(uuid "5be7543c-ebfd-4f89-9f7b-b0ec8b362293")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR069")
 					(unit 1)
@@ -15496,8 +15358,8 @@
 			(uuid "f0f20db0-192f-4185-a144-f34e463fb3de")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C3")
 					(unit 1)
 				)
@@ -15599,8 +15461,8 @@
 			(uuid "c45e925b-ce06-4685-9862-fac18b21bc9c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C14")
 					(unit 1)
 				)
@@ -15676,13 +15538,7 @@
 			(uuid "de5ee866-e930-463f-9e22-8508ec428162")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR058")
 					(unit 1)
@@ -15759,13 +15615,7 @@
 			(uuid "d68fb913-2f96-4910-bb1d-671ad06011f6")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR059")
 					(unit 1)
@@ -15868,8 +15718,8 @@
 			(uuid "69de6ac6-3072-47c5-b29f-8a726265ec7d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C86")
 					(unit 1)
 				)
@@ -15946,8 +15796,8 @@
 			(uuid "34e54675-4d76-4cf1-9f34-47aa9505d8a6")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR483")
 					(unit 1)
 				)
@@ -16049,13 +15899,7 @@
 			(uuid "40b0d342-f26b-48be-9900-0300365cb211")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C24")
 					(unit 1)
@@ -16158,8 +16002,8 @@
 			(uuid "6d6e7f41-ac4f-4a3e-9e7a-f5861af656e8")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R29")
 					(unit 1)
 				)
@@ -16235,13 +16079,7 @@
 			(uuid "4736bcf9-ff29-4127-880c-13b634268192")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR03")
 					(unit 1)
@@ -16344,8 +16182,8 @@
 			(uuid "18bc0c59-dfed-413a-8369-7c992910778f")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C13")
 					(unit 1)
 				)
@@ -16448,8 +16286,8 @@
 			(uuid "2b0d2a97-db56-4418-b0d1-7a9cd4fc3965")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R5")
 					(unit 1)
 				)
@@ -16551,13 +16389,7 @@
 			(uuid "9ea75f55-632f-49e0-a7d4-fdd22b72dde0")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C18")
 					(unit 1)
@@ -16702,8 +16534,8 @@
 			(uuid "b3119088-49e2-4227-86a5-346f8a978819")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "L3")
 					(unit 1)
 				)
@@ -16780,8 +16612,8 @@
 			(uuid "fe8fd230-62c7-4855-9796-8a6c47b4f59d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR044")
 					(unit 1)
 				)
@@ -16858,8 +16690,8 @@
 			(uuid "cba86535-7d6f-4b06-b4cc-f4344f0e7a02")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -16936,8 +16768,8 @@
 			(uuid "94956b7c-59ea-4199-8775-9edd6c0774c4")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR487")
 					(unit 1)
 				)
@@ -17014,8 +16846,8 @@
 			(uuid "5a218a33-b5e2-424d-8cc0-ed3735788dfd")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR474")
 					(unit 1)
 				)
@@ -17117,13 +16949,7 @@
 			(uuid "e99f0653-5449-44a4-88a0-ce7eb35d470b")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C17")
 					(unit 1)
@@ -17201,8 +17027,8 @@
 			(uuid "30ed5f49-fc92-4631-897d-84bf8638f18e")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR482")
 					(unit 1)
 				)
@@ -17304,13 +17130,7 @@
 			(uuid "2dd27a50-8b70-4dd0-87a3-c45f66c3345d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C15")
 					(unit 1)
@@ -17413,8 +17233,8 @@
 			(uuid "5fc31760-8318-48f2-a62c-ccac728dc52d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C80")
 					(unit 1)
 				)
@@ -17516,13 +17336,7 @@
 			(uuid "96862a32-7621-4901-bde1-5d50c305fa9e")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C5")
 					(unit 1)
@@ -17626,8 +17440,8 @@
 			(uuid "890e21a3-c234-4d0f-9e7c-0f5090886a4a")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R6")
 					(unit 1)
 				)
@@ -17704,8 +17518,8 @@
 			(uuid "ef0b1058-b45a-4f85-a718-d96438568d7a")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR469")
 					(unit 1)
 				)
@@ -17807,8 +17621,8 @@
 			(uuid "9539edac-b4c2-4ab3-8f2b-e366da4d1d3e")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R28")
 					(unit 1)
 				)
@@ -17885,8 +17699,8 @@
 			(uuid "55b29679-5ec0-437a-af7a-3f662e3a05e0")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR470")
 					(unit 1)
 				)
@@ -17962,13 +17776,7 @@
 			(uuid "6c923b25-daa5-4e6a-8524-ce3c53d54133")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR067")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR067")
 					(unit 1)
@@ -18045,13 +17853,7 @@
 			(uuid "919c56c9-d05f-4868-94ff-57a5d2b211d2")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR047")
 					(unit 1)
@@ -18128,13 +17930,7 @@
 			(uuid "37ea3642-59b8-4dad-a3fb-a7bb55ba5df6")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR071")
 					(unit 1)
@@ -18237,13 +18033,7 @@
 			(uuid "727cfc90-0e5c-4ebd-a547-04589999a1f6")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C101")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C101")
 					(unit 1)
@@ -18346,8 +18136,8 @@
 			(uuid "0c86ee14-ea7f-4735-a134-7a1e10bd0e06")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C84")
 					(unit 1)
 				)
@@ -18423,13 +18213,7 @@
 			(uuid "56122da5-6bb9-4b48-a59b-22f2e6554a9d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR07")
 					(unit 1)
@@ -18507,8 +18291,8 @@
 			(uuid "3be35998-f55e-47d4-b55e-f5956d1a8d58")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR485")
 					(unit 1)
 				)
@@ -18610,8 +18394,8 @@
 			(uuid "ff0f030c-4d68-45f5-8dff-2298fab92085")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C29")
 					(unit 1)
 				)
@@ -18713,8 +18497,8 @@
 			(uuid "6dd29368-8f58-46ab-941b-cf5bfa997fa8")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C10")
 					(unit 1)
 				)
@@ -18814,8 +18598,8 @@
 			(uuid "b4616fa7-5617-486d-8c8f-dbfadbcfd881")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R31")
 					(unit 1)
 				)
@@ -18891,13 +18675,7 @@
 			(uuid "641a603c-96a7-404f-86f2-fb6532c18234")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR061")
 					(unit 1)
@@ -19000,13 +18778,7 @@
 			(uuid "5c3b8260-47a4-45dd-b0e6-9de21145070c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C16")
 					(unit 1)
@@ -19083,8 +18855,8 @@
 			(uuid "a00f349e-85dc-4451-b0ae-53b54dd72c2c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR0338")
 					(unit 1)
 				)
@@ -19249,13 +19021,7 @@
 			(uuid "844ec2e9-320f-46c6-a91c-39ed05c19d1c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "CN5")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "CN5")
 					(unit 1)
@@ -19400,13 +19166,7 @@
 			(uuid "c07ed4bd-df3f-4fbe-a7bf-c81ca9816e4d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "L2")
 					(unit 1)
@@ -19509,13 +19269,7 @@
 			(uuid "76d27d92-a510-470c-ae85-c0ccae584697")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R1")
 					(unit 1)
@@ -19593,8 +19347,8 @@
 			(uuid "fab35584-0a8b-47b5-b67a-a137e7dcffaf")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR468")
 					(unit 1)
 				)
@@ -19696,13 +19450,7 @@
 			(uuid "b91f1bb0-48e9-461f-a902-ba08a15d9be9")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C26")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C26")
 					(unit 1)
@@ -19806,8 +19554,8 @@
 			(uuid "bad50cf7-2ebb-4610-b796-87169eedb892")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R3")
 					(unit 1)
 				)
@@ -19909,8 +19657,8 @@
 			(uuid "502dc7d1-56ef-41ad-bed7-b007679bcb2c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C9")
 					(unit 1)
 				)
@@ -19987,8 +19735,8 @@
 			(uuid "0bb410eb-2caa-4989-85e6-9f369d9080e9")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR472")
 					(unit 1)
 				)
@@ -20090,8 +19838,8 @@
 			(uuid "83bb3a29-5da3-4815-bd0f-eb767950c133")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C79")
 					(unit 1)
 				)
@@ -20167,13 +19915,7 @@
 			(uuid "53a87559-6fe0-40d3-a622-2ab3047eaf03")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR072")
 					(unit 1)
@@ -20251,8 +19993,8 @@
 			(uuid "bdaacb7e-7ef4-4b51-8ab0-b18f7d892f4a")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR010")
 					(unit 1)
 				)
@@ -20354,13 +20096,7 @@
 			(uuid "0fd50594-6e1d-424d-b7f8-12d0f52cde82")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
-					(reference "C28")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C28")
 					(unit 1)
@@ -20437,8 +20173,8 @@
 			(uuid "48d9b2fa-b81e-4f64-bd60-7008708f9d32")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR043")
 					(unit 1)
 				)
@@ -20541,8 +20277,8 @@
 			(uuid "7335567e-be43-45f0-9628-64496c6e2c5d")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "C12")
 					(unit 1)
 				)
@@ -20642,8 +20378,8 @@
 			(uuid "1bc0703a-40e8-41f0-9264-3fd0b0c6f256")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "R32")
 					(unit 1)
 				)
@@ -20720,8 +20456,8 @@
 			(uuid "c2bcf9f0-8fae-4c28-b01f-fd21d214320c")
 		)
 		(instances
-			(project "USB_Audio_XU316"
-				(path "/53a68151-ae6e-4862-9de7-2fe5b2e9dc3f"
+			(project "NeatAmp_DSP"
+				(path "/bee4e1e9-07d5-4ca8-9515-20605b7f5151"
 					(reference "#PWR046")
 					(unit 1)
 				)

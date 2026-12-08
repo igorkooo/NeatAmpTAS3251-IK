@@ -3223,13 +3223,7 @@
 			(uuid "37340780-e31e-4ace-8dce-75d9f19c0b7e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "U3")
 					(unit 1)
@@ -3376,13 +3370,7 @@
 			(uuid "e189f646-e207-4a4c-b144-66a1b9d4f6c3")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C48")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C48")
 					(unit 1)
@@ -3459,13 +3447,7 @@
 			(uuid "0fce1f81-f936-490b-887e-095c53096361")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR267")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR267")
 					(unit 1)
@@ -3610,13 +3592,7 @@
 			(uuid "e2253328-d570-4e7a-9cfe-2249f250097d")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "L7")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "L7")
 					(unit 1)
@@ -3693,13 +3669,7 @@
 			(uuid "e008353b-70de-4ca7-89fb-b74e0a9b653c")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR258")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR258")
 					(unit 1)
@@ -3776,13 +3746,7 @@
 			(uuid "fdd74440-b5af-4c6a-9e9b-6c4e3884d19a")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR257")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR257")
 					(unit 1)
@@ -3929,13 +3893,7 @@
 			(uuid "eeb92e57-1f57-44c1-bac9-d07b9087a69e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C31")
 					(unit 1)
@@ -4083,13 +4041,7 @@
 			(uuid "a8ae38ae-9a71-4cc3-a0f9-68372cdb9b19")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R12")
 					(unit 1)
@@ -4236,13 +4188,7 @@
 			(uuid "de076884-5dde-4258-998b-816cd1eae11e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C34")
 					(unit 1)
@@ -4319,13 +4265,7 @@
 			(uuid "21313d61-6c26-4c7d-bb6e-424063999133")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR255")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR255")
 					(unit 1)
@@ -4472,13 +4412,7 @@
 			(uuid "86cbd8ab-7c7d-45ed-9ca2-67a3237d98bd")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C50")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C50")
 					(unit 1)
@@ -4581,13 +4515,7 @@
 			(uuid "7e08a2d8-4d81-47bf-aa7d-b8bb9069a0b1")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C8")
 					(unit 1)
@@ -4679,13 +4607,7 @@
 			(uuid "40261254-0d4b-4885-be1f-2ccfdbc780f2")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C7")
 					(unit 1)
@@ -4809,13 +4731,7 @@
 			(uuid "cea5c127-16b1-4eb4-81df-0eadaed60a86")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "U1")
 					(unit 1)
@@ -4892,13 +4808,7 @@
 			(uuid "f779ee73-972d-45b4-8764-620b04558f50")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR036")
 					(unit 1)
@@ -4975,13 +4885,7 @@
 			(uuid "bd25f0d7-9138-4b10-b9a0-826249953779")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR254")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR254")
 					(unit 1)
@@ -5102,13 +5006,7 @@
 			(uuid "5ac8c8d2-fde2-4b43-b5c9-588c7751a4de")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "CN1")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "CN1")
 					(unit 1)
@@ -5255,13 +5153,7 @@
 			(uuid "37a40340-d54d-4344-ab19-45805e101b4d")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R9")
 					(unit 1)
@@ -5338,13 +5230,7 @@
 			(uuid "6593c97c-5ae4-4891-afef-48ccf726de92")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR271")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR271")
 					(unit 1)
@@ -5422,13 +5308,7 @@
 			(uuid "2066e37c-bd58-41cb-ad25-4fe7ec4d8094")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR287")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR287")
 					(unit 1)
@@ -5573,13 +5453,7 @@
 			(uuid "dad5fdd6-07e5-4500-bb6a-bd2bb954c8cc")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "L8")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "L8")
 					(unit 1)
@@ -5656,13 +5530,7 @@
 			(uuid "dea140d9-fb12-4405-9ede-6be1b7314582")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR280")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR280")
 					(unit 1)
@@ -5810,13 +5678,7 @@
 			(uuid "5eda1c4f-f36c-4f0f-bf11-52d9f623342e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R11")
 					(unit 1)
@@ -5893,13 +5755,7 @@
 			(uuid "54c6a4aa-c7d2-4f49-a6e0-858d9f6567e1")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR268")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR268")
 					(unit 1)
@@ -5976,13 +5832,7 @@
 			(uuid "fb1b1b58-b0e3-4091-9b5d-d45a92f3a4de")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR264")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR264")
 					(unit 1)
@@ -6059,13 +5909,7 @@
 			(uuid "5c11fb5b-6e68-4268-8e71-82e31e34b948")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR033")
 					(unit 1)
@@ -6142,13 +5986,7 @@
 			(uuid "74387659-5bbe-4bf2-abdc-2f27bd3943db")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR277")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR277")
 					(unit 1)
@@ -6295,13 +6133,7 @@
 			(uuid "441cf5f7-741c-4b61-9cd3-444164c9a9a4")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R13")
 					(unit 1)
@@ -6379,13 +6211,7 @@
 			(uuid "0ba36e4d-438f-4b81-82a5-450d6da7969a")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR272")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR272")
 					(unit 1)
@@ -6462,13 +6288,7 @@
 			(uuid "40eb04be-3a56-4713-ad0c-68d0ea5e0d80")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR279")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR279")
 					(unit 1)
@@ -6615,13 +6435,7 @@
 			(uuid "2d425c53-db26-47b5-b4e7-07b4336d6855")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C41")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C41")
 					(unit 1)
@@ -6698,13 +6512,7 @@
 			(uuid "1b790071-8c71-46b1-947c-a0a4ee1efb5f")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR035")
 					(unit 1)
@@ -6849,13 +6657,7 @@
 			(uuid "7201d65e-8884-423f-9d5d-84f5bde761f8")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "L6")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "L6")
 					(unit 1)
@@ -7003,13 +6805,7 @@
 			(uuid "2108b175-68be-4b48-bed9-e4760d28242a")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R8")
 					(unit 1)
@@ -7087,13 +6883,7 @@
 			(uuid "0401ccc5-d12a-4f36-acef-9c6b47f43af6")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR273")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR273")
 					(unit 1)
@@ -7170,13 +6960,7 @@
 			(uuid "13ad58c3-ea0d-4d68-80d3-629b40b277bd")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR261")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR261")
 					(unit 1)
@@ -7253,13 +7037,7 @@
 			(uuid "092c42db-e413-45e4-a97c-ee2ddb05d04f")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR253")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR253")
 					(unit 1)
@@ -7336,13 +7114,7 @@
 			(uuid "241fafc2-2e92-409a-aff4-c14cf468d381")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR276")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR276")
 					(unit 1)
@@ -7419,13 +7191,7 @@
 			(uuid "c2affdd2-f9b4-4c71-877e-3ef9beb9bc1f")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR265")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR265")
 					(unit 1)
@@ -7502,13 +7268,7 @@
 			(uuid "b0d9e63c-0c67-4891-a978-cd01f23751b7")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR275")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR275")
 					(unit 1)
@@ -7655,13 +7415,7 @@
 			(uuid "c3e9a35b-d1df-4085-9e7b-002332212b84")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C39")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C39")
 					(unit 1)
@@ -7785,13 +7539,7 @@
 			(uuid "055b45e2-c383-4892-bb2c-cb2bba125b25")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "U2")
 					(unit 1)
@@ -7868,13 +7616,7 @@
 			(uuid "1341555d-af15-43c6-b831-16c54e1692c7")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR034")
 					(unit 1)
@@ -8021,13 +7763,7 @@
 			(uuid "1fc49a5d-e60c-4ecc-bee6-2e5cadb390d4")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C30")
 					(unit 1)
@@ -8105,13 +7841,7 @@
 			(uuid "48b037da-ad4a-4914-989a-68fcfbda4e14")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR031")
 					(unit 1)
@@ -8258,13 +7988,7 @@
 			(uuid "b170f044-a650-49f9-ab11-69452f4a4b8a")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C51")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C51")
 					(unit 1)
@@ -8341,13 +8065,7 @@
 			(uuid "20186ae8-2c1a-4525-8595-a1ec019b722e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR266")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR266")
 					(unit 1)
@@ -8494,13 +8212,7 @@
 			(uuid "769d144f-30f6-4cf3-88ac-412114908256")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C46")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C46")
 					(unit 1)
@@ -8647,13 +8359,7 @@
 			(uuid "0f19de69-3a0d-4eae-9916-7f2be2183441")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C57")
 					(unit 1)
@@ -8730,13 +8436,7 @@
 			(uuid "b8a6f68d-4170-484b-90d6-602eff9e828b")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR032")
 					(unit 1)
@@ -8828,13 +8528,7 @@
 			(uuid "ea9e1247-51f8-43b2-99c0-0f5e97037161")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C6")
 					(unit 1)
@@ -8981,13 +8675,7 @@
 			(uuid "5342c421-44bd-4d98-902e-d728d7f39c88")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C32")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C32")
 					(unit 1)
@@ -9064,13 +8752,7 @@
 			(uuid "e9baa7d8-11a6-4b42-99d7-44792b2a2234")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR282")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR282")
 					(unit 1)
@@ -9147,13 +8829,7 @@
 			(uuid "e33d8c38-2be2-4099-8d1a-aeaca4edf6b0")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR263")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR263")
 					(unit 1)
@@ -9300,13 +8976,7 @@
 			(uuid "21b14c74-618a-4f81-b813-8a96d0dd4d73")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C33")
 					(unit 1)
@@ -9453,13 +9123,7 @@
 			(uuid "e8714b35-c78e-4e0f-a5be-3b6273176876")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C58")
 					(unit 1)
@@ -9536,13 +9200,7 @@
 			(uuid "b817b969-8e1f-47cf-8ba4-040ec3faec45")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR289")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR289")
 					(unit 1)
@@ -9689,13 +9347,7 @@
 			(uuid "ed47f37f-5232-474b-8086-db392ab2f287")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C47")
 					(unit 1)
@@ -9842,13 +9494,7 @@
 			(uuid "f3fa322c-d879-4f9c-84da-93f15e4f2835")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C45")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C45")
 					(unit 1)
@@ -9995,13 +9641,7 @@
 			(uuid "19ff2459-6cb6-4d71-9d01-53725f0b0626")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R10")
 					(unit 1)
@@ -10148,13 +9788,7 @@
 			(uuid "99323eda-89b8-4a0d-ba1c-659d2c05873e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C56")
 					(unit 1)
@@ -10301,13 +9935,7 @@
 			(uuid "a8575813-26fd-478d-84be-ae02897e0ce3")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C42")
 					(unit 1)
@@ -10384,13 +10012,7 @@
 			(uuid "722a8496-3395-4912-8f3d-3b102d815732")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR278")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR278")
 					(unit 1)
@@ -10537,13 +10159,7 @@
 			(uuid "1a819c2e-36a3-4fd1-91d8-f78e308d5415")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R14")
 					(unit 1)
@@ -10620,13 +10236,7 @@
 			(uuid "e3c132fe-0051-4a6c-943e-d898a1100483")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR281")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR281")
 					(unit 1)
@@ -10704,13 +10314,7 @@
 			(uuid "b49783e2-fb4e-4204-9b93-d45e2c53c491")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR288")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR288")
 					(unit 1)
@@ -10787,13 +10391,7 @@
 			(uuid "44473e59-6c76-4b22-a16d-2e89c8d61896")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR274")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR274")
 					(unit 1)
@@ -10870,13 +10468,7 @@
 			(uuid "6325e887-6ecf-4271-ab32-8c248bf577ac")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR256")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR256")
 					(unit 1)
@@ -11023,13 +10615,7 @@
 			(uuid "174195c8-cae0-477c-ba41-69ded80c9467")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C52")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C52")
 					(unit 1)
@@ -11106,13 +10692,7 @@
 			(uuid "e9830579-e831-4143-a827-71db14ea50c3")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR286")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR286")
 					(unit 1)
@@ -11259,13 +10839,7 @@
 			(uuid "c4afbd6c-863d-4a71-b328-7c7322b956ae")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C49")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C49")
 					(unit 1)
@@ -11342,13 +10916,7 @@
 			(uuid "f7c64c95-9547-46ae-8a63-ca540b6db800")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR290")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR290")
 					(unit 1)
@@ -11425,13 +10993,7 @@
 			(uuid "37f761f8-9072-4dcf-9e79-373667c4cf68")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR291")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR291")
 					(unit 1)
@@ -11579,13 +11141,7 @@
 			(uuid "989f9f1c-d07e-4870-8dc5-c310cf901fa0")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "R7")
 					(unit 1)
@@ -11732,13 +11288,7 @@
 			(uuid "4fa7f2e2-7fcd-4d30-9c86-193dda979d7b")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C37")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C37")
 					(unit 1)
@@ -11885,13 +11435,7 @@
 			(uuid "dd7e77f9-09f3-4809-8377-b7af9213be51")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C38")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C38")
 					(unit 1)
@@ -12038,13 +11582,7 @@
 			(uuid "75557216-4124-446c-b72a-ae351e6ca552")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "C40")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "C40")
 					(unit 1)
@@ -12165,13 +11703,7 @@
 			(uuid "af9280be-edcc-4c25-9d79-18a1b8d6191e")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "U8")
 					(unit 1)
@@ -12259,13 +11791,7 @@
 			(uuid "8f08fdaa-1a70-41ff-add3-18c3adb95691")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR488")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR488")
 					(unit 1)
@@ -12353,13 +11879,7 @@
 			(uuid "66261710-a7ff-4cc2-98e0-05c2da0b0533")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR489")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR489")
 					(unit 1)
@@ -12447,13 +11967,7 @@
 			(uuid "b9ba2b47-d0cf-4eb4-a438-2c8a278a812d")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR490")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR490")
 					(unit 1)
@@ -12541,13 +12055,7 @@
 			(uuid "5cff2364-5318-42e9-b485-40c89e2647f5")
 		)
 		(instances
-			(project "Power_DC"
-				(path "/3c5d2ae9-6d72-428d-a1bb-f4839024ae09"
-					(reference "#PWR491")
-					(unit 1)
-				)
-			)
-			(project "NeatAmp_DSP"
+						(project "NeatAmp_DSP"
 				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
 					(reference "#PWR491")
 					(unit 1)
