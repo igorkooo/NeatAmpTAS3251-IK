@@ -103,8 +103,8 @@ CN1–CN3 and CN8 are JST XH, wired with straight cables (pin 1 → pin 1).
 |---|---|---|
 | CN1, XH 4-pin | CN6 | 1–2 +VIN (main **+13.2V**, ≈ 0.15 A typ / 0.25 A max), 3–4 GND. The board accepts 5–13.2 V ([why 13.2 V](#input-voltage-5132-v)) |
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
-| CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 22 Ω R33–R35, MCLK = CLKOUT via U16 + R39 |
-| CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 22 Ω R36–R38, MCLK2 = CLKOUT via U17 + R40. Top edge, next to MH2 |
+| CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 22 Ω RN1 A–C (4×0402 array, C25499), MCLK = CLKOUT via U16 + R39 |
+| CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 22 Ω RN1 D + RN2 A–B (RN2 C–D spare), MCLK2 = CLKOUT via U17 + R40. Top edge, next to MH2 |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×10 1.27 mm | — | XU316 xSYS2 (JTAG + xSCOPE) for the XTAG4 debugger, [cable](#debug-cable) |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |

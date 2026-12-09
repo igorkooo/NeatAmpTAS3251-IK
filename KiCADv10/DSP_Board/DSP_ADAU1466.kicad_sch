@@ -889,6 +889,258 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Pack04_Split"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RN"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Pack04_Split"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 resistor network, parallel topology, split"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R network parallel topology isolated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R1.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_2_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_3_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R3.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_4_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R4.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -5740,6 +5992,22 @@
 			)
 		)
 	)
+	(no_connect
+		(at 176.53 44.45)
+		(uuid "e636b3ac-8561-4cf6-a67a-786ec8d076ee")
+	)
+	(no_connect
+		(at 176.53 52.07)
+		(uuid "e7b17386-5ea3-4651-8b62-b12e33267c8e")
+	)
+	(no_connect
+		(at 179.07 44.45)
+		(uuid "8d8341ad-2f2b-497b-b38b-3f1b0a218aac")
+	)
+	(no_connect
+		(at 179.07 52.07)
+		(uuid "fd9f76a0-8dc9-4649-9399-337e986db8dc")
+	)
 	(symbol
 		(lib_id "NeatAmp:PWR_3.3V")
 		(at 269.24 93.98 0)
@@ -8084,9 +8352,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 163.83 48.26 180)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8094,7 +8362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39b6bb0d-44bf-473a-85ca-1a8ad9229fb6")
-		(property "Reference" "R36"
+		(property "Reference" "RN1"
 			(at 162.814 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8114,7 +8382,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8136,7 +8404,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT1 LRCLK (pin 42) to CN8"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT1 LRCLK (pin 42) to CN8"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8147,7 +8415,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8158,7 +8426,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8169,17 +8437,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "5"
 			(uuid "b27ad701-4a97-4914-a690-bfd8350344a6")
 		)
-		(pin "2"
+		(pin "4"
 			(uuid "4e91ce9d-8402-46d6-b393-f94f32ec58f1")
 		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R36")
-					(unit 1)
+					(reference "RN1")
+					(unit 4)
 				)
 			)
 		)
@@ -8598,9 +8866,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 168.91 48.26 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8608,7 +8876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49d21e12-880d-44fd-9f19-b11b689b84f4")
-		(property "Reference" "R34"
+		(property "Reference" "RN1"
 			(at 167.894 42.418 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8628,7 +8896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8650,7 +8918,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT0 BCLK (pin 40) to CN3"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 BCLK (pin 40) to CN3"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8661,7 +8929,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +8940,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8683,7 +8951,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "468e4ac0-b3f6-48c5-8a25-31a8a9e9e0c6")
 		)
 		(pin "2"
@@ -8692,8 +8960,8 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R34")
-					(unit 1)
+					(reference "RN1")
+					(unit 2)
 				)
 			)
 		)
@@ -8802,7 +9070,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 161.29 48.26 180)
 		(unit 1)
 		(body_style 1)
@@ -8812,7 +9080,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d839a77-4028-428e-a473-362d6876703a")
-		(property "Reference" "R37"
+		(property "Reference" "RN2"
 			(at 160.02 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8832,7 +9100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8854,7 +9122,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT1 BCLK (pin 43) to CN8"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 BCLK (pin 43) to CN8"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8865,7 +9133,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8876,7 +9144,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8887,16 +9155,16 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "8"
 			(uuid "bbf1e0ad-ff9d-48fb-99a8-2ffdcb4631fb")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "e3826ef3-3602-4a51-8111-5faa6ccee93f")
 		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R37")
+					(reference "RN2")
 					(unit 1)
 				)
 			)
@@ -10895,9 +11163,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 158.75 48.26 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10905,7 +11173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a182141-051b-4064-aad2-a1553fadc0c9")
-		(property "Reference" "R38"
+		(property "Reference" "RN2"
 			(at 157.48 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10925,7 +11193,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10947,7 +11215,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT1 SDATA (pin 44) to CN8"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 SDATA (pin 44) to CN8"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10958,7 +11226,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10969,7 +11237,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10980,7 +11248,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "9ea07ef2-8d65-4523-a20c-c617f66fb8b5")
 		)
 		(pin "2"
@@ -10989,8 +11257,8 @@
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R38")
-					(unit 1)
+					(reference "RN2")
+					(unit 2)
 				)
 			)
 		)
@@ -14331,9 +14599,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 166.37 48.26 180)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14341,7 +14609,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eab0d3c3-da8f-4bcb-a254-7a4b7010640d")
-		(property "Reference" "R35"
+		(property "Reference" "RN1"
 			(at 165.354 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14361,7 +14629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14383,7 +14651,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT0 SDATA (pin 41) to CN3"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 SDATA (pin 41) to CN3"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14394,7 +14662,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14405,7 +14673,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14416,17 +14684,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "6"
 			(uuid "0d27072c-aee4-4f48-8e41-95b5803a64bf")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "3bfd2001-24c9-4899-a125-95aa6fb96cb5")
 		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R35")
-					(unit 1)
+					(reference "RN1")
+					(unit 3)
 				)
 			)
 		)
@@ -14974,7 +15242,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 171.45 48.26 180)
 		(unit 1)
 		(body_style 1)
@@ -14984,7 +15252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff92f9f3-d742-4764-a972-3e27525b4c58")
-		(property "Reference" "R33"
+		(property "Reference" "RN1"
 			(at 170.434 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15004,7 +15272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15026,7 +15294,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R, place at U4: OUT0 LRCLK (pin 39) to CN3"
+		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 LRCLK (pin 39) to CN3"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15037,7 +15305,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25499"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15048,7 +15316,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "4D02WGJ0220TCE"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15059,17 +15327,219 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "8"
 			(uuid "3e1a8b71-0c73-46df-9ccc-6d8a5afc5d5c")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "1d7989c9-93c0-4073-918c-74dc902fbcae")
 		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R33")
+					(reference "RN1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04_Split")
+		(at 176.53 48.26 180)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05f45272-037d-498d-b7df-d638d925f5f0")
+		(property "Reference" "RN2"
+			(at 175.26 42.672 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 175.514 37.592 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RN2 spare element, not connected"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25499"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "4D02WGJ0220TCE"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "66d022b9-d30c-440f-9b7d-634a21497870")
+		)
+		(pin "3"
+			(uuid "1cd84ba5-565d-4fd0-83ac-cc66c803c0b0")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
+					(reference "RN2")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04_Split")
+		(at 179.07 48.26 180)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9165a0b-86cd-4689-9ce3-270956a3db3f")
+		(property "Reference" "RN2"
+			(at 177.8 42.672 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 178.054 37.592 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RN2 spare element, not connected"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25499"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "4D02WGJ0220TCE"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "dcdb7a08-61d1-40d2-b4e7-d12e0c43aae0")
+		)
+		(pin "4"
+			(uuid "7f76544f-cc8c-4886-a71e-4f5cdcb02fe9")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
+					(reference "RN2")
+					(unit 4)
 				)
 			)
 		)
