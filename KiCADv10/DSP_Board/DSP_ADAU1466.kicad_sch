@@ -7769,7 +7769,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 93.98 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7802,7 +7802,7 @@
 				)
 			)
 		)
-		(property "Description" "U4 pin 71 DVDD bypass 10 nF (10 nF nearest the pin), place at the pin (datasheet: 100 nF per supply/ground pair)"
+		(property "Description" "U4 pin 71 DVDD bypass 100 nF (second 100 nF, nearest the pin; replaces optional 10 nF), place at the pin (datasheet: 100 nF per supply/ground pair)"
 			(at 91.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7813,7 +7813,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5137480"
+		(property "LCSC" "C307331"
 			(at 91.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7824,7 +7824,7 @@
 				)
 			)
 		)
-		(property "MPN" "FCC0402B103K500AT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 91.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9442,7 +9442,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 53.34 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +9475,7 @@
 				)
 			)
 		)
-		(property "Description" "U4 pin 35 DVDD bypass 10 nF (10 nF nearest the pin), place at the pin (datasheet: 100 nF per supply/ground pair)"
+		(property "Description" "U4 pin 35 DVDD bypass 100 nF (second 100 nF, nearest the pin; replaces optional 10 nF), place at the pin (datasheet: 100 nF per supply/ground pair)"
 			(at 50.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9486,7 +9486,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5137480"
+		(property "LCSC" "C307331"
 			(at 50.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9497,7 +9497,7 @@
 				)
 			)
 		)
-		(property "MPN" "FCC0402B103K500AT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 50.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9545,7 +9545,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 73.66 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9578,7 +9578,7 @@
 				)
 			)
 		)
-		(property "Description" "U4 pin 53 DVDD bypass 10 nF (10 nF nearest the pin), place at the pin (datasheet: 100 nF per supply/ground pair)"
+		(property "Description" "U4 pin 53 DVDD bypass 100 nF (second 100 nF, nearest the pin; replaces optional 10 nF), place at the pin (datasheet: 100 nF per supply/ground pair)"
 			(at 71.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9589,7 +9589,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5137480"
+		(property "LCSC" "C307331"
 			(at 71.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9600,7 +9600,7 @@
 				)
 			)
 		)
-		(property "MPN" "FCC0402B103K500AT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 71.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10217,7 +10217,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10250,7 +10250,7 @@
 				)
 			)
 		)
-		(property "Description" "U4 pin 20 DVDD bypass 10 nF (10 nF nearest the pin), place at the pin (datasheet: 100 nF per supply/ground pair)"
+		(property "Description" "U4 pin 20 DVDD bypass 100 nF (second 100 nF, nearest the pin; replaces optional 10 nF), place at the pin (datasheet: 100 nF per supply/ground pair)"
 			(at 30.48 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10261,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5137480"
+		(property "LCSC" "C307331"
 			(at 30.48 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10272,7 +10272,7 @@
 				)
 			)
 		)
-		(property "MPN" "FCC0402B103K500AT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 30.48 100.33 0)
 			(hide yes)
 			(show_name no)
