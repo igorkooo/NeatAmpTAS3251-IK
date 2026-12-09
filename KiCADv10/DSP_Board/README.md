@@ -32,6 +32,7 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 
 - [Signal flow](#signal-flow)
 - [Board](#board)
+  - [GND pours](#gnd-pours)
 - [Connectors](#connectors)
 - [S/PDIF input and output](#spdif-input-and-output)
   - [ADAU1466 audio I/O limits](#adau1466-audio-io-limits)
@@ -68,12 +69,25 @@ ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ 
 | | |
 |---|---|
 | Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), seven top-level sheets feeding one PCB, all A4: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch` (ADAU1466 core, boot EEPROM, reset, clock, CN2), `DSP_SPDIF.kicad_sch` (S/PDIF in/out), `DSP_I2S_Out.kicad_sch` (CN3/CN8 with MCLK buffers), `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch` (XU316, QSPI flash, crystal, reset, JTAG/xSCOPE CN5), `USB_Isolation.kicad_sch` (USB-C CN4, ISOUSB211 U10 and its caps). Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET, the XU_* lines, USB_DM/USB_DP/VBUS_DET, SPDIF_IN/OUT/SEL, U4_CLKOUT and the I2S output lines (LRCK/SCLK/SDIN, LRCK2/SCLK2/SDIN2) are global labels. Open the schematic through `NeatAmp_DSP.kicad_pro`, never a single sheet file (that annotates against one sheet only) |
-| Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper, JLC rules 0.1 mm min track/space |
+| Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper (0.5 oz inner), JLC rules 0.1 mm min track/space. The AP6320x datasheet suggests 2 oz outer; not needed at these loads, see [GND pours](#gnd-pours) |
 | Outline | 71.3 × 124.3 mm (2026-12-05): top band x 61.7–133.0 / y 26.0–44.8, lower part x 61.7–111.4 down to the main board's bottom edge (y 150.4). Top-left and bottom-left corners R 4.572 mm, same as the main board. Cut-outs for main-board parts that must stay reachable or that are too tall, see [Outline cut-outs](#outline-cut-outs) |
 | Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb` |
 | Assembly | Top side only. The bottom faces the main board, so no parts there |
 
 The DSP outline is drawn on the main board's Dwgs.User layer for placement checks.
+
+### GND pours
+
+| Zone | Layer | Net | Area |
+|---|---|---|---|
+| `GND_PLANE` | In1.Cu | GND | Whole board, except a notch at the isolated USB side of U10 (x < 78.2 mm, y 73–94 mm; x < 79.8 mm alongside U10) |
+| `GND_USB_PLANE` | In1.Cu | GND_USB | Isolated side only: CN4, L2, C13–C20, U10 pins 1–14 (x 61–76.2 mm, y 75–92 mm; x ≤ 74 mm under U10) |
+| `GND_BUCK_U1`, `GND_BUCK_U2` | F.Cu | GND | Rectangle around each buck and its parts. Pads connect solid (no thermal relief) so heat leaves the GND pin |
+| `GND_BUCK_U1_BOT`, `GND_BUCK_U2_BOT` | B.Cu | GND | Same rectangles on the bottom, under the regulators (AP6320x layout rule 3) |
+
+- **Isolation gap:** GND and GND_USB copper are ≥ 2 mm apart, and 5.8 mm apart under U10 (no plane crosses under the isolator). Keep it that way when moving parts; C6 (GND side) sits 1.4 mm from C17 (GND_USB side) on the top layer, which is fine for ground-loop isolation but is the narrowest point.
+- **To do:** GND_USB vias at the GND pads of C13–C20 and CN4 (until then DRC reports `GND_USB_PLANE` as isolated copper). U3 gets its own F.Cu/B.Cu pour once it's laid out per AP6320x Figure 25. VIN, SW and VOUT are routed as short wide copper; the GND pours refill around them (B).
+- **1 oz outer copper is enough:** the highest buck current is ≈ 1 A (U3 worst case; U2 0.92 A hot worst case, U1 0.35 A). A 1 mm wide 1 oz outer trace carries ≈ 2 A at 10 °C rise (IPC-2221), and the SW/VIN/VOUT paths are only a few mm long. Each AP6320x dissipates ≈ 0.1–0.3 W; with the solid GND pin connection, the F.Cu/B.Cu pours and the via cluster into In1, that is a ≈ 10–30 °C rise. 2 oz outer copper only adds cost and raises JLC's minimum track/space well above the 0.1 mm used around U4 and U5.
 
 ### Outline cut-outs
 
@@ -277,7 +291,7 @@ All on the **Power DC** sheet (A4: U1 and U2 in the top row, U3 in the second ro
 - **Why 6.8 µH on all three:** it's the AP63203 EVM's own value and the amp's L5, so no new part. On the 500 kHz AP63201 at 5 V in it gives ΔI_L ≈ 0.27 A on 1.2 V (≈ 30 % of the 0.92 A worst case) and ≈ 0.22 A on 0.9 V (≈ 22 % of 1 A). That's at or slightly below the usual 30–50 % but fine for peak-current mode; it means lower output ripple (≈ 1–2 mV with these caps) and still more than 0.6 A/µs of slew. If the 0.9 V load-step test (D7) is poor, **SLO0630H4R7MTT 4.7 µH** (same series and footprint) is the drop-in.
 - **Shielded inductors:** SLO0630H is a molded, magnetically shielded iron-powder inductor, so little stray field reaches the XU316 crystal, the USB pair or the optical receiver. Still keep it away from Y1 and keep the SW copper small.
 - **Cff:** with R13/R14 the divider ratio is only 1.125, so C57 adds just a few degrees of phase. It's fitted for consistency with the EVM table and can be DNP.
-- **Layout:** the 100 nF input cap goes right at VIN/GND, the SW node and BST loop stay short, and FB is sensed at the output caps through the divider placed next to the pin, away from SW/L (same rules as the amp's U4, main review A28).
+- **Layout:** the 100 nF input cap goes right at VIN/GND, the SW node and BST loop stay short, and FB is sensed at the output caps through the divider placed next to the pin, away from SW/L (same rules as the amp's U4, main review A28). U1 and U2 follow AP6320x Figure 25, with GND vias between the input and output cap GNDs and F.Cu/B.Cu GND pours, see [GND pours](#gnd-pours).
 
 ### XU316 1.8 V rail and reset
 
@@ -686,7 +700,7 @@ Implementation notes for A:
 
 - Order: CN4 → ESD → **ISOUSB211 side 1** (D+/D−, VBUS-powered) ‖ barrier ‖ **side 2** → XU316 pins 29/28.
   CN4 GND/shield, the CC resistors, the VBUS protection and side 1 sit on a separate **`GND_USB`**
-  copper area with ≥ 2 mm gap to GND (no planes crossing under the isolator).
+  copper area with ≥ 2 mm gap to GND (no planes crossing under the isolator). On the PCB this is the In1 `GND_USB_PLANE`, see [GND pours](#gnd-pours).
 - **JP2** (solder jumper or 2-pin header) joins `GND_USB` to GND, **JP1** connects `USB_5V` to the
   diode OR (via the load switch). Both open on NeatAmp, both closed when standalone. Silkscreen the two modes.
 - Optional: 1–4.7 nF Y-rated cap across the barrier (GND_USB ↔ GND) for EMC if the first board needs it.
