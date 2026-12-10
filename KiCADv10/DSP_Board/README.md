@@ -285,7 +285,7 @@ All on the **Power DC** sheet (A4: U1 and U2 in the top row, U3 in the second ro
 | R13 / R14 | 12.4 kΩ / 100 kΩ 1 % 0603 | C22865 / C25803 | U3 FB: 0.8 × (1 + 12.4/100) = **0.899 V** |
 | C46, C57 | 100 pF C0G 0402 | C1546 | Feed-forward across R9 / R13 (EVM table: 100 pF) |
 | R7/R8 | 10 kΩ / 10 kΩ 1 % 0603 | C25804 | One divider (net `BUCK_EN`) drives both U2 and U3 EN from 3.3V: on at 3.3V ≈ 2.36 V (EN 1.18 V rising), off at ≈ 2.2 V. The two EN inputs draw only µA, so sharing it doesn't move the thresholds. R11/R12 removed 2026-12-08 |
-| C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | +VIN bulk at CN1 (same part as amp C5/C24/C40) |
+| C58 | 47 µF 50 V Lelon VZH, 6.3 mm | C2902971 | `+VIN_SYS` bulk after D3 (same part as amp C5/C24/C40) |
 
 - **U1** (AP63203, fixed 3.3 V): FB pin to 3.3V, EN tied to VIN, so it starts as soon as +VIN passes UVLO.
 - **Why 6.8 µH on all three:** it's the AP63203 EVM's own value and the amp's L5, so no new part. On the 500 kHz AP63201 at 5 V in it gives ΔI_L ≈ 0.27 A on 1.2 V (≈ 30 % of the 0.92 A worst case) and ≈ 0.22 A on 0.9 V (≈ 22 % of 1 A). That's at or slightly below the usual 30–50 % but fine for peak-current mode; it means lower output ripple (≈ 1–2 mV with these caps) and still more than 0.6 A/µs of slew. If the 0.9 V load-step test (D7) is poor, **SLO0630H4R7MTT 4.7 µH** (same series and footprint) is the drop-in.
@@ -523,20 +523,22 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 |---|---|
 | DP1 A6 + DP2 B6 | joined at the connector → `USB_C_DP` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_DP` → U5 **pin 29**. Done |
 | DN1 A7 + DN2 B7 | joined at the connector → `USB_C_DM` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_DM` → U5 **pin 28**. Done |
-| CC1 A5, CC2 B5 | **one 5.1 kΩ to GND each** (two resistors, never one shared): marks the board as a USB device (sink) |
+| CC1 A5, CC2 B5 | **R44 / R45, one 5.1 kΩ to `GND_USB` each** (two resistors, never one shared): marks the board as a USB device (sink), so C-to-C hosts switch VBUS on. Done |
 | SBU1 A8, SBU2 B8 | not connected |
-| VBUS A4/B9, B4/A9 | `VBUS` → input protection below |
+| VBUS A4/B9, B4/A9 | `USB_VBUS` → input protection below. Done |
 | GND A1/B12, B1/A12 | `GND_USB` (see [isolation](#ground-loop-and-galvanic-isolation)). Done |
 | SHIELD | open for now; decide on the first board (direct to `GND_USB`, or 1 MΩ ‖ 4.7 nF) |
 
 - **No series resistors** on D+/D−: the XU316 PHY and the ISOUSB211 connect directly, as in the
   references. Route both segments (CN4 → U10, U10 → U5) as 90 Ω pairs, short, no stubs; the A/B join
   must be under the connector.
-- **ESD:** a low-capacitance (< 1 pF) TVS array on D+/D− and VBUS, next to CN4 (the reference uses
-  an NUP4114; a USBLC6-2SC6 does the same).
-- **VBUS input** (reference order): 100 nF at the connector → **PTC fuse** → **5 V TVS** to GND →
-  **ferrite L2 BLM31PG121SN1L** (C85841, 120 Ω, 20 mΩ, 3.5 A; same part as main-board L6, already on the schematic: `USB_VBUS` → L2 → `USB_5V`) → 100 nF → `USB_5V`. The reference fuse is 0.35 A because that board
-  draws little; for [standalone power](#standalone-operation-powered-from-usb-c) use ≈ 0.5 A hold.
+- **ESD:** **U18 USBLC6-2P6** (SOT-666, C2827693, < 1 pF) on `USB_C_DP`/`USB_C_DM`, its VBUS pin on
+  `USB_5V`, GND on `GND_USB`. On the PCB it sits at CN4, directly on the D± lines without vias
+  (ISOUSB211 datasheet 11.1). Pins 1–6 and 3–4 are flow-through pairs. Done
+- **VBUS input:** `USB_VBUS` → **F1 PTC 1206L050YR** (C163512, 6 V, 0.5 A hold / 1 A trip) →
+  **D1 TVS SMF5.0A** (C151296, 5 V standoff) to `GND_USB` → **ferrite L2 BLM31PG121SN1L** (C85841,
+  120 Ω, 20 mΩ, 3.5 A; same part as main-board L6) → `USB_5V` (C13 4.7 µF). The reference fuse is
+  0.35 A because that board draws little; 0.5 A hold covers [standalone power](#standalone-operation-powered-from-usb-c). Done
 - **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Done through the
   isolator: U10 **V1OK** (pin 23, high when side 1 is powered, i.e. the PC's VBUS is present, 3.3 V
   logic on the XU316 side) → `VBUS_DET` → U5 **X0D11 (pin 7)**. No divider needed. (Without U10 it would
@@ -656,9 +658,10 @@ Goal: the DSP board also works on its own (USB-C → I²S converter, e.g. CN3 to
 only from USB-C. On NeatAmp it keeps running from CN1.
 
 ```text
-CN1 +VIN 13.2 V (NeatAmp) ─────────────────── D_A SS34 ──┐
-                                                         ├─→ +VIN_SYS (C58 bulk) ─→ U1, U2, U3 (bucks)
-CN4 VBUS ─ PTC ─ TVS ─ ferrite ─ USB_5V ─ [JP1] ─ load switch ─ D_B SS34 ──┘
+CN1 +VIN 13.2 V (NeatAmp) ──────────────────────────────── D3 SS34 ──┐
+                                                                     ├─→ +VIN_SYS (C58 bulk) ─→ U1, U2, U3 (bucks)
+CN4 VBUS ─ F1 PTC ─ D1 TVS ─ L2 ─ USB_5V ─ [JP1] ─ U19 TPS22918 ─ D2 SS34 ──┘
+CN4 GND = GND_USB ─────────────────────── [JP2] ─────────────────────── GND
 ```
 
 - **Diode OR instead of a power mux (2026-12-05):** with the NeatAmp input at 13.2 V, a TPS2116-type mux
@@ -666,14 +669,29 @@ CN4 VBUS ─ PTC ─ TVS ─ ferrite ─ USB_5V ─ [JP1] ─ load switch ─ D_
   (D_B blocks, so **no back-feed into the PC's VBUS**); USB alone never feeds main +13.2V (D_A blocks).
   Losses: ≈ 0.1 W in D_A at 0.25 A; USB path 5 V − 0.4 V ≈ 4.6 V, still above the bucks' 3.8 V.
   SS34 (C8678) is already used on the main board (D3/D5).
-- **Rename the bucks' input** from `+VIN` to `+VIN_SYS` (after the diodes) when this is drawn.
-- **Inrush:** USB allows ≈ 10 µF directly on VBUS. C58 (47 µF) and the buck input caps sit behind D_B, so
-  the USB path needs a slew-controlled **load switch** (e.g. TI TPS22918, 5.5 V, adjustable rise time) after JP1.
+- **Drawn (2026-12-10):** D3 sits between CN1 and C58 on the Power DC sheet; the bucks' input is the
+  global net `+VIN_SYS`. The USB path is on the USB Isolation sheet:
+
+  | Ref | Part | LCSC | Function |
+  |---|---|---|---|
+  | JP1 | solder jumper, open | – | `USB_5V` → `USB_5V_SA` (standalone only) |
+  | U19 | TPS22918DBVR, SOT-23-6 | C131941 | load switch, 5.5 V 2 A; ON tied to VIN, QOD to VOUT |
+  | C106 | 1 µF 0603 | C5199872 | U19 VIN |
+  | C107 | 5.6 nF 0402 | C1540 | U19 CT: rise ≈ 15 ms at 5 V (SR ≈ 0.55 × CT[pF] + 30 µs/V) |
+  | C108 | 100 nF 0402 | C307331 | U19 VOUT |
+  | D2, D3 | SS34, SMA | C8678 | diode OR, USB side / CN1 side |
+  | JP2 | solder jumper, open | – | `GND_USB` ↔ GND (standalone only) |
+
+- **Inrush:** USB allows ≈ 10 µF directly on VBUS. C58 (47 µF) and the buck input caps (≈ 77 µF in
+  all) sit behind D2, so U19 ramps them in ≈ 15 ms: ≈ 25 mA inrush. Directly on `USB_5V`: C13 4.7 µF +
+  C106 1 µF (when JP1 is closed) = 5.7 µF.
 - **Current budget from USB:** 3.3 V ≈ 0.3 A, 1.2 V ≈ 0.3 A, 0.9 V ≈ 0.3 A, 1.8 V ≈ 0.05 A →
   ≈ 1.7 W out, **≈ 0.4 A at 5 V** with ~85 % efficiency. That fits a USB 2.0 port (500 mA) with little
   margin; USB 3 and USB-C ports give 900 mA–1.5 A. Measure it on the first board (D7) and set
   `bMaxPower` to 500 mA.
-- **JP1** (and JP2 in the next section) choose the mode, so the isolation isn't bypassed by accident on NeatAmp.
+- **JP1** and **JP2** choose the mode, so the isolation isn't bypassed by accident on NeatAmp. Both
+  open on NeatAmp. Close both to run (and flash) the board from the USB-C cable alone: XTAG4 on CN5 or
+  DFU over USB. JP1 without JP2 does nothing useful (U19 has no ground return).
 
 ## Ground loop and galvanic isolation
 
@@ -709,7 +727,7 @@ Implementation notes for A:
 
   | U10 pins | Side | Connection |
   |---|---|---|
-  | VBUS1 1, VCC1 5 | 1 (PC) | `USB_5V` (CN4 VBUS after PTC/TVS/ferrite, still to be added); C13 4.7 µF |
+  | VBUS1 1, VCC1 5 | 1 (PC) | `USB_5V` (CN4 VBUS after F1/D1/L2); C13 4.7 µF |
   | V3P3V1 2 | 1 | internal 3.3 V LDO output `ISO1_3V3`; C14 100 nF |
   | V1P8V1 4, 11 | 1 | internal 1.8 V LDO output `ISO1_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C15–C20) |
   | GND1 3, 12 | 1 | `GND_USB` |
@@ -732,9 +750,16 @@ Implementation notes for A:
 - **Layout:** the datasheet asks for > 8.15 mm creepage/clearance side 1 ↔ side 2 for the full rating;
   for ground-loop breaking alone the package width is enough, but keep `GND_USB` and GND copper apart
   under the chip. Smallest caps closest to the pins.
-- **Still to add on side 1:** the VBUS chain (CN4 VBUS → PTC → TVS → ferrite → `USB_5V`), the two CC
-  5.1 kΩ resistors to `GND_USB`, ESD on `USB_C_DP`/`USB_C_DM` (e.g. PESD5V0C1USF, as in the
-  datasheet), JP1, JP2. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF so far).
+- **PCB placement (2026-12-10), after TI Fig. 8-9:** U10 sits 2.5 mm further from CN4 than before
+  (the In1 `GND_USB`/GND split moved with it, still 2 mm wide). That leaves a 3.3 mm column between the
+  CN4 pads and U10 side 1 for the fan-out: U18 ESD inline on D± (DM top row, DP bottom row, so the
+  lines run straight CN4 → U18 → U10 pins 7/8), R44/R45 at the CC1/CC2 rows. Side-1 caps sit above
+  (pins 1–5) and below (pins 11–13) U10. Side 2: a 0402 column at the pins (C22 3.3V at pins 27/28,
+  C25 at pin 25, C28/C27 at pin 18), the 2.2 µF / 1 µF parts above and below; the 1 mm strip between
+  that column and the U5 caps is kept free for the D± pair to U5 pins 28/29. JP1/JP2 straddle the
+  `GND_USB`/GND gap below U10; U19 and its caps sit on the GND side next to D2.
+- **Side 1 parts (2026-12-10):** VBUS chain F1/D1/L2, CC resistors R44/R45, ESD U18, JP1, JP2 are on
+  the schematic. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF + C106 1 µF).
 - The **optical input and output** (U6, U13) are galvanically isolated: playing from a PC over TOSLINK has no loop at all.
   The **coax input and output** (CN7, CN6) are isolated by T1, see [S/PDIF input and output](#spdif-input-and-output).
 
@@ -753,6 +778,6 @@ Tracked in the **[DSP board hardware review](../../hw_review_DSP_board.md#open-i
 | [D5](../../hw_review_DSP_board.md#d5) | XU316 power pins, USB-C, I²S/I²C pins, ADAU1466 wiring, ERC | Open |
 | [D6](../../hw_review_DSP_board.md#d6) | Layout rules | Open |
 | [D7](../../hw_review_DSP_board.md#d7) | Bench tests for the first board | Open |
-| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, diode OR + load switch, JP1) | Open (plan changed for the 13.2 V input) |
-| [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | U10 ISOUSB211 + decoupling on the schematic; JP2, ESD, VBUS chain open |
+| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, diode OR + load switch, JP1) | Schematic and PCB placement done (2026-12-10): F1, D1, U19, D2/D3, JP1, `+VIN_SYS`; routing open |
+| [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | U10 + decoupling, JP2, ESD U18, CC R44/R45 placed (2026-12-10); routing open |
 | [D10](../../hw_review_DSP_board.md#d10) | S/PDIF in/out, optical + coax; board extended to the main bottom edge | Schematic done; PCB updated from the schematic and checked (2026-12-05): all 115 parts, values and pad nets match; routing and bench tests open |

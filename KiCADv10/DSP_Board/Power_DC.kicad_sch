@@ -560,6 +560,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -2383,6 +2549,12 @@
 		(color 0 0 0 0)
 		(uuid "f6907834-dcbb-4a8d-aadd-99de4d113201")
 	)
+	(junction
+		(at 105.41 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdd79f71-6a40-4942-ae90-0613a1f7addf")
+	)
 	(no_connect
 		(at 218.44 114.3)
 		(uuid "e67ed98f-9182-42e7-8249-ed95e0db5285")
@@ -2529,16 +2701,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 62.23) (xy 85.09 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2743d185-76c8-40cc-a551-54aa6683f316")
-	)
-	(wire
-		(pts
 			(xy 101.6 148.59) (xy 114.3 148.59)
 		)
 		(stroke
@@ -2546,6 +2708,16 @@
 			(type default)
 		)
 		(uuid "286d9149-00e6-4cda-8cc4-83c99362be3f")
+	)
+	(wire
+		(pts
+			(xy 92.71 62.23) (xy 93.98 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29036843-5053-47ab-9b30-e8b5eb0b45f7")
 	)
 	(wire
 		(pts
@@ -2676,6 +2848,16 @@
 			(type default)
 		)
 		(uuid "55302f1b-2a53-4972-8672-1f57432565f2")
+	)
+	(wire
+		(pts
+			(xy 105.41 62.23) (xy 110.49 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5810a38f-8ccb-4757-8ba7-6091b02c1c0a")
 	)
 	(wire
 		(pts
@@ -2969,6 +3151,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 57.15) (xy 105.41 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe8913f-61c8-4b2f-90fe-7c6b5d32ba5e")
+	)
+	(wire
+		(pts
 			(xy 77.47 177.8) (xy 80.01 177.8)
 		)
 		(stroke
@@ -3029,7 +3221,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 62.23) (xy 110.49 62.23)
+			(xy 93.98 62.23) (xy 105.41 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3127,16 +3319,6 @@
 		)
 		(uuid "f5554517-7e14-42e8-aa44-505f1d89105d")
 	)
-	(label "+VIN"
-		(at 39.37 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "20c2a705-e12c-466a-8435-8754bb8ad91b")
-	)
 	(label "U2_FB"
 		(at 88.9 106.68 180)
 		(effects
@@ -3167,16 +3349,6 @@
 		)
 		(uuid "9e8ef71b-91d4-4d20-a226-75e1471e370c")
 	)
-	(label "+VIN"
-		(at 105.41 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b8822d39-aad0-4d96-98dc-bf9ed4acc464")
-	)
 	(label "BUCK_EN"
 		(at 35.56 161.29 0)
 		(effects
@@ -3187,15 +3359,74 @@
 		)
 		(uuid "f37465c6-b8d5-4a55-86d9-47cbf1e40755")
 	)
-	(label "+VIN"
-		(at 21.59 124.46 180)
+	(global_label "+VIN_SYS"
+		(shape input)
+		(at 105.41 57.15 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "f7ba84e8-8001-40cb-9889-59f3fc2da0ab")
+		(uuid "17b25a25-fc7f-4816-9206-8da6cf08d202")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+VIN_SYS"
+		(shape input)
+		(at 39.37 177.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "618c58a0-b099-4d04-82d1-a7a09b244533")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+VIN_SYS"
+		(shape input)
+		(at 21.59 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7890e9f-fadd-4a18-8ca3-c69593d5a39b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 21.59 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "easyeda2kicad:AP63201WU-7")
@@ -7420,6 +7651,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 88.9 62.23 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a5ddb75-3cdc-4ee9-8268-26622dd2fd5b")
+		(property "Reference" "D3"
+			(at 88.9 57.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 88.9 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 88.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode-OR, CN1 side (40 V 3 A Schottky): +VIN -> +VIN_SYS"
+			(at 88.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 88.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 88.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a00cd7bf-3f00-4b53-a716-a1687bf0a859")
+		)
+		(pin "2"
+			(uuid "882d0b16-b17a-4fe2-ac6a-28a14a5d136f")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/a6c56bee-b168-4096-9723-2e00c0835c39"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 120.65 66.04 0)
 		(unit 1)
@@ -11433,5 +11765,4 @@
 			(page "5")
 		)
 	)
-	(embedded_fonts no)
 )

@@ -889,6 +889,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Pack04_Split"
 			(pin_names
 				(offset 0)
@@ -1131,146 +1271,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3746,8 +3746,24 @@
 		(uuid "4bae282a-a0e1-4fa1-b2b1-cf149931d2fc")
 	)
 	(no_connect
+		(at 179.07 44.45)
+		(uuid "8d8341ad-2f2b-497b-b38b-3f1b0a218aac")
+	)
+	(no_connect
 		(at 245.11 49.53)
 		(uuid "b1c6345e-b8de-4bae-892e-96c4d76f1928")
+	)
+	(no_connect
+		(at 176.53 44.45)
+		(uuid "e636b3ac-8561-4cf6-a67a-786ec8d076ee")
+	)
+	(no_connect
+		(at 176.53 52.07)
+		(uuid "e7b17386-5ea3-4651-8b62-b12e33267c8e")
+	)
+	(no_connect
+		(at 179.07 52.07)
+		(uuid "fd9f76a0-8dc9-4649-9399-337e986db8dc")
 	)
 	(wire
 		(pts
@@ -5992,21 +6008,124 @@
 			)
 		)
 	)
-	(no_connect
-		(at 176.53 44.45)
-		(uuid "e636b3ac-8561-4cf6-a67a-786ec8d076ee")
-	)
-	(no_connect
-		(at 176.53 52.07)
-		(uuid "e7b17386-5ea3-4651-8b62-b12e33267c8e")
-	)
-	(no_connect
-		(at 179.07 44.45)
-		(uuid "8d8341ad-2f2b-497b-b38b-3f1b0a218aac")
-	)
-	(no_connect
-		(at 179.07 52.07)
-		(uuid "fd9f76a0-8dc9-4649-9399-337e986db8dc")
+	(symbol
+		(lib_id "Device:R_Pack04_Split")
+		(at 176.53 48.26 180)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05f45272-037d-498d-b7df-d638d925f5f0")
+		(property "Reference" "RN2"
+			(at 175.26 42.672 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 175.514 37.592 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RN2 spare element, not connected"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25499"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "4D02WGJ0220TCE"
+			(at 176.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "66d022b9-d30c-440f-9b7d-634a21497870")
+		)
+		(pin "3"
+			(uuid "1cd84ba5-565d-4fd0-83ac-cc66c803c0b0")
+		)
+		(pin "1"
+			(uuid "388d674c-3528-4261-a505-1cb68cab21d5")
+		)
+		(pin "8"
+			(uuid "2d80ee85-fd39-43c8-8b75-f2563ed4d3db")
+		)
+		(pin "2"
+			(uuid "a2be5f74-42a6-45e3-9d18-da431742db26")
+		)
+		(pin "7"
+			(uuid "ebf1f86d-20ba-4540-9435-d346033e06e8")
+		)
+		(pin "4"
+			(uuid "ebcb797d-9014-403d-8e55-5ae0843d0848")
+		)
+		(pin "5"
+			(uuid "7222465c-b478-4c9e-9d86-8ac06df07f1c")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
+					(reference "RN2")
+					(unit 3)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_3.3V")
@@ -8443,6 +8562,24 @@
 		(pin "4"
 			(uuid "4e91ce9d-8402-46d6-b393-f94f32ec58f1")
 		)
+		(pin "1"
+			(uuid "28285656-204d-4db6-a336-57ae113cc9a4")
+		)
+		(pin "8"
+			(uuid "7e917557-7b18-4ede-983e-d952af157af7")
+		)
+		(pin "2"
+			(uuid "6b358a7c-03e8-4a34-8996-6085872dcc0e")
+		)
+		(pin "7"
+			(uuid "49cda620-50fb-4a4b-977c-f21a1109f6d3")
+		)
+		(pin "3"
+			(uuid "01129993-ed61-47c3-985e-6ea9d1faa6af")
+		)
+		(pin "6"
+			(uuid "7f7bc551-ec6c-4dac-a712-96a7aab250e4")
+		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
@@ -8957,6 +9094,24 @@
 		(pin "2"
 			(uuid "867a5c13-0b25-4523-a319-cd9efba0c99f")
 		)
+		(pin "1"
+			(uuid "5bdac892-28e7-484b-88b0-a61ba0bf821e")
+		)
+		(pin "8"
+			(uuid "3a88d869-87f9-4276-8b31-09d11bdb18a4")
+		)
+		(pin "3"
+			(uuid "e979c1a5-4378-4568-af4d-8625e64cd54d")
+		)
+		(pin "6"
+			(uuid "4004a9c5-be38-40d1-a14f-d96a0e520dc1")
+		)
+		(pin "4"
+			(uuid "4629c057-aadf-403e-96b7-5dc0737e77ae")
+		)
+		(pin "5"
+			(uuid "8b9eb0b2-a1d7-443c-b6e5-dc5348829d5d")
+		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
@@ -9160,6 +9315,24 @@
 		)
 		(pin "1"
 			(uuid "e3826ef3-3602-4a51-8111-5faa6ccee93f")
+		)
+		(pin "2"
+			(uuid "2519409c-0a36-402c-b330-c35e378a9b04")
+		)
+		(pin "7"
+			(uuid "7d52a6d6-78e1-4797-a829-8cc59fdd0dd0")
+		)
+		(pin "3"
+			(uuid "35bcdd53-3b22-44c3-8186-ab2fcc4df7dd")
+		)
+		(pin "6"
+			(uuid "3b566aa7-f491-4692-ab66-7f4079c79cf4")
+		)
+		(pin "4"
+			(uuid "100116a1-2629-44ac-989a-003f4a05a271")
+		)
+		(pin "5"
+			(uuid "04965ed0-a18d-4279-8af2-bb04502faf92")
 		)
 		(instances
 			(project "NeatAmp_DSP"
@@ -11253,6 +11426,24 @@
 		)
 		(pin "2"
 			(uuid "e7033196-c0bd-40e6-a584-4f8425d32128")
+		)
+		(pin "1"
+			(uuid "cbedaf36-c289-46ca-8d76-49cd37efaf19")
+		)
+		(pin "8"
+			(uuid "983f590f-6811-47ea-bf5b-d84a14e70ad4")
+		)
+		(pin "3"
+			(uuid "63434961-b6c0-475c-b077-3fee2fd3fdab")
+		)
+		(pin "6"
+			(uuid "b12fc2f4-cf38-4ae9-bc86-eae7c2bf628d")
+		)
+		(pin "4"
+			(uuid "59fa8f7e-098f-4e4a-b382-2c1ff19af1c7")
+		)
+		(pin "5"
+			(uuid "569bf68c-fc6a-4a76-b09b-f9dbda5a5aac")
 		)
 		(instances
 			(project "NeatAmp_DSP"
@@ -13619,6 +13810,125 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04_Split")
+		(at 179.07 48.26 180)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9165a0b-86cd-4689-9ce3-270956a3db3f")
+		(property "Reference" "RN2"
+			(at 177.8 42.672 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 178.054 37.592 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RN2 spare element, not connected"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25499"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "4D02WGJ0220TCE"
+			(at 179.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "dcdb7a08-61d1-40d2-b4e7-d12e0c43aae0")
+		)
+		(pin "4"
+			(uuid "7f76544f-cc8c-4886-a71e-4f5cdcb02fe9")
+		)
+		(pin "1"
+			(uuid "d569ac41-4d0c-409d-9290-dc7d12c9eb22")
+		)
+		(pin "8"
+			(uuid "9558c48b-4a6d-4fc5-879b-07fa70dd5363")
+		)
+		(pin "2"
+			(uuid "aeb60e6b-fbfa-4819-aaf2-813b517dfc93")
+		)
+		(pin "7"
+			(uuid "5f592e93-6b2b-42eb-9325-c4209438e703")
+		)
+		(pin "3"
+			(uuid "e2347069-92b2-4db4-b925-6808197091c9")
+		)
+		(pin "6"
+			(uuid "1594c7d0-c1da-4d95-8152-e626214dc1af")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
+					(reference "RN2")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NeatAmp:PWR_GND")
 		(at 217.17 118.11 0)
 		(unit 1)
@@ -14690,6 +15000,24 @@
 		(pin "3"
 			(uuid "3bfd2001-24c9-4899-a125-95aa6fb96cb5")
 		)
+		(pin "1"
+			(uuid "7f62c932-4260-4efd-9f92-53448a7e5077")
+		)
+		(pin "8"
+			(uuid "e3cd48aa-55e0-491a-8149-d5ac99d84afb")
+		)
+		(pin "2"
+			(uuid "9c7e0d63-6e5c-41c0-a0f6-ef14d71d5b78")
+		)
+		(pin "7"
+			(uuid "194afb45-2245-45d2-b5b8-d9ad1fbd3467")
+		)
+		(pin "4"
+			(uuid "357066b3-d764-457b-b47d-02ef553af43c")
+		)
+		(pin "5"
+			(uuid "5423594b-10ab-4d57-b626-a5e92f045b70")
+		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
@@ -15333,6 +15661,24 @@
 		(pin "1"
 			(uuid "1d7989c9-93c0-4073-918c-74dc902fbcae")
 		)
+		(pin "2"
+			(uuid "10553033-e297-44ba-93a6-5e2cac0460fc")
+		)
+		(pin "7"
+			(uuid "19e3f6a1-93da-4eb6-b4a0-ad59eee4aada")
+		)
+		(pin "3"
+			(uuid "04724d3f-4e61-4512-a7b1-8a0819f13e92")
+		)
+		(pin "6"
+			(uuid "ea46575f-f2e8-4af3-b80f-eb813fbf489b")
+		)
+		(pin "4"
+			(uuid "c9293ed4-f3a7-418a-ba38-8a2f3f9d8ce0")
+		)
+		(pin "5"
+			(uuid "a1f6f2c6-325c-4109-8c34-e2df7c93cf38")
+		)
 		(instances
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
@@ -15342,212 +15688,9 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Pack04_Split")
-		(at 176.53 48.26 180)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05f45272-037d-498d-b7df-d638d925f5f0")
-		(property "Reference" "RN2"
-			(at 175.26 42.672 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22Ω"
-			(at 175.514 37.592 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RN2 spare element, not connected"
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25499"
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "4D02WGJ0220TCE"
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "66d022b9-d30c-440f-9b7d-634a21497870")
-		)
-		(pin "3"
-			(uuid "1cd84ba5-565d-4fd0-83ac-cc66c803c0b0")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "RN2")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04_Split")
-		(at 179.07 48.26 180)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9165a0b-86cd-4689-9ce3-270956a3db3f")
-		(property "Reference" "RN2"
-			(at 177.8 42.672 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22Ω"
-			(at 178.054 37.592 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
-			(at 179.07 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RN2 spare element, not connected"
-			(at 179.07 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25499"
-			(at 179.07 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "4D02WGJ0220TCE"
-			(at 179.07 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "dcdb7a08-61d1-40d2-b4e7-d12e0c43aae0")
-		)
-		(pin "4"
-			(uuid "7f76544f-cc8c-4886-a71e-4f5cdcb02fe9")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "RN2")
-					(unit 4)
-				)
-			)
-		)
-	)
 	(sheet_instances
 		(path "/"
 			(page "2")
 		)
 	)
-	(embedded_fonts no)
 )
