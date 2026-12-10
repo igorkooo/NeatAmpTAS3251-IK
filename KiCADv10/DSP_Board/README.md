@@ -750,14 +750,16 @@ Implementation notes for A:
 - **Layout:** the datasheet asks for > 8.15 mm creepage/clearance side 1 ↔ side 2 for the full rating;
   for ground-loop breaking alone the package width is enough, but keep `GND_USB` and GND copper apart
   under the chip. Smallest caps closest to the pins.
-- **PCB placement (2026-12-10), after TI Fig. 8-9:** U10 sits 2.5 mm further from CN4 than before
-  (the In1 `GND_USB`/GND split moved with it, still 2 mm wide). That leaves a 3.3 mm column between the
-  CN4 pads and U10 side 1 for the fan-out: U18 ESD inline on D± (DM top row, DP bottom row, so the
-  lines run straight CN4 → U18 → U10 pins 7/8), R44/R45 at the CC1/CC2 rows. Side-1 caps sit above
-  (pins 1–5) and below (pins 11–13) U10. Side 2: a 0402 column at the pins (C22 3.3V at pins 27/28,
-  C25 at pin 25, C28/C27 at pin 18), the 2.2 µF / 1 µF parts above and below; the 1 mm strip between
-  that column and the U5 caps is kept free for the D± pair to U5 pins 28/29. JP1/JP2 straddle the
-  `GND_USB`/GND gap below U10; U19 and its caps sit on the GND side next to D2.
+- **PCB placement (2026-12-10), after TI Fig. 8-9 and the ISOUSB211DPEVM (SBOU261):** U10 sits 3.35 mm
+  further from CN4 than originally (the In1 `GND_USB`/GND split moved with it, still 2 mm wide). That leaves
+  a 4.15 mm column between the CN4 pads and U10 side 1: U18 ESD inline on D± (DM top row, DP bottom row, so
+  the lines run straight CN4 → U18 → U10 pins 7/8), R44/R45 at the CC1/CC2 rows, and the two 10 nF V1P8V1
+  caps as vertical 0402s right at the pins: C17 at pins 3/4, C20 at pins 11/12 (GND pad facing the GND pin).
+  The other side-1 caps sit above (pins 1–5) and below (pins 11–13) U10. Side 2: a 0402 column at the pins
+  (C22 3.3V at pins 27/28, C25 at pin 25, C28/C27 at pin 18), C23 above, C24/C26/C21 below; the ≈ 0.85 mm
+  strip between that column and the U5 caps (C90) is kept free for the D± pair to U5 pins 28/29, which is
+  what limits how far U10 can move. JP1/JP2 straddle the `GND_USB`/GND gap below U10; U19 and its caps sit
+  on the GND side next to D2.
 - **Side 1 parts (2026-12-10):** VBUS chain F1/D1/L2, CC resistors R44/R45, ESD U18, JP1, JP2 are on
   the schematic. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF + C106 1 µF).
 - The **optical input and output** (U6, U13) are galvanically isolated: playing from a PC over TOSLINK has no loop at all.
