@@ -756,7 +756,7 @@ Implementation notes for A:
   the lines run straight CN4 → U18 → U10 pins 7/8), R44/R45 at the CC1/CC2 rows, and the two 10 nF V1P8V1
   caps as vertical 0402s right at the pins: C17 at pins 3/4, C20 at pins 11/12 (GND pad facing the GND pin).
   The other side-1 caps sit above (pins 1–5) and below (pins 11–13) U10. Side 2: a 0402 column at the pins
-  (C22 3.3V at pins 27/28, C25 at pin 25, C28/C27 at pin 18), C23 above, C24/C26/C21 below; the ≈ 0.85 mm
+  (C22 3.3V at pins 27/28, C25 at pin 25, C28/C27 at pin 18), C23 and C24 (vertical 0402 next to C23, GND pads together) above, C26/C21 below (no room above for C21; C6, 1 µF on 3.3V, sits 4.7 mm from pin 28); the ≈ 0.85 mm
   strip between that column and the U5 caps (C90) is kept free for the D± pair to U5 pins 28/29, which is
   what limits how far U10 can move. JP1/JP2 straddle the `GND_USB`/GND gap below U10; U19 and its caps sit
   on the GND side next to D2.
