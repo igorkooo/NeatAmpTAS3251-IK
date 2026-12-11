@@ -31,6 +31,7 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 ## Contents
 
 - [Signal flow](#signal-flow)
+- [IC overview](#ic-overview)
 - [Board](#board)
   - [GND pours](#gnd-pours)
 - [Connectors](#connectors)
@@ -63,6 +64,48 @@ Optical S/PDIF (U6 PLR237) ──┐                                   │      
 Coax RCA CN7 ── T1 ── 75 Ω ──┘   (MP9)                                                 └─→ U14 ── T1 ── CN6 coax RCA out
 ESP32-S3 (main board) ── I²C, DSP_RESET, DSP_SELFBOOT ── CN2 ──→ ADAU1466 (and later XU316 control)
 ```
+
+## IC overview
+
+All ICs on the board, grouped by function. Sheet = schematic sheet the part is on.
+
+| Ref | Part | Package | LCSC | Sheet | Function on this board |
+|---|---|---|---|---|---|
+| **Processing** | | | | | |
+| U4 | ADAU1466WBCPZ300 | LFCSP-72 | C654414 | DSP ADAU1466 | SigmaDSP: EQ, crossover, volume, ASRC, S/PDIF receiver/transmitter. I²S out to the TAS3251 (CN3) and to the second amp (CN8) |
+| U5 | XU316-1024-QF60B-C24 | QFN-60 | C6617472 | USB Audio XU316 | XMOS xcore.ai: USB Audio Class 2.0 device, USB → I²S/TDM bridge into U4. Room-correction capable |
+| **Memory and supervision** | | | | | |
+| U7 | W25Q64JVSSIQ | SOIC-8 208 mil | C83140 | USB Audio XU316 | 64 Mbit QSPI boot flash for U5 (firmware) |
+| U11 | M95M01-RMN6TP | SOIC-8 | C111166 | DSP ADAU1466 | 1 Mbit SPI EEPROM, U4 self-boot program and parameters (written by SigmaStudio through the DSP) |
+| U9 | TPS3808G01 | SOT-23-6 | C130062 | USB Audio XU316 | Reset supervisor: holds U5 RST_N low until its rails are valid and on DSP_RESET |
+| U12 | TPS3808G01 | SOT-23-6 | C130062 | DSP ADAU1466 | Reset supervisor: holds U4 RESET low until +1V2 > 1.12 V and on DSP_RESET |
+| **Power** | | | | | |
+| U1 | AP63203WU-7 | TSOT-26 | C780769 | Power DC | Buck, +VIN_SYS → 3.3 V (fixed), main logic rail |
+| U2 | AP63201WU-7 | TSOT-26 | C2071044 | Power DC | Buck, +VIN_SYS → +1V2, U4 core (DVDD) |
+| U3 | AP63201WU-7 | TSOT-26 | C2071044 | Power DC | Buck, +VIN_SYS → +0V9, U5 core (VDD, PLL via L3) |
+| U8 | TLV75518PDBVR | SOT-23-5 | C2877863 | Power DC | LDO, 3.3 V → +1V8, U5 VDDIOB18 / USB_VDD18, JTAG VREF |
+| U19 | TPS22918DBVR | SOT-23-6 | C131941 | USB Isolation | Load switch for standalone USB power: USB_5V_SA → D2 → +VIN_SYS with a ≈ 15 ms soft start (JP1 closed) |
+| **USB and isolation** | | | | | |
+| U10 | ISOUSB211DPR | SSOP-28 | C5772877 | USB Isolation | USB 2.0 Hi-Speed isolator between CN4 (PC, GND_USB) and U5 (GND): breaks the USB ground loop |
+| U18 | USBLC6-2P6 | SOT-666 | C2827693 | USB Isolation | ESD protection of the CN4 D+/D− lines and VBUS, at the connector |
+| **S/PDIF and I²S buffers** | | | | | |
+| U6 | PLR237/T10BK | TOSLINK THT | C17427482 | DSP SPDIF | Optical S/PDIF receiver (input) |
+| U13 | PLT237/T10WH | TOSLINK THT | C17296340 | DSP SPDIF | Optical S/PDIF transmitter (output) |
+| U15 | SN74LVC1G3157DBVR | SOT-23-6 | C10426 | DSP SPDIF | SPDT switch: selects optical (U6) or coax (CN7) for the U4 S/PDIF receiver (SPDIF_SEL) |
+| U14 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP SPDIF | Buffer driving the coax output network (T1 → CN6) from U4 SPDIFOUT |
+| U16 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK buffer for CN3 (U4 CLKOUT → main TAS3251) |
+| U17 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK2 buffer for CN8 (U4 CLKOUT → second amp) |
+
+Other active and timing parts:
+
+| Ref | Part | LCSC | Function |
+|---|---|---|---|
+| T1 | H1102NLT, 1:1 pulse transformer | C18584 | Isolates both coax S/PDIF jacks (TX → CN6, RX ← CN7) |
+| Y1 | 24 MHz crystal, 3225 | C70590 | U5 system clock |
+| Y2 | 12.288 MHz crystal, 3225 | C5380575 | U4 master clock (XTALIN/XTALOUT) |
+| D1 | SMF5.0A TVS | C151296 | Surge clamp on USB VBUS after F1 (isolated side) |
+| D2 | SS34 Schottky | C8678 | Diode-OR: USB standalone power (U19 out) → +VIN_SYS |
+| D3 | SS34 Schottky | C8678 | Diode-OR / reverse protection: CN1 input → +VIN_SYS |
 
 ## Board
 
