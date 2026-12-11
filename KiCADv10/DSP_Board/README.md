@@ -95,6 +95,7 @@ All ICs on the board, grouped by function. Sheet = schematic sheet the part is o
 | U14 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP SPDIF | Buffer driving the coax output network (T1 → CN6) from U4 SPDIFOUT |
 | U16 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK buffer for CN3 (U4 CLKOUT → main TAS3251) |
 | U17 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK2 buffer for CN8 (U4 CLKOUT → second amp) |
+| U20–U23 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | CN9 buffers: MCLK (U5 pin 14), LRCK, SCLK, SDATA2 (U5 pin 53) from the XU316 to the cable. At CN9: U20/U21 below it, U22/U23 left of it |
 
 Other active and timing parts:
 
@@ -166,6 +167,7 @@ CN1–CN3 and CN8 are JST XH, wired with straight cables (pin 1 → pin 1).
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
 | CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 22 Ω RN1 A–C (4×0402 array, C25499), MCLK = CLKOUT via U16 + R39 |
 | CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 22 Ω RN1 D + RN2 A–B (RN2 C–D spare), MCLK2 = CLKOUT via U17 + R40. Top edge, next to MH2 |
+| CN9, XH 6-pin | amp CN8 (minimal build) | I²S straight from the XU316, same pinout as CN3/CN8: 1 GND, 2 NC, 3 MCLK (APLLOUT pin 14), 4 LRCK, 5 SCLK (shared with the XU316 → U4 lines), 6 SDIN = XU_SDATA2 (pin 53). Each line through an LVC1G34 buffer (U20–U23) + 22 Ω (R46–R49), placed at CN9 (no room at U5). For an amp without the ADAU1466, or a second stereo pair. Right side, next to CN5 (planned) |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×10 1.27 mm | — | XU316 xSYS2 (JTAG + xSCOPE) for the XTAG4 debugger, [cable](#debug-cable) |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
@@ -603,10 +605,11 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 
 | Signal | U5 pin | Port | Net |
 |---|---|---|---|
-| MCLK (application PLL) | **14** X1D11 / APLLOUT | 1D, tile 1 | Read inside tile 1 on port 1D (datasheet §7.2), no loop-back wire. Pin left open |
+| MCLK (application PLL) | **14** X1D11 / APLLOUT | 1D, tile 1 | Read inside tile 1 on port 1D (datasheet §7.2), no loop-back wire. The pin also drives `XU_MCLK` → U20 → CN9 |
 | BCLK out | **13** X1D10 | 1C, tile 1 | `XU_BCLK_U5` → R30 22 Ω → `XU_BCLK` → ADAU1466 BCLK_IN0 (57) |
 | LRCLK out | **10** X1D01 | 1B, tile 1 | `XU_LRCLK_U5` → R31 22 Ω → `XU_LRCLK` → ADAU1466 LRCLK_IN0 (58) |
 | SDATA out | **9** X1D00 | 1A, tile 1 | `XU_SDATA_U5` → R32 22 Ω → `XU_SDATA` → ADAU1466 SDATA_IN0 (59) |
+| SDATA2 out (CN9) | **53** X1D34 | 1K, tile 1 | `XU_SDATA2` → U23 → R49 → CN9 pin 6. Second data line on the same BCLK/LRCLK (lib_xua: 4 DAC channels) |
 | SDATA in (optional, USB recording) | 32 X1D13 or 39 X1D22 | 1F / 1G, tile 1 | not wired |
 | Preset select bit 0 | **6** X0D00 | 1A, tile 0 | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
 | Preset select bit 1 | **11** X1D09 | 4A3, tile 1 | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
@@ -614,6 +617,9 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
 | R30, R31, R32 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | BCLK / LRCLK / SDATA series resistors, at U5 |
+| U20–U23 | SN74LVC1G34DBVR | C840096 | CN9 buffers (MCLK, LRCK, SCLK, SDATA2), on the DSP I2S Out sheet, placed at CN9. The XU_BCLK/XU_LRCLK taps to U21/U22 are ≈ 35 mm stubs off the U5 → U4 lines: start them at R30/R31 and keep them on F.Cu over In1 GND |
+| R46–R49 | 22 Ω 0402 | C25092 | Series resistors at the U20–U23 outputs |
+| C109–C112 | 100 nF 0402 | C307331 | U20–U23 VCC decoupling |
 
 - **Which pins can move:** every I²S signal needs its own **1-bit port**, all on the audio tile; the presets
   are static, so any free 3.3 V GPIO works (also a bit of a wider port, like 4A3). Fixed: QSPI boot pins
