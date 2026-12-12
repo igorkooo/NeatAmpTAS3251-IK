@@ -487,7 +487,7 @@ ground plane on an inner layer, copper and vias for heat):
 
 | Zone (F.Cu / B.Cu) | Area (x, y in mm) | Covers | GND vias (0.82/0.3) |
 |---|---|---|---|
-| `GND_BUCK_U1` | 93.5–142.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7, at the input caps and C8 |
+| `GND_BUCK_U1` | 93.5–142.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7 at the input caps and C8, plus 6 under the GND pads of output caps C9–C14 (load return goes to In1 at the caps, not through the input loop) |
 | `GND_BUCK_U3` | 115.8–138.9, 27.0–43.0 | U3 LMQ66430 (5V_PVDD): C25–C28 input, C29 (VCC), L4, R8/R9/C23 FB, C36, CN8 pin 1 | 8, at the input caps, C29, C36 |
 | `GND_BUCK_U4` | 87.3–103.0, 60.3–74.0 | U4 AP63203 (3.3V): C110/C38/C44 input, L5, C39, C41, C37 | 6, two at GND pin 4, input/output caps |
 | `GND_LDO_U2` | 101.0–117.3, 106.6–115.4 | U2 TPS7A4701 (12V_GVDD): C22 input, C17 output, C16 NR, R55/R7 EN | 4 thermal vias in the exposed pad (2 × 2, 1.2 mm), 4 at C17/C22/C16 |
