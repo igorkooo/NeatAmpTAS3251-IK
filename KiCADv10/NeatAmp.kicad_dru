@@ -13,3 +13,11 @@
 (rule "PTH hole to copper"
 	(constraint hole_clearance (min 0.3mm))
 	(condition "A.Pad_Type == 'Through-hole'"))
+
+# LMQ66430 (U1, U3) VQFN-14 HotRod: 0.25 mm pads at 0.5 mm pitch. PG (pin 14) and
+# MODE/SYNC (pin 13) sit 0.23 mm from the EN/VIN and NC corner pads, below the Power
+# netclass 0.25 mm. Inside these footprints allow the JLC 2 oz limit (0.16 mm); route
+# pins 13/14 with a 0.18-0.2 mm neck and widen once clear of the package.
+(rule "LMQ66430 fine pitch (U1, U3)"
+	(constraint clearance (min 0.16mm))
+	(condition "A.intersectsCourtyard('U1') || A.intersectsCourtyard('U3') || B.intersectsCourtyard('U1') || B.intersectsCourtyard('U3')"))

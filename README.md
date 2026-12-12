@@ -481,6 +481,29 @@ Every AGND pad needs its own via into the zone (A5); until then DRC reports the 
 If the bench shows hum or DAC noise, the first experiment is to merge AGND into GND
 ([V1.3-4 #4](hw_review_2026-11-06.md#v13-4-f4), test T10).
 
+**GND pours around the regulators.** Each switcher and the 12 V LDO get a local GND pour on
+**F.Cu and B.Cu**, stitched to the In1 GND plane, as their datasheets ask (short input-cap → GND loop,
+ground plane on an inner layer, copper and vias for heat):
+
+| Zone (F.Cu / B.Cu) | Area (x, y in mm) | Covers | GND vias (0.82/0.3) |
+|---|---|---|---|
+| `GND_BUCK_U1` | 93.5–121.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7, at the input caps and C8 |
+| `GND_BUCK_U3` | 115.8–138.9, 27.0–43.0 | U3 LMQ66430 (5V_PVDD): C25–C28 input, C29 (VCC), L4, R8/R9/C23 FB, C36, CN8 pin 1 | 8, at the input caps, C29, C36 |
+| `GND_BUCK_U4` | 87.3–103.0, 60.3–74.0 | U4 AP63203 (3.3V): C110/C38/C44 input, L5, C39, C41, C37 | 6, two at GND pin 4, input/output caps |
+| `GND_LDO_U2` | 101.0–117.3, 106.6–115.4 | U2 TPS7A4701 (12V_GVDD): C22 input, C17 output, C16 NR, R55/R7 EN | 4 thermal vias in the exposed pad (2 × 2, 1.2 mm), 4 at C17/C22/C16 |
+
+- **Pad connection:** the pours use **thermal reliefs** (0.3 mm gap, 4 × 0.5 mm spokes) for the passives,
+  so 0402/0603 parts don't tombstone and the 1206/1210 caps reflow evenly against the 2 oz copper.
+  The IC ground pads are connected **solid** with a pad override (`zone_connect` = solid): U1/U3 pins 6 and 15
+  (exposed pad), U4 pin 4, U2 pins 5, 6, 7, 9, 11 and 21 (exposed pad), so heat leaves the regulators.
+  "Update footprints from library" would reset these overrides; set them again afterwards.
+- **U5 (TPS7A2033, +3.3VA) has no GND pour:** its ground is **AGND** and it sits in the In1 AGND zone.
+  A GND pour around it would join AGND to GND beside R49.
+- **LMQ66430 pins 13/14 (MODE/SYNC, PG):** the VQFN-14 pads are 0.25 mm wide at 0.5 mm pitch, and a track
+  leaving pin 14 or 13 is only 0.23 mm from the EN/VIN (pin 1) and NC (pin 12) corner pads, below the Power
+  netclass 0.25 mm. `NeatAmp.kicad_dru` rule *LMQ66430 fine pitch (U1, U3)* allows the JLC 2 oz limit
+  (0.16 mm) inside U1/U3's courtyard. Route both pins with a **0.18–0.2 mm** neck and widen outside the package.
+
 #### Heatsink
 
 **ATS-TI1OP-1099-C1-R1** (78 × 36 × 36.5 mm, ~1.6–2.2 °C/W with airflow), designed for
