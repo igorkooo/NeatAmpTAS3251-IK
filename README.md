@@ -31,6 +31,7 @@ and the stacked DSP board (ADAU1466 + XU316 USB audio) in its own
 - [DSP board](#dsp-board) → [DSP board README](KiCADv10/DSP_Board/README.md)
 - [Building a V1.3 board](#building-a-v13-board)
 - [Hardware description](#hardware-description)
+  - [IC overview](#ic-overview)
   - [Power supply](#power-supply)
   - [Protection](#protection)
   - [TAS3251 amplifier](#tas3251-amplifier)
@@ -224,6 +225,37 @@ Follow the bring-up order in the review's
 ---
 
 ## Hardware description
+
+### IC overview
+
+All ICs and other active parts on the main board, grouped by function. Sheet = schematic sheet the part is on (KiCad 10, V1.3).
+
+| Ref | Part | Package | LCSC | Sheet | Function on this board |
+|---|---|---|---|---|---|
+| **Amplifier and control** | | | | | |
+| U12 | TAS3251DKQR | HSSOP-56 (DKQ, PowerPAD on top) | C544648 | Amplifier | Stereo BTL Class-D amplifier with I²S input, DSP and DAC: DAC_OUT → RC filter → INA/INB power stage → SPK_OUT. Heatsink ATS-TI1OP-1099 on top |
+| U6 | ESP32-S3-WROOM-1U-N8R8 | module, U.FL antenna | C2980300 | Microcontroler | Controller: TAS3251 and DSP board over I²C, power sequencing (ENABLE_12V, RESET_AMP, PVDD sense), Wi-Fi, LEDs |
+| **Power** | | | | | |
+| U1 | LMQ66430MC3RXBRQ1 | VQFN-14 2.6 × 2.6 | C19271903 | Power 12V DC | Buck, PVDD 35 V → +13.2V (2.2 MHz). Feeds U2 and the DSP board (CN6); GOOD_13.2V = power-good |
+| U2 | TPS7A4701RGWR | VQFN-20 5 × 5 | C90084 | Power 12V DC | Low-noise LDO, +13.2V → 12V_GVDD (12.0 V by ANY-OUT pins), TAS3251 gate drive. Enabled by the ESP32 (ENABLE_12V) |
+| U3 | LMQ66430MC3RXBRQ1 | VQFN-14 2.6 × 2.6 | C19271903 | Power 5V DC | Buck, PVDD 35 V → 5V_PVDD (5.02 V), then D5 → +5V |
+| U4 | AP63203WU-7 | TSOT-26 | C780769 | Power 3.3V DC | Buck, +5V → 3.3V (fixed, 1.1 MHz): ESP32, TAS3251 DAC_DVDD |
+| U5 | TPS7A2033PDBVR | SOT-23-5 | C2862740 | Power 3.3V DC | Ultra-low-noise LDO, +5V (via L15) → +3.3VA, TAS3251 DAC_AVDD only. ENABLE_3.3V from the ESP32 |
+| **Protection** | | | | | |
+| Q1 | E38P100KH | DFN-8 5 × 6 | C29781155 | Power 12V DC | P-FET reverse-polarity guard at CN1 (the only one: check + / − before connecting) |
+| F1 | 0452005.MRL | SMD 6.1 × 2.6 | C66503 | Power 12V DC | 5 A slow-blow fuse in the PVDD input |
+| D2 | SMCJ36A | SMC | C151282 | Power 12V DC | 36 V unidirectional TVS on PVDD |
+| D1 | MMSZ15T1G | SOD-123 | C27754 | Power 12V DC | 15 V Zener, Q1 gate–source clamp (PVDD → Q1_G), keeps V_GS within the FET rating |
+| D4 | USBLC6-2SC6 | SOT-23-6 | C2827654 | Microcontroler | ESD protection of the USB-C D+/D− lines and VBUS |
+| **Power OR** | | | | | |
+| D5 | SS34 | SMA | C8678 | Power 5V DC | Schottky, U3 output (5V_PVDD) → +5V |
+| D3 | SS34 | SMA | C8678 | Microcontroler | Schottky, USB-C VBUS → +5V (programming without PVDD) |
+| **Indicators** | | | | | |
+| U8, U9 | SK9822 | 5 × 5 mm, 6-pin | C2829089 | Microcontroler | Chained RGB status LEDs, clock IO3 / data IO46 |
+| LED1 | KT-0603R | 0603 | C2286 | Amplifier | Red, TAS3251 /FAULT (no firmware needed) |
+| LED2 | KT-0603Y | 0603 | C2287 | Amplifier | Yellow, TAS3251 /CLIP_OTW (no firmware needed) |
+
+> **Polarity check before ordering:** D3, D5, LED1 and LED2 are reversed in the V1.0 and current V1.3 files (pad 1 vs. band/chamfer); the fix and the V1.0 check (T15) are in [A31](hw_review_2026-11-06.md#open-items).
 
 ### Power supply
 
@@ -425,10 +457,29 @@ The datasheet gives 600 / 500 / 450 kHz.
 
 #### Grounding
 
-GND is an unbroken plane on In1, with an **AGND** area under the DAC side and the
-DAC → SPK_IN network, joined to GND only through R49 (0 Ω) next to U12. If the
-bench shows hum or DAC noise, the first experiment is to merge AGND into GND
-([V1.3-4 #4](hw_review_2026-11-06.md#v13-4-f4)).
+In1 is one GND plane over the whole board with a single **AGND** zone (priority 1) around U12,
+joined to GND only through **R49** (0 Ω, its AGND pad is inside the zone, its GND pad outside).
+AGND covers the analog DAC side of the TAS3251, everything else is GND:
+
+| AGND part | Covers |
+|---|---|
+| Top left of U12 | DAC_OUT pins 1–4 and the RC filter R23–R30, C56, C63, TP8 |
+| Bottom left of U12 | C57–C60 (DAC_FILT → INA±/INB±) |
+| Under the end of U12 (pins 1–4 and 55/56) | Joins left and right, so the filter's return closes at AGND pin 55 |
+| Top right of U12 | AGND pin 55 / +3.3VA pin 56 references (C61, C62) and the analog LDO U5 with C42, C43, TP7, R49 |
+
+Kept on GND on purpose:
+
+- **Charge pump** pins 5–8 with C64–C66 and C67: the AGND edge runs between pin 4 and pin 5.
+- **INA±/INB± at the pins** (15/16, 25/26): they are inputs of the power stage, which is referenced to
+  GND (pins 13/14/22, C80 AVDD and C81 C_START to GND). C57–C60 are the boundary; route each pair coupled
+  and cross the AGND → GND edge once, straight ([A2](hw_review_2026-11-06.md#open-items)). R36, R38–R40,
+  C20, C68 and C78 between C57–C60 and U12 stay on GND (A4).
+- **SDA/SCL** pins 53/54, C77/L15 on the +5V side of U5, and the heatsink screw pads.
+
+Every AGND pad needs its own via into the zone (A5); until then DRC reports the zone as isolated copper.
+If the bench shows hum or DAC noise, the first experiment is to merge AGND into GND
+([V1.3-4 #4](hw_review_2026-11-06.md#v13-4-f4), test T10).
 
 #### Heatsink
 
