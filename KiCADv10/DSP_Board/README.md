@@ -128,7 +128,8 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
 | `GND_USB_PLANE` | In1.Cu | GND_USB | Isolated side only: CN4, L2, C13–C20, U10 pins 1–14 (x 61–76.2 mm, y 75–92 mm; x ≤ 74 mm under U10) |
 | `GND_BUCK_U1`, `GND_BUCK_U2`, `GND_BUCK_U3` | F.Cu | GND | Rectangle around each buck and its parts: U1 x 95.5–111.4 / y 122–137, U2 x 78–94.5 / y 31.8–46.8, U3 x 95.2–109.6 / y 84.6–99.6 (U3, L8, C38/C48, C49–C52, R13/R14, C57). Pads connect solid (no thermal relief) so heat leaves the GND pin. VIN, SW, BST, FB and VOUT tracks run inside the pour; it refills around them |
 | `GND_BUCK_U1_BOT`, `GND_BUCK_U2_BOT`, `GND_BUCK_U3_BOT` | B.Cu | GND | Same rectangles on the bottom, under the regulators (AP6320x layout rule 3). The via clusters stitch the F.Cu and B.Cu pours to In1 (U3: 11 GND vias) |
-| `PWR_3V3` | In2.Cu | 3.3V | Whole board, same outline as `GND_PLANE`: no 3.3V under the isolated USB side of U10 (side 1 has nothing on In2) |
+| `PWR_3V3` | In2.Cu | 3.3V | Whole board, same outline as `GND_PLANE`: no 3.3V under the isolated USB side of U10 |
+| `PWR_USB_5V` | In2.Cu | USB_5V | Isolated side only, same outline as `GND_USB_PLANE` (x 61–79.55, y 75–92, notched to x 77.35 along U10). It stays 2 mm from `PWR_3V3` on all sides. Added 2026-12-12; vias at C13 (fed from L2 by a 0.4 mm track), U10 pins 1/5 (0.45 mm, under the body), U18 pin 5 (0.45 mm, under the body, between the D± flow-through lines) and JP1 pin 1 |
 | `PWR_1V2` | In2.Cu | +1V2 | Island under U4 and its core caps C64–C72 (x 84–100, y 47–61.6), with a neck up to L7/C41/C42 (x 90.6–94.6, y 37.2–47). Priority 1, cuts into `PWR_3V3` |
 | `PWR_0V9` | In2.Cu | +0V9 | Island under U5 and C79–C86 (x 88–98.6, y 72.6–83/87.5), down to L8 and C50–C52 (x 94.3–98.6, to y 95.4). Priority 1 |
 
