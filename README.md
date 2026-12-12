@@ -489,14 +489,25 @@ ground plane on an inner layer, copper and vias for heat):
 |---|---|---|---|
 | `GND_BUCK_U1` | 93.5–142.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7 at the input caps and C8, plus 6 under the GND pads of output caps C9–C14 (load return goes to In1 at the caps, not through the input loop) |
 | `GND_BUCK_U3` | 115.8–138.9, 27.0–43.0 | U3 LMQ66430 (5V_PVDD): C25–C28 input, C29 (VCC), L4, R8/R9/C23 FB, C36, CN8 pin 1 | 8, at the input caps, C29, C36 |
-| `GND_BUCK_U4` | 87.3–103.0, 60.3–74.0 | U4 AP63203 (3.3V): C110/C38/C44 input, L5, C39, C41, C37 | 6, two at GND pin 4, input/output caps |
-| `GND_LDO_U2` | 101.0–117.3, 106.6–115.4 | U2 TPS7A4701 (12V_GVDD): C22 input, C17 output, C16 NR, R55/R7 EN | 4 thermal vias in the exposed pad (2 × 2, 1.2 mm), 4 at C17/C22/C16 |
+| `GND_BUCK_U4` | 87.3–107.0, 59.0–74.0 | U4 AP63203 (3.3V): C110/C38/C44 input, L5, C39, C41, C79, C37 | 7, two at GND pin 4, input caps, output caps C39/C41/C79 |
+| `GND_LDO_U2` | 101.0–112.8, 106.6–115.4 | U2 TPS7A4701 (12V_GVDD): C22 input, C17 output, C16 NR, R55/R7 EN | 4 thermal vias in the exposed pad (2 × 2, 1.2 mm), 4 at C17/C22/C16 |
 
 - **Pad connection:** the pours use **thermal reliefs** (0.3 mm gap, 4 × 0.5 mm spokes) for the passives,
   so 0402/0603 parts don't tombstone and the 1206/1210 caps reflow evenly against the 2 oz copper.
   The IC ground pads are connected **solid** with a pad override (`zone_connect` = solid): U1/U3 pins 6 and 15
   (exposed pad), U4 pin 4, U2 pins 5, 6, 7, 9, 11 and 21 (exposed pad), so heat leaves the regulators.
   "Update footprints from library" would reset these overrides; set them again afterwards.
+- **U6 (ESP32-S3-WROOM-1U):** this is the U.FL version with an external antenna, so it needs no antenna keep-out.
+  Espressif asks for solid ground under the module instead. `GND_U6` (F.Cu only, 83.5–98.85 × 26.5–44.35) fills the area
+  inside the pad ring and reaches pins 1 and 40. 33 tented GND vias (0.82/0.3) go to In1:
+  - 4 in the gaps of the 3 × 3 EPAD (pin 41)
+  - 12 in a ring around the EPAD
+  - 17 along the inside of the pad ring.
+
+  U6 pins 1, 40 and 41 connect solid. Keep F.Cu under the module free of tracks; the signals leave outwards from the pins.
+  The module sits on the top board edge, so the U.FL cable has room.
+- **C17 (U2 output) and C105 (+5V bulk):** each GND pad has a 0.6 mm track to a GND via. C17 sits outside the
+  smaller `GND_LDO_U2` zone.
 - **U5 (TPS7A2033, +3.3VA) has no GND pour:** its ground is **AGND** and it sits in the In1 AGND zone.
   A GND pour around it would join AGND to GND beside R49.
 - **LMQ66430 pins 13/14 (MODE/SYNC, PG):** the VQFN-14 pads are 0.25 mm wide at 0.5 mm pitch, and a track
@@ -504,8 +515,8 @@ ground plane on an inner layer, copper and vias for heat):
   netclass 0.25 mm. `NeatAmp.kicad_dru` rule *LMQ66430 fine pitch (U1, U3)* allows the JLC 2 oz limit
   (0.16 mm) inside U1/U3's courtyard. Route both pins with a **0.18–0.2 mm** neck and widen outside the package.
   U1 is routed this way: R1 (PG pull-up) sits right above pin 14, and the 3.3V track from pin 13 jogs out to x 112.4,
-  keeping the Power-class 0.25 mm from R1 pad 1. The main board DRC now shows **0 violations**. The remaining
-  unconnected items are the parts of the board that are not routed yet (U3 pins 10/11/13/14, L4 pin 1 and others).
+  keeping the Power-class 0.25 mm from R1 pad 1. The main board DRC now shows **0 violations**. For what is
+  still unrouted, see *Layout status* below.
 
 **Power and switch-node pours (F.Cu, priority 1, above the GND pours).**
 
@@ -527,9 +538,25 @@ ground plane on an inner layer, copper and vias for heat):
   L3 (feeding U2) and the FB divider R3/C1 stay on their own tracks.
 - C15 pad 2 is tied to L2 pin 1 with a 0.5 mm track. Before this it was not connected.
 - **Output cap GND vias:** C18/C19 (U2) and C30–C35 (U3, 5V_PVDD) each have one GND via to In1, joined to the
-  GND pad by a 0.6 mm track, since these caps sit outside the local GND pours. The 5V_PVDD side of C30–C35
-  (L4 pin 1 → C30…C35 → D5) is still to be routed.
+  GND pad by a 0.6 mm track, since these caps sit outside the local GND pours. The 5V_PVDD chain
+  L4 pin 1 → C30…C35 → D5 is routed with 1 mm tracks. U3's FB divider (R8/R9/C23) senses at C30, and C36 sits
+  next to L4 pin 1 with its own GND via.
 - **U2 output (TPS7A4701):** ANY-OUT pins 5 (6.4 V), 6 (3.2 V), 9 (0.8 V) and 11 (0.2 V) go to GND, and 1.4 V + 10.6 V = **12.0 V**.
+
+**Layout status (main PCB, 2026-12-12).** DRC: 0 violations.
+
+- **Routed:**
+  - **U1 (+13.2V):** CN6, L3 → U2.
+  - **U2 (12V_GVDD).**
+  - **U3 (5V_PVDD):** VCC, FB, PG/3.3V, D5 → +5V → C105 → CN8.
+  - **U4 (3.3V):** +5V input caps, SW, BST, L5 → C39 → C79 → C40.
+  - **U6:** decoupling C49/C50, IO4–IO7.
+- **Open:**
+  - ⚠️ **U4 FB (pin 1) and C41 are not tied to the 3.3V output** (L5 pin 2 / C39). AP63203 regulates on pin 1,
+    so this link is required. Route it from L5 pin 2 or C39, away from L5 pin 1 / SW.
+  - U4 +5V input is not yet joined to the +5V rail. TP5 is not connected.
+  - U6 EN: pin 3 → C48/R52, C48 GND (needs a GND via), R52 to 3.3V.
+  - U6 IO8–IO20, IO0–IO2, IO38–IO46, UART, I²C and the remaining signals.
 
 #### Heatsink
 
