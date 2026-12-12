@@ -503,6 +503,9 @@ ground plane on an inner layer, copper and vias for heat):
   leaving pin 14 or 13 is only 0.23 mm from the EN/VIN (pin 1) and NC (pin 12) corner pads, below the Power
   netclass 0.25 mm. `NeatAmp.kicad_dru` rule *LMQ66430 fine pitch (U1, U3)* allows the JLC 2 oz limit
   (0.16 mm) inside U1/U3's courtyard. Route both pins with a **0.18–0.2 mm** neck and widen outside the package.
+  U1 is routed this way: R1 (PG pull-up) sits right above pin 14, and the 3.3V track from pin 13 jogs out to x 112.4,
+  keeping the Power-class 0.25 mm from R1 pad 1. The main board DRC now shows **0 violations**. The remaining
+  unconnected items are the parts of the board that are not routed yet (U3 pins 10/11/13/14, L4 pin 1 and others).
 
 **Power and switch-node pours (F.Cu, priority 1, above the GND pours).**
 
