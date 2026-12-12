@@ -5857,7 +5857,7 @@
 		)
 		(uuid "fe537b99-3305-4152-97f1-0ae44f27a7b5")
 	)
-	(global_label "USB_DP"
+	(global_label "USB_D+"
 		(shape bidirectional)
 		(at 109.22 106.68 180)
 		(fields_autoplaced yes)
@@ -5903,7 +5903,7 @@
 			)
 		)
 	)
-	(global_label "USB_DM"
+	(global_label "USB_D-"
 		(shape bidirectional)
 		(at 109.22 104.14 180)
 		(fields_autoplaced yes)

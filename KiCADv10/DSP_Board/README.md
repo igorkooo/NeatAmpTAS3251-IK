@@ -112,7 +112,7 @@ Other active and timing parts:
 
 | | |
 |---|---|
-| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), seven top-level sheets feeding one PCB, all A4: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch` (ADAU1466 core, boot EEPROM, reset, clock, CN2), `DSP_SPDIF.kicad_sch` (S/PDIF in/out), `DSP_I2S_Out.kicad_sch` (CN3/CN8 with MCLK buffers), `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch` (XU316, QSPI flash, crystal, reset, JTAG/xSCOPE CN5), `USB_Isolation.kicad_sch` (USB-C CN4, ISOUSB211 U10 and its caps). Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET, the XU_* lines, USB_DM/USB_DP/VBUS_DET, SPDIF_IN/OUT/SEL, U4_CLKOUT and the I2S output lines (LRCK/SCLK/SDIN, LRCK2/SCLK2/SDIN2) are global labels. Open the schematic through `NeatAmp_DSP.kicad_pro`, never a single sheet file (that annotates against one sheet only) |
+| Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), seven top-level sheets feeding one PCB, all A4: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch` (ADAU1466 core, boot EEPROM, reset, clock, CN2), `DSP_SPDIF.kicad_sch` (S/PDIF in/out), `DSP_I2S_Out.kicad_sch` (CN3/CN8 with MCLK buffers), `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch` (XU316, QSPI flash, crystal, reset, JTAG/xSCOPE CN5), `USB_Isolation.kicad_sch` (USB-C CN4, ISOUSB211 U10 and its caps). Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET, the XU_* lines, USB_D-/USB_D+/VBUS_DET, SPDIF_IN/OUT/SEL, U4_CLKOUT and the I2S output lines (LRCK/SCLK/SDIN, LRCK2/SCLK2/SDIN2) are global labels. Open the schematic through `NeatAmp_DSP.kicad_pro`, never a single sheet file (that annotates against one sheet only) |
 | Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper (0.5 oz inner), JLC rules 0.1 mm min track/space. The AP6320x datasheet suggests 2 oz outer; not needed at these loads, see [GND pours](#gnd-pours) |
 | Outline | 71.3 × 124.3 mm (2026-12-05): top band x 61.7–133.0 / y 26.0–44.8, lower part x 61.7–111.4 down to the main board's bottom edge (y 150.4). Top-left and bottom-left corners R 4.572 mm, same as the main board. Cut-outs for main-board parts that must stay reachable or that are too tall, see [Outline cut-outs](#outline-cut-outs) |
 | Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb` |
@@ -149,6 +149,10 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - C60 is flipped and moved 0.45 mm right, with new 3.3V/GND vias below it.
   - L5/C76 moved under the PLL group: C78 PVDD → down at x 96.36 → C76 (97.3, 65.6) → L5 (vertical at 96.35, 68.2) → 3.3V via. This also closes the old PVDD open item.
 - **U11 SPI EEPROM (2026-12-11):** U11 moved up to (107.86, 51.02) and R16 to (108.16, 46.02). Pins 4 (GND) and 3 (W#, 3.3V) go to vias above the chip at y 47.02, and R16's 3.3V pad shares the pin 3 via. Pins 7 (HOLD#) and 8 (VCC) are joined, with a 3.3V via at (109.77, 51.92). C12 sits vertically below pins 7/8 at (108.16, 55.73), with a GND via at (107.21, 56.2). MOSI enters pin 5 from the left, and SCK reaches pin 6 from below-left at y ≈ 55, passing left of the C12 GND via. CS and MISO go up the left side of U11 to pins 1/2 and R16. The U11 ref sits on the body.
+- **USB side 1 fixes (2026-12-12):**
+  - **VBUS bridge:** the CN4 VBUS bridge (A4B9 ↔ B4A9) now runs on B.Cu, 0.4 mm, between two vias next to the pins. Before, it ran on F.Cu under the receptacle shell, with only solder mask in between.
+  - **CDPENZ1:** U10 pin 13 (CDPENZ1, tied high to `ISO1_3V3`) joins pin 2 through two 0.45 mm vias at the inner pad ends and a B.Cu track at x 77.3. There's no F.Cu path past the D± lines and the vias under the body, and a capacitor can't stand in, because the pin is a logic input that needs a DC tie.
+  - **Shield:** the shield network R50/C113 is added, see the CN4 pin table.
 - **U9/U12 supervisors (2026-12-11):**
   - **U9 (XU316):** pin 6 (3.3V) → C92 plus a 3.3V via right of the pin at (110.5, 63.1). C92 has a GND via. Pin 2 (GND) goes to a 0.45 mm via under the body at (108.14, 64.05), so the left side stays free for DSP_RESET.
   - **U12 (ADAU):** C93 is flipped so its 3.3V pad sits right above pin 6 (pin 6 → C93 → 3.3V via at 105.58, 64.75). C93 has a GND via at (104.62, 64.75). Pin 2 (GND) → via (101.9, 68.0), shared with R20's GND pad.
@@ -165,7 +169,7 @@ Defined in `NeatAmp_DSP.kicad_pro` (Board Setup → Net Classes), sized for the 
 | Class | Track | Clearance | Via | Nets |
 |---|---|---|---|---|
 | Default | 0.2 mm | 0.15 mm | 0.6/0.3 | all signals (I²S, I²C, QSPI, JTAG, FB, …) |
-| USB | 0.254 mm, diff pair 0.254/0.2 | 0.15 mm | 0.6/0.3 | USB_DP/DM, USB_C_DP/DM. The runs are a few mm; check the pair against the JLC impedance calculator (JLC04161H-7628) for 90 Ω if they get longer |
+| USB | 0.254 mm, diff pair 0.254/0.2 | 0.15 mm | 0.6/0.3 | `USB_D+`/`USB_D-`, `USB_C_D+`/`USB_C_D-` (renamed 2026-12-12 from …_DP/…_DM: KiCad only treats nets ending in +/− or P/N as a differential pair, so they can now be routed with Route → Differential Pair). The runs are a few mm; check the pair against the JLC impedance calculator (JLC04161H-7628) for 90 Ω if they get longer |
 | SPDIF | 0.5 mm | 0.15 mm | 0.6/0.3 | SPDIF_RX/TX_HOT/SH, COAX_* (T1 and RCA side) |
 | Power | 0.4 mm (≈ 1 A at 10 °C rise, 1 oz outer) | 0.15 mm | 0.6/0.3 | GND, GND_USB, 3.3V, +1V8, +1V2, +0V9, USB_5V/_SA, USB_VBUS, ISO*, ADAU_AVDD/PVDD, XU_PLL_AVDD, OPT_TX_VCC, U6 VCC, buck BST |
 | PowerIn | 1.0 mm (≈ 2 A) | 0.15 mm | 0.8/0.4 | +VIN_SYS, CN1 → D3, D2 anode, buck SW nodes |
@@ -607,18 +611,18 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 
 | CN4 pins | Connect to |
 |---|---|
-| DP1 A6 + DP2 B6 | joined at the connector → `USB_C_DP` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_DP` → U5 **pin 29**. Done |
-| DN1 A7 + DN2 B7 | joined at the connector → `USB_C_DM` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_DM` → U5 **pin 28**. Done |
+| DP1 A6 + DP2 B6 | joined at the connector → `USB_C_D+` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_D+` → U5 **pin 29**. Done |
+| DN1 A7 + DN2 B7 | joined at the connector → `USB_C_D-` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_D-` → U5 **pin 28**. Done |
 | CC1 A5, CC2 B5 | **R44 / R45, one 5.1 kΩ to `GND_USB` each** (two resistors, never one shared): marks the board as a USB device (sink), so C-to-C hosts switch VBUS on. Done |
 | SBU1 A8, SBU2 B8 | not connected |
 | VBUS A4/B9, B4/A9 | `USB_VBUS` → input protection below. Done |
 | GND A1/B12, B1/A12 | `GND_USB` (see [isolation](#ground-loop-and-galvanic-isolation)). Done |
-| SHIELD | open for now; decide on the first board (direct to `GND_USB`, or 1 MΩ ‖ 4.7 nF) |
+| SHIELD | net `USB_SHIELD` → **R50 1 MΩ** (0603, C22935) ‖ **C113 10 nF** (0402, C5137480, same part as C97/C98) → `GND_USB` (added 2026-12-12). DC bleed plus an RF path, so the shell doesn't float. Both parts sit right of shell pad 1. On B.Cu, shell pads 1–4 are tied together under the connector. If the first board needs a hard shield ground, fit a 0 Ω part in place of R50 |
 
 - **No series resistors** on D+/D−: the XU316 PHY and the ISOUSB211 connect directly, as in the
   references. Route both segments (CN4 → U10, U10 → U5) as 90 Ω pairs, short, no stubs; the A/B join
   must be under the connector.
-- **ESD:** **U18 USBLC6-2P6** (SOT-666, C2827693, < 1 pF) on `USB_C_DP`/`USB_C_DM`, its VBUS pin on
+- **ESD:** **U18 USBLC6-2P6** (SOT-666, C2827693, < 1 pF) on `USB_C_D+`/`USB_C_D-`, its VBUS pin on
   `USB_5V`, GND on `GND_USB`. On the PCB it sits at CN4, directly on the D± lines without vias
   (ISOUSB211 datasheet 11.1). Pins 1–6 and 3–4 are flow-through pairs. Done
 - **VBUS input:** `USB_VBUS` → **F1 PTC 1206L050YR** (C163512, 6 V, 0.5 A hold / 1 A trip) →
@@ -821,14 +825,14 @@ Implementation notes for A:
   | V3P3V1 2 | 1 | internal 3.3 V LDO output `ISO1_3V3`; C14 100 nF |
   | V1P8V1 4, 11 | 1 | internal 1.8 V LDO output `ISO1_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C15–C20) |
   | GND1 3, 12 | 1 | `GND_USB` |
-  | UD− 7, UD+ 8 | 1 | `USB_C_DM`, `USB_C_DP` to CN4 |
+  | UD− 7, UD+ 8 | 1 | `USB_C_D-`, `USB_C_D+` to CN4 |
   | EQ10 9, EQ11 10 | 1 | `GND_USB`: no equalisation, the traces are short (datasheet 7.3.9) |
   | CDPENZ1 13 | 1 | `ISO1_3V3` (high: no charging-port advertising, this is a device) |
   | V2OK 6, NC 14 | 1 | open |
   | VBUS2 28, V3P3V2 27, VCC2 24 | 2 (XU316) | 3.3V; C21 1 µF + C22 100 nF |
   | V1P8V2 18, 25 | 2 | internal LDO output `ISO2_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C23–C28) |
   | GND2 17, 26 | 2 | GND |
-  | DD+ 21, DD− 22 | 2 | `USB_DP`, `USB_DM` → U5 pins 29 / 28 |
+  | DD+ 21, DD− 22 | 2 | `USB_D+`, `USB_D-` → U5 pins 29 / 28 |
   | V1OK 23 | 2 | `VBUS_DET` → U5 X0D11 pin 7 |
   | EQ20 20, EQ21 19 | 2 | GND |
   | CDPENZ2 16 | 2 | 3.3V |
