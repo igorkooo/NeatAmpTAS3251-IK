@@ -517,13 +517,19 @@ ground plane on an inner layer, copper and vias for heat):
 | `SW_U3` | Net-(U3-SW) | U3 pin 7 → L4 pin 2 | Same as `SW_U1` |
 | `P13V2_CN6` | +13.2V | L2 pin 1 / C15 → TP2 → CN6 pins 1/2 | ~3 mm strip; passes above MH6, keeps clear of C5/R4 |
 | `GND_CN6` | GND | CN6 pins 3/4 | 3 GND vias to In1 just above the pins |
+| `U2_IN_POUR` | U2_IN | L3 pin 1 → C22 → U2 IN (pins 15, 16) | Stays under the NR track and leaves C22's GND pad its spokes |
+| `GVDD_U2_OUT` | 12V_GVDD | U2 OUT (pins 1, 20) and SENSE (pin 3) → C17 | C18/C19 stay on the 1 mm track |
 
-- **U1/U3 VIN and EN pads (pins 1 and 3)** and TP2 are connected **solid** (pad override). Thermal spokes don't fit
+- **U2 pins 1, 3, 15, 16 and 20**, the **U1/U3 VIN and EN pads (pins 1 and 3)** and TP2 are connected **solid** (pad override). Thermal spokes don't fit
   on the 0.25 mm pins or the 1 mm test pad. Set them again after "Update footprints from library".
 - **CN6 is fed from L2 pin 1 / C15, next to C9**, which is the start of the output cap bank C9–C14. All of these are within
   about 3 mm, so the ripple there is the same as at C9. Don't feed CN6 from C14 at the far end of the bank.
   L3 (feeding U2) and the FB divider R3/C1 stay on their own tracks.
 - C15 pad 2 is tied to L2 pin 1 with a 0.5 mm track. Before this it was not connected.
+- **Output cap GND vias:** C18/C19 (U2) and C30–C35 (U3, 5V_PVDD) each have one GND via to In1, joined to the
+  GND pad by a 0.6 mm track, since these caps sit outside the local GND pours. The 5V_PVDD side of C30–C35
+  (L4 pin 1 → C30…C35 → D5) is still to be routed.
+- **U2 output (TPS7A4701):** ANY-OUT pins 5 (6.4 V), 6 (3.2 V), 9 (0.8 V) and 11 (0.2 V) go to GND, and 1.4 V + 10.6 V = **12.0 V**.
 
 #### Heatsink
 
