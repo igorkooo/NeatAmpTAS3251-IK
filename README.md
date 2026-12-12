@@ -487,7 +487,7 @@ ground plane on an inner layer, copper and vias for heat):
 
 | Zone (F.Cu / B.Cu) | Area (x, y in mm) | Covers | GND vias (0.82/0.3) |
 |---|---|---|---|
-| `GND_BUCK_U1` | 93.5–121.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7, at the input caps and C8 |
+| `GND_BUCK_U1` | 93.5–142.5, 117.5–132.3 | U1 LMQ66430 (+13.2V): C2/C3/C6/C7 + C5 input, C8 (VCC), L2, R3/R6/C1 FB, C15 | 7, at the input caps and C8 |
 | `GND_BUCK_U3` | 115.8–138.9, 27.0–43.0 | U3 LMQ66430 (5V_PVDD): C25–C28 input, C29 (VCC), L4, R8/R9/C23 FB, C36, CN8 pin 1 | 8, at the input caps, C29, C36 |
 | `GND_BUCK_U4` | 87.3–103.0, 60.3–74.0 | U4 AP63203 (3.3V): C110/C38/C44 input, L5, C39, C41, C37 | 6, two at GND pin 4, input/output caps |
 | `GND_LDO_U2` | 101.0–117.3, 106.6–115.4 | U2 TPS7A4701 (12V_GVDD): C22 input, C17 output, C16 NR, R55/R7 EN | 4 thermal vias in the exposed pad (2 × 2, 1.2 mm), 4 at C17/C22/C16 |
@@ -503,6 +503,24 @@ ground plane on an inner layer, copper and vias for heat):
   leaving pin 14 or 13 is only 0.23 mm from the EN/VIN (pin 1) and NC (pin 12) corner pads, below the Power
   netclass 0.25 mm. `NeatAmp.kicad_dru` rule *LMQ66430 fine pitch (U1, U3)* allows the JLC 2 oz limit
   (0.16 mm) inside U1/U3's courtyard. Route both pins with a **0.18–0.2 mm** neck and widen outside the package.
+
+**Power and switch-node pours (F.Cu, priority 1, above the GND pours).**
+
+| Zone | Net | Connects | Notes |
+|---|---|---|---|
+| `PVDDLMQ_U1_IN` | PVDDLMQ | C6/C7/C2/C3 input pads → U1 VIN (pin 3) and EN (pin 1) | Short, wide input loop; also ties EN to VIN |
+| `PVDDLMQ_U3_IN` | PVDDLMQ | C25–C28 input pads → U3 VIN (pin 3) and EN (pin 1) | Keeps clear of MH5 and NC pins 2/4/5 |
+| `SW_U1` | Net-(U1-SW) | U1 pin 7 → L2 pin 2 | Short and wide but small (EMI); the 0.25 mm neck stays at the pin |
+| `SW_U3` | Net-(U3-SW) | U3 pin 7 → L4 pin 2 | Same as `SW_U1` |
+| `P13V2_CN6` | +13.2V | L2 pin 1 / C15 → TP2 → CN6 pins 1/2 | ~3 mm strip; passes above MH6, keeps clear of C5/R4 |
+| `GND_CN6` | GND | CN6 pins 3/4 | 3 GND vias to In1 just above the pins |
+
+- **U1/U3 VIN and EN pads (pins 1 and 3)** and TP2 are connected **solid** (pad override). Thermal spokes don't fit
+  on the 0.25 mm pins or the 1 mm test pad. Set them again after "Update footprints from library".
+- **CN6 is fed from L2 pin 1 / C15, next to C9**, which is the start of the output cap bank C9–C14. All of these are within
+  about 3 mm, so the ripple there is the same as at C9. Don't feed CN6 from C14 at the far end of the bank.
+  L3 (feeding U2) and the FB divider R3/C1 stay on their own tracks.
+- C15 pad 2 is tied to L2 pin 1 with a 0.5 mm track. Before this it was not connected.
 
 #### Heatsink
 
