@@ -551,9 +551,9 @@ ground plane on an inner layer, copper and vias for heat):
 P40, A−39, G38, G37, B+36, P35, B−34, G33 at 0.635 mm pitch. A 0.82 mm via fits only next to every second pin,
 so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops to In2 through vias.
 
-- **F.Cu lanes, top to bottom:** `OUTA+_POUR` → up at x 168.6–173.4 to L7/L8; `PVDD_U12_A`; `OUTA-_POUR` → up at
-  x 174–177.6 into L9's pad; `OUTB+_POUR` → down at x 174.6–178.3 into L11's pad; `PVDD_U12_B`; `OUTB-_POUR` → down at
-  x 168.6–173.4 to L13/L14. All are solid. Priorities: PVDD 9/8 > A− 7 > B+ 6 > A+ 5 > B− 4, so each lane gets
+- **F.Cu lanes, top to bottom:** `OUTA+_POUR` → up at x 166.8–169.5 to L7/L8; `PVDD_U12_A`; `OUTA-_POUR` → up at
+  x 170.1–173.7 into L9's pad; `OUTB+_POUR` → down at x 170.7–174.4 into L11's pad; `PVDD_U12_B`; `OUTB-_POUR` → down at
+  x 166.8–169.5 to L13/L14. All are solid. Priorities: PVDD 9/8 > A− 7 > B+ 6 > A+ 5 > B− 4, so each lane gets
   its clearance from the one above. The necks at the pins are 0.3–0.6 mm wide and widen to 2.8–3.4 mm from x ≈ 147.
 - **PVDD:** C108/C109 (1 µF, B.Cu, under pins 40/35) go by a 0.6 mm B.Cu track to a PVDD via in each PVDD lane,
   with PVDD vias to In2. **C85/C74 (1 µF)** sit right after the pins (centre x ≈ 144.8, turned ±22.8° along the
@@ -565,6 +565,13 @@ so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops 
 - **Bootstrap:** C72 (BST_A+) and C82 (BST_B−) sit right at pins 44/31, with their output pad on the A+ / B− lane.
   BST_A− and BST_B+ have to cross an output lane (the pairs 44–41 / 43–39 interleave). They go via (137.95, 84.82) /
   (137.95, 91.198) and a B.Cu track to C73/C83, which sit inside the A− / B+ lane at x 150.5 (BST pad on its own via).
+- **Bulk caps and inductors:** C54/C55 (2200 µF, Ø18 mm) sit at x 159, as close to the heatsink outline (x 149.4) as
+  their courtyard allows. The inductor column L7–L14 is moved 3.9 mm left, up to the cap courtyards, which shortens
+  every output lane by 3.9 mm. The A+/B− risers pass between the cap pads and the inductors, right of D5/C35/C104.
+  The DRC exclusions for the overlapping alternative inductor footprints (L7/L8 … L13/L14) are shifted with them.
+  The output filter caps (C89–C91, C93–C95, C97–C99, C101–C103) are moved 3.0 mm left with them. This leaves
+  5.1 mm from the SMD inductor's outer pad to the filter cap courtyard (4.2 mm before) for the soldering iron.
+  CN2/CN3, their 0402 caps and the mounting holes stay at the board edge.
 - Pins 45–51 (MUTE, ADR, I²S) still need room to fan out above C72: the A+ pour starts at y 83.25, x ≥ 140.
 
 **3.3V distribution on In2 (`3V3_LANE_*`).** The 3.3V rail has many small loads all over the board, so it runs as
