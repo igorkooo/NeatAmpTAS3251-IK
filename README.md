@@ -57,7 +57,7 @@ and the stacked DSP board (ADAU1466 + XU316 USB audio) in its own
 | DSP | Stacked DSP board (ADAU1466 + XU316 USB audio) on CN6/CN7/CN8, see the [DSP board README](KiCADv10/DSP_Board/README.md) |
 | Protection | 5 A slow-blow fuse, reverse-polarity P-FET, 36 V TVS, pop-free power sequencing with PVDD monitoring |
 | Cooling | ATS heatsink designed for TI's TAS3251EVM, bonded to board GND |
-| PCB | 161.55 × 124.43 mm, 4 layers, 2 oz outer copper, JLCPCB assembled (top side) |
+| PCB | 162.55 × 124.43 mm, 4 layers, 2 oz outer copper, JLCPCB assembled (top side) |
 | Design tool | KiCad 10 (V1.3). EasyEDA Pro for V1.0–V1.2 |
 
 <p align="center">
@@ -571,7 +571,9 @@ so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops 
   The DRC exclusions for the overlapping alternative inductor footprints (L7/L8 … L13/L14) are shifted with them.
   The output filter caps (C89–C91, C93–C95, C97–C99, C101–C103) are moved 3.0 mm left with them. This leaves
   5.1 mm from the SMD inductor's outer pad to the filter cap courtyard (4.2 mm before) for the soldering iron.
-  CN2/CN3, their 0402 caps and the mounting holes stay at the board edge.
+  CN2/CN3, their 0402 caps and the mounting holes MH1/MH4 moved left by 3 mm together with the right board edge
+  (x 227.16 → 224.16), so the board is 3 mm narrower. The GND zone on In2 now starts at x 168.4, so it lies under the whole
+  inductor column (the In2 PVDD zones end at x 168.0). The In1/In2 GND zones follow the new edge.
 - Pins 45–51 (MUTE, ADR, I²S) still need room to fan out above C72: the A+ pour starts at y 83.25, x ≥ 140.
 
 **3.3V distribution on In2 (`3V3_LANE_*`).** The 3.3V rail has many small loads all over the board, so it runs as
@@ -846,7 +848,7 @@ carries those pins.
 | Layers | 4 | 4 |
 | Stack-up | **JLC04162H-7628**, ~1.66 mm | 1.6 mm |
 | Copper (outer / inner) | 2 oz / 0.5 oz | 2 oz / 1 oz |
-| Dimensions | **161.55 × 124.43 mm** | 155.45 × 134.33 mm |
+| Dimensions | **162.55 × 124.43 mm** | 155.45 × 134.33 mm |
 | Base material | FR-4, TG155 | same |
 | Colour / silkscreen | Blue / white | same |
 | Surface finish | ENIG | same |
