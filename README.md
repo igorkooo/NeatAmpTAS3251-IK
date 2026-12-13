@@ -530,6 +530,10 @@ ground plane on an inner layer, copper and vias for heat):
 | `GND_CN6` | GND | CN6 pins 3/4 | 3 GND vias to In1 just above the pins |
 | `U2_IN_POUR` | U2_IN | L3 pin 1 → C22 → U2 IN (pins 15, 16) | Stays under the NR track and leaves C22's GND pad its spokes |
 | `GVDD_U2_OUT` | 12V_GVDD | U2 OUT (pins 1, 20) and SENSE (pin 3) → C17 | C18/C19 stay on the 1 mm track |
+| `PVDD_Q1_S` (F.Cu) | PVDD | Q1 source pins 1–3, TP1, D1 | Solid; 6 vias to B.Cu |
+| `PVDD_Q1_C4_BOT` (B.Cu, 75.5–93 × 111.8–134.4) | PVDD | Q1 source vias → C4 (+ In2 PVDD through C4's THT pads) | On F.Cu the Q1 drain (EP, F1 feed) and gate lie between the source and C4, so the full PVDD current (≤ 5 A) crosses on B.Cu, which was empty here |
+| `Q1_DRAIN` (F.Cu, 74.3–83.4 × 124.6–141.7, L-shaped) | Q1_D | F1 pad 2 → Q1 drain pins 5–8 + EP | Carries the full input current (≤ 5 A) from F1 to Q1 in place of the 1 mm track alone; Q1 EP is solid so the pour also spreads Q1's heat; F1 pad 2 has thermal relief for hand soldering |
+| `CN1_P1_IN` (F.Cu, 74–84.2 × 142.25–147.2) | CN1_P1 | CN1 pin 1 → F1 pad 1 | 12 V input path (≤ 5 A) as a pour instead of the 1 mm track alone; CN1 (THT) and F1 pad 1 on thermal relief (1.0 mm spokes) for soldering |
 
 - **U2 pins 1, 3, 15, 16 and 20**, the **U1/U3 VIN and EN pads (pins 1 and 3)** and TP2 are connected **solid** (pad override). Thermal spokes don't fit
   on the 0.25 mm pins or the 1 mm test pad. Set them again after "Update footprints from library".
@@ -556,7 +560,7 @@ the PVDD zones or sit under the In1 AGND area. They connect solid, and each over
 - **Top edge of the PVDD zone (y 78.6–82):** a strip serves U12 pin 52 (via under the package body, clear of the
   I²S/I²C escape) and R21/R22. PVDD loses a 3 mm strip there, with no PVDD parts in it.
 
-**Layout status (main PCB, 2026-12-12).** DRC: 0 violations.
+**Layout status (main PCB, 2026-12-13).** DRC: 0 violations.
 
 - **Routed:**
   - **U1 (+13.2V):** CN6, L3 → U2.
@@ -570,13 +574,15 @@ the PVDD zones or sit under the In1 AGND area. They connect solid, and each over
     - **D4 channels swapped in the schematic (2026-12-13):** pins 1/6 are on the DN/USBD− line and pins 3/4 on
       DP/USBD+. The USBLC6 channels are identical, and this order matches the order of the D+/D− pairs on both sides.
     - **VBUS A4B9:** reaches B4A9 through two vias under the connector body and B.Cu.
+    - **USBD+/USBD−:** D4 pins 4/6 → R15/R16 → U6 IO20/IO19 as an F.Cu pair (0.254/0.2 mm, no vias) over In1 GND.
+      Lengths are 43.9 / 41.9 mm. ESP32-S3 USB is Full-Speed only, so neither the 2 mm difference nor the impedance matters.
     - **`NeatAmp.kicad_dru` rule *USB-C CN14 fine pitch*:** allows 0.16 mm against CN14's pads. CC2 (B5) is only
       0.2 mm from VBUS (B4A9) by footprint design.
 - **Open:**
   - R43, R46, R47 (3.3V pull-ups over the TAS PVDD area) need short F.Cu tracks to the 3.3V lane.
   - U4 +5V input is not yet joined to the +5V rail. TP5 is not connected.
   - U6 EN: pin 3 → C48/R52, C48 GND (needs a GND via), R52 to 3.3V.
-  - USBD+/USBD− from D4 pins 4/6 to R15/R16, U6 IO8–IO20, IO0–IO2, IO38–IO46, UART, I²C and the remaining signals.
+  - U6 IO8–IO18, IO0–IO2, IO38–IO46, UART, I²C and the remaining signals.
 
 #### Heatsink
 
