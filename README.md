@@ -531,7 +531,7 @@ ground plane on an inner layer, copper and vias for heat):
 | `U2_IN_POUR` | U2_IN | L3 pin 1 → C22 → U2 IN (pins 15, 16) | Stays under the NR track and leaves C22's GND pad its spokes |
 | `GVDD_U2_OUT` | 12V_GVDD | U2 OUT (pins 1, 20) and SENSE (pin 3) → C17 | C18/C19 stay on the 1 mm track |
 | `PVDD_Q1_S` (F.Cu) | PVDD | Q1 source pins 1–3, TP1, D1 | Solid; 6 vias to B.Cu |
-| `PVDD_Q1_C4_BOT` (B.Cu, 75.5–93 × 111.8–134.4) | PVDD | Q1 source vias → C4 (+ In2 PVDD through C4's THT pads) | On F.Cu the Q1 drain (EP, F1 feed) and gate lie between the source and C4, so the full PVDD current (≤ 5 A) crosses on B.Cu, which was empty here |
+| `PVDD_Q1_C4_BOT` (B.Cu, 75.5–93 × 111.8–134.4) | PVDD | Q1 source vias → C4 (+ In2 PVDD through C4's THT pads) | On F.Cu the Q1 drain (EP, F1 feed) and gate lie between the source and C4, so the full PVDD current (≤ 5 A) crosses on B.Cu, which was empty here; 7 PVDD vias ring C4+ (F.Cu ↔ In2 PVDD ↔ B.Cu) and 7 GND vias ring C4− (F.Cu ↔ In1 GND) |
 | `Q1_DRAIN` (F.Cu, 74.3–83.4 × 124.6–141.7, L-shaped) | Q1_D | F1 pad 2 → Q1 drain pins 5–8 + EP | Carries the full input current (≤ 5 A) from F1 to Q1 in place of the 1 mm track alone; Q1 EP is solid so the pour also spreads Q1's heat; F1 pad 2 has thermal relief for hand soldering |
 | `CN1_P1_IN` (F.Cu, 74–84.2 × 142.25–147.2) | CN1_P1 | CN1 pin 1 → F1 pad 1 | 12 V input path (≤ 5 A) as a pour instead of the 1 mm track alone; CN1 (THT) and F1 pad 1 on thermal relief (1.0 mm spokes) for soldering |
 
