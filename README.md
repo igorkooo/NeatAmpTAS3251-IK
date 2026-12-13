@@ -547,6 +547,24 @@ ground plane on an inner layer, copper and vias for heat):
   next to L4 pin 1 with its own GND via.
 - **U2 output (TPS7A4701):** ANY-OUT pins 5 (6.4 V), 6 (3.2 V), 9 (0.8 V) and 11 (0.2 V) go to GND, and 1.4 V + 10.6 V = **12.0 V**.
 
+**U12 output stage (pins 33–42), after TAS3251 datasheet Figure 8-5, adapted to 4 layers.** The pins run G42, A+41,
+P40, A−39, G38, G37, B+36, P35, B−34, G33 at 0.635 mm pitch. A 0.82 mm via fits only next to every second pin,
+so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops to In2 through vias.
+
+- **F.Cu lanes, top to bottom:** `OUTA+_POUR` → up at x 168.6–173.4 to L7/L8; `PVDD_U12_A`; `OUTA-_POUR` → up at
+  x 174–177.6 into L9's pad; `OUTB+_POUR` → down at x 174.6–178.3 into L11's pad; `PVDD_U12_B`; `OUTB-_POUR` → down at
+  x 168.6–173.4 to L13/L14. All are solid. Priorities: PVDD 9/8 > A− 7 > B+ 6 > A+ 5 > B− 4, so each lane gets
+  its clearance from the one above. The necks at the pins are 0.3–0.6 mm wide and widen to 2.8–3.4 mm from x ≈ 147.
+- **PVDD:** C108/C109 (1 µF, B.Cu, under pins 40/35) go by a 0.6 mm B.Cu track to a PVDD via in each PVDD lane,
+  with 8 PVDD vias per lane to In2. C85/C84/C86 (lane A) and C74/C75/C76 (lane B) sit in the PVDD lanes, each with its GND pad
+  on its own GND via to In1.
+- **GND pins 42/38/37/33:** `GND_U12_OUT` (F.Cu, under the package body, x 131.6–135.35) with 4 GND vias, two of
+  them in the GND pads of C108/C109. They connect inwards; nothing goes out to the right.
+- **Bootstrap:** C72 (BST_A+) and C82 (BST_B−) sit right at pins 44/31, with their output pad on the A+ / B− lane.
+  BST_A− and BST_B+ have to cross an output lane (the pairs 44–41 / 43–39 interleave). They go via (137.95, 84.82) /
+  (137.95, 91.198) and a B.Cu track to C73/C83, which sit inside the A− / B+ lane at x 150.5 (BST pad on its own via).
+- Pins 45–51 (MUTE, ADR, I²S) still need room to fan out above C72: the A+ pour starts at y 83.25, x ≥ 140.
+
 **3.3V distribution on In2 (`3V3_LANE_*`).** The 3.3V rail has many small loads all over the board, so it runs as
 about 2 mm wide **lanes on In2**, not as a plane. The lanes use only the free parts of In2, so they never cross
 the PVDD zones or sit under the In1 AGND area. They connect solid, and each overlapping lane rectangle has its own priority.
