@@ -5898,7 +5898,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 60.96) (xy 60.96 60.96)
+			(xy 45.72 60.96) (xy 50.8 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6228,7 +6228,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 55.88) (xy 60.96 55.88)
+			(xy 45.72 55.88) (xy 50.8 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6546,7 +6546,7 @@
 		)
 		(uuid "34f12c49-d87e-4ae3-a0cf-05c1d8f7b2ab")
 	)
-	(label "USBD-"
+	(label "USBD+"
 		(at 83.82 60.96 0)
 		(effects
 			(font
@@ -6606,7 +6606,7 @@
 		)
 		(uuid "4753a5fe-c908-42e1-97fd-29f1e3adda9e")
 	)
-	(label "USBD+"
+	(label "USBD-"
 		(at 83.82 55.88 0)
 		(effects
 			(font
@@ -6635,6 +6635,46 @@
 			(justify right bottom)
 		)
 		(uuid "4de75e2a-126b-4faf-95ed-6d3a046ffd0f")
+	)
+	(wire
+		(pts
+			(xy 55.88 55.88) (xy 60.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f522b1-e3fc-4b55-ae69-f83e71725886")
+	)
+	(label "DN"
+		(at 55.88 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c12bd79b-acfe-4714-9943-138a1624ee94")
+	)
+	(wire
+		(pts
+			(xy 55.88 60.96) (xy 60.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0065982b-68e8-4d01-881c-e5f324da76f4")
+	)
+	(label "DP"
+		(at 55.88 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "157e6e17-6c33-4100-b020-e734ec1b58ff")
 	)
 	(label "DP"
 		(at 50.8 55.88 0)

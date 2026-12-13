@@ -21,3 +21,10 @@
 (rule "LMQ66430 fine pitch (U1, U3)"
 	(constraint clearance (min 0.16mm))
 	(condition "A.intersectsCourtyard('U1') || A.intersectsCourtyard('U3') || B.intersectsCourtyard('U1') || B.intersectsCourtyard('U3')"))
+
+# CN14 USB-C (TYPE-C-31-M-12, 16 pin): 0.3 mm pads at 0.5 mm pitch, only 0.2 mm between CC2 (B5) and
+# VBUS (B4A9), below the Power netclass 0.25 mm. Allow the JLC limit (0.16 mm) against CN14's pads so
+# CC1/CC2 and VBUS can leave the pad row.
+(rule "USB-C CN14 fine pitch"
+	(constraint clearance (min 0.16mm))
+	(condition "A.memberOfFootprint('CN14') || B.memberOfFootprint('CN14')"))

@@ -543,20 +543,40 @@ ground plane on an inner layer, copper and vias for heat):
   next to L4 pin 1 with its own GND via.
 - **U2 output (TPS7A4701):** ANY-OUT pins 5 (6.4 V), 6 (3.2 V), 9 (0.8 V) and 11 (0.2 V) go to GND, and 1.4 V + 10.6 V = **12.0 V**.
 
+**3.3V distribution on In2 (`3V3_LANE_*`).** The 3.3V rail has many small loads all over the board, so it runs as
+about 2 mm wide **lanes on In2**, not as a plane. The lanes use only the free parts of In2, so they never cross
+the PVDD zones or sit under the In1 AGND area. They connect solid, and each overlapping lane rectangle has its own priority.
+
+- **Source:** U4 output, with 2 vias on the L5 → C39 track. A via at C41 also ties U4 FB (pin 1) to the rail.
+- **Trunk:** y 57–59 from the left edge to R10. A left lane at x 71–73 serves CN4, CN12 and CN7, the U6 pin 2 /
+  C49 / C50 group and R52. A bottom lane at y 117–119 serves R1 (U1 PG/MODE) and R44.
+- **Branches:** CN10 and CN5, R50 / U3 pin 13, R51, TP5.
+- **TAS (U12):** a corridor at x 100–102 and y 94.5–96.5 runs round the AGND area to the left of the TAS
+  (pin 9 via C67, C68, R56).
+- **Top edge of the PVDD zone (y 78.6–82):** a strip serves U12 pin 52 (via under the package body, clear of the
+  I²S/I²C escape) and R21/R22. PVDD loses a 3 mm strip there, with no PVDD parts in it.
+
 **Layout status (main PCB, 2026-12-12).** DRC: 0 violations.
 
 - **Routed:**
   - **U1 (+13.2V):** CN6, L3 → U2.
   - **U2 (12V_GVDD).**
   - **U3 (5V_PVDD):** VCC, FB, PG/3.3V, D5 → +5V → C105 → CN8.
-  - **U4 (3.3V):** +5V input caps, SW, BST, L5 → C39 → C79 → C40.
+  - **U4 (3.3V):** +5V input caps, SW, BST, L5 → C39 → C79 → C40; 3.3V distribution on In2.
   - **U6:** decoupling C49/C50, IO4–IO7.
+  - **CN14 USB-C:** CC1/CC2 → R13/R12, both VBUS pads, the shell (B.Cu) and both D+/D− pairs → D4.
+    - **D+/D− pairs:** the 16-pin receptacle interleaves them (B7 DN, A6 DP, A7 DN, B6 DP), so both pairs
+      join on F.Cu without vias. DN uses a loop behind the pads, under the body, and DP a loop in front of the pads.
+    - **D4 channels swapped in the schematic (2026-12-13):** pins 1/6 are on the DN/USBD− line and pins 3/4 on
+      DP/USBD+. The USBLC6 channels are identical, and this order matches the order of the D+/D− pairs on both sides.
+    - **VBUS A4B9:** reaches B4A9 through two vias under the connector body and B.Cu.
+    - **`NeatAmp.kicad_dru` rule *USB-C CN14 fine pitch*:** allows 0.16 mm against CN14's pads. CC2 (B5) is only
+      0.2 mm from VBUS (B4A9) by footprint design.
 - **Open:**
-  - ⚠️ **U4 FB (pin 1) and C41 are not tied to the 3.3V output** (L5 pin 2 / C39). AP63203 regulates on pin 1,
-    so this link is required. Route it from L5 pin 2 or C39, away from L5 pin 1 / SW.
+  - R43, R46, R47 (3.3V pull-ups over the TAS PVDD area) need short F.Cu tracks to the 3.3V lane.
   - U4 +5V input is not yet joined to the +5V rail. TP5 is not connected.
   - U6 EN: pin 3 → C48/R52, C48 GND (needs a GND via), R52 to 3.3V.
-  - U6 IO8–IO20, IO0–IO2, IO38–IO46, UART, I²C and the remaining signals.
+  - USBD+/USBD− from D4 pins 4/6 to R15/R16, U6 IO8–IO20, IO0–IO2, IO38–IO46, UART, I²C and the remaining signals.
 
 #### Heatsink
 
