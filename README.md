@@ -556,8 +556,10 @@ so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops 
   x 168.6–173.4 to L13/L14. All are solid. Priorities: PVDD 9/8 > A− 7 > B+ 6 > A+ 5 > B− 4, so each lane gets
   its clearance from the one above. The necks at the pins are 0.3–0.6 mm wide and widen to 2.8–3.4 mm from x ≈ 147.
 - **PVDD:** C108/C109 (1 µF, B.Cu, under pins 40/35) go by a 0.6 mm B.Cu track to a PVDD via in each PVDD lane,
-  with 8 PVDD vias per lane to In2. C85/C84/C86 (lane A) and C74/C75/C76 (lane B) sit in the PVDD lanes, each with its GND pad
-  on its own GND via to In1.
+  with PVDD vias to In2. **C85/C74 (1 µF)** sit right after the pins (centre x ≈ 144.8, turned ±22.8° along the
+  widening PVDD area). The PVDD pad is ~5 mm from pins 40/35, and the GND pad has its own via to In1 next to it, so the
+  high-frequency loop pin → C → In1 → GND pins is a few mm. C84/C86 (lane A) and C75/C76 (lane B) sit further out in the
+  PVDD lanes, each with its own GND via.
 - **GND pins 42/38/37/33:** `GND_U12_OUT` (F.Cu, under the package body, x 131.6–135.35) with 4 GND vias, two of
   them in the GND pads of C108/C109. They connect inwards; nothing goes out to the right.
 - **Bootstrap:** C72 (BST_A+) and C82 (BST_B−) sit right at pins 44/31, with their output pad on the A+ / B− lane.
