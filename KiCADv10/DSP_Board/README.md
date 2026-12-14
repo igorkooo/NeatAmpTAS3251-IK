@@ -169,6 +169,10 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - `XU_SDATA2`: U5 pin 32 → 0.45/0.25 via (89.65, 82.35) → B.Cu, one 1.2 mm F.Cu hop at y 87.4 to cross `XU_BCLK` → via (90.8, 106.4) → U23 pin 2. 27.5 mm.
   - B.Cu references the In2 power layer, so these lanes cross the edge of the `PWR_0V9` island under U5; acceptable at I²S clock rates, but keep it in mind if CN9 ever shows clock noise.
   - The BCLK/LRCLK branches stay on the copper even when CN9 isn't used (≈ 40 mm unterminated stubs on the ADAU1466 clock inputs, behind the 22 Ω at R30/R31). If BCLK at U4 shows ringing, add 0 Ω/22 Ω links at the branch start (DNP without CN9).
+- **XU316 → ADAU1466 I²S (2026-12-14):** R30/R31/R32 → U4 pins 57/58/59. The band left of U4 that was kept free now also carries the R27 → U15 track, so the lines can't stay on F.Cu all the way:
+  - `XU_BCLK`: via (91.9, 67.9) next to R30 (shared with the CN9 branch, which now starts there) → B.Cu diagonally under U4's bottom-left corner → via (85.8, 53.9) → pin 57. ≈ 20 mm.
+  - `XU_LRCLK`: via (91.9, 67.1) next to R31 → B.Cu → via (83.7, 56.7) → F.Cu → pin 58. ≈ 21 mm.
+  - `XU_SDATA`: F.Cu from R32, a short B.Cu dip (vias (89.6, 64.8)/(87.2, 64.0)) under the U15 tracks at y ≈ 64.5, then F.Cu up the left of U4 → pin 59. ≈ 23 mm.
 - **Escape rework for the CN9 inputs (2026-12-14, replaces hand routing):**
   - `XU_BCLK_U5` now runs straight up from U5 pin 13 at x 90.2 to y 71.3, then 45° to R30 pad 1; the old route crossed over pin 14. C84's +0V9 via at (90.02, 72.85) is removed to make room for the MCLK via: C84 still sits on pin 12, which ties into the +0V9 ring under U5.
   - The +1V8 via below pin 31 moved from (89.4, 82.3) to (88.95, 82.35) to make room for the SDATA2 via; pin 31 → via → C10 is redrawn on F.Cu.
