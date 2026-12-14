@@ -206,7 +206,7 @@ The full purchase list with quantities and alternatives is in the review:
 
 | Part(s) | What | Source |
 |---|---|---|
-| C108, C109, C80, C81, C20, C68 | Bottom-side capacitors, see [Bottom-side parts](#bottom-side-parts-hand-soldered) | LCSC |
+| C108, C109, C73, C83, C80, C81, C20, C68 | Bottom-side capacitors, see [Bottom-side parts](#bottom-side-parts-hand-soldered) | LCSC |
 | L7–L14 | Output inductors: **one per leg**, either MA5172-AE (THT) or XGL1712-103MED (SMD) | Mouser |
 | Heatsink | ATS-TI1OP-1099-C1-R1 with 2 × metal M3 screws from the bottom and thermal paste | Mouser / Digi-Key |
 | R39/R40, R56 | DNP by default. Fit only for multi-board sync or target mode | LCSC |
@@ -555,16 +555,22 @@ so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops 
   x 170.1–173.7 into L9's pad; `OUTB+_POUR` → down at x 170.7–174.4 into L11's pad; `PVDD_U12_B`; `OUTB-_POUR` → down at
   x 166.8–169.5 to L13/L14. All are solid. Priorities: PVDD 9/8 > A− 7 > B+ 6 > A+ 5 > B− 4, so each lane gets
   its clearance from the one above. The necks at the pins are 0.3–0.6 mm wide and widen to 2.8–3.4 mm from x ≈ 147.
-- **PVDD:** C108/C109 (1 µF, B.Cu, under pins 40/35) go by a 0.6 mm B.Cu track to a PVDD via in each PVDD lane,
-  with PVDD vias to In2. **C85/C74 (1 µF)** sit right after the pins (centre x ≈ 144.8, turned ±22.8° along the
+- **PVDD:** C108/C109 (1 µF, B.Cu, under pins 40/35) have their PVDD pads joined by a 0.6 mm B.Cu track and go
+  to the In2 PVDD plane through one PVDD via under the package body (133.6, 88.0), between their GND pads. The PVDD
+  lanes reach In2 through their own vias. **C85/C74 (1 µF)** sit right after the pins (centre x ≈ 144.8, turned ±22.8° along the
   widening PVDD area). The PVDD pad is ~5 mm from pins 40/35, and the GND pad has its own via to In1 next to it, so the
   high-frequency loop pin → C → In1 → GND pins is a few mm. C84/C86 (lane A) and C75/C76 (lane B) sit further out in the
   PVDD lanes, each with its own GND via.
 - **GND pins 42/38/37/33:** `GND_U12_OUT` (F.Cu, under the package body, x 131.6–135.35) with 4 GND vias, two of
-  them in the GND pads of C108/C109. They connect inwards; nothing goes out to the right.
+  them in the GND pads of C108/C109. They connect inwards; nothing goes out to the right. The C108/C109 PVDD via
+  at x 133.6 leaves a ≥ 1 mm wide strip of the pour at pins 37/38 (at x 134.3 it cut pin 37 off).
 - **Bootstrap:** C72 (BST_A+) and C82 (BST_B−) sit right at pins 44/31, with their output pad on the A+ / B− lane.
-  BST_A− and BST_B+ have to cross an output lane (the pairs 44–41 / 43–39 interleave). They go via (137.95, 84.82) /
-  (137.95, 91.198) and a B.Cu track to C73/C83, which sit inside the A− / B+ lane at x 150.5 (BST pad on its own via).
+  BST_A− and BST_B+ have to cross the A+ and PVDD lanes (the pairs 44–41 / 43–39 interleave). C73/C83 sit on **B.Cu**
+  right behind the pin row (centre x 139.35, y 86.1 / 89.918, BST pad at x 138.4): pin 43/32 → F.Cu stub → via
+  (137.95, 84.82) / (137.95, 91.198) → BST pad; the output pad goes by a 1.35 mm B.Cu track to a via in the A− / B+
+  lane at (140.3, 87.45) / (140.3, 88.568), ~3 mm from pins 39/36. Loop ≈ 6 mm with 2 vias (was ≈ 26 mm with C73/C83
+  in the lane at x 150.5), so the gate-drive loop of A− / B+ is close to that of A+ / B−. C108/C109 used to reach
+  the PVDD lane by B.Cu tracks across this spot; they now use the via under the package (see PVDD).
 - **Bulk caps and inductors:** C54/C55 (2200 µF, Ø18 mm) sit at x 159, as close to the heatsink outline (x 149.4) as
   their courtyard allows. The inductor column L7–L14 is moved 3.9 mm left, up to the cap courtyards, which shortens
   every output lane by 3.9 mm. The A+/B− risers pass between the cap pads and the inductors, right of D5/C35/C104.
@@ -897,10 +903,12 @@ carries those pins.
 
 #### Bottom-side parts (hand-soldered)
 
-JLCPCB assembles the **top side only**. Six capacitors sit on the bottom:
+JLCPCB assembles the **top side only**. Eight capacitors sit on the bottom:
 
 - **Four 1206s directly under their U12 pins** for the shortest possible loop.
   U12's DKQ package is top-cooled, so the bottom under it is free.
+- **Two 0805 bootstrap caps** (C73, C83) right behind pins 43/32, so the BST loop
+  of the A− / B+ half-bridges is as short as that of A+ / B− (C72/C82 stay on top).
 - **Two 1210 bulk caps** (C20, C68) that moved to the bottom to make room for
   C57–C60 next to the SPK_IN inputs.
 
@@ -908,12 +916,14 @@ JLCPCB assembles the **top side only**. Six capacitors sit on the bottom:
 |---|---|---|---|---|---|
 | C108 | PVDD_A bypass (**mandatory**) | 40 | Samsung CL31B105KCHNNNE, 1 µF 100 V X7R 1206 | C13832 | 1 |
 | C109 | PVDD_B bypass (**mandatory**) | 35 | Samsung CL31B105KCHNNNE, 1 µF 100 V X7R 1206 | C13832 | 1 |
+| C73 | BST_A− bootstrap | 43 / 39 | FH 0805B333K500NT, 33 nF 50 V X7R 0805 | C1739 | 1 |
+| C83 | BST_B+ bootstrap | 32 / 36 | FH 0805B333K500NT, 33 nF 50 V X7R 0805 | C1739 | 1 |
 | C80 | AVDD decoupling | 23 | Samsung CL31B105KCHNNNE, 1 µF 100 V X7R 1206 | C13832 | 1 |
 | C81 | C_START (pop-free ramp) | 24 | Yageo CC1206JRX7R9BB223, 22 nF 50 V X7R 1206 | C527321 | 1 |
 | C20 | 12V_GVDD bulk | — | Samsung CL32B106KBJNNNE, 10 µF 50 V X7R 1210 | C138687 | 1 |
 | C68 | 3.3 V (DAC_DVDD) bulk | — | Samsung CL32B106KBJNNNE, 10 µF 50 V X7R 1210 | C138687 | 1 |
 
-Per 5 boards: **15 × C13832**, **5 × C527321** and **10 × C138687** (order a few spares).
+Per 5 boards: **15 × C13832**, **10 × C1739**, **5 × C527321** and **10 × C138687** (order a few spares).
 
 - **C108/C109 are mandatory.** Without them, output ringing at high PVDD can exceed
   the pin ratings and damage the TAS3251. The In2 PVDD plane doesn't replace them.
@@ -929,7 +939,7 @@ Per 5 boards: **15 × C13832**, **5 × C527321** and **10 × C138687** (order a 
 2. The bottom footprints (and DNP R56) are set to **Exclude from position files**, so the
    CPL contains top-side parts only.
 3. They stay in the KiCad BOM. On JLCPCB's BOM page set
-   **C20, C68, C80, C81, C108, C109 → Do Not Place**, so they are neither quoted nor
+   **C20, C68, C73, C80, C81, C83, C108, C109 → Do Not Place**, so they are neither quoted nor
    assembled and no double-sided assembly is charged.
 4. Solder them after the boards arrive, **before the first power-up**.
 
