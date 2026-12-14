@@ -162,6 +162,17 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
 - **Vias around U2 (2026-12-11):** the GND pads (U2 pin 4, C39/C47, R8/R10, C45) sit in the `GND_BUCK_U2` pour with its via cluster; +1V2 at C41/C42/C72/C68 goes into `PWR_1V2`. New: 3.3V via at R7 pin 1 (EN pull-up). No vias for the U2 FB divider (R9/C46/C45 +1V2 is outside the `PWR_1V2` island, route it as a track to the output caps) or for +VIN_SYS (no plane; still to be routed to C39/C47/pin 3).
 - **Vias around CN9 (2026-12-11):** U20/U21 pin 3 (GND) and pin 5 (3.3V), C109 and C110 both pads, 0.6/0.3 mm (C110 GND 0.45/0.25) with short stubs. CN9 pin 1 (GND) is through-hole and reaches In1 directly.
 - **U20/U21 row under CN9 (2026-12-14):** U21 moved up beside U20 (U20 (96.6, 108.4), U21 (100.68, 108.4), both −90°, outputs up toward CN9, inputs on pin 2 facing down). R46 stands vertically between them (98.62, 107.8) and R47 sits right of U21 (103.15, 107.3), each with a short F.Cu run to CN9 pins 3/4. The row is limited by the CN5 courtyard (x ≥ 102.2) on the right and the C4 hole on the left. Inputs: a 0.6/0.3 via under each pin 2 (XU_MCLK at (96.4, 110.75), XU_LRCLK at (100.6, 110.65)), to be fed on B.Cu from the left path. The XU_LRCLK via stays left of the In2 +1V8 track at x 101.13–101.43. U21 pin 5 → 3.3V via (100.45, 106.25), pin 3 → GND via (102.3, 110.6). C110 (99.2, 111.6) decouples through its own vias to the In2 3.3V and In1 GND planes (no room for it at the pin). C109 has its own GND via (94.45, 109.7), so the old GND run along y 110.3 is gone.
+- <a id="cn9-input-routing-2026-12-14"></a>**CN9 input routing (2026-12-14):** the four buffer inputs run on B.Cu down the middle of the board, left of the +0V9 buck pour, in parallel lanes (routed with a grid router, then DRC-checked):
+  - `XU_BCLK`: via (91.5, 68.2) at R30 pad 2 → B.Cu → via (87.5, 106.4) → U22 pin 2. 41.7 mm, 2 vias.
+  - `XU_LRCLK`: via (93.1, 68.4) at R31 pad 2 → B.Cu → U21 input via (100.6, 110.65). 46.3 mm, 1 via.
+  - `XU_MCLK`: U5 pin 14 → 0.45/0.25 via (89.7, 73.65) → B.Cu → U20 input via (96.4, 110.75). 46.9 mm.
+  - `XU_SDATA2`: U5 pin 32 → 0.45/0.25 via (89.65, 82.35) → B.Cu, one 1.2 mm F.Cu hop at y 87.4 to cross `XU_BCLK` → via (90.8, 106.4) → U23 pin 2. 27.5 mm.
+  - B.Cu references the In2 power layer, so these lanes cross the edge of the `PWR_0V9` island under U5; acceptable at I²S clock rates, but keep it in mind if CN9 ever shows clock noise.
+  - The BCLK/LRCLK branches stay on the copper even when CN9 isn't used (≈ 40 mm unterminated stubs on the ADAU1466 clock inputs, behind the 22 Ω at R30/R31). If BCLK at U4 shows ringing, add 0 Ω/22 Ω links at the branch start (DNP without CN9).
+- **Escape rework for the CN9 inputs (2026-12-14, replaces hand routing):**
+  - `XU_BCLK_U5` now runs straight up from U5 pin 13 at x 90.2 to y 71.3, then 45° to R30 pad 1; the old route crossed over pin 14. C84's +0V9 via at (90.02, 72.85) is removed to make room for the MCLK via: C84 still sits on pin 12, which ties into the +0V9 ring under U5.
+  - The +1V8 via below pin 31 moved from (89.4, 82.3) to (88.95, 82.35) to make room for the SDATA2 via; pin 31 → via → C10 is redrawn on F.Cu.
+- **Power tracks moved from B.Cu to In2 (2026-12-14):** `+1V8` (whole B.Cu run, 0.3 mm), `ADAU_AVDD` and `ADAU_PVDD` (0.4 mm) are now In2 tracks inside the power pours, which keeps B.Cu free for signals. The +1V8 segment at L3 runs at x 83.6 / y 78.3, left of and below the L3 +0V9 via (84.3, 76.1); at x 85.3 it cut that via off the `PWR_0V9` island. The USB-side B.Cu nets (USB_SHIELD, ISO1_3V3, USB_VBUS) stay on B.Cu (isolated side).
 
 ### Net classes and track widths
 
@@ -659,7 +670,7 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
 | R30, R31, R32 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | BCLK / LRCLK / SDATA series resistors, at U5 |
-| U20–U23 | SN74LVC1G34DBVR | C840096 | CN9 buffers (MCLK, LRCK, SCLK, SDATA2), on the DSP I2S Out sheet, placed at CN9. The XU_BCLK/XU_LRCLK taps to U21/U22 are ≈ 35 mm stubs off the U5 → U4 lines: start them at R30/R31 and keep them on F.Cu over In1 GND |
+| U20–U23 | SN74LVC1G34DBVR | C840096 | CN9 buffers (MCLK, LRCK, SCLK, SDATA2), on the DSP I2S Out sheet, placed at CN9. The XU_BCLK/XU_LRCLK taps to U22/U21 are ≈ 42/46 mm branches off the U5 → U4 lines, starting at vias next to R30/R31 pad 2 and running on B.Cu (see [CN9 input routing](#cn9-input-routing-2026-12-14)) |
 | R46–R49 | 22 Ω 0402 | C25092 | Series resistors at the U20–U23 outputs |
 | C109–C112 | 100 nF 0402 | C307331 | U20–U23 VCC decoupling |
 
