@@ -173,6 +173,11 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - `XU_BCLK`: via (91.9, 67.9) next to R30 (shared with the CN9 branch, which now starts there) → B.Cu diagonally under U4's bottom-left corner → via (85.8, 53.9) → pin 57. ≈ 20 mm.
   - `XU_LRCLK`: via (91.9, 67.1) next to R31 → B.Cu → via (83.7, 56.7) → F.Cu → pin 58. ≈ 21 mm.
   - `XU_SDATA`: F.Cu from R32, a short B.Cu dip (vias (89.6, 64.8)/(87.2, 64.0)) under the U15 tracks at y ≈ 64.5, then F.Cu up the left of U4 → pin 59. ≈ 23 mm.
+- **ADAU1466 → CN3/CN8 and MCLK (2026-12-14):**
+  - `U4_CLKOUT`: U4 pin 23 → F.Cu up the right of U4 → U17 pin 2 (joins the existing U17 → U16 run). 26 mm, no vias.
+  - CN3 (main amp): `LRCK` 40 mm and `SCLK` 42 mm on F.Cu, each with a short B.Cu hop under the CLKOUT track at U17. `SDIN` 54 mm: F.Cu over CN8 pins 3/4, down between CN8 pins 4 and 5, via (119.1, 33.2), then B.Cu straight onto CN3 pin 6 (THT). It works and passes DRC, but it's the route to tidy by hand if wanted.
+  - CN8 (second amp): `LRCK2`/`SCLK2`/`SDIN2` drop to B.Cu at vias next to RN1/RN2 and run diagonally to the CN8 pins (THT, no second via), 27–34 mm. They cross the edge of the In2 `PWR_1V2` island near RN1/RN2.
+  - Removed the +0V9 stub (90.53 → 90.8, 73.36) inside C84 pad 1: it sat 0.03 mm from `XU_BCLK_U5` (left over from the escape rework).
 - **Escape rework for the CN9 inputs (2026-12-14, replaces hand routing):**
   - `XU_BCLK_U5` now runs straight up from U5 pin 13 at x 90.2 to y 71.3, then 45° to R30 pad 1; the old route crossed over pin 14. C84's +0V9 via at (90.02, 72.85) is removed to make room for the MCLK via: C84 still sits on pin 12, which ties into the +0V9 ring under U5.
   - The +1V8 via below pin 31 moved from (89.4, 82.3) to (88.95, 82.35) to make room for the SDATA2 via; pin 31 → via → C10 is redrawn on F.Cu.
