@@ -589,6 +589,23 @@ the PVDD zones or sit under the In1 AGND area. They connect solid, and each over
 - **Top edge of the PVDD zone (y 78.6–82):** a strip serves U12 pin 52 (via under the package body, clear of the
   I²S/I²C escape) and R21/R22. PVDD loses a 3 mm strip there, with no PVDD parts in it.
 
+**I²S return plane on In2 (`GND_I2S_IN2`, 2026-12-14).** MCLK, SCLK, SDIN and LRCK run on B.Cu from the CN8 series
+resistors (vias at y ≈ 38) down x 142.6–150.8 and then diagonally to the vias next to U12 (y 80–82). B.Cu's
+neighbour is In2, not the In1 GND plane, so the bundle gets its own GND zone on In2:
+
+- **Outline:** x 133–168.6 from the top edge down to y 69.75, where it overlaps the In2 GND column at x ≥ 168.4 and fills
+  as one island with it. Below that it narrows to x 136–148.25 down to y 78.55, so it stays clear of the PVDD zones
+  (priorities 4 and 10) and `3V3_LANE_tas_top`.
+- **Priority 3:** lower than every PVDD zone and 3V3 lane, so those keep their copper and the GND zone clears round
+  them, e.g. the trunk end at x 137.4.
+- **Uncovered part:** the last ~3 mm of the diagonals before the U12 vias lie over In2 PVDD.
+- **Stitching:** 7 GND vias (0.82/0.3) along the bundle tie the zone to In1 GND at (152.3, 40.5), (141.1, 55.0),
+  (145.1, 55.0), (152.3, 55.0), (146.4, 66.0), (152.3, 66.0) and (146.9, 76.5). That last one is just right of the In1
+  AGND zone, so it lands on GND. The zone also picks up the existing GND vias and THT GND pads in the area.
+- **I²S vias at U12:** the four F.Cu → B.Cu vias sat on a 0.92 mm pitch, leaving 0.10 mm between neighbours. They now
+  zigzag: MCLK (137.9, 80.1) and SDIN (139.2, 81.4) stay put, while SCLK → (139.0, 80.3) and LRCK → (140.4, 81.5) slide
+  0.4 mm up their own B.Cu diagonals, which simply get shorter. Centres are now ≥ 1.1 mm apart (0.82 mm via + 0.2 mm).
+
 **Layout status (main PCB, 2026-12-13).** DRC: 0 violations.
 
 - **Routed:**
