@@ -95,7 +95,7 @@ All ICs on the board, grouped by function. Sheet = schematic sheet the part is o
 | U14 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP SPDIF | Buffer driving the coax output network (T1 → CN6) from U4 SPDIFOUT |
 | U16 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK buffer for CN3 (U4 CLKOUT → main TAS3251) |
 | U17 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | MCLK2 buffer for CN8 (U4 CLKOUT → second amp) |
-| U20–U23 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | CN9 buffers: MCLK (U5 pin 14), LRCK, SCLK, SDATA2 (U5 pin 53) from the XU316 to the cable. At CN9: U20/U21 below it, U22/U23 left of it |
+| U20–U23 | SN74LVC1G34DBVR | SOT-23-5 | C840096 | DSP I2S Out | CN9 buffers: MCLK (U5 pin 14), LRCK, SCLK, SDATA2 (U5 pin 32) from the XU316 to the cable. At CN9: U22/U23 left of it, U20/U21 side by side under its left half |
 
 Other active and timing parts:
 
@@ -161,6 +161,7 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
 - **1 oz outer copper is enough:** the highest buck current is ≈ 1 A (U3 worst case; U2 0.92 A hot worst case, U1 0.35 A). A 1 mm wide 1 oz outer trace carries ≈ 2 A at 10 °C rise (IPC-2221), and the SW/VIN/VOUT paths are only a few mm long. Each AP6320x dissipates ≈ 0.1–0.3 W; with the solid GND pin connection, the F.Cu/B.Cu pours and the via cluster into In1, that is a ≈ 10–30 °C rise. 2 oz outer copper only adds cost and raises JLC's minimum track/space well above the 0.1 mm used around U4 and U5.
 - **Vias around U2 (2026-12-11):** the GND pads (U2 pin 4, C39/C47, R8/R10, C45) sit in the `GND_BUCK_U2` pour with its via cluster; +1V2 at C41/C42/C72/C68 goes into `PWR_1V2`. New: 3.3V via at R7 pin 1 (EN pull-up). No vias for the U2 FB divider (R9/C46/C45 +1V2 is outside the `PWR_1V2` island, route it as a track to the output caps) or for +VIN_SYS (no plane; still to be routed to C39/C47/pin 3).
 - **Vias around CN9 (2026-12-11):** U20/U21 pin 3 (GND) and pin 5 (3.3V), C109 and C110 both pads, 0.6/0.3 mm (C110 GND 0.45/0.25) with short stubs. CN9 pin 1 (GND) is through-hole and reaches In1 directly.
+- **U20/U21 row under CN9 (2026-12-14):** U21 moved up beside U20 (U20 (96.6, 108.4), U21 (100.68, 108.4), both −90°, outputs up toward CN9, inputs on pin 2 facing down). R46 stands vertically between them (98.62, 107.8) and R47 sits right of U21 (103.15, 107.3), each with a short F.Cu run to CN9 pins 3/4. The row is limited by the CN5 courtyard (x ≥ 102.2) on the right and the C4 hole on the left. Inputs: a 0.6/0.3 via under each pin 2 (XU_MCLK at (96.4, 110.75), XU_LRCLK at (100.6, 110.65)), to be fed on B.Cu from the left path. The XU_LRCLK via stays left of the In2 +1V8 track at x 101.13–101.43. U21 pin 5 → 3.3V via (100.45, 106.25), pin 3 → GND via (102.3, 110.6). C110 (99.2, 111.6) decouples through its own vias to the In2 3.3V and In1 GND planes (no room for it at the pin). C109 has its own GND via (94.45, 109.7), so the old GND run along y 110.3 is gone.
 
 ### Net classes and track widths
 
@@ -208,7 +209,7 @@ CN1–CN3 and CN8 are JST XH, wired with straight cables (pin 1 → pin 1).
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
 | CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 22 Ω RN1 A–C (4×0402 array, C25499), MCLK = CLKOUT via U16 + R39 |
 | CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 22 Ω RN1 D + RN2 A–B (RN2 C–D spare), MCLK2 = CLKOUT via U17 + R40. Top edge, next to MH2 |
-| CN9, XH 6-pin | amp CN8 (minimal build) | I²S straight from the XU316, same pinout as CN3/CN8: 1 GND, 2 NC, 3 MCLK (APLLOUT pin 14), 4 LRCK, 5 SCLK (shared with the XU316 → U4 lines), 6 SDIN = XU_SDATA2 (pin 53). Each line through an LVC1G34 buffer (U20–U23) + 22 Ω (R46–R49), placed at CN9 (no room at U5). For an amp without the ADAU1466, or a second stereo pair. Right side, next to CN5 (planned) |
+| CN9, XH 6-pin | amp CN8 (minimal build) | I²S straight from the XU316, same pinout as CN3/CN8: 1 GND, 2 NC, 3 MCLK (APLLOUT pin 14), 4 LRCK, 5 SCLK (shared with the XU316 → U4 lines), 6 SDIN = XU_SDATA2 (pin 32). Each line through an LVC1G34 buffer (U20–U23) + 22 Ω (R46–R49), placed at CN9 (no room at U5). For an amp without the ADAU1466, or a second stereo pair. Right side, next to CN5 (planned) |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×10 1.27 mm | — | XU316 xSYS2 (JTAG + xSCOPE) for the XTAG4 debugger, [cable](#debug-cable) |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
@@ -650,8 +651,8 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | BCLK out | **13** X1D10 | 1C, tile 1 | `XU_BCLK_U5` → R30 22 Ω → `XU_BCLK` → ADAU1466 BCLK_IN0 (57) |
 | LRCLK out | **10** X1D01 | 1B, tile 1 | `XU_LRCLK_U5` → R31 22 Ω → `XU_LRCLK` → ADAU1466 LRCLK_IN0 (58) |
 | SDATA out | **9** X1D00 | 1A, tile 1 | `XU_SDATA_U5` → R32 22 Ω → `XU_SDATA` → ADAU1466 SDATA_IN0 (59) |
-| SDATA2 out (CN9) | **53** X1D34 | 1K, tile 1 | `XU_SDATA2` → U23 → R49 → CN9 pin 6. Second data line on the same BCLK/LRCLK (lib_xua: 4 DAC channels) |
-| SDATA in (optional, USB recording) | 32 X1D13 or 39 X1D22 | 1F / 1G, tile 1 | not wired |
+| SDATA2 out (CN9) | **32** X1D13 | 1F, tile 1 | `XU_SDATA2` → U23 → R49 → CN9 pin 6. Second data line on the same BCLK/LRCLK (lib_xua: 4 DAC channels). Moved from pin 53 (X1D34, 1K) on 2026-12-14: pin 32 is the leftmost free pin on the bottom edge, so the line reaches the path down the left side (west of D2 and the +0V9 buck) to U23 without crossing the xSCOPE lines; pin 53 faces the C81–C85 decoupling column, U7 and the buck. C10/C90/C79 sit under pin 32: via at the pin, then B.Cu |
+| SDATA in (optional, USB recording) | 39 X1D22 | 1G, tile 1 | not wired. 53 X1D34 (1K) is the last free tile-1 1-bit port |
 | Preset select bit 0 | **6** X0D00 | 1A, tile 0 | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
 | Preset select bit 1 | **11** X1D09 | 4A3, tile 1 | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
 
@@ -704,8 +705,8 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
 1. **Board file (`.xn`):** chip type, crystal (24 MHz), flash, and the port names used, e.g.
    `PORT_I2S_DAC0`, `PORT_I2S_BCLK`, `PORT_I2S_LRCLK`, `PORT_MCLK_IN` mapped to the pins chosen
    for the ADAU1466 link, all on tile 1: `PORT_MCLK_IN` XS1_PORT_1D (APLLOUT, internal),
-   `PORT_I2S_BCLK` 1C (X1D10), `PORT_I2S_LRCLK` 1B (X1D01), `PORT_I2S_DAC0` 1A (X1D00);
-   optional `PORT_I2S_ADC0` 1F (X1D13). Presets: tile 0 1A (X0D00) and tile 1 4A bit 3 (X1D09).
+   `PORT_I2S_BCLK` 1C (X1D10), `PORT_I2S_LRCLK` 1B (X1D01), `PORT_I2S_DAC0` 1A (X1D00),
+   `PORT_I2S_DAC1` 1F (X1D13, CN9); optional `PORT_I2S_ADC0` 1G (X1D22). Presets: tile 0 1A (X0D00) and tile 1 4A bit 3 (X1D09).
    `AUDIO_IO_TILE` = 1, `XUD_TILE` = 0.
 2. **Build defines (`xua_conf.h` / CMake):**
 

@@ -3579,7 +3579,7 @@
 		)
 		(uuid "c145a5cc-eff5-4d2c-b869-fe119b80d7a4")
 	)
-	(text "I2S to the ADAU1466 (XU316 = I2S master, audio I/O on tile 1):\nBCLK pin 13 X1D10 (1C), LRCLK pin 10 X1D01 (1B), SDATA pin 9 X1D00 (1A).\nMCLK = application PLL on pin 14 X1D11, read inside tile 1 on port 1D (no loop-back);\npin 14 also drives XU_MCLK to CN9. SDATA2 (CN9) = pin 53 X1D34 (1K).\nR30-R32 22R at U5. Presets: XU_PRESET0 pin 6 X0D00, XU_PRESET1 pin 11 X1D09."
+	(text "I2S to the ADAU1466 (XU316 = I2S master, audio I/O on tile 1):\nBCLK pin 13 X1D10 (1C), LRCLK pin 10 X1D01 (1B), SDATA pin 9 X1D00 (1A).\nMCLK = application PLL on pin 14 X1D11, read inside tile 1 on port 1D (no loop-back);\npin 14 also drives XU_MCLK to CN9. SDATA2 (CN9) = pin 32 X1D13 (1F).\nR30-R32 22R at U5. Presets: XU_PRESET0 pin 6 X0D00, XU_PRESET1 pin 11 X1D09."
 		(exclude_from_sim no)
 		(at 145.796 28.448 0)
 		(effects
@@ -14157,8 +14157,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 91.44)
-			(xy 182.88 91.44)
+			(xy 121.92 116.84) (xy 121.92 135.89)
 		)
 		(stroke
 			(width 0)
@@ -14166,9 +14165,19 @@
 		)
 		(uuid "8f24f547-18ce-41f3-b1a2-491b92ec4a51")
 	)
+	(wire
+		(pts
+			(xy 121.92 135.89) (xy 134.62 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec3d00b-d564-482a-afbe-4080543284b5")
+	)
 	(global_label "XU_SDATA2"
 		(shape output)
-		(at 182.88 91.44 0)
+		(at 134.62 135.89 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14178,7 +14187,7 @@
 		)
 		(uuid "27034c87-33ed-41c5-a6c5-b558219d4dad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.88 91.44 0)
+			(at 134.62 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
