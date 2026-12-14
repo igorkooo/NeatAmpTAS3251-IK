@@ -111,7 +111,10 @@ Do at least changes 1–5 above first. Run 3–4 and 6 on a current-limited benc
 |---|---|---|---|---|
 | 11 | **Inrush** at mains switch-on with the real PSU: current probe on the supply input | T6, [P0-4](hw_review_2026-11-06.md#p0-4) | I²t ≪ 12 A²s (F1 derated) | F1 rating; NTC or soft-start → 2.0 if needed |
 | 12 | **UHP-500-36 start-up** into ~6600 µF | T7 | No hiccup | PSU choice / bulk capacitance |
-| 13 | **SPK_OUT overshoot** at the pins at 35 V and high power | T9, [V1.0 PVDD](hw_review_2026-11-06.md#v10-pvdd) | Peaks well below 50 V | Confirms C108/C109 placement under the pins in V1.3 |
+| 13 | **SPK_OUT overshoot** at the pins on **all four outputs** (A+, A−, B+, B−), at 35 V, 4 Ω, idle and high power. Probe at the pin/lane next to U12 with a ground spring to the nearest GND via (no long ground clip), scope ≥ 200 MHz. Record peak, undershoot, ringing frequency and decay, rising and falling edge | T9, [V1.0 PVDD](hw_review_2026-11-06.md#v10-pvdd) | Peaks well below 50 V (abs. max SPK_OUT; ~15 V headroom at 35 V), undershoot not far below −0.3 V | Confirms C108/C109 and C85/C74 placement in V1.3. Repeat on the first V1.3 board |
+| 14 | **A+ vs A− (B+ vs B−) edge comparison** from the shots of test 13: rise/fall time, overshoot, ringing | T9 | On V1.3 the halves of a channel look alike (C73/C83 now on B.Cu behind pins 43/32, BST loop ~6 mm like C72/C82) | On V1.0: whether a long BST loop shows at all. On V1.3: confirms the C73/C83 move |
+| 15 | **Bootstrap stress:** 20 Hz sine into 4 Ω, up to and into clipping, both channels, at 35 V | T9 | No BST UVP or other fault (/FAULT pin, fault register), no half-bridge dropouts on the scope | 33 nF BST value and the BST loop layout |
+| 16 | *Optional:* **near-field probe** sweep over U12, output lanes and inductors at idle and high power, V1.0 vs V1.3 | — | V1.3 not worse than V1.0; no strong peaks in the AM band | EMC pre-check before a box build |
 
 ### C. Firmware to finish on V1.0/V1.1
 
