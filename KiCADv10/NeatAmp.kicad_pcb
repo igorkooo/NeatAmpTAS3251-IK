@@ -64705,6 +64705,22 @@
 		(uuid "81bfc4cc-639a-44b1-a9a1-05adc7ad1993")
 	)
 	(segment
+		(start 107.672015 65.547422)
+		(end 107.672015 61.632015)
+		(width 1.016)
+		(layer "In2.Cu")
+		(net "3.3V")
+		(uuid "959e8a6d-1ac0-4f4e-ae82-a9fcc97acab3")
+	)
+	(segment
+		(start 107.672015 61.632015)
+		(end 98.25 52.21)
+		(width 1.016)
+		(layer "In2.Cu")
+		(net "3.3V")
+		(uuid "f162d7f0-9e78-4516-a953-d8ef2bc5e330")
+	)
+	(segment
 		(start 82.012 31.488)
 		(end 71.5 42)
 		(width 0.25)
