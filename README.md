@@ -643,6 +643,17 @@ zone/via code is in `tools/pourlib.py`.
     the In2 GND below and to the right. KiCad puts no thermal spokes from it to the C55 pin; its ring vias provide the joint.
 - **DRC:** no new violations; unconnected items unchanged (90).
 
+**CN1 GND return (2026-12-15, `tools/cn1_gnd_pours.py`).** CN1 pin 2 carries the whole board's supply return (F1 = 5 A).
+It used to have only the 0.38 mm R5 track on F.Cu, plus 4 × 0.25 mm spokes on each of In1/In2.
+
+- **`CN1_GND_B` (B.Cu, solid, x 84.4–97.2):** reaches CN6's GND pins too. 6 Power vias (1.016/0.508) sit ~2.5 mm
+  around the pin, into In1/In2 GND. There is no via on the left, toward pin 1 and `CN1_P1_IN`.
+- **`CN1_GND_F` (F.Cu, priority 2, x 84.6–92.6 below R5/L1):** 1.0 mm thermal spokes, like `CN1_P1_IN` on pin 1, so the
+  screw terminal still solders. It merges with `GND_CN6`.
+- **Pin 1 (CN1_P1):** unchanged. A short ~5 mm wide F.Cu pour to the SMD fuse F1 on 4 × 1.0 mm spokes is ample for 5 A,
+  and B.Cu would only take a via detour.
+- **DRC:** no new violations; unconnected items unchanged (89).
+
 **Layout status (main PCB, 2026-12-13).** DRC: 0 violations.
 
 - **Routed:**

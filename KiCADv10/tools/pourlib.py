@@ -10,7 +10,7 @@ LAYER = {'F': pcbnew.F_Cu, 'B': pcbnew.B_Cu, 'In1': pcbnew.In1_Cu, 'In2': pcbnew
 
 
 def apply(path, zones, vias):
-    """zones: {name: (net, layers 'F,B', priority, [(x, y), ...], pad_connection)};
+    """zones: {name: (net, layers 'F,B', priority, [(x, y), ...], pad_connection[, spoke_mm])};
     vias: [(net, x, y, diameter, drill)]. Fills all zones and saves."""
     b = pcbnew.LoadBoard(path)
     nets = b.GetNetsByName()
@@ -23,7 +23,7 @@ def apply(path, zones, vias):
     for item in old:
         b.Delete(item)
 
-    for name, (net, layers, prio, pts, conn) in zones.items():
+    for name, (net, layers, prio, pts, conn, *spoke) in zones.items():
         ls = pcbnew.LSET()
         for l in layers.split(','):
             ls.AddLayer(LAYER[l])
@@ -36,7 +36,7 @@ def apply(path, zones, vias):
         z.SetMinThickness(MM(0.254))
         z.SetPadConnection(conn)
         z.SetThermalReliefGap(MM(0.25))
-        z.SetThermalReliefSpokeWidth(MM(0.25))
+        z.SetThermalReliefSpokeWidth(MM(spoke[0] if spoke else 0.25))
         z.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
         o = z.Outline()
         o.NewOutline()
