@@ -623,8 +623,25 @@ with no tracks. The outlines are made by `KiCADv10/tools/lc_filter_pours.py`; re
 - **Stitching vias:** 8 Speaker vias (1.016/0.508) per leg in two columns at x 187.4/189.0, beside the SMD inductor
   (XGL1712) pad 2. They let B.Cu share the current when the SMD inductor is fitted; the THT MA5172 pads join the
   layers by themselves. The THT cap and connector pads already join F.Cu and B.Cu, so they have no extra vias around them.
-- **Inductor input side:** OUTx stays on its existing F.Cu pours only. B.Cu under U12 → L is busy.
 - **DRC:** no new violations. Unconnected items 114 → 90: all 20 A±/B± items and the 4 HF-cap GND pads are now joined.
+
+**Inductor input side and PVDD bulk caps (2026-12-15).** Same script, plus `tools/bulk_cap_pours.py`. Shared
+zone/via code is in `tools/pourlib.py`.
+
+- **Inductor pin 1 (OUTx), SMD or THT:** before this, pin 1 was fed only by the F.Cu `OUTx_POUR` zones. OUTA+/OUTB− came
+  in through a 2.7 × ~35 mm strip at x 166.8–169.5, and OUTA−/OUTB+ touched only the end (≈1 mm) of the SMD pad. Now:
+  - `L_IN_<leg>_F` (F.Cu, priority 10) covers SMD pad 1 plus 2 mm to its right, with 6 vias at x 175.3 beside the pad.
+  - `L_IN_<leg>_B` (B.Cu, priority 2) runs from the F.Cu feed to under the inductor and takes in the THT pin 1.
+  - OUTA+/OUTB− B.Cu are 5.5 mm strips parallel to the F.Cu strips, stitched every 3.5 mm at x 168.15.
+    OUTA−/OUTB+ get 5 stitching vias each where their F.Cu feeds reach the pad.
+- **C54/C55 (2200 µF):** each pin used to reach its plane only through four 0.25 mm thermal spokes on inner copper,
+  with nothing on the outer layers.
+  - B.Cu `C54_GND_B`, `C54_PVDD_B`, `C55_PVDD_B` and `C55_GND_B` are solid islands, x 152.5–163.
+  - Each pin has a ring of 7 Power vias (1.016/0.508) at ~2.5 mm into In2 PVDD or In1/In2 GND. Vias join the planes
+    solidly, so this bypasses the spokes, and the pins solder like before.
+  - In2 had no copper under C55's GND pin (x 140–169, y 107–124.7). `GND_C55_IN2` (priority 1) fills that gap and joins
+    the In2 GND below and to the right. KiCad puts no thermal spokes from it to the C55 pin; its ring vias provide the joint.
+- **DRC:** no new violations; unconnected items unchanged (90).
 
 **Layout status (main PCB, 2026-12-13).** DRC: 0 violations.
 
