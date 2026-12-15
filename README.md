@@ -606,6 +606,26 @@ neighbour is In2, not the In1 GND plane, so the bundle gets its own GND zone on 
   zigzag: MCLK (137.9, 80.1) and SDIN (139.2, 81.4) stay put, while SCLK → (139.0, 80.3) and LRCK → (140.4, 81.5) slide
   0.4 mm up their own B.Cu diagonals, which simply get shorter. Centres are now ≥ 1.1 mm apart (0.82 mm via + 0.2 mm).
 
+**Output LC filter pours (2026-12-15).** Inductor pin 2 → film caps → CN2/CN3 is copper pour on **both F.Cu and B.Cu**,
+with no tracks. The outlines are made by `KiCADv10/tools/lc_filter_pours.py`; re-running it replaces them.
+
+- **Zones:** each zone sits on both layers, with 0.25 mm clearance and *solid* pad connection, so there are no thermal
+  spokes in the current path.
+  - `LC_A+`, `LC_A-`, `LC_B+`, `LC_B-` (priority 2) start at x 179, about 5 mm right of the inductor pin-1
+    switching pads, and run to the board edge.
+  - `LC_GND_A` (y 49.6–72.1) and `LC_GND_B` (y 104.9–127.1) (priority 1) span x 187.5 to the edge.
+- **Why fingers:** on each leg the cap signal pads are at the outer edge and the GND pads face the middle. The
+  connector pins (CN2 58.4/63.5, CN3 113.4/118.5) sit inside that middle GND band. So each signal pour sends a
+  7.5 mm finger (x 209.9–217.4) across the band to its pin and to its 0402 HF cap (C88/C92/C96/C100).
+  - The + and − fingers are 0.6 mm apart, so no GND sliver can fill between them.
+  - The fingers cut a GND island off on the right (C91/C88/C92/C95, and C99/C96/C100/C103). It holds THT cap pads,
+    so it is tied to In1/In2 GND through their barrels; no extra GND vias are needed.
+- **Stitching vias:** 8 Speaker vias (1.016/0.508) per leg in two columns at x 187.4/189.0, beside the SMD inductor
+  (XGL1712) pad 2. They let B.Cu share the current when the SMD inductor is fitted; the THT MA5172 pads join the
+  layers by themselves. The THT cap and connector pads already join F.Cu and B.Cu, so they have no extra vias around them.
+- **Inductor input side:** OUTx stays on its existing F.Cu pours only. B.Cu under U12 → L is busy.
+- **DRC:** no new violations. Unconnected items 114 → 90: all 20 A±/B± items and the 4 HF-cap GND pads are now joined.
+
 **Layout status (main PCB, 2026-12-13).** DRC: 0 violations.
 
 - **Routed:**
