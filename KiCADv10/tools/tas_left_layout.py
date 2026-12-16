@@ -21,7 +21,8 @@ Signal plan (pin numbers of U12, left row, x = 126.76):
            between the INA and INB corridors; R39/R40 outputs drop to B.Cu vias (route to CN13 later).
   Pins 5-12: C65/C66 (CPVSS), C64 (CN-CP, horizontal), C67 (3.3V), C71 (DVDD_REG), C69 + C21 (GVDD) and the
            GVDD via moved to (123.45, 84.15) with a short In2 stub to the existing In2 12V_GVDD track.
-GND/AGND vias are placed per part; pours are left to the pour scripts / a later pass.
+GND/AGND vias are placed per part; the In1 AGND island outline (AGND_OUTLINE) follows this placement.
+TP23 is deleted (removed from the schematic); C20 (B.Cu GVDD bulk) sits below the INB pair on GND.
 """
 import sys
 import pcbnew
@@ -29,7 +30,7 @@ import pcbnew
 MM = pcbnew.FromMM
 TOMM = pcbnew.ToMM
 
-BOX = (108.0, 126.8, 62.0, 96.0)
+BOX = (108.0, 126.8, 62.0, 98.0)
 
 OWN_NETS = ['/Amplifier/DAC_OUTA+', '/Amplifier/DAC_OUTA-', '/Amplifier/DAC_OUTB+', '/Amplifier/DAC_OUTB-',
             '/Amplifier/DAC_FILTA+', '/Amplifier/DAC_FILTA-', '/Amplifier/DAC_FILTB+', '/Amplifier/DAC_FILTB-',
@@ -39,10 +40,11 @@ OWN_NETS = ['/Amplifier/DAC_OUTA+', '/Amplifier/DAC_OUTA-', '/Amplifier/DAC_OUTB
             '/Amplifier/U12_DVDD', 'Net-(CN13-Pin_1)', 'Net-(CN13-Pin_3)',
             'GND', 'AGND', '3.3V', '12V_GVDD']
 # shared nets: only these F.Cu segments/vias inside the box are ours (the rest of their routing stays)
-SHARED = {'GND', 'AGND', '3.3V', '12V_GVDD'}
+SHARED = {'GND', '3.3V', '12V_GVDD'}
 SHARED_BOX = (117.0, 126.8, 62.0, 93.5)       # tracks of shared nets fully inside this box are replaced
+OLD_VIAS = {('12V_GVDD', 116.0, 88.3), ('GND', 117.3, 91.4)}   # earlier C20 position
 KEEP_VIAS = {('3.3V', 121.40, 81.30)}           # C68 (B.Cu) 3.3V feed into the In2 lane
-IN_BOX = (110.0, 123.1, 80.0, 98.0)             # In2 12V_GVDD feed and C20 B.Cu stubs
+IN_BOX = (110.0, 123.1, 80.0, 98.5)             # In2 12V_GVDD feed and C20 B.Cu stubs
 
 # ---------------------------------------------------------------- placement
 # ref: (x, y, {pad: side}) ; side = where that pad must end up relative to the part centre
@@ -74,7 +76,7 @@ PLACE = {
     'C71': (120.50, 82.70, {'2': 'right'}),    # DVDD_REG right (pin 11), GND left
     'C69': (124.80, 83.80, {'2': 'top'}),      # GVDD top (pin 12), GND bottom (pin 13)
     'C21': (121.60, 84.25, {'1': 'right'}),    # GVDD right (next to the GVDD via), GND left
-    'C20': (116.00, 90.65, {'1': 'top'}),      # B.Cu GVDD bulk, on the In2 GVDD feed (x 116)
+    'C20': (119.80, 96.40, {'1': 'left'}),     # B.Cu GVDD bulk on the In2 GVDD feed, GND side (below INB)
     # pins 17-21 staircase (vertical, signal pad on top)
     'R36': (118.05, 87.23, {'2': 'top'}),      # OC_ADJ 27k (0402)
     'R38': (119.30, 88.125, {'2': 'top'}),     # FREQ_ADJ 10k
@@ -82,8 +84,7 @@ PLACE = {
     'R40': (122.30, 89.395, {'2': 'top'}),     # OSC_IOP 22R
     'C78': (123.80, 89.875, {'2': 'top'}),     # DVDD 1u
     'TP21': (116.45, 87.10, {}),
-    'TP23': (109.50, 88.00, {}),               # no free DVDD path: parked, unrouted (see README)
-    'TP8': (108.80, 72.00, {}),
+    'TP8': (109.60, 72.00, {}),
 }
 
 SIDE = {'left': (-1, 0), 'right': (1, 0), 'top': (0, -1), 'bottom': (0, 1)}
@@ -205,11 +206,11 @@ def route(b):
     # In2 feed moved off x 123 (the pin 17-21 parts need vias there): via (123,97.3) -> x 116 -> y 85.3 -> GVDD via
     T('12V_GVDD', [(123.00, 97.30), (116.00, 97.30), (116.00, 85.30), (122.65, 85.30), (123.45, 84.50), (123.45, 84.15)],
       1.016, 'In2')
-    # C20 (B.Cu bulk) on the feed
-    V('12V_GVDD', 116.00, 88.30)
-    T('12V_GVDD', [(116.00, 88.30), P('C20', '1')], 1.016, 'B')
-    V('GND', 117.30, 91.40)
-    T('GND', [(117.30, 91.40), P('C20', '2')], 1.016, 'B')
+    # C20 (B.Cu bulk) on the feed, outside the AGND area
+    V('12V_GVDD', 117.10, 97.30)
+    T('12V_GVDD', [(117.10, 97.30), P('C20', '1')], 1.016, 'B')
+    V('GND', 122.00, 95.90)
+    T('GND', [(122.00, 95.90), P('C20', '2')], 1.016, 'B')
     # C69 GND -> pin 13
     xp, yp = U(13); x, y = P('C69', '1')
     T('GND', [(x, y), (x + 0.3, yp + 0.1), (xp, yp)], 0.3)
@@ -227,6 +228,25 @@ def route(b):
     T('Net-(CN13-Pin_1)', [P('R39', '1'), (120.50, 91.90)]); V('Net-(CN13-Pin_1)', 120.50, 91.90)
     T('Net-(CN13-Pin_3)', [P('R40', '1'), (121.90, 92.50)]); V('Net-(CN13-Pin_3)', 121.90, 92.50)
     return out
+
+
+# In1 AGND island (priority 1 over the In1 GND plane; joined to GND only through R49).
+# Left of U12 it now follows the new placement: AGND under the DAC staircase, RC filter, FILT columns and
+# C57-C60 (the boundary parts); GND under the pin 5-21 parts and their vias. INA crosses the edge at
+# x 118.9, INB at x 116.2, each once and straight. The right-hand part (pins 55/56, U5, R49) is unchanged.
+AGND_OUTLINE = [(108.5, 65.4), (125.3, 65.4), (125.3, 70.0), (135.2, 70.0), (135.2, 62.5), (141.1, 62.5),
+                (141.1, 69.5), (145.6, 69.5), (145.6, 78.0), (142.0, 78.0), (142.0, 77.3), (134.8, 77.3),
+                (134.8, 78.48), (123.4, 78.48), (123.4, 76.9), (119.3, 76.9), (119.3, 82.6), (118.9, 82.6),
+                (118.9, 86.6), (116.2, 86.6), (116.2, 98.0), (108.5, 98.0)]
+
+
+def agnd_zone(b):
+    z = [z for z in b.Zones() if z.GetZoneName() == 'AGND' and z.GetLayer() == pcbnew.In1_Cu][0]
+    o = z.Outline()
+    o.RemoveAllContours()
+    o.NewOutline()
+    for x, y in AGND_OUTLINE:
+        o.Append(MM(x), MM(y))
 
 
 def clear(b):
@@ -247,13 +267,16 @@ def clear(b):
             if (n, round(TOMM(p.x), 2), round(TOMM(p.y), 2)) in KEEP_VIAS:
                 continue
             # vias of the own (non-shared) nets left of the U12 pad row, shared-net vias in the shared box
-            if inside(p, box) and TOMM(p.x) < 126.0 and not (n == '12V_GVDD' and TOMM(p.y) > 96.0):
+            if (n, round(TOMM(p.x), 2), round(TOMM(p.y), 2)) in OLD_VIAS:
+                dead.append(t)
+            elif inside(p, box) and TOMM(p.x) < 126.0 and \
+                    (n, round(TOMM(p.x), 2), round(TOMM(p.y), 2)) != ('12V_GVDD', 123.0, 97.3):
                 dead.append(t)
         elif t.GetLayer() != pcbnew.F_Cu:
             # inner/bottom: only the 12V_GVDD feed (In2, x <= 123) and the C20 B.Cu stubs are ours
             if n in ('12V_GVDD', 'GND') and inside(t.GetStart(), IN_BOX) and inside(t.GetEnd(), IN_BOX) and \
                     (t.GetLayer() == pcbnew.In2_Cu and n == '12V_GVDD' or t.GetLayer() == pcbnew.B_Cu and
-                     max(TOMM(t.GetStart().x), TOMM(t.GetEnd().x)) < 118.5):
+                     max(TOMM(t.GetStart().x), TOMM(t.GetEnd().x)) < 122.5):
                 dead.append(t)
         else:
             if inside(t.GetStart(), box) and inside(t.GetEnd(), box) and \
@@ -293,8 +316,12 @@ def build(b, items):
 if __name__ == '__main__':
     path = sys.argv[1]
     b = pcbnew.LoadBoard(path)
+    tp = b.FindFootprintByReference('TP23')     # removed from the schematic (probe C78 instead)
+    if tp:
+        b.Delete(tp)
     place(b)
     print('removed', clear(b), 'items')
     print('added', build(b, route(b)), 'segments')
+    agnd_zone(b)
     pcbnew.ZONE_FILLER(b).Fill(b.Zones())
     b.Save(path)

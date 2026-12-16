@@ -463,18 +463,21 @@ AGND covers the analog DAC side of the TAS3251, everything else is GND:
 
 | AGND part | Covers |
 |---|---|
-| Top left of U12 | DAC_OUT pins 1–4 and the RC filter R23–R30, C56, C63, TP8 |
-| Bottom left of U12 | C57–C60 (DAC_FILT → INA±/INB±) |
+| Top left of U12 | DAC_OUT pins 1–4 (outward staircase) and the RC filter R23–R30, C56, C63, TP8; each 100 k has its own AGND via |
+| Left of U12, x 108.5–118.9 / 116.2 | The four DAC_FILT columns and C57–C60 (DAC_FILT → INA±/INB±) |
 | Under the end of U12 (pins 1–4 and 55/56) | Joins left and right, so the filter's return closes at AGND pin 55 |
 | Top right of U12 | AGND pin 55 / +3.3VA pin 56 references (C61, C62) and the analog LDO U5 with C42, C43, TP7, R49 |
 
 Kept on GND on purpose:
 
-- **Charge pump** pins 5–8 with C64–C66 and C67: the AGND edge runs between pin 4 and pin 5.
+- **Charge pump** pins 5–8 with C64–C66, plus C67, C71, C69/C21: the AGND edge runs between pin 4 and pin 5
+  (y 78.48 under the pin stubs, y 76.9 left of x 123.4) and leaves these parts and their GND vias on GND.
 - **INA±/INB± at the pins** (15/16, 25/26): they are inputs of the power stage, which is referenced to
   GND (pins 13/14/22, C80 AVDD and C81 C_START to GND). C57–C60 are the boundary; route each pair coupled
-  and cross the AGND → GND edge once, straight ([A2](hw_review_2026-11-06.md#open-items)). R36, R38–R40,
-  C20, C68 and C78 between C57–C60 and U12 stay on GND (A4).
+  and cross the AGND → GND edge once, straight ([A2](hw_review_2026-11-06.md#open-items)): INA± at x 118.9,
+  INB± at x 116.2. R36, R38–R40, C78, TP21 and C68 stay on GND (A4); C20 (GVDD bulk, B.Cu) sits below the
+  INB pair on the In2 GVDD feed, outside the AGND area. Placement, routing and this outline come from
+  `KiCADv10/tools/tas_left_layout.py`.
 - **SDA/SCL** pins 53/54, C77/L15 on the +5V side of U5, and the heatsink screw pads.
 
 Every AGND pad needs its own via into the zone (A5); until then DRC reports the zone as isolated copper.
@@ -688,7 +691,7 @@ nothing under its feet ([V1.3-1](hw_review_2026-11-06.md#v13-1)).
 
 #### Test points
 
-V1.3 keeps 15 of the original 30 test points (bare 1 mm pads), all useful ones
+V1.3 keeps 14 of the original 30 test points (TP23 dropped) (bare 1 mm pads), all useful ones
 reachable with the heatsink fitted.
 
 | Priority | TP | Net | Reachable with heatsink |
@@ -704,7 +707,6 @@ reachable with the heatsink fitted.
 | Useful | TP14–TP17 | I²S at U12 (MCLK, SCLK, SDIN, LRCK) | yes |
 | Heatsink off | TP7 | +3.3VA | no |
 | Heatsink off | TP21 | OC_ADJ | no |
-| Heatsink off | TP23 | DVDD (U12 internal regulator) | no |
 
 Removed in V1.3 (they still exist on V1.0–V1.2 boards). Probe here instead:
 
