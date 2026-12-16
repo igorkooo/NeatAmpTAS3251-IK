@@ -10,7 +10,8 @@ Re-runnable: before routing it deletes the F.Cu tracks/vias of the nets it owns 
 
 Signal plan (pin numbers of U12, left row, x = 126.76):
   DAC_OUT  pins 1-4 (B+, B-, A-, A+) leave outward as a staircase (verticals x 125.3/124.8/124.3/123.8)
-           up to R23-R26 (499R) at x 122, rows y 68.6 (B+), 70.1 (B-), 71.6 (A-), 73.1 (A+).
+           up to R23-R26 (499R) at x 122, rows y 71.1 (B+), 72.6 (B-), 74.1 (A-), 75.6 (A+)
+           (block moved 2.5 mm closer to the pins by hand on 2026-12-16).
   DAC_FILT rows -> C56/C63 (1 nF diff) at x 120 -> left; each row has its 100k (R27-R30) hanging off it
            with an AGND via, then turns down: A+ x 117.7, A- x 114.45, B- x 112.7, B+ x 111.225.
   DC block A: C57 (A+) / C58 (A-) vertical, pad 1 on top, bottoms -> INA+ y 85.15 / INA- y 85.78 -> pins 15/16.
@@ -42,7 +43,8 @@ OWN_NETS = ['/Amplifier/DAC_OUTA+', '/Amplifier/DAC_OUTA-', '/Amplifier/DAC_OUTB
 # shared nets: only these F.Cu segments/vias inside the box are ours (the rest of their routing stays)
 SHARED = {'GND', '3.3V', '12V_GVDD'}
 SHARED_BOX = (117.0, 126.8, 62.0, 93.5)       # tracks of shared nets fully inside this box are replaced
-OLD_VIAS = {('12V_GVDD', 116.0, 88.3), ('GND', 117.3, 91.4)}   # earlier C20 position
+# vias outside the clear boxes that this script owns (earlier and current C20 vias): deleted before re-adding
+OLD_VIAS = {('12V_GVDD', 116.0, 88.3), ('GND', 117.3, 91.4), ('12V_GVDD', 117.1, 97.3), ('GND', 122.0, 95.9)}
 KEEP_VIAS = {('3.3V', 121.40, 81.30)}           # C68 (B.Cu) 3.3V feed into the In2 lane
 IN_BOX = (110.0, 123.1, 80.0, 98.5)             # In2 12V_GVDD feed and C20 B.Cu stubs
 
@@ -50,18 +52,18 @@ IN_BOX = (110.0, 123.1, 80.0, 98.5)             # In2 12V_GVDD feed and C20 B.Cu
 # ref: (x, y, {pad: side}) ; side = where that pad must end up relative to the part centre
 PLACE = {
     # DAC series R (pad 1 = FILT on the left, pad 2 = DAC_OUT on the right)
-    'R23': (122.00, 68.60, {'1': 'left'}),
-    'R24': (122.00, 70.10, {'1': 'left'}),
-    'R25': (122.00, 71.60, {'1': 'left'}),
-    'R26': (122.00, 73.10, {'1': 'left'}),
+    'R23': (122.00, 71.10, {'1': 'left'}),
+    'R24': (122.00, 72.60, {'1': 'left'}),
+    'R25': (122.00, 74.10, {'1': 'left'}),
+    'R26': (122.00, 75.60, {'1': 'left'}),
     # 1 nF differential
-    'C56': (119.95, 69.35, {'2': 'top'}),      # pad 2 FILTB+ (row 68.6), pad 1 FILTB- (row 70.1)
-    'C63': (120.00, 72.35, {'1': 'top'}),      # pad 1 FILTA- (row 71.6), pad 2 FILTA+ (row 73.1)
+    'C56': (119.95, 71.85, {'2': 'top'}),      # pad 2 FILTB+ (row 71.1), pad 1 FILTB- (row 72.6)
+    'C63': (120.00, 74.85, {'1': 'top'}),      # pad 1 FILTA- (row 74.1), pad 2 FILTA+ (row 75.6)
     # 100k to AGND, hanging off their rows (pad 2 = FILT on the row side)
-    'R30': (115.00, 67.825, {'2': 'bottom'}),  # B+ row 68.6, hangs up
-    'R29': (113.275, 70.875, {'2': 'top'}),    # B- row 70.1, hangs down between the B- and A- columns
-    'R28': (115.80, 72.375, {'2': 'top'}),     # A- row 71.6
-    'R27': (118.40, 73.875, {'2': 'top'}),     # A+ row 73.1
+    'R30': (115.00, 70.325, {'2': 'bottom'}),  # B+ row 71.1, hangs up
+    'R29': (113.275, 73.375, {'2': 'top'}),    # B- row 72.6, hangs down between the B- and A- columns
+    'R28': (115.80, 74.875, {'2': 'top'}),     # A- row 74.1
+    'R27': (118.40, 76.375, {'2': 'top'}),     # A+ row 75.6
     # DC block, channel A: vertical, pad 1 (FILT) on top
     'C57': (117.40, 82.93, {'1': 'top'}),
     'C58': (114.15, 82.93, {'1': 'top'}),
@@ -83,7 +85,7 @@ PLACE = {
     'R39': (120.80, 88.765, {'2': 'top'}),     # OSC_IOM 22R
     'R40': (122.30, 89.395, {'2': 'top'}),     # OSC_IOP 22R
     'C78': (123.80, 89.875, {'2': 'top'}),     # DVDD 1u
-    'TP21': (116.45, 87.10, {}),
+    'TP21': (117.40, 90.20, {}),
     'TP8': (109.60, 72.00, {}),
 }
 
@@ -153,8 +155,8 @@ def route(b):
     row(A + 'DAC_FILTA-', 'R25', 'C63', '1', c58[0], c58[1], 'R28', '2')
     row(A + 'DAC_FILTA+', 'R26', 'C63', '2', c57[0], c57[1], 'R27', '2')
     # 100k AGND ends -> AGND vias
-    for ref, (vx, vy) in [('R30', (116.20, 66.80)), ('R29', (113.275, 72.85)),
-                          ('R28', (115.80, 74.30)), ('R27', (118.40, 75.80))]:
+    for ref, (vx, vy) in [('R30', (116.20, 69.30)), ('R29', (113.275, 75.35)),
+                          ('R28', (115.80, 76.80)), ('R27', (118.40, 78.30))]:
         x, y = P(ref, '1')
         T('AGND', [(x, y), (vx, vy)], 0.3)
         V('AGND', vx, vy)
@@ -221,7 +223,7 @@ def route(b):
                           (21, A + 'U12_DVDD', 'C78')]:
         xp, yp = U(pin); x, y = P(ref, '2')
         T(net, [(xp, yp), (x, yp), (x, y)])
-    T(A + 'U12_OC_ADJ', [P('R36', '2'), (P('TP21', '1')[0], P('R36', '2')[1] - 0.3), P('TP21', '1')])
+    T(A + 'U12_OC_ADJ', [P('R36', '2'), (117.73, 86.72), (117.265, 87.185), (117.265, 90.065), P('TP21', '1')])
     T('GND', [P('R36', '1'), (118.05, 88.80)], 0.3); V('GND', 118.05, 88.80)
     T('GND', [P('R38', '1'), (119.30, 90.20)], 0.3); V('GND', 119.30, 90.20)
     T('GND', [P('C78', '1'), (123.40, 91.70)], 0.3); V('GND', 123.40, 91.70)
