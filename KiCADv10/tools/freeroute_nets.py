@@ -18,7 +18,10 @@ This script:
 
 Run with KiCad's bundled python3, with the board closed in KiCad:
   .../KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 \
-      tools/freeroute_nets.py NeatAmp.kicad_pcb OUT.kicad_pcb SDA SCL "Net-(U6-EN)" ...
+      tools/freeroute_nets.py [--min-width 0.25] NeatAmp.kicad_pcb OUT.kicad_pcb SDA SCL "Net-(U6-EN)" ...
+--min-width: Freerouting necks a track down to the board's min track width (0.16 mm here) where it
+does not fit. With this option it may not go below the given width (the class width is 0.25 mm), so
+it routes round instead; nets that do not fit stay unrouted.
 Then check with: kicad-cli pcb drc --refill-zones ... OUT.kicad_pcb
 """
 import json
@@ -123,7 +126,12 @@ def import_ses(board, ses, via_by_class):
 
 
 def main():
-    src, out, nets = sys.argv[1], sys.argv[2], sys.argv[3:]
+    args = sys.argv[1:]
+    min_width = None
+    if args[0] == '--min-width':
+        min_width = float(args[1])
+        args = args[2:]
+    src, out, nets = args[0], args[1], args[2:]
     base = os.path.splitext(src)[0]
     pro = json.load(open(base + '.kicad_pro'))
     via_by_class = {c['name']: (c['via_diameter'], c['via_drill']) for c in pro['net_settings']['classes']}
@@ -136,9 +144,16 @@ def main():
     pcbnew.ExportSpecctraDSN(board, raw)
     ignore = make_dsn(raw, dsn, nets)
     cmd = ['java', '-jar', JAR, '-de', dsn]
-    for ext in ('.kicad_dru', '.kicad_pro'):
-        if os.path.isfile(base + ext):
-            cmd.append(base + ext)
+    if os.path.isfile(base + '.kicad_dru'):
+        cmd.append(base + '.kicad_dru')
+    if min_width is not None:
+        # Freerouting reads the min track width from the project: hand it a copy with the floor raised.
+        pro['board']['design_settings']['rules']['min_track_width'] = min_width
+        pro_copy = os.path.join(work, 'route.kicad_pro')
+        json.dump(pro, open(pro_copy, 'w'), indent=2)
+        cmd.append(pro_copy)
+    elif os.path.isfile(base + '.kicad_pro'):
+        cmd.append(base + '.kicad_pro')
     cmd += ['-do', ses, '-mp', '30', '-inc', ','.join(ignore), '--gui.enabled=false',
             '--api_server.enabled=false', '--mcp_server.enabled=false']
     log = open(os.path.join(work, 'freerouting.log'), 'w')
