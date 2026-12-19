@@ -208,8 +208,14 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
     - Five 0.45/0.25 mm fan-out vias: TDI (87.85, 76.05), TDO (87.72, 76.60), RST_N (88.00, 77.15), TMS (87.95, 78.10), TCK (87.92, 78.72).
     - They need the **0.10 mm clearance rule** in `NeatAmp_DSP.kicad_dru` (JTAG and xLink nets only; JLC 1 oz min is 0.09 mm).
     - The `PWR_0V9` finger to the L3 via (84.3, 76.1) used to join the island at y 76.1–77.1, where the vias now are. The finger is widened up to y 73.9 (block x 83.95–88.0), so it joins the island above the via row.
+  - **Presets and VBUS_DET (2026-12-19), pins moved** (schematic, PCB and firmware):
+    - `XU_PRESET1` moved from U5 pin 11 (X1D09, boxed in by C84, LRCLK_U5 and the +0V9 stub) to **pin 7 (X0D11)**; `VBUS_DET` moved from pin 7 to **pin 44 (X0D37)**. Pin 11 is now a free GPIO (no-connect flag): VBUS_DET freed pin 7, so PRESET1 no longer needs pin 11. Both presets and VBUS_DET are now on tile 0.
+    - On the ADAU1466 the presets moved from MP6/MP7 (pins 45/46, on U4's far north edge) to **MP12/MP13 (pins 66/69, LRCLK_IN2/3)** on its west side, which faces U5. MP6/MP7 have no-connect flags.
+    - **R21/R22 (100 k pull-downs) removed:** the LRCLK_IN2/3 pins have internal pull-downs that are on at reset (`LRCLK_INx_PIN` 0xF78A/0xF78B, bit 4 `LRCLK_IN_PULL`, reset 0x18; about 14 µA), so the presets read 00 while the XU316 boots. Don't disable that bit in the SigmaStudio project.
+    - Routing (`tools/grid_route.py`, 0.15 mm, 0.45/0.25 vias, 0.10 mm rule): `XU_PRESET0` 24 mm and `XU_PRESET1` 26 mm, 2 vias each. One PRESET0 via (88.69, 58.0) sits under U4's body between the west pins and the exposed pad (tented/plugged, not in a pad).
+    - `VBUS_DET` 42 mm, 8 vias, the long way: U10 pin 23 is boxed in by pin 24 (3.3V), the USB D± pair, the JTAG B.Cu bundle (x 85.4–86.7) and `COAX_TX_AC` (x 84.78). It leaves through a via at the pad's west end (83.47, 83.12), runs south on B.Cu at x 83.94, crosses the JTAG bundle on F.Cu at y 95–99 and comes back up at x 91.54 to a via under U5's bottom-right corner (94.75, 80.55) next to pin 44. Ripping up JTAG to make room didn't work (only 1 of 4 JTAG nets fitted afterwards).
+    - Pin-12 `+0V9` stub to C84 straightened to x 90.6 (it was 0.108 mm from `XU_BCLK_U5`).
   - **Still open, needs a decision:**
-    - **XU_PRESET0/1 and VBUS_DET** (U5 pins 6, 11, 7) have no way out. C84 sits right above pin 11, between the BCLK and LRCLK lines. Pins 6 and 7 are under C89 and the 0.4 mm 3.3V stub to its via. Per the pin table these GPIOs may move: free 3.3 V pins on U5's right side (46–58) face R21/R22, but that means changes in the schematic and the `.xn` file.
     - **xLink (xSCOPE, CN5 pins 12–18):** `XU_XL_DN0` (pin 35) and `XU_XL0_OUT1` (pin 37) are boxed in by R28, C79, C56, C87, the GND via (92.06, 84.45) and the 0.4 mm GND track under C56. `XU_XL_DN1` gets out but finds the JTAG corridor full. `XU_XL_UP0/UP1` would route but were left open until DN0/DN1 have a path.
     - **`BUCK_EN`** (U2 ↔ U3) and **`+VIN_SYS` to U2** (C39/C47): both ends sit inside the buck GND pours, about 80 mm apart.
     - The 3.3V/GND stubs at U14/C95 and the 3.3V of U5 pins 30/38 (C87), the +1V8/+0V9 sense resistors R4/R5, and the +1V2 link (88.15, 51.85) → via (85.73, 60.14).
@@ -503,7 +509,7 @@ How the reset works:
 | Layer | Runs on | Changed how often | Changed with | Stored in |
 |---|---|---|---|---|
 | Speaker: crossover, driver EQ, delays, limiters | ADAU1466 | rarely (per speaker build) | SigmaStudio (through the DSP to U11) | U11 EEPROM |
-| 4 presets (e.g. flat / night / loudness / bypass) | ADAU1466, selected by XU_PRESET1:0 | anytime | PC app → XU316 → MP6/MP7 | preset index in XU316 flash |
+| 4 presets (e.g. flat / night / loudness / bypass) | ADAU1466, selected by XU_PRESET1:0 | anytime | PC app → XU316 → MP12/MP13 | preset index in XU316 flash |
 | Room correction (PEQ list or FIR from REW) | XU316, before I²S | per room / per move | PC app over USB (vendor or HID requests) | XU316 QSPI flash (W25Q64, 8 MB) |
 | Volume | XU316 (USB host volume) | anytime | PC / phone volume | – |
 | NeatAmp only: live ADAU parameters | ADAU1466 | anytime | ESP32 over I²C (SigmaStudio-exported addresses, safeload) | ESP32 |
@@ -517,7 +523,7 @@ How the reset works:
   XMOS USB audio (lib_xua) leaves free threads on both tiles.
 - **Heat is not a limit:** XU316-C24 VDD worst case 750 mW (datasheet, budgetary), U5 sits on 9
   thermal vias into the 4-layer GND planes → a few tens of °C rise at most. U3 is rated 2 A.
-- **SigmaStudio preset project:** configure MP6/MP7 as GPIO inputs, read them with GPIO input
+- **SigmaStudio preset project:** configure MP12/MP13 (LRCLK_IN2/3 pins) as GPIO inputs with their pull-downs left on, read them with GPIO input
   cells, and use the 2-bit index to switch the preset paths or parameter sets. Programmed once
   into U11.
 - **Not possible standalone:** live edits of ADAU parameters (no I²C master on the DSP board,
@@ -683,8 +689,8 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
   0.35 A because that board draws little; 0.5 A hold covers [standalone power](#standalone-operation-powered-from-usb-c). Done
 - **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Done through the
   isolator: U10 **V1OK** (pin 23, high when side 1 is powered, i.e. the PC's VBUS is present, 3.3 V
-  logic on the XU316 side) → `VBUS_DET` → U5 **X0D11 (pin 7)**. No divider needed. (Without U10 it would
-  be a 15 kΩ / 22 kΩ divider from VBUS.) The firmware must read X0D11 as its VBUS input.
+  logic on the XU316 side) → `VBUS_DET` → U5 **X0D37 (pin 44, port 1N, tile 0)**. No divider needed. (Without U10 it would
+  be a 15 kΩ / 22 kΩ divider from VBUS.) The firmware reads it in `XUD_HAL_GetVBusState()` (lib_xud: xcore.ai has no VBUS pin, the application supplies this function).
 
 ### 3. MCLK and I²S to the ADAU1466 (tile 1, pins facing U4)
 
@@ -704,8 +710,9 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | SDATA out | **9** X1D00 | 1A, tile 1 | `XU_SDATA_U5` → R32 22 Ω → `XU_SDATA` → ADAU1466 SDATA_IN0 (59) |
 | SDATA2 out (CN9) | **32** X1D13 | 1F, tile 1 | `XU_SDATA2` → U23 → R49 → CN9 pin 6. Second data line on the same BCLK/LRCLK (lib_xua: 4 DAC channels). Moved from pin 53 (X1D34, 1K) on 2026-12-14: pin 32 is the leftmost free pin on the bottom edge, so the line reaches the path down the left side (west of D2 and the +0V9 buck) to U23 without crossing the xSCOPE lines; pin 53 faces the C81–C85 decoupling column, U7 and the buck. C10/C90/C79 sit under pin 32: via at the pin, then B.Cu |
 | SDATA in (optional, USB recording) | 39 X1D22 | 1G, tile 1 | not wired. 53 X1D34 (1K) is the last free tile-1 1-bit port |
-| Preset select bit 0 | **6** X0D00 | 1A, tile 0 | `XU_PRESET0` → ADAU1466 MP6 (pin 45), 100 k pull-down R22 |
-| Preset select bit 1 | **11** X1D09 | 4A3, tile 1 | `XU_PRESET1` → ADAU1466 MP7 (pin 46), 100 k pull-down R21 |
+| Preset select bit 0 | **6** X0D00 | 1A, tile 0 | `XU_PRESET0` → ADAU1466 MP12 (pin 66), internal pull-down |
+| Preset select bit 1 | **7** X0D11 | 1D, tile 0 | `XU_PRESET1` → ADAU1466 MP13 (pin 69), internal pull-down |
+| VBUS sense | **44** X0D37 | 1N, tile 0 | `VBUS_DET` ← U10 V1OK (pin 23) |
 
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
@@ -757,7 +764,7 @@ How it's defined (names as in `lib_xua`; check them against the current XMOS doc
    `PORT_I2S_DAC0`, `PORT_I2S_BCLK`, `PORT_I2S_LRCLK`, `PORT_MCLK_IN` mapped to the pins chosen
    for the ADAU1466 link, all on tile 1: `PORT_MCLK_IN` XS1_PORT_1D (APLLOUT, internal),
    `PORT_I2S_BCLK` 1C (X1D10), `PORT_I2S_LRCLK` 1B (X1D01), `PORT_I2S_DAC0` 1A (X1D00),
-   `PORT_I2S_DAC1` 1F (X1D13, CN9); optional `PORT_I2S_ADC0` 1G (X1D22). Presets: tile 0 1A (X0D00) and tile 1 4A bit 3 (X1D09).
+   `PORT_I2S_DAC1` 1F (X1D13, CN9); optional `PORT_I2S_ADC0` 1G (X1D22). Presets: tile 0 1A (X0D00) and 1D (X0D11); VBUS sense: tile 0 1N (X0D37).
    `AUDIO_IO_TILE` = 1, `XUD_TILE` = 0.
 2. **Build defines (`xua_conf.h` / CMake):**
 
@@ -885,7 +892,7 @@ Implementation notes for A:
   | V1P8V2 18, 25 | 2 | internal LDO output `ISO2_1V8`; 2.2 µF + 100 nF + 10 nF at each pin (C23–C28) |
   | GND2 17, 26 | 2 | GND |
   | DD+ 21, DD− 22 | 2 | `USB_D+`, `USB_D-` → U5 pins 29 / 28 |
-  | V1OK 23 | 2 | `VBUS_DET` → U5 X0D11 pin 7 |
+  | V1OK 23 | 2 | `VBUS_DET` → U5 X0D37 pin 44 |
   | EQ20 20, EQ21 19 | 2 | GND |
   | CDPENZ2 16 | 2 | 3.3V |
   | NC 15 | 2 | open |

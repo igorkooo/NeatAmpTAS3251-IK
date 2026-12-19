@@ -4349,16 +4349,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 66.04) (xy 137.16 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cc5a96a-4863-4762-bb60-82eb27ebe28f")
-	)
-	(wire
-		(pts
 			(xy 142.24 39.37) (xy 142.24 29.21)
 		)
 		(stroke
@@ -5926,29 +5916,6 @@
 			)
 		)
 	)
-	(global_label "XU_PRESET1"
-		(shape bidirectional)
-		(at 137.16 54.61 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5a19b71a-e7f5-4b38-9b61-a9c82f854fef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "XU_BCLK"
 		(shape output)
 		(at 132.08 29.21 90)
@@ -6044,8 +6011,8 @@
 			)
 		)
 	)
-	(global_label "VBUS_DET"
-		(shape input)
+	(global_label "XU_PRESET1"
+		(shape bidirectional)
 		(at 147.32 63.5 90)
 		(fields_autoplaced yes)
 		(effects
@@ -14188,6 +14155,33 @@
 		(uuid "27034c87-33ed-41c5-a6c5-b558219d4dad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 134.62 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 137.16 66.04)
+		(uuid "a84910dc-169b-42ee-843f-794ce9636dee")
+	)
+	(global_label "VBUS_DET"
+		(shape input)
+		(at 152.4 116.84 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be699576-f543-4363-a907-f9411e6da55b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.4 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

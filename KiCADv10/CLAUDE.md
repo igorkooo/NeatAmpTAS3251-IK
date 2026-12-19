@@ -84,7 +84,7 @@ before ordering.
 - **Project rules (`NeatAmp_DSP.kicad_pro`):**
   - min track 0.10, min clearance 0.10, min annular 0.10, min via 0.45, min through-hole 0.25
   - hole clearance 0.20, hole to hole 0.25, copper to edge 0.30
-  - `NeatAmp_DSP.kicad_dru`: 0.10 mm clearance for the XU316 JTAG/xLink nets only (U5 fan-out vias).
+  - `NeatAmp_DSP.kicad_dru`: 0.10 mm clearance for the XU316 JTAG/xLink nets and the static GPIOs `XU_PRESET0/1`, `VBUS_DET` only (U5 fan-out vias).
 - **Net classes:**
 
   | Class | Track | Clearance | Via |
@@ -157,7 +157,7 @@ Whenever asked to verify the schematic or board, execute:
   - On the dense DSP board it failed (26 min, XU316 nets unrouted, 113 mm detours).
 - **Dense areas: `tools/grid_route.py`**, a 2-layer A* grid router (KiCad's python3, board closed):
   - adds tracks only for the named nets; existing copper and buck GND pours are obstacles;
-  - `--block x1,y1,x2,y2[,F|B]` keeps routes out of an area. On the DSP board, always block the USB isolation gap: `--block 61,72.7,81.85,94.3 --block 81.5,78.9,83.45,89.5`;
+  - `--block x1,y1,x2,y2[,F|B|V]` keeps routes out of an area (`V`: vias only, e.g. under a QFN body). On the DSP board, always block the USB isolation gap: `--block 61,72.7,81.85,94.3 --block 81.5,78.9,83.45,89.5`;
   - `--orders N` tries other net orders and keeps the one that completes the most nets;
   - `--dump map.png [--dump-window ... --dump-scale N]` draws the free-space map;
   - `GR_FLOOD=1` prints how far each copper island can reach, which shows pins that are walled in by their own decoupling;

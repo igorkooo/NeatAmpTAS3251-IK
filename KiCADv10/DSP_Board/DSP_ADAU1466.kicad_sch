@@ -3445,7 +3445,7 @@
 		)
 		(uuid "a75b504f-9aa1-4e72-b5d9-5f076de1f27e")
 	)
-	(text "Preset select from XU316 (MP6/MP7 as GPIO inputs in SigmaStudio):\n00 = preset 0 (default, pulled down) ... 11 = preset 3"
+	(text "Preset select from XU316 (MP12/MP13 as GPIO inputs in SigmaStudio):\n00 = preset 0 (default: internal pull-downs, LRCLK_IN2/3_PIN reset 0x18) ... 11 = preset 3"
 		(exclude_from_sim no)
 		(at 59.69 42.164 0)
 		(effects
@@ -3646,12 +3646,6 @@
 		(uuid "ae72bfd6-eaf5-4217-871a-d5bbdcc8d845")
 	)
 	(junction
-		(at 153.67 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aecf126f-6fa4-4b2a-826e-a9da04d6482f")
-	)
-	(junction
 		(at 60.96 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3662,12 +3656,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b38b2574-543e-4626-8db8-3ca1a0aba1e6")
-	)
-	(junction
-		(at 156.21 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b64dc207-0dab-42d2-9131-c72625f65d21")
 	)
 	(junction
 		(at 156.21 158.75)
@@ -3867,16 +3855,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 46.99) (xy 156.21 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ae8ecc7-38ff-4859-aab1-0808bddb7231")
-	)
-	(wire
-		(pts
 			(xy 176.53 127) (xy 173.99 127)
 		)
 		(stroke
@@ -3884,16 +3862,6 @@
 			(type default)
 		)
 		(uuid "1d1a3af4-2f4d-43f0-a833-1b29b9567369")
-	)
-	(wire
-		(pts
-			(xy 153.67 41.91) (xy 151.13 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1de361d1-6250-473e-9a10-6b7abad45e04")
 	)
 	(wire
 		(pts
@@ -3987,16 +3955,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 44.45) (xy 153.67 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bf9d921-61ca-48bc-8d6b-dae4ebd357e0")
-	)
-	(wire
-		(pts
 			(xy 161.29 52.07) (xy 161.29 64.77)
 		)
 		(stroke
@@ -4064,16 +4022,6 @@
 			(type default)
 		)
 		(uuid "3c8e3634-017b-4b37-96d0-8fb92d06e88b")
-	)
-	(wire
-		(pts
-			(xy 113.03 46.99) (xy 113.03 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d87b743-c6b8-446a-aa14-3825f3aebbb2")
 	)
 	(wire
 		(pts
@@ -4197,16 +4145,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 54.61) (xy 121.92 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "521404c4-e855-453c-b465-79fec160a4fb")
-	)
-	(wire
-		(pts
 			(xy 186.69 110.49) (xy 208.28 110.49)
 		)
 		(stroke
@@ -4297,16 +4235,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 46.99) (xy 156.21 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "682eaebd-fea1-42f9-99f3-0b33a43328f4")
-	)
-	(wire
-		(pts
 			(xy 60.96 104.14) (xy 71.12 104.14)
 		)
 		(stroke
@@ -4324,16 +4252,6 @@
 			(type default)
 		)
 		(uuid "692081ca-22c1-4fae-bcb2-4246f9f2aa3c")
-	)
-	(wire
-		(pts
-			(xy 156.21 39.37) (xy 156.21 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69c044d0-e5d8-4a14-a761-e579e0f0c4d4")
 	)
 	(wire
 		(pts
@@ -4584,16 +4502,6 @@
 			(type default)
 		)
 		(uuid "8d55df1f-4c19-4478-9881-ae7702649fa1")
-	)
-	(wire
-		(pts
-			(xy 113.03 54.61) (xy 113.03 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dc1e179-6a11-4b50-b8c7-a5f859abf2b8")
 	)
 	(wire
 		(pts
@@ -4887,16 +4795,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 41.91) (xy 153.67 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "befdee20-03c0-40ee-9591-5d6e78df88b4")
-	)
-	(wire
-		(pts
 			(xy 203.2 139.7) (xy 203.2 137.16)
 		)
 		(stroke
@@ -4944,16 +4842,6 @@
 			(type default)
 		)
 		(uuid "c511d0ca-c5ef-43ec-b173-7cdbc94ff906")
-	)
-	(wire
-		(pts
-			(xy 156.21 39.37) (xy 151.13 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c53e53af-ac91-4e23-9ccc-14c6dacd9734")
 	)
 	(wire
 		(pts
@@ -5204,16 +5092,6 @@
 			(type default)
 		)
 		(uuid "ee35fae5-cccd-4e0e-a8c8-143017efb962")
-	)
-	(wire
-		(pts
-			(xy 113.03 44.45) (xy 153.67 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef716332-04a3-463f-b3a4-185938cbe7bc")
 	)
 	(wire
 		(pts
@@ -5753,30 +5631,6 @@
 			)
 		)
 	)
-	(global_label "XU_PRESET1"
-		(shape bidirectional)
-		(at 151.13 41.91 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6a42499e-debb-4a91-a0f1-656a8ea7cfc5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.3013 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "U4_CLKOUT"
 		(shape output)
 		(at 189.23 105.41 0)
@@ -5866,30 +5720,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-	)
-	(global_label "XU_PRESET0"
-		(shape bidirectional)
-		(at 151.13 39.37 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8dd13b6e-7f4b-4c7e-8acb-2c312a9ce46a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.3013 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6632,109 +6462,6 @@
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
 					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 113.03 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f44937d-e4f9-4aeb-b596-660b7993e05a")
-		(property "Reference" "R21"
-			(at 114.3 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100kΩ"
-			(at 114.3 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 113.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "XU_PRESET1 pull-down: preset 0 while the XU316 is in reset or not used"
-			(at 113.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25803"
-			(at 113.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1003T5E"
-			(at 113.03 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe908022-d977-462b-962f-962a7e6efcf0")
-		)
-		(pin "2"
-			(uuid "d86365c3-e029-46e5-8789-0a870ab8a30c")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -8388,83 +8115,6 @@
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
 					(reference "#PWR459")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 121.92 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "399a4d46-e48b-486a-87f5-6e8ac87bf42f")
-		(property "Reference" "#PWR355"
-			(at 121.92 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 121.92 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d504225-29cd-417b-b029-3f2dc475c2fd")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "#PWR355")
 					(unit 1)
 				)
 			)
@@ -10476,83 +10126,6 @@
 			(project "NeatAmp_DSP"
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
 					(reference "#PWR0349")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NeatAmp:PWR_GND")
-		(at 113.03 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "8b572728-b38a-42d5-9da5-88b1c7be079a")
-		(property "Reference" "#PWR0356"
-			(at 113.03 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.03 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 113.03 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9485fe04-4f6c-43db-af1d-19b5212fb7f4")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "#PWR0356")
 					(unit 1)
 				)
 			)
@@ -14239,109 +13812,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 121.92 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d5e4be8a-8287-405e-ab9d-f03b9a48e959")
-		(property "Reference" "R22"
-			(at 123.444 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100kΩ"
-			(at 123.444 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 121.92 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "XU_PRESET0 pull-down: preset 0 while the XU316 is in reset or not used"
-			(at 121.92 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25803"
-			(at 121.92 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1003T5E"
-			(at 121.92 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23374dbb-b74e-4dae-a87b-a8e2da5e9705")
-		)
-		(pin "2"
-			(uuid "4f6946f5-5855-486e-a10e-087521f9eb3d")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 226.06 82.55 0)
 		(unit 1)
 		(body_style 1)
@@ -15684,6 +15154,60 @@
 				(path "/9b127a6f-fcad-44e2-9f4e-d9af913ff362"
 					(reference "RN1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 156.21 64.77)
+		(uuid "e6258744-351d-4628-a998-140bf38948f4")
+	)
+	(no_connect
+		(at 153.67 64.77)
+		(uuid "2e45981a-7fbc-4b2f-81aa-aae78672966a")
+	)
+	(global_label "XU_PRESET0"
+		(shape bidirectional)
+		(at 123.19 100.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "95c4be50-c7ac-4584-8741-6bea4063547b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 123.19 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "XU_PRESET1"
+		(shape bidirectional)
+		(at 123.19 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "02a4c62e-c867-42ac-af8a-894af70daf83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

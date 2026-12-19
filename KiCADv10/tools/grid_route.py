@@ -9,7 +9,8 @@ Obstacles (for a track centre, inflated by clearance + half the track width + a 
   * filled zones of other nets on F.Cu/B.Cu (the buck GND pours: routing through them would
     cut them), unless --cross-zones;
   * the board outline (copper-to-edge clearance from the project);
-  * --block x1,y1,x2,y2[,F|B] rectangles, to steer a route.
+  * --block x1,y1,x2,y2[,F|B|V] rectangles, to steer a route (F/B: that layer and vias; V: vias
+    only, e.g. under a QFN body).
 A via may go where its pad clears every copper layer, In1/In2 tracks and pads included (the In1/In2
 planes refill around it).
 
@@ -243,7 +244,7 @@ def main():
                 for li, ln in enumerate('FB'):
                     if lay in (None, ln):
                         G.occ[li][j * G.nx + i] = -1
-                G.vocc[j * G.nx + i] = -1
+                G.vocc[j * G.nx + i] = -1      # F, B and V (vias only) all keep vias out
 
     # terminals (cells of each copper island) per net, computed once
     def term_cells(group):
