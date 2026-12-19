@@ -161,7 +161,7 @@ Whenever asked to verify the schematic or board, execute:
 **Read-only commands that work on the main board:**
 - `kct net-status NeatAmp.kicad_pcb --format json`: routing completeness. Baseline 2026-12-19: 165/165 nets complete.
 - `kct check NeatAmp.kicad_pcb --mfr jlcpcb --layers 4 --copper 2 --format json`: pure-Python DRC with JLC DFM checks. It takes a few minutes and exits 2 while errors remain.
-  - **Baseline 2026-12-19, after the SDA/SCL reroute: 791 errors, 527 warnings.**
+  - **Baseline 2026-12-19, after the via-in-pad fix: 787 errors, 527 warnings.**
   - About 670 of the errors are silkscreen (line width, silk to pad, silk over copper), mostly from library footprints.
   - Copper and DFM items still to triage:
 
@@ -169,7 +169,7 @@ Whenever asked to verify the schematic or board, execute:
     |---|---|
     | `tht_smd_spacing` | 23 |
     | `min_pad_size` | 12 |
-    | `via_in_pad` | 12 |
+    | `via_in_pad` (intentional: U2-21 thermal vias, GND vias in C68/C105/C108/C109 pads) | 8 |
     | `edge_clearance_pad_hole` | 5 |
     | `dimension_plated_slot_length` | 4 |
     | `courtyards_overlap` (the accepted L7..L14) | 4 |
@@ -190,6 +190,7 @@ Pours are created by re-runnable scripts in `tools/` (shared `pourlib.py`). Each
 - `bulk_cap_pours.py`
 - `cn1_gnd_pours.py`
 - `in2_gnd_pour.py` (`GND_LEFT_IN2`, the In2 reference for B.Cu signals on the digital side)
+- `out_lane_pours.py` (outlines of `OUTA+_POUR` / `OUTB-_POUR`, 3.4 mm lanes; OUTB- mirrors OUTA+)
 
 Check for `~NeatAmp.kicad_pcb.lck` before every write; KiCad is often open.
 
