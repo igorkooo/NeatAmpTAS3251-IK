@@ -7,6 +7,7 @@
   - `kicad-cli` path: `/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli`
   - If running `kicad-cli` directly fails, prepend `/Applications/KiCad/KiCad.app/Contents/MacOS` to `PATH` or call the full binary path.
 - **Auto-Router:** FreeRouting (Specctra `.dsn` / `.ses` workflow via KiCad Plugin or CLI)
+- **kicad-tools:** `kct` (kicad-tools 0.30.0, `/Users/iko/.local/bin/kct`). See [kicad-tools (kct)](#kicad-tools-kct) below.
 - **Fab & Assembly House:** JLCPCB (Standard PCB manufacturing + SMT PCBA assembly)
 
 ---
@@ -133,6 +134,9 @@ Whenever asked to verify the schematic or board, execute:
   *.kicad_pcb
 ```
 - Summarize violations grouped by severity (`error` vs `warning`), exact coordinates `(x, y)`, and affected nets/footprints.
+- Second engine: `kct net-status <pcb> --format json` must show 0 incomplete nets.
+  - `kct check <pcb> --mfr jlcpcb --layers 4 --copper 2` (main) or `--copper 1` (DSP), compared against the kct baseline below.
+  - kct `check` locations are sheet-absolute; `net-status`/`board-view` positions are board-relative.
 
 ### 2. FreeRouting Workflow Assistance
 - **Pre-routing check:** Verify that `Edge.Cuts` forms a single closed polygon, net classes in `.kicad_pro` match JLCPCB clearances, and critical nets (power, GND, crystals, USB/differential pairs) are pre-routed and locked (`locked`) in `.kicad_pcb`.
@@ -147,6 +151,38 @@ Whenever asked to verify the schematic or board, execute:
   - routes only the named nets, with In1/In2 as planes and existing copper fixed;
   - imports only the new tracks, with the netclass via (signal 0.82/0.30);
   - then run DRC with `--refill-zones`.
+
+### kicad-tools (kct)
+`kct` is a headless KiCad toolkit and a second DRC engine next to `kicad-cli`.
+- Start with `kct agent-guide` and `kct <command> --help`.
+- With `--format json` it writes one JSON document to stdout; parse that, not the text output.
+- Run it on a scratch copy first when unsure whether a command writes.
+
+**Read-only commands that work on the main board:**
+- `kct net-status NeatAmp.kicad_pcb --format json`: routing completeness. Baseline 2026-12-19: 165/165 nets complete.
+- `kct check NeatAmp.kicad_pcb --mfr jlcpcb --layers 4 --copper 2 --format json`: pure-Python DRC with JLC DFM checks. It takes a few minutes and exits 2 while errors remain.
+  - **Baseline 2026-12-19, after the SDA/SCL reroute: 791 errors, 527 warnings.**
+  - About 670 of the errors are silkscreen (line width, silk to pad, silk over copper), mostly from library footprints.
+  - Copper and DFM items still to triage:
+
+    | Check | Errors |
+    |---|---|
+    | `tht_smd_spacing` | 23 |
+    | `min_pad_size` | 12 |
+    | `via_in_pad` | 12 |
+    | `edge_clearance_pad_hole` | 5 |
+    | `dimension_plated_slot_length` | 4 |
+    | `courtyards_overlap` (the accepted L7..L14) | 4 |
+
+  - Compare against this baseline; don't expect 0.
+- `kct mfr rules jlcpcb --layers 4 --copper 2` and `kct mfr info jlcpcb` show kct's fab profile.
+- `kct board-view list <pcb>` works now. The image views (`net`, `overview`, `crop`) need `pip install 'kicad-tools[visualization]'` (matplotlib), which is not installed yet.
+
+**Caution: kct's built-in JLC profiles are looser than this project's rules.**
+- kct's 4-layer 2 oz profile: 0.15 mm track/space, 0.10 mm annular ring, 0.2/0.45 mm via.
+- Our main board: 0.16 mm track/space, 0.254 mm annular ring, 0.30 drill / 0.82 pad. See the JLC section above.
+- **Never run `kct mfr apply-rules`, `kct fix-*`, `kct repair-*`, `kct route*`, `kct optimize-*` or `kct zones`/`stitch` on the main board without asking.** They rewrite rules or copper.
+- `kicad-cli` DRC with the project rules stays the gate. `kct check` is a second opinion; it catches DFM issues `kicad-cli` doesn't, such as acid traps, slivers and THT-to-SMD spacing.
 
 ### Scripted pours (main board)
 Pours are created by re-runnable scripts in `tools/` (shared `pourlib.py`). Each script replaces its zones by name, so edit the script and re-run it rather than editing the zones by hand:
