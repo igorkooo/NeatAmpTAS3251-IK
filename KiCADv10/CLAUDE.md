@@ -1,0 +1,163 @@
+# KiCad 10 + FreeRouting + JLCPCB Project Guidelines
+
+## Environment & Tooling
+- **OS:** macOS
+- **Editor:** Visual Studio Code with Claude Code
+- **EDA:** KiCad 10
+  - `kicad-cli` path: `/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli`
+  - If running `kicad-cli` directly fails, prepend `/Applications/KiCad/KiCad.app/Contents/MacOS` to `PATH` or call the full binary path.
+- **Auto-Router:** FreeRouting (Specctra `.dsn` / `.ses` workflow via KiCad Plugin or CLI)
+- **Fab & Assembly House:** JLCPCB (Standard PCB manufacturing + SMT PCBA assembly)
+
+---
+
+## Core Architectural Rules (Strict)
+1. **DO NOT manually edit copper geometry in `.kicad_pcb`:**
+   - Never write or modify `(segment ...)`, `(arc ...)`, `(via ...)`, or `(zone ...)` S-expression coordinates directly unless explicitly instructed for a simple bulk property update (e.g., changing net width).
+   - Trace routing is handled manually in KiCad (critical nets) and via **FreeRouting** (general signals).
+2. **Use `kicad-cli` as the source of truth:**
+   - Never guess whether a board passes ERC or DRC. Always run `kicad-cli` and parse the JSON/text output.
+   - Always close the KiCad PCB/Schematic editor or remind the user to save (`Cmd+S`) before running `kicad-cli` or importing `.ses` files so file locks and unsaved state do not conflict.
+3. **Always back up before modifying project files:**
+   - Before running any script that modifies `.kicad_sch`, `.kicad_pcb`, or `.kicad_pro`, ensure git status is clean or copy the target file to `.bak/`.
+
+---
+
+## JLCPCB Design & Assembly Constraints
+When configuring `.kicad_pro` design rules, auditing schematics, or reviewing DRC reports, enforce **JLCPCB Standard Capabilities**:
+
+### PCB Fabrication Rules: the two boards in this project
+Both are 4-layer JLCPCB boards on a 7628 stack-up, but the copper weight differs. JLC's limits depend
+on it, so **never apply one board's numbers to the other**. JLC limits below are from the
+[capabilities page](https://jlcpcb.com/capabilities/pcb-capabilities), read 2026-11-22; re-check them
+before ordering.
+
+#### Main amp board: `NeatAmp.kicad_pcb` (+ `NeatAmp.kicad_dru`)
+- **Stack-up:** JLC04162H-7628, about 1.66 mm. **2 oz (0.07 mm) outer, 0.5 oz inner.**
+  - F.Cu: signals and power.
+  - In1.Cu: solid GND plane, with an AGND island under the TAS3251 analog side.
+  - In2.Cu: PVDD planes, 3V3 lanes (`3V3_LANE_*`) and GND pours.
+  - B.Cu: signals and power pours.
+  - Keep signals off In1/In2.
+- **JLC limits for 2 oz outer copper:**
+  - min track / spacing: 0.16 / 0.16 mm
+  - PTH and via annular ring: ≥ 0.254 mm
+  - SMD pad to pad, different nets: 0.15 mm
+  - via hole / NPTH to track: 0.2 mm; PTH to track: 0.28 mm; inner-layer PTH hole to copper: 0.3 mm
+  - copper to routed edge: ≥ 0.2 mm (V-cut 0.4 mm)
+  - solder-mask bridge only between pads ≥ 0.20 mm apart
+  - silkscreen line ≥ 0.15 mm, text ≥ 1.0 mm
+- **Project rules (`NeatAmp.kicad_pro`):**
+  - min track 0.16, min clearance 0.16, min annular 0.254, min via 0.80, min through-hole 0.30
+  - hole clearance 0.20, hole to hole 0.25, copper to edge 0.30
+- **Net classes:**
+
+  | Class | Track | Clearance | Via |
+  |---|---|---|---|
+  | Default | 0.25 | 0.20 | 0.82/0.30 (signal via) |
+  | Audio_Diff | 0.25 | 0.20 | 0.82/0.30 |
+  | Power | 1.016 | 0.25 | 1.016/0.508 (power via) |
+  | Speaker | 1.778 | 0.25 | 1.016/0.508 |
+
+  - Via presets: 0.82/0.30 and 1.016/0.508. GND stitching vias are 0.82/0.30 (Power class or not); don't change their drill.
+  - **0.82 mm is the smallest pad that meets the 0.254 annular ring with a 0.30 drill.**
+- **`NeatAmp.kicad_dru` custom rules:**
+  - pad-to-pad 0.16 mm (fine-pitch U12 HSSOP-56, U1/U3 LMQ66430)
+  - PTH hole to copper 0.30 mm
+  - 0.16 mm inside the U1/U3 courtyards and against CN14 (USB-C) pads
+- **Order options:** TG155, ENIG, plugged vias, flying-probe test, "remove mark", IPC Class 2.
+  - PCBA Standard, **top side only**: bottom parts C20, C68, C80, C81, C108, C109 are hand-fitted and excluded from the CPL.
+- **Accepted DRC errors:** 12 errors (L7/L8 … L13/L14 alternative-inductor courtyard overlaps and PTHs in courtyards) are excluded in `.kicad_pro`.
+  - Compare DRC counts with the last commit instead of expecting 0.
+  - About 160 silk/library warnings are pre-existing.
+
+#### DSP board: `DSP_Board/NeatAmp_DSP.kicad_pcb` (no `.kicad_dru`)
+- **Stack-up:** JLC04161H-7628, 1.6 mm. **1 oz (0.035 mm) outer, 0.5 oz inner.**
+  - All tracks on F.Cu/B.Cu; In1/In2 carry only planes.
+  - 0402 passives stay on the top side (too small to hand-solder).
+- **JLC limits for 1 oz outer, 4-layer:**
+  - min track / spacing: 0.09 / 0.09 mm
+  - min via: 0.2 mm drill (0.45 mm pad is the smallest preset used here)
+  - copper to edge ≥ 0.2 mm
+  - silkscreen line ≥ 0.15 mm, text ≥ 1.0 mm
+- **Project rules (`NeatAmp_DSP.kicad_pro`):**
+  - min track 0.10, min clearance 0.10, min annular 0.10, min via 0.45, min through-hole 0.25
+  - hole clearance 0.20, hole to hole 0.25, copper to edge 0.30
+- **Net classes:**
+
+  | Class | Track | Clearance | Via |
+  |---|---|---|---|
+  | Default | 0.20 | 0.15 | 0.6/0.3 |
+  | Power | 0.40 | 0.15 | 0.6/0.3 |
+  | PowerIn | 1.0 | 0.15 | 0.8/0.4 |
+  | SPDIF | 0.50 | 0.15 | 0.6/0.3 |
+  | USB | 0.254 (diff pair 0.254/0.2) | 0.15 | 0.6/0.3 |
+
+  - Via presets: 0.45/0.25 (fine pitch around ADAU1466/XU316), 0.6/0.3 and 0.8/0.4.
+  - Check USB against JLC's impedance calculator (JLC04161H-7628, 90 Ω) if the runs get long.
+- **Board size:** JLC Standard PCBA needs the board ≥ 70 × 70 mm; the outline is sized for that.
+- **Mechanics:** it stacks on the main board (standoffs at main MH2/MH5/MH6/MH7). Check both boards when moving holes or connectors.
+- Details: `DSP_Board/README.md` (Board, GND pours) and `../hw_review_DSP_board.md`.
+
+#### Both boards
+- Silkscreen: no silkscreen over exposed pads.
+- Rule 2 below applies: confirm any rule change with `kicad-cli pcb drc`.
+
+### JLCPCB PCBA (SMT Assembly) Rules
+- **Part Selection:** Prioritize **JLCPCB Basic Parts** over Extended Parts to minimize setup fees.
+- **Required Symbol/Footprint Fields:** Every component intended for SMT assembly must have valid `LCSC` (e.g., `C123456`), `Manufacturer`, and `MPN` fields in the schematic so BOM/CPL exports match JLCPCB's parts library.
+- **Component Spacing & Orientation:**
+  - Keep passives (`0402`, `0603`, `0805`) spaced `>= 0.25 mm` courtyard-to-courtyard.
+  - Ensure Pin 1 / polarity markers (diodes, LEDs, polarized caps, ICs) are clearly visible on `F.SilkS` and match JLCPCB's rotation convention during CPL export.
+  - Avoid placing tall or bottom-side SMT parts unless double-sided assembly is explicitly planned.
+
+---
+
+## Standard Workflows
+
+### 1. ERC & DRC Verification Gate
+Whenever asked to verify the schematic or board, execute:
+```bash
+# Schematic ERC
+/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli sch erc \
+  --format json \
+  --exit-code-violations \
+  *.kicad_sch
+
+# PCB DRC (refills zones and verifies schematic parity)
+/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli pcb drc \
+  --format json \
+  --schematic-parity \
+  --refill-zones \
+  --exit-code-violations \
+  *.kicad_pcb
+```
+- Summarize violations grouped by severity (`error` vs `warning`), exact coordinates `(x, y)`, and affected nets/footprints.
+
+### 2. FreeRouting Workflow Assistance
+- **Pre-routing check:** Verify that `Edge.Cuts` forms a single closed polygon, net classes in `.kicad_pro` match JLCPCB clearances, and critical nets (power, GND, crystals, USB/differential pairs) are pre-routed and locked (`locked`) in `.kicad_pcb`.
+- **Post-routing audit:** After the user imports the FreeRouting `.ses` file and saves `.kicad_pcb`, immediately run the DRC verification gate above, check for unrouted nets (`unconnected`), and inspect via counts/thermal reliefs.
+- **Known plugin pitfalls (main board):**
+  - The plugin's SES import replaces **all** tracks and vias.
+  - The DSN has no zone fills, so Freerouting also re-routes GND and the power nets.
+  - On import, every via gets its netclass drill: 0.82/0.30 GND vias became 0.82/0.508, failing the 0.254 annular ring.
+  - It may route signals on In1 (the GND plane) and cut it.
+  - After a plugin run, diff via sizes and In1 segments against the last commit.
+- **Preferred: `tools/freeroute_nets.py`** (KiCad's bundled python3, board closed):
+  - routes only the named nets, with In1/In2 as planes and existing copper fixed;
+  - imports only the new tracks, with the netclass via (signal 0.82/0.30);
+  - then run DRC with `--refill-zones`.
+
+### Scripted pours (main board)
+Pours are created by re-runnable scripts in `tools/` (shared `pourlib.py`). Each script replaces its zones by name, so edit the script and re-run it rather than editing the zones by hand:
+- `lc_filter_pours.py`
+- `bulk_cap_pours.py`
+- `cn1_gnd_pours.py`
+- `in2_gnd_pour.py` (`GND_LEFT_IN2`, the In2 reference for B.Cu signals on the digital side)
+
+Check for `~NeatAmp.kicad_pcb.lck` before every write; KiCad is often open.
+
+### 3. JLCPCB Manufacturing & Assembly Export
+When asked to prepare fabrication/assembly files, generate outputs into `./jlcpcb_export/`:
+- **Gerbers + Drill files:** Export via `kicad-cli pcb export gerbers` and `kicad-cli pcb export drill` (Excellon format, millimeters, PTH and NPTH merged or clearly separated per JLCPCB specs) and zip them.
+- **BOM & CPL (Pick-and-Place):** Generate CSV files containing `Comment`, `Designator`, `Footprint`, `LCSC Part #` (BOM) and `Designator`, `Mid X`, `Mid Y`, `Layer`, `Rotation` (CPL), and verify no assembled parts are missing an `LCSC` number.
