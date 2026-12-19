@@ -72,7 +72,7 @@ before ordering.
   - Compare DRC counts with the last commit instead of expecting 0.
   - About 160 silk/library warnings are pre-existing.
 
-#### DSP board: `DSP_Board/NeatAmp_DSP.kicad_pcb` (no `.kicad_dru`)
+#### DSP board: `DSP_Board/NeatAmp_DSP.kicad_pcb` (+ `NeatAmp_DSP.kicad_dru`)
 - **Stack-up:** JLC04161H-7628, 1.6 mm. **1 oz (0.035 mm) outer, 0.5 oz inner.**
   - All tracks on F.Cu/B.Cu; In1/In2 carry only planes.
   - 0402 passives stay on the top side (too small to hand-solder).
@@ -84,6 +84,7 @@ before ordering.
 - **Project rules (`NeatAmp_DSP.kicad_pro`):**
   - min track 0.10, min clearance 0.10, min annular 0.10, min via 0.45, min through-hole 0.25
   - hole clearance 0.20, hole to hole 0.25, copper to edge 0.30
+  - `NeatAmp_DSP.kicad_dru`: 0.10 mm clearance for the XU316 JTAG/xLink nets only (U5 fan-out vias).
 - **Net classes:**
 
   | Class | Track | Clearance | Via |
@@ -151,6 +152,16 @@ Whenever asked to verify the schematic or board, execute:
   - routes only the named nets, with In1/In2 as planes and existing copper fixed;
   - imports only the new tracks, with the netclass via (signal 0.82/0.30);
   - then run DRC with `--refill-zones`.
+  - Options `--width/--clearance/--via D:H` set the routed class; the defaults are the main board's signal class.
+    - DSP board: `--width 0.2 --clearance 0.15 --via 0.6:0.3`.
+  - On the dense DSP board it failed (26 min, XU316 nets unrouted, 113 mm detours).
+- **Dense areas: `tools/grid_route.py`**, a 2-layer A* grid router (KiCad's python3, board closed):
+  - adds tracks only for the named nets; existing copper and buck GND pours are obstacles;
+  - `--block x1,y1,x2,y2[,F|B]` keeps routes out of an area. On the DSP board, always block the USB isolation gap: `--block 61,72.7,81.85,94.3 --block 81.5,78.9,83.45,89.5`;
+  - `--orders N` tries other net orders and keeps the one that completes the most nets;
+  - `--dump map.png [--dump-window ... --dump-scale N]` draws the free-space map;
+  - `GR_FLOOD=1` prints how far each copper island can reach, which shows pins that are walled in by their own decoupling;
+  - check every run with `kicad-cli pcb drc --refill-zones`, and diff via nets: a track that touches a via of another net can silently re-net it when the board is saved.
 
 ### kicad-tools (kct)
 `kct` is a headless KiCad toolkit and a second DRC engine next to `kicad-cli`.

@@ -19,6 +19,12 @@ This script:
 Run with KiCad's bundled python3, with the board closed in KiCad:
   .../KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 \
       tools/freeroute_nets.py [--min-width 0.25] NeatAmp.kicad_pcb OUT.kicad_pcb SDA SCL "Net-(U6-EN)" ...
+Options (defaults fit the main board's signal class; give the DSP board's Default class with
+  --width 0.2 --clearance 0.15 --via 0.6:0.3):
+--width W / --clearance C: track width and clearance (mm) for the routed nets.
+--via D:H: via pad diameter and drill (mm) that Freerouting may use; it must be one of the board's
+via presets (a padstack "Via[0-3]_<D>:<H>_um" in the DSN). Imported vias still take the size of
+their net's netclass.
 --min-width: Freerouting necks a track down to the board's min track width (0.16 mm here) where it
 does not fit. With this option it may not go below the given width (the class width is 0.25 mm), so
 it routes round instead; nets that do not fit stay unrouted.
@@ -42,7 +48,7 @@ def dsn_name(n):
     return '"%s"' % n if re.search(r'[\s()"-]', n) else n
 
 
-def make_dsn(src, dst, nets):
+def make_dsn(src, dst, nets, width=0.25, clearance=0.2, via=(0.82, 0.3)):
     t = open(src).read()
     for layer in PLANE_LAYERS:
         t = re.sub(r'(\(layer %s\s*\(type )signal' % re.escape(layer), r'\1power', t)
@@ -56,8 +62,12 @@ def make_dsn(src, dst, nets):
         toks = re.findall(r'"[^"]*"|[^\s"]+', m.group(1))
         keep = [x for x in toks if x not in want]
         t = t[:m.start(1)] + ' '.join(keep) + '\n      ' + t[m.end(1):]
-    route_cls = ('(class ROUTE %s\n      (circuit\n        (use_via "Via[0-3]_820:300_um")\n      )\n'
-                 '      (rule\n        (width 250)\n        (clearance 200)\n      )\n    )\n    ') % ' '.join(want)
+    padstack = 'Via[0-3]_%d:%d_um' % (round(via[0] * 1000), round(via[1] * 1000))
+    if '(padstack "%s"' % padstack not in t:
+        sys.exit('no via preset %s in the DSN' % padstack)
+    route_cls = ('(class ROUTE %s\n      (circuit\n        (use_via "%s")\n      )\n'
+                 '      (rule\n        (width %d)\n        (clearance %d)\n      )\n    )\n    ') % (
+        ' '.join(want), padstack, round(width * 1000), round(clearance * 1000))
     i = t.index('(class ')
     t = t[:i] + route_cls + t[i:]
     open(dst, 'w').write(t)
@@ -128,9 +138,18 @@ def import_ses(board, ses, via_by_class):
 def main():
     args = sys.argv[1:]
     min_width = None
-    if args[0] == '--min-width':
-        min_width = float(args[1])
+    opts = {}
+    while args and args[0].startswith('--'):
+        key, val = args[0][2:], args[1]
         args = args[2:]
+        if key == 'min-width':
+            min_width = float(val)
+        elif key in ('width', 'clearance'):
+            opts[key] = float(val)
+        elif key == 'via':
+            opts['via'] = tuple(float(x) for x in val.split(':'))
+        else:
+            sys.exit('unknown option --%s' % key)
     src, out, nets = args[0], args[1], args[2:]
     base = os.path.splitext(src)[0]
     pro = json.load(open(base + '.kicad_pro'))
@@ -142,7 +161,7 @@ def main():
     work = tempfile.mkdtemp(prefix='freeroute_')
     raw, dsn, ses = (os.path.join(work, f) for f in ('raw.dsn', 'route.dsn', 'route.ses'))
     pcbnew.ExportSpecctraDSN(board, raw)
-    ignore = make_dsn(raw, dsn, nets)
+    ignore = make_dsn(raw, dsn, nets, **opts)
     cmd = ['java', '-jar', JAR, '-de', dsn]
     if os.path.isfile(base + '.kicad_dru'):
         cmd.append(base + '.kicad_dru')

@@ -190,6 +190,29 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - `XU_BCLK_U5` now runs straight up from U5 pin 13 at x 90.2 to y 71.3, then 45° to R30 pad 1; the old route crossed over pin 14. C84's +0V9 via at (90.02, 72.85) is removed to make room for the MCLK via: C84 still sits on pin 12, which ties into the +0V9 ring under U5.
   - The +1V8 via below pin 31 moved from (89.4, 82.3) to (88.95, 82.35) to make room for the SDATA2 via; pin 31 → via → C10 is redrawn on F.Cu.
 - **Power tracks moved from B.Cu to In2 (2026-12-14):** `+1V8` (whole B.Cu run, 0.3 mm), `ADAU_AVDD` and `ADAU_PVDD` (0.4 mm) are now In2 tracks inside the power pours, which keeps B.Cu free for signals. The +1V8 segment at L3 runs at x 83.6 / y 78.3, left of and below the L3 +0V9 via (84.3, 76.1); at x 85.3 it cut that via off the `PWR_0V9` island. The USB-side B.Cu nets (USB_SHIELD, ISO1_3V3, USB_VBUS) stay on B.Cu (isolated side).
+- **Signal routing (2026-12-19), `tools/grid_route.py`:** the open signal nets were routed with the grid router (F.Cu/B.Cu only, existing copper kept). The isolation gap was blocked: no copper at x < 81.85 for y 72.7–94.3, or at x < 83.45 alongside U10. Freerouting (`tools/freeroute_nets.py`) was tried first. It left the XU316 nets unrouted after 26 min and ran BUCK_EN 113 mm, so its result was not used.
+  - **ADAU1466 side** (0.2 mm, 0.6/0.3 mm vias):
+    - self-boot SPI U4 → U11 (`ADAU_SB_*`): 11–20 mm, 2 vias each;
+    - `ADAU_RESET_N` 12 mm;
+    - `SPDIF_SEL` 9 mm;
+    - `DSP_SDA`/`DSP_SCL` from CN2: 33 mm each;
+    - `DSP_RESET` 56 mm;
+    - `DSP_SELFBOOT`: CN2 → R17 on B.Cu, then R17 → U4 pin 34 on F.Cu (7 mm).
+      C67's +1V2 via (98.06, 53.70) and its stub were removed to free pin 34. C67 pad 1 still joins C66 pad 1 and its via (99.03, 53.70) through the 0.4 mm track.
+  - **XU316 JTAG → CN5** (0.15 mm, 0.45/0.25 mm vias):
+    - `XU_TDI`, `XU_TDO`, `XU_TMS` and `XU_TCK` run down the corridor between U10 and the U3 buck, past T1/U19 and the CN9 buffers: 49–60 mm, 3 vias each. Only four lines fit there.
+    - `XU_RST_N` leaves pin 21 over the top of U5 to the reset supervisor. From there it runs down the right edge on B.Cu to CN5 pin 10. JTAG and reset are slow, so the length doesn't matter.
+  - **Fan-out at U5's left side** (pins 18–24), needed for the JTAG routing:
+    - The +1V8 via at pin 26 moved from (87.92, 78.45) to (87.25, 79.45), below C5. Pin 26 → via → C5 is redrawn on F.Cu. The In2 +1V8 run goes (83.6, 78.3) → (86.1, 78.3) → via → (88.3, 80.5) → (88.75, 80.5).
+    - The `XU_MCLK` B.Cu leg no longer crosses under the pins diagonally. It runs straight down at x 89.7 to y 80.2, then at 45° to its old lane at x 87.8.
+    - Five 0.45/0.25 mm fan-out vias: TDI (87.85, 76.05), TDO (87.72, 76.60), RST_N (88.00, 77.15), TMS (87.95, 78.10), TCK (87.92, 78.72).
+    - They need the **0.10 mm clearance rule** in `NeatAmp_DSP.kicad_dru` (JTAG and xLink nets only; JLC 1 oz min is 0.09 mm).
+    - The `PWR_0V9` finger to the L3 via (84.3, 76.1) used to join the island at y 76.1–77.1, where the vias now are. The finger is widened up to y 73.9 (block x 83.95–88.0), so it joins the island above the via row.
+  - **Still open, needs a decision:**
+    - **XU_PRESET0/1 and VBUS_DET** (U5 pins 6, 11, 7) have no way out. C84 sits right above pin 11, between the BCLK and LRCLK lines. Pins 6 and 7 are under C89 and the 0.4 mm 3.3V stub to its via. Per the pin table these GPIOs may move: free 3.3 V pins on U5's right side (46–58) face R21/R22, but that means changes in the schematic and the `.xn` file.
+    - **xLink (xSCOPE, CN5 pins 12–18):** `XU_XL_DN0` (pin 35) and `XU_XL0_OUT1` (pin 37) are boxed in by R28, C79, C56, C87, the GND via (92.06, 84.45) and the 0.4 mm GND track under C56. `XU_XL_DN1` gets out but finds the JTAG corridor full. `XU_XL_UP0/UP1` would route but were left open until DN0/DN1 have a path.
+    - **`BUCK_EN`** (U2 ↔ U3) and **`+VIN_SYS` to U2** (C39/C47): both ends sit inside the buck GND pours, about 80 mm apart.
+    - The 3.3V/GND stubs at U14/C95 and the 3.3V of U5 pins 30/38 (C87), the +1V8/+0V9 sense resistors R4/R5, and the +1V2 link (88.15, 51.85) → via (85.73, 60.14).
 
 ### Net classes and track widths
 
