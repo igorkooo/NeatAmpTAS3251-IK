@@ -60,7 +60,10 @@ before ordering.
   | Power | 1.016 | 0.25 | 1.016/0.508 (power via) |
   | Speaker | 1.778 | 0.25 | 1.016/0.508 |
 
-  - Via presets: 0.82/0.30 and 1.016/0.508. GND stitching vias are 0.82/0.30 (Power class or not); don't change their drill.
+  - Via presets: 0.82/0.30 and 1.016/0.508.
+    - Big via (1.016/0.508) wherever it fits: PVDD, 12V_GVDD, VBUS1, the 3.3V supply path (caps, IC supply pins), speaker nets, and GND vias that return current at power parts (PVDD caps, U12, regulators, CN6).
+    - Small via (0.82/0.30): signals, 3.3V pull-up taps, AGND, GND stitching and logic-decoupling GND. Vias inside pads (U2 thermal pad, C105/C108/C109) stay as they are.
+    - Applied 2026-12-20: 82 vias upsized. 17 stayed small for lack of space (tight PVDD/GND pairs at C75/C76/C84/C86, U12 pins 9/10/30, U4 GND, C6, TP1, D4/C107).
   - **0.82 mm is the smallest pad that meets the 0.254 annular ring with a 0.30 drill.**
 - **`NeatAmp.kicad_dru` custom rules:**
   - pad-to-pad 0.16 mm (fine-pitch U12 HSSOP-56, U1/U3 LMQ66430)
