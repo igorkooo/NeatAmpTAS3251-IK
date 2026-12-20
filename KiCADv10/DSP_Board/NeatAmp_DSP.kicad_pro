@@ -459,7 +459,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      "pin_not_driven|2667000|990600|289e620f-867b-4e50-8f6b-0a6a67e4c263|00000000-0000-0000-0000-000000000000|/9b127a6f-fcad-44e2-9f4e-d9af913ff362|/9b127a6f-fcad-44e2-9f4e-d9af913ff362|",
+      "pin_not_driven|2667000|1016000|4fe8af1d-2b9e-455f-8d2d-c1095eba3b7b|00000000-0000-0000-0000-000000000000|/9b127a6f-fcad-44e2-9f4e-d9af913ff362|/9b127a6f-fcad-44e2-9f4e-d9af913ff362|",
+      "pin_not_driven|2362200|635000|97e4d968-8bbc-4c06-806d-14f14a8b8f6c|00000000-0000-0000-0000-000000000000|/bee4e1e9-07d5-4ca8-9515-20605b7f5151|/bee4e1e9-07d5-4ca8-9515-20605b7f5151|",
+      "pin_to_pin|1943100|812800|bbd1f695-9fca-4d00-9568-9ad2659d9e22|4776b44b-c696-4d61-be6b-7c42b0e209f0|/766f21f4-e7d1-4300-8126-7f6eba9ef96f|/766f21f4-e7d1-4300-8126-7f6eba9ef96f|/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
+    ],
     "meta": {
       "version": 0
     },
