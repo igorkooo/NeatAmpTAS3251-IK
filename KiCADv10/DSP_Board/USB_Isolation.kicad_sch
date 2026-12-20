@@ -3225,7 +3225,7 @@
 		)
 		(uuid "bebc47b1-fbb6-46d6-849c-5c4388373035")
 	)
-	(text "Side 1 (PC): VBUS1 + VCC1 from USB_5V (CN4 VBUS after PTC/TVS/ferrite), internal LDOs make ISO1_3V3 / ISO1_1V8.\nSide 2 (XU316): VBUS2 + V3P3V2 + VCC2 from local 3.3V, internal LDO makes ISO2_1V8.\nEQ pins to ground (short traces, datasheet 8.2.1). CDPENZ high = no CDP advertising (we are a device).\nV1OK (side 1 powered = PC VBUS present) -> VBUS_DET -> XU316 X0D11 pin 7, replaces the VBUS divider.\nGND_USB = CN4 ground + side 1; joined to GND only by JP2 (standalone). Keep >= 8 mm creepage under U10."
+	(text "Side 1 (PC): VBUS1 + VCC1 from USB_5V (CN4 VBUS after PTC/TVS/ferrite), internal LDOs make ISO1_3V3 / ISO1_1V8.\nSide 2 (XU316): VBUS2 + V3P3V2 + VCC2 from local 3.3V, internal LDO makes ISO2_1V8.\nEQ pins to ground (short traces, datasheet 8.2.1). CDPENZ high = no CDP advertising (we are a device).\nV1OK (side 1 powered = PC VBUS present) -> VBUS_DET -> XU316 X0D37 pin 44 (port 1N), replaces the VBUS divider.\nGND_USB = CN4 ground + side 1; joined to GND only by JP2 (standalone). Keep >= 8 mm creepage under U10."
 		(exclude_from_sim no)
 		(at 54.356 142.24 0)
 		(effects
