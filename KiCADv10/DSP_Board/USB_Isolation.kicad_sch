@@ -12,121 +12,6 @@
 		(comment 1 "USB isolation")
 	)
 	(lib_symbols
-			(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3191,6 +3076,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text ""
 		(exclude_from_sim no)
@@ -3328,7 +3328,7 @@
 		(uuid "811e1615-ac9b-4c28-9d80-a978e30ebc3b")
 	)
 	(junction
-		(at 158.75 76.2)
+		(at 173.99 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "838fbf5f-e1a2-4659-94e0-0cacdb7a4fea")
@@ -3394,7 +3394,7 @@
 		(uuid "bd7b15cb-b808-498e-98c4-db3167fe173f")
 	)
 	(junction
-		(at 198.12 76.2)
+		(at 213.36 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce08b5ef-5ff4-4369-9fb2-c65fc615a9bf")
@@ -3424,7 +3424,7 @@
 		(uuid "ea499506-1dee-4334-8a23-26ba7cec28f4")
 	)
 	(junction
-		(at 195.58 76.2)
+		(at 210.82 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edd0a338-0c17-4c26-a14d-9d837a1b05d8")
@@ -3448,6 +3448,10 @@
 		(uuid "fa0082be-da14-47c8-ba13-f499ce0da20f")
 	)
 	(no_connect
+		(at 44.45 72.39)
+		(uuid "00742289-df3a-481a-b93e-3f4cfa6a0a3b")
+	)
+	(no_connect
 		(at 92.71 80.01)
 		(uuid "6e9bdccf-9957-406f-a307-e1642c20982a")
 	)
@@ -3458,6 +3462,10 @@
 	(no_connect
 		(at 125.73 80.01)
 		(uuid "90a034e8-de60-4451-b7dd-4ba3c9b2874d")
+	)
+	(no_connect
+		(at 44.45 74.93)
+		(uuid "b8d4d871-ddf9-4c9a-b1fa-a99b3343f40b")
 	)
 	(wire
 		(pts
@@ -3501,7 +3509,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 76.2) (xy 195.58 76.2)
+			(xy 209.55 76.2) (xy 210.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3611,7 +3619,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 99.06) (xy 205.74 97.79)
+			(xy 208.28 106.68) (xy 208.28 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3701,7 +3709,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 106.68) (xy 198.12 106.68)
+			(xy 203.2 114.3) (xy 200.66 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3791,7 +3799,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 76.2) (xy 146.05 73.66)
+			(xy 161.29 76.2) (xy 161.29 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3811,7 +3819,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 76.2) (xy 173.99 76.2)
+			(xy 173.99 76.2) (xy 189.23 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3891,7 +3899,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 78.74) (xy 168.91 78.74)
+			(xy 189.23 78.74) (xy 184.15 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4021,7 +4029,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 81.28) (xy 195.58 76.2)
+			(xy 210.82 81.28) (xy 210.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4051,7 +4059,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 76.2) (xy 198.12 76.2)
+			(xy 210.82 76.2) (xy 213.36 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4092,7 +4100,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 106.68) (xy 213.36 106.68)
+			(xy 213.36 114.3) (xy 215.9 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4102,7 +4110,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 97.79) (xy 208.28 97.79)
+			(xy 208.28 105.41) (xy 210.82 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4242,7 +4250,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 81.28) (xy 195.58 81.28)
+			(xy 209.55 81.28) (xy 210.82 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4342,7 +4350,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 76.2) (xy 199.39 76.2)
+			(xy 213.36 76.2) (xy 214.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4352,7 +4360,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 104.14) (xy 198.12 104.14)
+			(xy 203.2 111.76) (xy 200.66 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4402,7 +4410,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 76.2) (xy 158.75 76.2)
+			(xy 171.45 76.2) (xy 173.99 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4442,7 +4450,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 81.28) (xy 172.72 81.28)
+			(xy 189.23 81.28) (xy 187.96 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4452,7 +4460,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 81.28) (xy 172.72 92.71)
+			(xy 187.96 81.28) (xy 187.96 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4482,7 +4490,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 104.14) (xy 213.36 104.14)
+			(xy 213.36 111.76) (xy 215.9 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4532,7 +4540,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 76.2) (xy 209.55 76.2)
+			(xy 222.25 76.2) (xy 224.79 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4581,7 +4589,7 @@
 		(uuid "fe00fb43-dc67-4a07-b50b-a543dc638839")
 	)
 	(label "USB_5V_SA"
-		(at 172.72 92.71 0)
+		(at 187.96 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4611,7 +4619,7 @@
 		(uuid "0f708470-e888-4e7d-983d-ef004558627a")
 	)
 	(label "USB_5V"
-		(at 208.28 97.79 0)
+		(at 210.82 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4631,7 +4639,7 @@
 		(uuid "146ce263-417e-4025-9fb9-d23a362ab0d6")
 	)
 	(label "USB_C_D-"
-		(at 198.12 106.68 180)
+		(at 200.66 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4651,7 +4659,7 @@
 		(uuid "6653a896-5c6e-4a87-a2dc-233053f035ef")
 	)
 	(label "USB_C_D-"
-		(at 213.36 106.68 0)
+		(at 215.9 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4661,7 +4669,7 @@
 		(uuid "68e8781f-2594-4cfd-bc25-fcbb18d2e659")
 	)
 	(label "USB_5V_SA"
-		(at 160.02 76.2 0)
+		(at 175.26 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4671,7 +4679,7 @@
 		(uuid "6dec026e-4106-4eb3-b2f7-c2b7864c054e")
 	)
 	(label "USB_C_D+"
-		(at 213.36 104.14 0)
+		(at 215.9 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4701,7 +4709,7 @@
 		(uuid "9c098ff1-d4ac-4685-8186-7dbb6d848c76")
 	)
 	(label "USB_5V"
-		(at 146.05 73.66 90)
+		(at 161.29 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4731,7 +4739,7 @@
 		(uuid "b53e5fdc-fa2e-4c3d-9722-f44f6cfb8dc5")
 	)
 	(label "USB_C_D+"
-		(at 198.12 104.14 180)
+		(at 200.66 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4881,7 +4889,7 @@
 	)
 	(global_label "+VIN_SYS"
 		(shape output)
-		(at 209.55 76.2 0)
+		(at 224.79 76.2 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4891,7 +4899,7 @@
 		)
 		(uuid "d29230fa-15f1-44ac-a108-bd1f5f3b1606")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.55 76.2 0)
+			(at 224.79 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5088,7 +5096,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 151.13 93.98 0)
+		(at 151.13 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5098,7 +5106,7 @@
 		(dnp no)
 		(uuid "07a0b8f8-c2b0-42d8-a384-116223cd2821")
 		(property "Reference" "#PWR498"
-			(at 151.13 100.33 0)
+			(at 151.13 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +5117,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 97.79 0)
+			(at 151.13 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5119,7 +5127,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 93.98 0)
+			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 93.98 0)
+			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5141,7 +5149,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 151.13 93.98 0)
+			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5468,7 +5476,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 146.05 93.98 0)
+		(at 146.05 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5478,7 +5486,7 @@
 		(dnp no)
 		(uuid "115c9e2b-2274-44ee-a888-700c0a77ae94")
 		(property "Reference" "JP2"
-			(at 146.05 89.53 0)
+			(at 146.05 88.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5488,7 +5496,7 @@
 			)
 		)
 		(property "Value" "GND_LINK"
-			(at 146.05 91.44 0)
+			(at 146.05 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5498,7 +5506,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 146.05 93.98 0)
+			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5517,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 93.98 0)
+			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5520,7 +5528,7 @@
 			)
 		)
 		(property "Description" "Close together with JP1 for USB-only power (joins GND_USB to GND, isolation bypassed). Leave open in the amp."
-			(at 146.05 93.98 0)
+			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6323,7 +6331,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 151.13 76.2 0)
+		(at 166.37 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6333,7 +6341,7 @@
 		(dnp no)
 		(uuid "438f519c-51a6-4338-ab60-f506002f89e0")
 		(property "Reference" "JP1"
-			(at 151.13 71.75 0)
+			(at 166.37 71.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6343,7 +6351,7 @@
 			)
 		)
 		(property "Value" "USB_PWR"
-			(at 151.13 73.66 0)
+			(at 166.37 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6353,7 +6361,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 151.13 76.2 0)
+			(at 166.37 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6364,7 +6372,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 76.2 0)
+			(at 166.37 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6375,7 +6383,7 @@
 			)
 		)
 		(property "Description" "Close for standalone (USB-only) power: USB_5V feeds the bucks via U19/D2. Needs JP2 closed (common ground). Leave open in the amp."
-			(at 151.13 76.2 0)
+			(at 166.37 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +6743,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 168.91 86.36 0)
+		(at 184.15 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6745,7 +6753,7 @@
 		(dnp no)
 		(uuid "4bb42a01-c25e-4dd5-96ba-ff8a1b03fc09")
 		(property "Reference" "#PWR495"
-			(at 168.91 92.71 0)
+			(at 184.15 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,7 +6764,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 168.91 90.17 0)
+			(at 184.15 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6766,7 +6774,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 86.36 0)
+			(at 184.15 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6777,7 +6785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 86.36 0)
+			(at 184.15 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6796,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 86.36 0)
+			(at 184.15 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7010,7 +7018,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 158.75 83.82 0)
+		(at 173.99 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7020,7 +7028,7 @@
 		(dnp no)
 		(uuid "5af44417-4c11-46f6-a0de-088200269d2b")
 		(property "Reference" "#PWR493"
-			(at 158.75 90.17 0)
+			(at 173.99 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7031,7 +7039,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 87.63 0)
+			(at 173.99 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7041,7 +7049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 83.82 0)
+			(at 173.99 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7052,7 +7060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 83.82 0)
+			(at 173.99 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7063,7 +7071,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 83.82 0)
+			(at 173.99 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,7 +7184,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND_USB")
-		(at 140.97 93.98 0)
+		(at 140.97 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7186,7 +7194,7 @@
 		(dnp no)
 		(uuid "66e9860b-616a-436d-9853-caee53ea75b0")
 		(property "Reference" "#PWR497"
-			(at 140.97 100.33 0)
+			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7197,7 +7205,7 @@
 			)
 		)
 		(property "Value" "GND_USB"
-			(at 140.97 97.79 0)
+			(at 140.97 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7207,7 +7215,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 93.98 0)
+			(at 140.97 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7218,7 +7226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 93.98 0)
+			(at 140.97 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7229,7 +7237,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 93.98 0)
+			(at 140.97 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7259,7 +7267,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 198.12 83.82 0)
+		(at 213.36 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7269,7 +7277,7 @@
 		(dnp no)
 		(uuid "675eb6f2-4b14-4d95-81a9-886588bd8b01")
 		(property "Reference" "#PWR496"
-			(at 198.12 90.17 0)
+			(at 213.36 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7280,7 +7288,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 87.63 0)
+			(at 213.36 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7290,7 +7298,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 83.82 0)
+			(at 213.36 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7301,7 +7309,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 83.82 0)
+			(at 213.36 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7312,7 +7320,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 83.82 0)
+			(at 213.36 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7533,40 +7541,39 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 168.91 82.55 0)
+		(lib_id "NeatAmp:PWR_GND_USB")
+		(at 20.32 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "6efd84f1-e07e-4503-b905-9260e378394f")
-		(property "Reference" "C107"
-			(at 166.37 81.28 0)
+		(uuid "6dfd4d75-ff3b-4f15-9c61-1bc0578dbb43")
+		(property "Reference" "#PWR0610"
+			(at 20.32 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "5.6nF"
-			(at 166.37 83.82 0)
+		(property "Value" "GND_USB"
+			(at 20.32 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 168.91 82.55 0)
+		(property "Footprint" ""
+			(at 20.32 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7577,7 +7584,91 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 82.55 0)
+			(at 20.32 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 20.32 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3c388f7-04f7-4f4b-9dd5-5f57c1cc6946")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
+					(reference "#PWR0610")
+					(unit 1)
+				)
+			)
+			(project "USB_Isolation"
+				(path "/88c68971-8760-4f67-936f-928fa95776c5"
+					(reference "#PWR0610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6efd84f1-e07e-4503-b905-9260e378394f")
+		(property "Reference" "C107"
+			(at 181.61 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5.6nF"
+			(at 181.61 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 184.15 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7588,7 +7679,7 @@
 			)
 		)
 		(property "Description" "U19 CT: rise ~15 ms at 5 V, inrush ~25 mA into the buck input caps"
-			(at 168.91 82.55 0)
+			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7599,7 +7690,7 @@
 			)
 		)
 		(property "LCSC" "C1540"
-			(at 168.91 82.55 0)
+			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7701,7 @@
 			)
 		)
 		(property "MPN" "0402B562K500NT"
-			(at 168.91 82.55 0)
+			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8084,7 +8175,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 203.2 76.2 180)
+		(at 218.44 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8094,7 +8185,7 @@
 		(dnp no)
 		(uuid "942d100a-8866-4fca-b8a3-ed2ec16811a4")
 		(property "Reference" "D2"
-			(at 203.2 71.75 0)
+			(at 218.44 71.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8104,7 +8195,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 203.2 73.66 0)
+			(at 218.44 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8114,7 +8205,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 203.2 76.2 0)
+			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8125,7 +8216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 76.2 0)
+			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8136,7 +8227,7 @@
 			)
 		)
 		(property "Description" "Diode-OR, USB side (40 V 3 A Schottky)"
-			(at 203.2 76.2 0)
+			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8147,7 +8238,7 @@
 			)
 		)
 		(property "LCSC" "C8678"
-			(at 203.2 76.2 0)
+			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,7 +8249,7 @@
 			)
 		)
 		(property "MPN" "SS34"
-			(at 203.2 76.2 0)
+			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8274,7 +8365,7 @@
 	)
 	(symbol
 		(lib_id "Power_Management:TPS22917DBV")
-		(at 184.15 78.74 0)
+		(at 199.39 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8284,7 +8375,7 @@
 		(dnp no)
 		(uuid "94f13efb-0bbd-4733-a307-31cd445189cb")
 		(property "Reference" "U19"
-			(at 176.53 69.85 0)
+			(at 191.77 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8295,7 +8386,7 @@
 			)
 		)
 		(property "Value" "TPS22918DBVR"
-			(at 176.53 71.75 0)
+			(at 191.77 71.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8306,7 +8397,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 184.15 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8317,7 +8408,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
-			(at 184.15 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8328,7 +8419,7 @@
 			)
 		)
 		(property "Description" "Load switch 5.5 V 2 A, CT soft start (5.6 nF -> ~15 ms), QOD to VOUT"
-			(at 184.15 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8339,7 +8430,7 @@
 			)
 		)
 		(property "LCSC" "C131941"
-			(at 184.15 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8350,7 +8441,7 @@
 			)
 		)
 		(property "MPN" "TPS22918DBVR"
-			(at 184.15 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8886,7 +8977,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND_USB")
-		(at 205.74 111.76 0)
+		(at 208.28 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8896,7 +8987,7 @@
 		(dnp no)
 		(uuid "a62553be-7631-407d-a7fb-89ebc61cdb08")
 		(property "Reference" "#PWR499"
-			(at 205.74 118.11 0)
+			(at 208.28 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8907,7 +8998,7 @@
 			)
 		)
 		(property "Value" "GND_USB"
-			(at 205.74 115.57 0)
+			(at 208.28 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8917,7 +9008,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 111.76 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8928,7 +9019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 111.76 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,7 +9030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 111.76 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9511,8 +9602,92 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 187.96 92.71 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0647889-1d9b-4613-87e2-973da3e22a30")
+		(property "Reference" "#FLG0611"
+			(at 187.96 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 187.96 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 187.96 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec6dc796-e039-4774-b5bb-476e025b550d")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
+					(reference "#FLG0611")
+					(unit 1)
+				)
+			)
+			(project "USB_Isolation"
+				(path "/88c68971-8760-4f67-936f-928fa95776c5"
+					(reference "#FLG0611")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 198.12 80.01 0)
+		(at 213.36 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9522,7 +9697,7 @@
 		(dnp no)
 		(uuid "c0cc8f71-890e-469a-9302-55be2d6f8e11")
 		(property "Reference" "C108"
-			(at 200.66 78.74 0)
+			(at 215.9 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9533,7 +9708,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 200.66 81.28 0)
+			(at 215.9 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9544,7 +9719,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 198.12 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9555,7 +9730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +9741,7 @@
 			)
 		)
 		(property "Description" "U19 VOUT bypass"
-			(at 198.12 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9577,7 +9752,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 198.12 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9588,7 +9763,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 198.12 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,6 +10127,90 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 20.32 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da50b5b7-01b9-41da-8d8f-905329885a35")
+		(property "Reference" "#FLG0610"
+			(at 20.32 117.475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 20.32 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 20.32 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 20.32 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7419a13b-0ae4-4b53-8ee6-6b03ab025ea7")
+		)
+		(instances
+			(project "NeatAmp_DSP"
+				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
+					(reference "#FLG0610")
+					(unit 1)
+				)
+			)
+			(project "USB_Isolation"
+				(path "/88c68971-8760-4f67-936f-928fa95776c5"
+					(reference "#FLG0610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NeatAmp:PWR_GND_USB")
 		(at 78.74 111.76 0)
 		(unit 1)
@@ -10296,7 +10555,7 @@
 	)
 	(symbol
 		(lib_id "NeatAmp:PWR_GND")
-		(at 184.15 86.36 0)
+		(at 199.39 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10306,7 +10565,7 @@
 		(dnp no)
 		(uuid "df268368-8931-45cb-9d34-9f4b148ef78c")
 		(property "Reference" "#PWR494"
-			(at 184.15 92.71 0)
+			(at 199.39 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10317,7 +10576,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.15 90.17 0)
+			(at 199.39 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10327,7 +10586,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 86.36 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10338,7 +10597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 86.36 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10349,7 +10608,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.15 86.36 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10488,7 +10747,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2P6")
-		(at 205.74 104.14 0)
+		(at 208.28 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10498,7 +10757,7 @@
 		(dnp no)
 		(uuid "ef0d4162-77bc-476b-8a72-e4537ae894ea")
 		(property "Reference" "U18"
-			(at 199.39 99.06 0)
+			(at 201.93 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10509,7 +10768,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2P6"
-			(at 199.39 100.965 0)
+			(at 201.93 108.585 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10520,7 +10779,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
-			(at 205.74 104.14 0)
+			(at 208.28 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10531,7 +10790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 104.14 0)
+			(at 208.28 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10542,7 +10801,7 @@
 			)
 		)
 		(property "Description" "USB-C D+/D- ESD, place at CN4, on the lines without vias"
-			(at 205.74 104.14 0)
+			(at 208.28 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10553,7 +10812,7 @@
 			)
 		)
 		(property "LCSC" "C2827693"
-			(at 205.74 104.14 0)
+			(at 208.28 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10564,7 +10823,7 @@
 			)
 		)
 		(property "MPN" "USBLC6-2P6"
-			(at 205.74 104.14 0)
+			(at 208.28 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10609,7 +10868,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 158.75 80.01 0)
+		(at 173.99 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10619,7 +10878,7 @@
 		(dnp no)
 		(uuid "efcb90bf-8ed0-4066-be3d-f8aeb5709582")
 		(property "Reference" "C106"
-			(at 156.21 78.74 0)
+			(at 171.45 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10630,7 +10889,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 156.21 81.28 0)
+			(at 171.45 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10641,7 +10900,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 158.75 80.01 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10652,7 +10911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 80.01 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10663,7 +10922,7 @@
 			)
 		)
 		(property "Description" "U19 VIN bypass 1 uF (VBUS total stays < 10 uF)"
-			(at 158.75 80.01 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10674,7 +10933,7 @@
 			)
 		)
 		(property "LCSC" "C5199872"
-			(at 158.75 80.01 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10685,7 +10944,7 @@
 			)
 		)
 		(property "MPN" "CL10B105KB8NQNC"
-			(at 158.75 80.01 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10907,227 +11166,6 @@
 				)
 			)
 		)
-	)
-		(symbol
-		(lib_id "NeatAmp:PWR_GND_USB")
-		(at 20.32 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "6dfd4d75-ff3b-4f15-9c61-1bc0578dbb43")
-		(property "Reference" "#PWR0610"
-			(at 20.32 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_USB"
-			(at 20.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 20.32 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3c388f7-04f7-4f4b-9dd5-5f57c1cc6946")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#PWR0610")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 20.32 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "da50b5b7-01b9-41da-8d8f-905329885a35")
-		(property "Reference" "#FLG0610"
-			(at 20.32 117.475 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 20.32 115.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 20.32 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 20.32 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7419a13b-0ae4-4b53-8ee6-6b03ab025ea7")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#FLG0610")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 172.72 92.71 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0647889-1d9b-4613-87e2-973da3e22a30")
-		(property "Reference" "#FLG0611"
-			(at 172.72 94.615 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 172.72 96.52 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 172.72 92.71 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 172.72 92.71 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 172.72 92.71 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec6dc796-e039-4774-b5bb-476e025b550d")
-		)
-		(instances
-			(project "NeatAmp_DSP"
-				(path "/766f21f4-e7d1-4300-8126-7f6eba9ef96f"
-					(reference "#FLG0611")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 44.45 72.39)
-		(uuid "00742289-df3a-481a-b93e-3f4cfa6a0a3b")
-	)
-	(no_connect
-		(at 44.45 74.93)
-		(uuid "b8d4d871-ddf9-4c9a-b1fa-a99b3343f40b")
 	)
 	(sheet_instances
 		(path "/"
