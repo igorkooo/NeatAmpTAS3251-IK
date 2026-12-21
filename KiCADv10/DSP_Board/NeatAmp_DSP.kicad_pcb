@@ -2786,7 +2786,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "555ed3ae-5f18-4cae-b210-04d4b184a317")
@@ -2808,7 +2808,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN3 MCLK series R, at U16 output"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2819,7 +2819,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2832,7 +2832,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4353,7 +4353,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "076fe754-5995-4dc6-9927-07e8f5a1b439")
@@ -4375,7 +4375,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK2 series R, place at U17 output"
+		(property "Description" "CN8 MCLK2 series R, at U17 output"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4386,7 +4386,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4399,7 +4399,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7938,7 +7938,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "2825a5c7-2578-4d43-99ac-2c4c47d42b3d")
@@ -7960,7 +7960,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 SDIN series R, at U23 output"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7971,7 +7971,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7984,7 +7984,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15696,7 +15696,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 2.1 90)
 			(layer "F.Fab")
 			(uuid "7ebc81a3-78c4-4c2e-9292-e72523b574bd")
@@ -15720,7 +15720,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 BCLK (pin 43) to CN8"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 BCLK (pin 43) to CN8"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15733,7 +15733,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15746,7 +15746,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21133,7 +21133,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "662cbdab-cd5a-493b-80e9-528e55a57e4a")
@@ -21155,7 +21155,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 SCLK series R, at U22 output"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21166,7 +21166,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21179,7 +21179,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21589,7 +21589,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 2.1 90)
 			(layer "F.Fab")
 			(uuid "db7464bc-d569-43cd-bba3-c8bea211ac71")
@@ -21613,7 +21613,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 LRCLK (pin 39) to CN3"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 LRCLK (pin 39) to CN3"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21626,7 +21626,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21639,7 +21639,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30598,7 +30598,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "18d2bfcc-a954-4a0f-ae0d-90c998104bfc")
@@ -30620,7 +30620,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 LRCK series R, at U21 output"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30631,7 +30631,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30644,7 +30644,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33924,7 +33924,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "bd127e53-e536-47a6-8695-471b3c523be2")
@@ -33946,7 +33946,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 MCLK series R, at U20 output"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33957,7 +33957,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33970,7 +33970,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

@@ -265,9 +265,9 @@ CN1–CN3 and CN8 are JST XH, wired with straight cables (pin 1 → pin 1).
 |---|---|---|
 | CN1, XH 4-pin | CN6 | 1–2 +VIN (main **+13.2V**, ≈ 0.15 A typ / 0.25 A max), 3–4 GND. The board accepts 5–13.2 V ([why 13.2 V](#input-voltage-5132-v)) |
 | CN2, XH 6-pin | CN7 | 1 GND, 2 main 3.3V (**not used here**), 3 DSP_RESET, 4 SDA, 5 SCL, 6 DSP_SELFBOOT |
-| CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 22 Ω RN1 A–C (4×0402 array, C25499), MCLK = CLKOUT via U16 + R39 |
-| CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 22 Ω RN1 D + RN2 A–B (RN2 C–D spare), MCLK2 = CLKOUT via U17 + R40. Top edge, next to MH2 |
-| CN9, XH 6-pin | amp CN8 (minimal build) | I²S straight from the XU316, same pinout as CN3/CN8: 1 GND, 2 NC, 3 MCLK (APLLOUT pin 14), 4 LRCK, 5 SCLK (shared with the XU316 → U4 lines), 6 SDIN = XU_SDATA2 (pin 32). Each line through an LVC1G34 buffer (U20–U23) + 22 Ω (R46–R49), placed at CN9 (no room at U5). For an amp without the ADAU1466, or a second stereo pair. Right side, next to CN5 (planned) |
+| CN3, XH 6-pin | CN8 | 1 GND, 2 main +5V (**not connected here**), 3 MCLK, 4 LRCK, 5 SCLK, 6 SDIN (DSP → TAS3251). ADAU1466 OUT0 (pins 39/40/41), 47 Ω RN1 A–C (4×0402 array, C55183), MCLK = CLKOUT via U16 + R39 (47 Ω) |
+| CN8, XH 6-pin | second NeatAmp CN8 | I²S out 2, same pinout and cable as CN3: 1 GND, 2 NC, 3 MCLK2, 4 LRCK2, 5 SCLK2, 6 SDIN2. ADAU1466 OUT1 (pins 42/43/44), 47 Ω RN1 D + RN2 A–B (RN2 C–D spare), MCLK2 = CLKOUT via U17 + R40 (47 Ω). Top edge, next to MH2 |
+| CN9, XH 6-pin | amp CN8 (minimal build) | I²S straight from the XU316, same pinout as CN3/CN8: 1 GND, 2 NC, 3 MCLK (APLLOUT pin 14), 4 LRCK, 5 SCLK (shared with the XU316 → U4 lines), 6 SDIN = XU_SDATA2 (pin 32). Each line through an LVC1G34 buffer (U20–U23) + 47 Ω (R46–R49), placed at CN9 (no room at U5). For an amp without the ADAU1466, or a second stereo pair. Right side, next to CN5 (planned) |
 | CN4, USB-C | — | XU316 USB (TYPE-C-31-M-12, C165948, same part and hand-edited footprint as main CN14) |
 | CN5, 2×10 1.27 mm | — | XU316 xSYS2 (JTAG + xSCOPE) for the XTAG4 debugger, [cable](#debug-cable) |
 | U6, TOSLINK receiver | — | Optical S/PDIF in (PLR237/T10BK, C17427482), left edge |
@@ -720,7 +720,7 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | R30, R31, R32 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | BCLK / LRCLK / SDATA series resistors, at U5 |
 | R52 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | MCLK series resistor at U5 pin 14 (added 2026-12-21): `XU_MCLK_U5` → R52 → `XU_MCLK` → U20/CN9. The XU316 reads MCLK inside the chip on the same pin, so R52 does not affect it |
 | U20–U23 | SN74LVC1G34DBVR | C840096 | CN9 buffers (MCLK, LRCK, SCLK, SDATA2), on the DSP I2S Out sheet, placed at CN9. The XU_BCLK/XU_LRCLK taps to U22/U21 are ≈ 42/46 mm branches off the U5 → U4 lines, starting at vias next to R30/R31 pad 2 and running on B.Cu (see [CN9 input routing](#cn9-input-routing-2026-12-14)) |
-| R46–R49 | 22 Ω 0402 | C25092 | Series resistors at the U20–U23 outputs |
+| R46–R49 | 47 Ω 0402, UNI-ROYAL 0402WGF470JTCE | C25118 | Series resistors at the U20–U23 outputs (CN9 cable). 22 → 47 Ω on 2026-12-21 |
 | C109–C112 | 100 nF 0402 | C307331 | U20–U23 VCC decoupling |
 
 - **Which pins can move:** every I²S signal needs its own **1-bit port**, all on the audio tile; the presets
@@ -958,7 +958,7 @@ Yes, nothing found should stop it working.
   | U5 → R30/R31/R32 I²S | 5–6 mm |
 
 - **The long clock lines have 22 Ω series resistors at the driver:** XU_BCLK 61 mm, XU_LRCLK 69 mm, XU_SDATA
-  24 mm; the CN3/CN8/CN9 lines behind U16/U17/U20–U23 have 22 Ω too. One-way delay on FR4 is
+  24 mm; the CN3/CN8/CN9 cable lines have 47 Ω (after U16/U17/U20–U23 for MCLK and CN9, RN1/RN2 for CN3/CN8). One-way delay on FR4 is
   ≈ 6–7 ps/mm, so 40–70 mm is 0.25–0.45 ns, shorter than typical CMOS edges. Expect some overshoot,
   not double clocking.
 - **Two clocks had no series resistor; 22 Ω added (2026-12-21), placed 1.4 mm from each pin:**
@@ -987,7 +987,7 @@ Yes, nothing found should stop it working.
 1. **I²S cables CN3/CN8/CN9.** These are the biggest noise source for the amps. Each 6-pin XH cable carries
    MCLK (12.288/24.576 MHz) and BCLK with **one GND wire for four signals**. Such a cable radiates
    well, and its return current runs in the amp's ground.
-   - Raise the cable-side series resistors from 22 Ω to **47 Ω**. This is a BOM change only: slower
+   - Cable-side series resistors raised from 22 Ω to **47 Ω** (done 2026-12-21, values only, no PCB change). Slower
      edges, and a better match to the cable. Timing margin at 3–25 MHz allows it. Per cable:
 
      | Cable | Goes to | MCLK | SCLK (BCLK) | LRCK | SDIN |
@@ -1048,14 +1048,23 @@ Yes, nothing found should stop it working.
 
 ### Actions before ordering
 
+State on 2026-12-21. The board is routed and DRC-clean apart from silkscreen.
+
 | # | Action | Effort | State |
 |---|---|---|---|
 | 1 | ~~In2 GND fill~~: not needed. In2 is already a full 3.3V plane; the gaps are via holes and In2 power tracks next to decoupling caps (see item 3 above) | — | Dropped 2026-12-21 |
-| 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Decided 2026-12-21: holes stay unconnected (no GND link through the standoffs) |
-| 3 | Cable-side series R (R39, R40, R46–R49, RN1/RN2) 22 → 47 Ω | BOM / schematic values | Open |
-| 4 | Lowest drive and slow slew on XU_MCLK and U4_CLKOUT; unused outputs off | Firmware / SigmaStudio | Open |
-| 6 | Place R51 (U4 pin 23) and R52 (U5 pin 14), 22 Ω series on CLKOUT / MCLK | PCB: update from schematic | Done 2026-12-21: R51 (98.5, 58.6), R52 (89.44, 72.71), both 1.4 mm from the pin |
-| 5 | Silkscreen cleanup (4 at board edge, refs on pads) | PCB only | Open |
+| 2 | ~~DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND~~ | — | Decided 2026-12-21: holes stay unconnected |
+| 3 | Cable-side series R 22 → 47 Ω:<br>• R39, R40, R46–R49 → C25118 (0402WGF470JTCE)<br>• RN1, RN2 → C55183 (4D02WGJ0470TCE, JLC **Extended**: one setup fee) | Values only, schematic and PCB fields | Done 2026-12-21 |
+| 4 | 22 Ω series on U4 CLKOUT (R51) and XU316 MCLK (R52), placed 1.4 mm from the pins | Schematic + PCB | Done 2026-12-21 |
+| 5 | **Silkscreen cleanup:** 146 warnings (80 silk over copper, 62 overlaps, 4 at the board edge). Fix the edge ones and any reference on a pad; JLC clips silk on pads | PCB only | **Open** |
+| 6 | **ERC in KiCad** (open through `NeatAmp_DSP.kicad_pro`). `kicad-cli sch erc` sees only the root sheet of this multi-top-level project, so its count is meaningless | Schematic | **Open**: last clean run before R51/R52 |
+| 7 | **Second DRC opinion:** `kct check NeatAmp_DSP.kicad_pcb --mfr jlcpcb --layers 4 --copper 1` (DFM: acid traps, slivers, THT-to-SMD spacing) | Read-only check | **Open** |
+| 8 | **BOM fields:** every assembled part has an LCSC number; 115 parts have no `Manufacturer` field (wanted by the project rules, not needed by JLC) | Schematic fields | Optional |
+| 9 | **Fab files** into `jlcpcb_export/`:<br>• Gerbers + drill, zipped<br>• BOM (Comment, Designator, Footprint, LCSC)<br>• CPL (Designator, Mid X/Y, Layer, Rotation); check the rotations in JLC's viewer | Export | **Open** |
+| 10 | **Order options:** JLC04161H-7628, 1.6 mm, 1 oz / 0.5 oz, PCBA Standard (top side), ≥ 70 × 70 mm OK | Order | **Open** |
+| 11 | **Mechanics:** standoff height vs the C4 can and the CN7 XH plug under the board edge ([D1](../../hw_review_DSP_board.md#d1)); check against the main board 3D | Review | **Open** |
+| 12 | Lowest drive strength and slow slew on XU_MCLK, U4_CLKOUT and the cable outputs; turn off unused outputs | Firmware / SigmaStudio | After assembly |
+| 13 | Bench tests for the first board ([D7](../../hw_review_DSP_board.md#d7)): rails, clocks at U4/U20 with a short ground spring, USB enumeration, I²S to the amp | Bench | After assembly |
 
 ---
 

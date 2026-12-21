@@ -6003,7 +6003,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 175.514 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6046,7 +6046,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 176.53 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +6057,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 176.53 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8285,7 +8285,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 162.814 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8317,7 +8317,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT1 LRCLK (pin 42) to CN8"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT1 LRCLK (pin 42) to CN8"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8328,7 +8328,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8339,7 +8339,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 163.83 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8817,7 +8817,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 167.894 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8849,7 +8849,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 BCLK (pin 40) to CN3"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 BCLK (pin 40) to CN3"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8860,7 +8860,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8871,7 +8871,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9039,7 +9039,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 160.274 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9071,7 +9071,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 BCLK (pin 43) to CN8"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 BCLK (pin 43) to CN8"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9082,7 +9082,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9093,7 +9093,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11174,7 +11174,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 157.48 37.846 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11206,7 +11206,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 SDATA (pin 44) to CN8"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-46: OUT1 SDATA (pin 44) to CN8"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11217,7 +11217,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11228,7 +11228,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13648,7 +13648,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 178.054 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13691,7 +13691,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 179.07 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13702,7 +13702,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 179.07 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14644,7 +14644,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 165.354 37.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14676,7 +14676,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 SDATA (pin 41) to CN3"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 SDATA (pin 41) to CN3"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14687,7 +14687,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14698,7 +14698,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15305,7 +15305,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 170.434 37.846 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15337,7 +15337,7 @@
 				)
 			)
 		)
-		(property "Description" "I2S series R array (4x22R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 LRCLK (pin 39) to CN3"
+		(property "Description" "I2S series R array (4x47R 0402x4, 0.5 mm pitch), place at U4 pins 39-42: OUT0 LRCLK (pin 39) to CN3"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15348,7 +15348,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25499"
+		(property "LCSC" "C55183"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15359,7 +15359,7 @@
 				)
 			)
 		)
-		(property "MPN" "4D02WGJ0220TCE"
+		(property "MPN" "4D02WGJ0470TCE"
 			(at 171.45 48.26 0)
 			(hide yes)
 			(show_name no)

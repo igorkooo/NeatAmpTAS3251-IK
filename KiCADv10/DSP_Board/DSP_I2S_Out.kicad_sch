@@ -2089,7 +2089,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2121,7 +2121,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 SCLK series R, at U22 output"
 			(at 125.73 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -2132,7 +2132,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -2143,7 +2143,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -2190,7 +2190,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2222,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK2 series R, place at U17 output"
+		(property "Description" "CN8 MCLK2 series R, at U17 output"
 			(at 125.73 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2233,7 +2233,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2244,7 +2244,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2501,7 +2501,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +2533,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 SDIN series R, at U23 output"
 			(at 125.73 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -2544,7 +2544,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -2555,7 +2555,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -3429,7 +3429,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3461,7 +3461,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN3 MCLK series R, at U16 output"
 			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3472,7 +3472,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3483,7 +3483,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4797,7 +4797,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4829,7 +4829,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 LRCK series R, at U21 output"
 			(at 125.73 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4840,7 +4840,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4851,7 +4851,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5052,7 +5052,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "47Ω"
 			(at 125.73 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +5084,7 @@
 				)
 			)
 		)
-		(property "Description" "MCLK series R, place at U16 output"
+		(property "Description" "CN9 MCLK series R, at U20 output"
 			(at 125.73 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5095,7 +5095,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25118"
 			(at 125.73 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5106,7 +5106,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF470JTCE"
 			(at 125.73 134.62 0)
 			(hide yes)
 			(show_name no)
