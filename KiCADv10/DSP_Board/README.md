@@ -987,9 +987,21 @@ Yes, nothing found should stop it working.
 1. **I²S cables CN3/CN8/CN9.** These are the biggest noise source for the amps. Each 6-pin XH cable carries
    MCLK (12.288/24.576 MHz) and BCLK with **one GND wire for four signals**. Such a cable radiates
    well, and its return current runs in the amp's ground.
-   - Raise the cable-side series resistors (R39, R40, R46–R49, RN1/RN2) from 22 Ω to **47–68 Ω**, at
-     least for MCLK and SCLK. This is a BOM change only: slower edges, and a better match to the cable.
-     Timing margin at 3–25 MHz allows it.
+   - Raise the cable-side series resistors from 22 Ω to **47 Ω**. This is a BOM change only: slower
+     edges, and a better match to the cable. Timing margin at 3–25 MHz allows it. Per cable:
+
+     | Cable | Goes to | MCLK | SCLK (BCLK) | LRCK | SDIN |
+     |---|---|---|---|---|---|
+     | CN3 | Main amp (TAS3251) | R39 (after U16) | RN1 B | RN1 A | RN1 C |
+     | CN8 | Second amp | R40 (after U17) | RN2 A | RN1 D | RN2 B |
+     | CN9 | Amp straight from the XU316 | R46 (after U20) | R48 (after U22) | R47 (after U21) | R49 (after U23) |
+
+     - Most important: **MCLK** (12.288/24.576 MHz) and **SCLK** (up to 12.288 MHz). LRCK
+       (48–192 kHz) and SDIN change far less often, but RN1/RN2 are 4-resistor arrays: one value covers
+       all four lines in each.
+     - CN3/CN8 SCLK, LRCK and SDIN come straight from the ADAU1466 pins through RN1/RN2, with no buffer.
+     - Only the cables that are fitted matter: CN3 always, CN8 with a second amp, CN9 only in the
+       minimal build.
    - Turn off the outputs you don't use in firmware (ADAU1466 OUT1 → CN8, the XU316 CN9 clocks).
    - Keep the cables short.
 2. **The two boards share ground only through the cable GND pins.** The M3 holes on both boards (DSP
@@ -998,23 +1010,34 @@ Yes, nothing found should stop it working.
    ground moves relative to the amp ground and clock noise becomes common-mode current on every cable.
    - Tie the mounting holes to GND on both boards and use metal standoffs: five short, low-inductance
      GND links. This is usually the biggest EMI gain for stacked boards.
-   - **Decision open:** whether the main board's mounting holes may be GND (chassis and safety-earth
-     scheme).
-3. **B.Cu clocks cross a split In2.** In2 is only power islands: `PWR_3V3` 4232 mm², `PWR_0V9`
-   150 mm², `PWR_1V2` 223 mm², `PWR_USB_5V` 212 mm². There is no copper between the islands. B.Cu tracks
-   use In2 as their reference. Where they cross a gap between islands, the return current has to detour
-   through the decoupling caps:
+   - **Decided 2026-12-21: the holes stay unconnected.** GND between the boards runs only through the
+     cable GND pins, so the cable series resistors (item 1) matter more.
+3. **B.Cu clocks over In2 (corrected 2026-12-21).** In2 is a full plane: `PWR_3V3` is priority 0 and
+   covers the board with the same outline as the In1 GND plane. The `PWR_0V9`, `PWR_1V2` and `PWR_USB_5V`
+   islands sit inside it at priority 1. So there is nothing left for an In2 GND fill. The places with no In2
+   copper under the B.Cu clocks come from two things:
+   - **Via clearance holes**, ≈ 1.2 mm each, as on any plane.
+   - **Power tracks routed on In2**, which cut slots into the 3.3V plane:
 
-   | Net | On B.Cu | Over no In2 copper | Largest single gap |
-   |---|---|---|---|
-   | XU_BCLK | 55.6 mm | 15.5 mm | 3.0 mm near (88.1, 86.0) |
-   | XU_LRCLK | 59.9 mm | 11.7 mm | 2.5 mm near (90.5, 63.5) |
-   | XU_MCLK | 47.0 mm | 7.9 mm | several 1–1.8 mm below U5 |
-   | SPDIF_COAX | 38.0 mm | 11.8 mm | **9.6 mm** near (83, 80) |
-   | XU_XL_DN0 (debug only) | 31.3 mm | 13.8 mm | 7.2 mm near CN5 |
+     | Track on In2 | Length |
+     |---|---|
+     | `+1V8` | 87 mm |
+     | `+1V2` | 15 mm |
+     | `+0V9` | 15 mm |
+     | `ADAU_AVDD` | 14 mm |
+     | `3.3V` | 13 mm |
+     | `ADAU_PVDD` | 4 mm |
 
-   Fix: a **GND zone on In2 at the lowest priority, over the whole board**. It fills the gaps between the
-   islands, ties to In1 through the existing GND vias, and leaves the islands unchanged. No part changes.
+   The B.Cu clocks (XU_BCLK, XU_LRCLK, XU_MCLK, XU_SDATA2, COAX_TX_AC, xLink) cross these tracks at 25
+   points, mostly under the dense area below U5. At 19 of them a 3.3V/GND decoupling cap is within
+   0.2–3.3 mm (C90, C89, C21, C22, C91, C110), which gives the return current a path across the slot.
+   Farthest from a cap:
+   - XU_LRCLK at (94.4, 93.7): 6.7 mm to C91.
+   - The XU_BCLK/XU_LRCLK crossings of `ADAU_AVDD` near U4: 3.6–4.4 mm to C59/C100.
+
+   With 22 Ω on every clock and 3–25 MHz signals, the effect is small. **No change:** rerouting `+1V8` off
+   In2 would mean redoing the area under U5 for a minor gain. If emissions testing points here, a 100 nF
+   3.3V–GND cap near (94.4, 93.7) is the first thing to try.
 4. **The rest looks fine:**
    - The bucks use shielded SLO0630H inductors and their own local GND pours (see
      [Buck converters](#buck-converters-u1u3-2026-12-02)).
@@ -1027,8 +1050,8 @@ Yes, nothing found should stop it working.
 
 | # | Action | Effort | State |
 |---|---|---|---|
-| 1 | In2 GND fill (lowest priority) under the B.Cu clocks | PCB only | Open |
-| 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Open: grounding decision |
+| 1 | ~~In2 GND fill~~: not needed. In2 is already a full 3.3V plane; the gaps are via holes and In2 power tracks next to decoupling caps (see item 3 above) | — | Dropped 2026-12-21 |
+| 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Decided 2026-12-21: holes stay unconnected (no GND link through the standoffs) |
 | 3 | Cable-side series R (R39, R40, R46–R49, RN1/RN2) 22 → 47 Ω | BOM / schematic values | Open |
 | 4 | Lowest drive and slow slew on XU_MCLK and U4_CLKOUT; unused outputs off | Firmware / SigmaStudio | Open |
 | 6 | Place R51 (U4 pin 23) and R52 (U5 pin 14), 22 Ω series on CLKOUT / MCLK | PCB: update from schematic | Done 2026-12-21: R51 (98.5, 58.6), R52 (89.44, 72.71), both 1.4 mm from the pin |
