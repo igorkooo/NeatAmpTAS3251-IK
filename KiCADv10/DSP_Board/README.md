@@ -50,6 +50,7 @@ The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 - [Clocking between XU316 and ADAU1466](#clocking-between-xu316-and-adau1466)
 - [Standalone operation (powered from USB-C)](#standalone-operation-powered-from-usb-c)
 - [Ground loop and galvanic isolation](#ground-loop-and-galvanic-isolation)
+- [Signal integrity and EMI review (2026-12-21)](#signal-integrity-and-emi-review-2026-12-21)
 - [Open items](#open-items)
 
 ---
@@ -917,6 +918,111 @@ Implementation notes for A:
   the schematic. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF + C106 1 µF).
 - The **optical input and output** (U6, U13) are galvanically isolated: playing from a PC over TOSLINK has no loop at all.
   The **coax input and output** (CN7, CN6) are isolated by T1, see [S/PDIF input and output](#spdif-input-and-output).
+
+---
+
+## Signal integrity and EMI review (2026-12-21)
+
+Review of the fully routed board (commit e0cb17d). The numbers below were measured on the PCB with
+KiCad's Python API: net length, layers and vias, and the In1/In2 copper under each track after a zone refill.
+
+**Board state:** routing complete. DRC with zones refilled: 0 unconnected, no copper errors, 137 silk
+warnings. Checked against JLC 4-layer 1.6 mm, 1 oz / 0.5 oz (JLC04161H-7628):
+
+| Item | Smallest on the board | JLC minimum |
+|---|---|---|
+| Track | 0.15 mm | 0.09 mm |
+| Clearance | 0.10 mm (JTAG/xLink rule only), 0.15 mm elsewhere | 0.09 mm |
+| Via (diameter/drill) | 0.45/0.25 mm | 0.2 mm drill |
+| Annular ring | 0.10 mm | 0.075 mm |
+| Hole to hole | ≥ 0.3 mm | 0.2–0.25 mm |
+| Copper to edge | 0.3 mm | 0.2 mm |
+
+No vias sit in SMD pads. C47, U12, R17, U11, CN5 pins 4/10 and R27 had vias in their pads; those were
+moved out, because the board is ordered without filled vias.
+
+### Will it work as routed
+
+Yes, nothing found should stop it working.
+
+- **Short critical nets on F.Cu over the solid In1 GND plane:**
+
+  | Net | Length |
+  |---|---|
+  | Y1 crystal (XU_XIN, XU_XOUT) | 8.4 / 5.6 mm |
+  | Y2 crystal (ADAU_XTALIN, XTALOUT) | 6.1 / 6.7 mm |
+  | USB_D± | 6.7 mm |
+  | USB_C_D± (over `GND_USB`) | ≈ 8–9 mm |
+  | QSPI lines | 6–21 mm |
+  | U5 → R30/R31/R32 I²S | 5–6 mm |
+
+- **The long clock lines have 22 Ω series resistors at the driver:** XU_BCLK 61 mm, XU_LRCLK 69 mm, XU_SDATA
+  24 mm; the CN3/CN8/CN9 lines behind U16/U17/U20–U23 have 22 Ω too. One-way delay on FR4 is
+  ≈ 6–7 ps/mm, so 40–70 mm is 0.25–0.45 ns, shorter than typical CMOS edges. Expect some overshoot,
+  not double clocking.
+- **Two clocks have no series resistor:**
+
+  | Net | Frequency | Length and route |
+  |---|---|---|
+  | `XU_MCLK` | 24.576 MHz | 49 mm, U5 pin 14 → U20, no room for a resistor at U5 |
+  | `U4_CLKOUT` | MCLK | 44 mm on F.Cu → U16 and U17 |
+
+  Some overshoot at the far end is harmless for the LVC1G34 inputs but adds emissions. Fix in firmware: set
+  the **lowest drive strength and slow slew** on these pins. The XU316 sets this per port; the ADAU1466 sets
+  it per pin in SigmaStudio.
+- **CN9 branch on XU_BCLK:** the ≈ 42 mm branch on the ADAU1466 BCLK input stays. With 22 Ω at the source,
+  ringing is unlikely; see [CN9 input routing](#cn9-input-routing-2026-12-14) for the 0 Ω/22 Ω fallback.
+
+### Noise toward the other boards (most important first)
+
+1. **I²S cables CN3/CN8/CN9.** These are the biggest noise source for the amps. Each 6-pin XH cable carries
+   MCLK (12.288/24.576 MHz) and BCLK with **one GND wire for four signals**. Such a cable radiates
+   well, and its return current runs in the amp's ground.
+   - Raise the cable-side series resistors (R39, R40, R46–R49, RN1/RN2) from 22 Ω to **47–68 Ω**, at
+     least for MCLK and SCLK. This is a BOM change only: slower edges, and a better match to the cable.
+     Timing margin at 3–25 MHz allows it.
+   - Turn off the outputs you don't use in firmware (ADAU1466 OUT1 → CN8, the XU316 CN9 clocks).
+   - Keep the cables short.
+2. **The two boards share ground only through the cable GND pins.** The M3 holes on both boards (DSP
+   MH1–MH5, main MH2/MH3/MH5/MH6/MH7) are plated 7 mm pads with **no net**. GND reaches the main board
+   only through CN1 pins 3/4 and pin 1 of CN2/CN3/CN8/CN9. At RF those wires are inductive, so the DSP
+   ground moves relative to the amp ground and clock noise becomes common-mode current on every cable.
+   - Tie the mounting holes to GND on both boards and use metal standoffs: five short, low-inductance
+     GND links. This is usually the biggest EMI gain for stacked boards.
+   - **Decision open:** whether the main board's mounting holes may be GND (chassis and safety-earth
+     scheme).
+3. **B.Cu clocks cross a split In2.** In2 is only power islands: `PWR_3V3` 4232 mm², `PWR_0V9`
+   150 mm², `PWR_1V2` 223 mm², `PWR_USB_5V` 212 mm². There is no copper between the islands. B.Cu tracks
+   use In2 as their reference. Where they cross a gap between islands, the return current has to detour
+   through the decoupling caps:
+
+   | Net | On B.Cu | Over no In2 copper | Largest single gap |
+   |---|---|---|---|
+   | XU_BCLK | 55.6 mm | 15.5 mm | 3.0 mm near (88.1, 86.0) |
+   | XU_LRCLK | 59.9 mm | 11.7 mm | 2.5 mm near (90.5, 63.5) |
+   | XU_MCLK | 47.0 mm | 7.9 mm | several 1–1.8 mm below U5 |
+   | SPDIF_COAX | 38.0 mm | 11.8 mm | **9.6 mm** near (83, 80) |
+   | XU_XL_DN0 (debug only) | 31.3 mm | 13.8 mm | 7.2 mm near CN5 |
+
+   Fix: a **GND zone on In2 at the lowest priority, over the whole board**. It fills the gaps between the
+   islands, ties to In1 through the existing GND vias, and leaves the islands unchanged. No part changes.
+4. **The rest looks fine:**
+   - The bucks use shielded SLO0630H inductors and their own local GND pours (see
+     [Buck converters](#buck-converters-u1u3-2026-12-02)).
+   - The XU316 core (600 MHz) and the ADAU1466 core (294.912 MHz) are internal, decoupled at the pins
+     over a solid In1.
+   - USB is isolated by the ISOUSB211. The optional 1–4.7 nF Y-cap across the barrier is noted in
+     [Ground loop and galvanic isolation](#ground-loop-and-galvanic-isolation).
+
+### Actions before ordering
+
+| # | Action | Effort | State |
+|---|---|---|---|
+| 1 | In2 GND fill (lowest priority) under the B.Cu clocks | PCB only | Open |
+| 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Open: grounding decision |
+| 3 | Cable-side series R (R39, R40, R46–R49, RN1/RN2) 22 → 47 Ω | BOM / schematic values | Open |
+| 4 | Lowest drive and slow slew on XU_MCLK and U4_CLKOUT; unused outputs off | Firmware / SigmaStudio | Open |
+| 5 | Silkscreen cleanup (4 at board edge, refs on pads) | PCB only | Open |
 
 ---
 
