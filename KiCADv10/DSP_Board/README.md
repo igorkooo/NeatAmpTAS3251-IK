@@ -718,6 +718,7 @@ BCLK_IN0, LRCLK_IN0, SDATA_IN0 (U4 pins 57–59), so the three traces don't cros
 | Ref | Part | LCSC | Function |
 |---|---|---|---|
 | R30, R31, R32 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | BCLK / LRCLK / SDATA series resistors, at U5 |
+| R52 | 22 Ω 0402, UNI-ROYAL 0402WGF220JTCE | C25092 | MCLK series resistor at U5 pin 14 (added 2026-12-21): `XU_MCLK_U5` → R52 → `XU_MCLK` → U20/CN9. The XU316 reads MCLK inside the chip on the same pin, so R52 does not affect it |
 | U20–U23 | SN74LVC1G34DBVR | C840096 | CN9 buffers (MCLK, LRCK, SCLK, SDATA2), on the DSP I2S Out sheet, placed at CN9. The XU_BCLK/XU_LRCLK taps to U22/U21 are ≈ 42/46 mm branches off the U5 → U4 lines, starting at vias next to R30/R31 pad 2 and running on B.Cu (see [CN9 input routing](#cn9-input-routing-2026-12-14)) |
 | R46–R49 | 22 Ω 0402 | C25092 | Series resistors at the U20–U23 outputs |
 | C109–C112 | 100 nF 0402 | C307331 | U20–U23 VCC decoupling |
@@ -960,16 +961,24 @@ Yes, nothing found should stop it working.
   24 mm; the CN3/CN8/CN9 lines behind U16/U17/U20–U23 have 22 Ω too. One-way delay on FR4 is
   ≈ 6–7 ps/mm, so 40–70 mm is 0.25–0.45 ns, shorter than typical CMOS edges. Expect some overshoot,
   not double clocking.
-- **Two clocks have no series resistor:**
+- **Two clocks had no series resistor; 22 Ω added in the schematic (2026-12-21), PCB placement open:**
 
-  | Net | Frequency | Length and route |
-  |---|---|---|
-  | `XU_MCLK` | 24.576 MHz | 49 mm, U5 pin 14 → U20, no room for a resistor at U5 |
-  | `U4_CLKOUT` | MCLK | 44 mm on F.Cu → U16 and U17 |
+  | Net | Frequency | Length and route | Added |
+  |---|---|---|---|
+  | `XU_MCLK` | 24.576 MHz | 49 mm, U5 pin 14 → U20 | **R52** at U5 pin 14 (`XU_MCLK_U5` → R52 → `XU_MCLK`) |
+  | `U4_CLKOUT` | MCLK | 44 mm on F.Cu → U17, then U16 at the far end | **R51** at U4 pin 23 (`Net-(U4-CLKOUT)` → R51 → `U4_CLKOUT`) |
 
-  Some overshoot at the far end is harmless for the LVC1G34 inputs but adds emissions. Fix in firmware: set
-  the **lowest drive strength and slow slew** on these pins. The XU316 sets this per port; the ADAU1466 sets
-  it per pin in SigmaStudio.
+  Without them, both lines overshoot at the far end. That is harmless for the LVC1G34 inputs but adds
+  emissions. Place each resistor within a few mm of its pin; up to ≈ 10–15 mm still works as source
+  termination.
+  - **R52:** there is no F.Cu room right at pin 14. It can sit on F.Cu between the pin and a new via, or
+    after the first B.Cu leg with a via up and down.
+  - **R51:** fits on the diagonal leaving pin 23, in the x 97–100 channel.
+  - **U16 and U17 on one line:** U17 sits partway along, so it sees a short step on the edge. The
+    round trip to U16 and back is ≈ 0.2 ns, much shorter than the edge, so it doesn't matter.
+
+  Also set the **lowest drive strength and slow slew** on these pins in firmware. The XU316 sets this per
+  port; the ADAU1466 sets it per pin in SigmaStudio.
 - **CN9 branch on XU_BCLK:** the ≈ 42 mm branch on the ADAU1466 BCLK input stays. With 22 Ω at the source,
   ringing is unlikely; see [CN9 input routing](#cn9-input-routing-2026-12-14) for the 0 Ω/22 Ω fallback.
 
@@ -1022,6 +1031,7 @@ Yes, nothing found should stop it working.
 | 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Open: grounding decision |
 | 3 | Cable-side series R (R39, R40, R46–R49, RN1/RN2) 22 → 47 Ω | BOM / schematic values | Open |
 | 4 | Lowest drive and slow slew on XU_MCLK and U4_CLKOUT; unused outputs off | Firmware / SigmaStudio | Open |
+| 6 | Place R51 (U4 pin 23) and R52 (U5 pin 14), 22 Ω series on CLKOUT / MCLK | PCB: update from schematic | Schematic done 2026-12-21; PCB open |
 | 5 | Silkscreen cleanup (4 at board edge, refs on pads) | PCB only | Open |
 
 ---
