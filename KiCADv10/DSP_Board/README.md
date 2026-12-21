@@ -961,7 +961,7 @@ Yes, nothing found should stop it working.
   24 mm; the CN3/CN8/CN9 lines behind U16/U17/U20–U23 have 22 Ω too. One-way delay on FR4 is
   ≈ 6–7 ps/mm, so 40–70 mm is 0.25–0.45 ns, shorter than typical CMOS edges. Expect some overshoot,
   not double clocking.
-- **Two clocks had no series resistor; 22 Ω added in the schematic (2026-12-21), PCB placement open:**
+- **Two clocks had no series resistor; 22 Ω added (2026-12-21), placed 1.4 mm from each pin:**
 
   | Net | Frequency | Length and route | Added |
   |---|---|---|---|
@@ -1031,7 +1031,7 @@ Yes, nothing found should stop it working.
 | 2 | DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND, metal standoffs | Footprint nets on both boards | Open: grounding decision |
 | 3 | Cable-side series R (R39, R40, R46–R49, RN1/RN2) 22 → 47 Ω | BOM / schematic values | Open |
 | 4 | Lowest drive and slow slew on XU_MCLK and U4_CLKOUT; unused outputs off | Firmware / SigmaStudio | Open |
-| 6 | Place R51 (U4 pin 23) and R52 (U5 pin 14), 22 Ω series on CLKOUT / MCLK | PCB: update from schematic | Schematic done 2026-12-21; PCB open |
+| 6 | Place R51 (U4 pin 23) and R52 (U5 pin 14), 22 Ω series on CLKOUT / MCLK | PCB: update from schematic | Done 2026-12-21: R51 (98.5, 58.6), R52 (89.44, 72.71), both 1.4 mm from the pin |
 | 5 | Silkscreen cleanup (4 at board edge, refs on pads) | PCB only | Open |
 
 ---
