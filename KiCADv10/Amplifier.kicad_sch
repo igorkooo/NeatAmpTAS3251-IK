@@ -12439,7 +12439,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "NeatAmp:LED_1A2K")
 		(at 316.23 165.1 90)
 		(unit 1)
 		(body_style 1)
@@ -12471,7 +12471,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED-SMD_L1.6-W0.8-R-RD"
+		(property "Footprint" "NeatAmp_custom:LED-SMD_L1.6-W0.8_1A2K"
 			(at 316.23 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -26127,7 +26127,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "NeatAmp:LED_1A2K")
 		(at 298.45 165.1 90)
 		(unit 1)
 		(body_style 1)
@@ -26159,7 +26159,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED-SMD_L1.6-W0.8-R-RD"
+		(property "Footprint" "NeatAmp_custom:LED-SMD_L1.6-W0.8_1A2K"
 			(at 298.45 165.1 0)
 			(hide yes)
 			(show_name no)
