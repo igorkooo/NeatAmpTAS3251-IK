@@ -14,7 +14,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d1"></a>
 
-- [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro`.
+- [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro`. **Status 2026-12-22:** outline, 5 standoffs and cut-outs done; shared holes on GND except MH4 ([README](KiCADv10/DSP_Board/README.md#mounting-holes-to-gnd)). Still open: standoff height vs the C4 can and the main CN7 XH plug.
   - **Board:** 4 layers, 1.6 mm, **1 oz** outer copper (main board is 2 oz), JLC rules 0.1 mm min track/space.
   - **Coordinates:** the same XY coordinates as the main board, so its MH1/MH2/MH3 sit exactly over main MH2 (corner), MH5 (mid-top) and MH6 (middle). The duplicate "MH2" references on the main board were renamed MH5/MH6.
   - **4 standoffs (2026-11-27):** a 4th hole was added for stability, DSP **MH4 = main MH7 at (65.6, 92.5)** (bottom-left; placed at 65.5 in KiCad, moved 0.1 mm right so the 7 mm pad keeps the 0.3 mm edge clearance on both boards). MH6 / DSP MH3 moved from x 86 to **(103, 92.5)** for a wider base. DSP CN2 moved from x 72 to **80** to clear MH4. Top-left corner rounded with R 4.572 mm, same as the main board (also on the main board's Dwgs.User outline).
@@ -52,7 +52,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d6"></a>
 
-- [ ] D6. **Layout:**
+- [ ] D6. **Layout:** **Status 2026-12-22:** routing complete, DRC 0 errors / 0 unconnected, 146 silk warnings. Still open: the silkscreen items below (the board has no board-level silk text yet; the README also asks for the JP1/JP2 mode labels), silkscreen cleanup and the `kct` DFM check ([README actions 5, 7](KiCADv10/DSP_Board/README.md#actions-before-ordering)).
   - [x] ~~U7 and R1 close to the XU316 QSPI pins; keep QSPI_CLK short.~~
   - [x] ~~Y1, C3, C4, R2, R3 tight at XIN/XOUT (pins 15/16), guarded by GND.~~
   - [x] ~~C9/C10/C11 at XU316 pins 17/26/31; VDD decoupling spread around the chip with a short GND return to the exposed pad.~~
