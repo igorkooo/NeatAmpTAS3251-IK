@@ -11,18 +11,12 @@ A small 4-layer board stacked on the NeatAmp V1.3 main board. It carries:
 
 The ADAU1466 then sends I²S to the TAS3251 on the main board through CN3 → main CN8.
 
-> Status (2026-12-01): **schematic in progress.** The XU316 part was checked against the XMOS USB
-> Audio reference schematic: see [XU316: what the schematic still needs](#xu316-what-the-schematic-still-needs).
-> New goals: the board must also [work alone, powered from USB-C](#standalone-operation-powered-from-usb-c),
-> and the [USB ground loop](#ground-loop-and-galvanic-isolation) to the PC must be broken when it sits on NeatAmp.
->
-> Earlier status (2026-11-30): Connectors, regulators, ADAU1466, XU316,
-> USB-C, optical input, and the XU316 **QSPI flash, 24 MHz crystal and JTAG header** are
-> placed, as are the XU316 **1.8 V LDO** and **reset supervisor**. Most other power and signal
-> wiring is still to do (see [Open items](#open-items)).
+> Status (2026-12-22): **schematic and PCB complete.** Routed, DRC 0 errors / 0 unconnected, ERC 0 errors.
+> What is left before ordering (silkscreen cleanup, DFM check, fab files) is in
+> [Actions before ordering](#actions-before-ordering); bench tests are [D7](../../hw_review_DSP_board.md#d7).
 
 Main project overview: [../../README.md](../../README.md). Design reasoning, open items and
-bench tests for this board: **[DSP board hardware review](../../hw_review_DSP_board.md)** (items D1–D7).
+bench tests for this board: **[DSP board hardware review](../../hw_review_DSP_board.md)** (items D1–D10).
 The main-board side (CN6 power connector, 3.3 V budget) is in the main review,
 [P2-10](../../hw_review_2026-11-06.md#p2-10).
 
@@ -116,7 +110,7 @@ Other active and timing parts:
 | Project | `NeatAmp_DSP.kicad_pro` (KiCad 10), seven top-level sheets feeding one PCB, all A4: `NeatAmp_DSP.kicad_sch` (overview), `DSP_ADAU1466.kicad_sch` (ADAU1466 core, boot EEPROM, reset, clock, CN2), `DSP_SPDIF.kicad_sch` (S/PDIF in/out), `DSP_I2S_Out.kicad_sch` (CN3/CN8 with MCLK buffers), `Power_DC.kicad_sch`, `USB_Audio_XU316.kicad_sch` (XU316, QSPI flash, crystal, reset, JTAG/xSCOPE CN5), `USB_Isolation.kicad_sch` (USB-C CN4, ISOUSB211 U10 and its caps). Rails (3.3V, +1V8, +1V2, +0V9, GND) are global power symbols; DSP_RESET, the XU_* lines, USB_D-/USB_D+/VBUS_DET, SPDIF_IN/OUT/SEL, U4_CLKOUT and the I2S output lines (LRCK/SCLK/SDIN, LRCK2/SCLK2/SDIN2) are global labels. Open the schematic through `NeatAmp_DSP.kicad_pro`, never a single sheet file (that annotates against one sheet only) |
 | Stack-up | 4 layers, 1.6 mm, **1 oz** outer copper (0.5 oz inner), JLC rules 0.1 mm min track/space. The AP6320x datasheet suggests 2 oz outer; not needed at these loads, see [GND pours](#gnd-pours) |
 | Outline | 71.3 × 124.3 mm (2026-12-05): top band x 61.7–133.0 / y 26.0–44.8, lower part x 61.7–111.4 down to the main board's bottom edge (y 150.4). Top-left and bottom-left corners R 4.572 mm, same as the main board. Cut-outs for main-board parts that must stay reachable or that are too tall, see [Outline cut-outs](#outline-cut-outs) |
-| Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb` |
+| Mounting | 5 × M3 standoffs (15–20 mm) at main-board MH2/MH3/MH5/MH6/MH7 (DSP MH1/MH5/MH2/MH3/MH4). Same XY coordinates as `NeatAmp.kicad_pcb`. DSP MH1/MH2/MH3/MH5 are GND, MH4 has no net (it sits in the USB isolation gap), see [mounting holes on GND](#mounting-holes-to-gnd) |
 | Assembly | Top side only. The bottom faces the main board, so no parts there |
 
 The DSP outline is drawn on the main board's Dwgs.User layer for placement checks.
@@ -135,13 +129,13 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
 | `PWR_0V9` | In2.Cu | +0V9 | Island under U5 and C79–C86 (x 88–98.6, y 72.6–83/87.5), down to L8 and C50–C52 (x 94.3–98.6, to y 95.4). Priority 1 |
 
 - **In2 power planes:** F.Cu signals reference the solid In1 GND, so the In2 splits don't matter for them; keep fast signals on B.Cu from crossing an island edge. +1V8, ADAU_AVDD/PVDD, XU_PLL_AVDD and +VIN_SYS are routed as tracks. The 3.3V pins of U4/U5 that sit over an island reach `PWR_3V3` through a short track to a via outside the island. Until the vias are placed DRC reports the In2 zones as isolated copper (also the 3.3V and +0V9/+1V2 fragments between existing vias).
-- **Isolation gap:** GND and GND_USB copper are ≥ 2 mm apart, and 5.8 mm apart under U10 (no plane crosses under the isolator). Keep it that way when moving parts; U8 and C6 were moved up on 2026-12-11; U8's lowest pad now ends at y 73.0, 2 mm from the `GND_USB_PLANE` edge (y 75). The narrowest point is now C8's +1V8 pad, ~1.1 mm from that edge on the top layer (not GND copper).
+- **Isolation gap:** GND and GND_USB copper are ≥ 2 mm apart, and 5.8 mm apart under U10 (no plane crosses under the isolator). MH4 (65.6, 92.5) straddles the gap, so its pad must stay no-net (main MH7 too). Keep it that way when moving parts; U8 and C6 were moved up on 2026-12-11; U8's lowest pad now ends at y 73.0, 2 mm from the `GND_USB_PLANE` edge (y 75). The narrowest point is now C8's +1V8 pad, ~1.1 mm from that edge on the top layer (not GND copper).
 - **Vias around U10 (2026-12-11):** U10 GND/GND_USB and 3.3V pins have 0.45/0.25 mm vias under the body at the inner pad ends (side 1 pins 3/9/10/12 → `GND_USB`; side 2 pins 17/19/20/26 → GND, 16/24/27/28 → `PWR_3V3`). The caps and U18/R44/R45/U19 have 0.6/0.3 mm vias next to their GND or 3.3V pad with a short stub. C22 and C25 have no room (U10 pads on one side, the D± corridor on the other): route C22 3.3V to pin 28 and the C22/C25 GND pads to pin 26. The CN4 GND pads (A1B12, B1A12), D1 pin 2 and JP2 pin 1 have 0.6/0.3 mm `GND_USB` vias. The A1B12 via sits right of the pad, so the A4B9 VBUS track leaves the pad at y 81.1 and turns up at x ≥ 71.3 toward F1 (or drops to B.Cu).
-- **Buck vias (2026-12-11):** the GND pours of U1–U3 already have their via clusters. Output side: 3.3V vias into `PWR_3V3` at U1's C33, C34 and C37 (pin 1 sense); +1V2 at C41/C42 (U2) and +0V9 at C50–C52 (U3) go into their In2 islands (placed with U4/U5). `+VIN_SYS` has no plane: it runs as a 1 mm track from D3/C58 to C31 (U1), up the right edge (x 110.35) to C48 (U3); D2 joins it along y 100.9 above CN9. Still to route: U2 (C39/C47).
+- **Buck vias (2026-12-11):** the GND pours of U1–U3 already have their via clusters. Output side: 3.3V vias into `PWR_3V3` at U1's C33, C34 and C37 (pin 1 sense); +1V2 at C41/C42 (U2) and +0V9 at C50–C52 (U3) go into their In2 islands (placed with U4/U5). `+VIN_SYS` has no plane: it runs as a 1 mm track from D3/C58 to C31 (U1), up the right edge (x 110.35) to C48 (U3); D2 joins it along y 100.9 above CN9. ~~Still to route: U2 (C39/C47).~~ Routed 2026-12-21.
 - **Vias around U4 (2026-12-11):** 0.6/0.3 mm next to the cap pads, short stubs: +1V2 into `PWR_1V2` and GND at C64–C72 and the U2 output caps C41/C42; GND at C59–C63, C73–C76, C100; 3.3V into `PWR_3V3` at C59, C60, C63 (outside the island). C61 and C62 (3.3V, pins 38/56) sit inside the `PWR_1V2` island: route them to the 3.3V pins and on to a 3.3V via outside the island. A band x 82.85–84.25 left of U4 is kept free for the XU316 I²S lines to U4 pins 57–59.
 - **U4 power wiring (2026-12-11):** all 14 perimeter GND pins go to the exposed pad with 0.2 mm stubs (pins 6/14/25/32 straight in, the corner pairs 72+1+3, 17+19, 36+37, 54+55 and 33→32 joined first). +1V2 pins 20/35/53/71 → C65/C67/C69/C71 (each paired with C64/C66/C68/C70, all with +1V2 vias). 3.3V: pin 2 → C59, pin 18 → C60 (both with vias outside the island), pin 56 → C62 → via at (83.6, 52.1), above the I²S entry; pin 38 → C61 → R17 → C100 → U15 pin 5, with a 0.45 mm via at (99.07, 46.5) just above the `PWR_1V2` edge. AVDD: L4 → C74 → via (81.77, 57.6) → B.Cu under U4 → via (91.6, 62.95) → C73 → pin 7. PVDD: pin 15 → C77, C75–C77–C78 joined, L5 → C76. New vias also at L4/L5 3.3V, C95 (3.3V, GND), U15 GND, Y2 GND and C104 GND. PVDD: see the Y2 bullet below (L5/C76 moved under the PLL group). PLL filter (2026-12-11): the PVDD row is now pin 15 → C77.1 → C75.1 only; C78 left the row so pin 16 can drop down at x 95.15–95.3 to C77.2. R15 (vertical, 95.0, 65.35) and C78 (vertical, 95.0, 67.3) sit below it as the series branch: PLLFILT → R15 → C78 → PVDD at L5/C76. The two PVDD halves (pin 15/C75/C77 and L5/C76/C78) are joined on B.Cu by a 0.4 mm track between two 0.45 mm vias, at (92.9, 62.6) left of C75 and at (96.36, 63.2) on the C76 feed. The R15/C78 loop runs ~4 mm through that B.Cu link back to pin 15. The I²S lines from R30–R32 should reach the band (x 82.85–84.25) through the free strip at y ≈ 63.5–66.
 - **Vias around U5 (2026-12-11):** 0.6/0.3 mm (0.45/0.25 where tight) next to the cap pads, short stubs: GND for all U5 caps, +0V9 into `PWR_0V9` at C83, C85, C86 (the C84 and C81 vias were removed on 2026-12-14 to free the MCLK and QSPI_D0 escapes) and the U3 output caps C50–C52, 3.3V into `PWR_3V3` only at C91 (below the island). U5 sits inside the `PWR_0V9` island, so the other 3.3V caps (C87–C90, C101) as well as the +0V9 pads of C79/C80/C82/C56 and the GND pads of C90/C87/C10, have no room for a via: route the 3.3V caps to U5 pins 8/30/38/52 and C91, and tie the inner +0V9 bars (pads 61–64) to the adjacent +0V9 perimeter pins (4, 12, 19, 27, 34, 42, 49, 57) on F.Cu. U3 has its own F.Cu/B.Cu GND pour (`GND_BUCK_U3`, `GND_BUCK_U3_BOT`, see [GND pours](#gnd-pours)), laid out per AP6320x Figure 25. VIN, SW and VOUT are routed as short wide copper; the GND pours refill around them.
-- **U5 power wiring (2026-12-11):** the four inner +0V9 bars (pads 61–64) are tied at the corners into a ring under the body and joined to the eight +0V9 perimeter pins with 0.2 mm stubs; the perimeter pins run out to C84, C79, C80 (→ C83), C82 (→ C85), C81, all with +0V9 vias into `PWR_0V9`. 3.3V: pin 8 → C89 → via above the island (y 72.0); pin 52 → C88 → the 3.3V via at C2 (99.5, 77.8); pin 38 → C87 → C101 → C91 → via (93.6, 88.22); pin 30 → C90 → 0.45 mm via in a notch of `PWR_0V9` (x 88–88.6, y 81.2–83). C87/C80 GND moved to the C56 and C101 GND vias to make room. PLL: L3 → C29 → pin 22; L3's +0V9 side drops through a 0.45 mm via left of L3 into a finger of `PWR_0V9` (x 83.95–88, y 76.1–77.4). +1V8: pin 17 → C9 → C7 → C8. Pins 26 and 31 have their own 0.45 mm +1V8 vias (C5 moved 0.21 mm left, C10 0.55 mm and C11 0.56 mm down to make room); a 0.3 mm B.Cu track joins the vias at C9–C7 (85.2, 73.36), pin 26/C5 (87.92, 78.45), pin 31/C10 (89.4, 82.3) and C11 (88.2, 87.56). U8 → C8 → C7 is done (see the U8 bullet). Still open on +1V8: the runs to R4 and CN5 pin 1.
+- **U5 power wiring (2026-12-11):** the four inner +0V9 bars (pads 61–64) are tied at the corners into a ring under the body and joined to the eight +0V9 perimeter pins with 0.2 mm stubs; the perimeter pins run out to C84, C79, C80 (→ C83), C82 (→ C85), C81, all with +0V9 vias into `PWR_0V9`. 3.3V: pin 8 → C89 → via above the island (y 72.0); pin 52 → C88 → the 3.3V via at C2 (99.5, 77.8); pin 38 → C87 → C101 → C91 → via (93.6, 88.22); pin 30 → C90 → 0.45 mm via in a notch of `PWR_0V9` (x 88–88.6, y 81.2–83). C87/C80 GND moved to the C56 and C101 GND vias to make room. PLL: L3 → C29 → pin 22; L3's +0V9 side drops through a 0.45 mm via left of L3 into a finger of `PWR_0V9` (x 83.95–88, y 76.1–77.4). +1V8: pin 17 → C9 → C7 → C8. Pins 26 and 31 have their own 0.45 mm +1V8 vias (C5 moved 0.21 mm left, C10 0.55 mm and C11 0.56 mm down to make room); a 0.3 mm B.Cu track joins the vias at C9–C7 (85.2, 73.36), pin 26/C5 (87.92, 78.45), pin 31/C10 (89.4, 82.3) and C11 (88.2, 87.56). U8 → C8 → C7 is done (see the U8 bullet). ~~Still open on +1V8: the runs to R4 and CN5 pin 1.~~ Routed 2026-12-21.
 - **Y1 crystal placement (2026-12-11):** Y1 now sits directly above U5's XIN/XOUT corner, rotated 180° at (86.8, 68.5), and all its parts are packed around it. C3/C4 used to sit in the I²S entry at y ≈ 63–64 and are now gone from there. XOUT: pin 15 → up at x 89.4 → R2 (1 MΩ, horizontal at y 71.14, between Y1 and C9) → R3 (680 Ω, vertical at x 89.5) → C3 (vertical, above R3) → Y1 pad 1. XIN: pin 16 → up at x 88.7 between C9 and the XOUT track → R2 → C4 (left of Y1's bottom edge) → Y1 pad 3. All tracks are 0.2 mm on F.Cu and every loop stays under ~6 mm. The Y1 GND pads 2 and 4 are joined diagonally between the signal pads. GND vias: Y1 pad 2 (84.4, 67.65), C4 (83.95, 70.85), C3 (88.75, 66.45). The C9 GND via moved from (88.33, 72.4) to (86.55, 72.4) to free the XIN path. The R30–R32 refs are hidden and the Y1 ref is on the left, rotated.
 - **U8 LDO (2026-12-11):** U8 is rotated 270° and moved to (78.6, 71.2), so its pads are ≥ 2 mm from `GND_USB_PLANE`. Before, the GND pin sat 0.2 mm from the plane edge. The IN/GND/EN pins now face up and OUT faces down-right. C6 (input cap) moved from (82.85, 76.1) to (81.9, 70.3), in line with pin 1. Pin 1 → C6, plus a 3.3V 0.45 mm via; pin 3 (EN) and pin 2 (GND) each have their own 0.45 mm via straight above. There are GND vias at C6 and at C8/C7 (C8 and C7 GND are now joined). Pin 5 → C8 → C7 → the +1V8 trunk.
 - **Y2 crystal placement (2026-12-11, reworked):** Y2 sits at 0° at (102.36, 59.18), right of U4 pins 21/22. XTALIN: pin 21 → straight right at y 60.05 → Y2 pad 1 (bottom left); C104 sits horizontally below the crystal at (102.46, 61.53). XTALOUT: pin 22 → right at y 59.55, under pins 23–29, to x 100.25 → up along Y2's left edge → R41 (100 Ω, horizontal above the crystal at 101.6, 56.85) → C105 (vertical, 103.46, 56.42) → down to Y2 pad 3 (top right). This leaves a ~2.7 mm channel (x 97.3–100.0) for the CLKOUT, RESET and SPI lines from pins 23–29 to fan out right and up. A diagonal XTALOUT straight from pin 22 would block that channel. RESET still needs a B.Cu via because it crosses the XTAL lines on its way down to U12. The Y2 GND pads are joined diagonally, with GND vias at pad 2 (104.86, 60.03) and C105 (104.4, 56.9). The earlier moves that made room still apply:
@@ -160,7 +154,7 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - **Pull-up/divider resistors:** R18 (RESET_N pull-up) has a 3.3V via below it and R6 a GND via. The R4/R5/R6/R18/R20 refs are hidden.
   - **Room left for DSP_RESET:** the U9 pin 3 → U12 pin 3 run can go down between U12 and R4 (x ≈ 106.4), then left under U12 at y ≈ 69.8.
 - **1 oz outer copper is enough:** the highest buck current is ≈ 1 A (U3 worst case; U2 0.92 A hot worst case, U1 0.35 A). A 1 mm wide 1 oz outer trace carries ≈ 2 A at 10 °C rise (IPC-2221), and the SW/VIN/VOUT paths are only a few mm long. Each AP6320x dissipates ≈ 0.1–0.3 W; with the solid GND pin connection, the F.Cu/B.Cu pours and the via cluster into In1, that is a ≈ 10–30 °C rise. 2 oz outer copper only adds cost and raises JLC's minimum track/space well above the 0.1 mm used around U4 and U5.
-- **Vias around U2 (2026-12-11):** the GND pads (U2 pin 4, C39/C47, R8/R10, C45) sit in the `GND_BUCK_U2` pour with its via cluster; +1V2 at C41/C42/C72/C68 goes into `PWR_1V2`. New: 3.3V via at R7 pin 1 (EN pull-up). No vias for the U2 FB divider (R9/C46/C45 +1V2 is outside the `PWR_1V2` island, route it as a track to the output caps) or for +VIN_SYS (no plane; still to be routed to C39/C47/pin 3).
+- **Vias around U2 (2026-12-11):** the GND pads (U2 pin 4, C39/C47, R8/R10, C45) sit in the `GND_BUCK_U2` pour with its via cluster; +1V2 at C41/C42/C72/C68 goes into `PWR_1V2`. New: 3.3V via at R7 pin 1 (EN pull-up). No vias for the U2 FB divider (R9/C46/C45 +1V2 is outside the `PWR_1V2` island, route it as a track to the output caps) or for +VIN_SYS (no plane; routed to C39/C47/pin 3 on 2026-12-21).
 - **Vias around CN9 (2026-12-11):** U20/U21 pin 3 (GND) and pin 5 (3.3V), C109 and C110 both pads, 0.6/0.3 mm (C110 GND 0.45/0.25) with short stubs. CN9 pin 1 (GND) is through-hole and reaches In1 directly.
 - **U20/U21 row under CN9 (2026-12-14):** U21 moved up beside U20 (U20 (96.6, 108.4), U21 (100.68, 108.4), both −90°, outputs up toward CN9, inputs on pin 2 facing down). R46 stands vertically between them (98.62, 107.8) and R47 sits right of U21 (103.15, 107.3), each with a short F.Cu run to CN9 pins 3/4. The row is limited by the CN5 courtyard (x ≥ 102.2) on the right and the C4 hole on the left. Inputs: a 0.6/0.3 via under each pin 2 (XU_MCLK at (96.4, 110.75), XU_LRCLK at (100.6, 110.65)), to be fed on B.Cu from the left path. The XU_LRCLK via stays left of the In2 +1V8 track at x 101.13–101.43. U21 pin 5 → 3.3V via (100.45, 106.25), pin 3 → GND via (102.3, 110.6). C110 (99.2, 111.6) decouples through its own vias to the In2 3.3V and In1 GND planes (no room for it at the pin). C109 has its own GND via (94.45, 109.7), so the old GND run along y 110.3 is gone.
 - <a id="cn9-input-routing-2026-12-14"></a>**CN9 input routing (2026-12-14):** the four buffer inputs run on B.Cu down the middle of the board, left of the +0V9 buck pour, in parallel lanes (routed with a grid router, then DRC-checked):
@@ -176,7 +170,7 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
   - `XU_SDATA`: F.Cu from R32, a short B.Cu dip (vias (89.6, 64.8)/(87.2, 64.0)) under the U15 tracks at y ≈ 64.5, then F.Cu up the left of U4 → pin 59. ≈ 23 mm.
 - **ADAU1466 → CN3/CN8 and MCLK (2026-12-14):**
   - `U4_CLKOUT`: U4 pin 23 → F.Cu up the right of U4 → U17 pin 2 (joins the existing U17 → U16 run). 26 mm, no vias.
-  - CN3 (main amp): `LRCK` 40 mm and `SCLK` 42 mm on F.Cu, each with a short B.Cu hop under the CLKOUT track at U17. `SDIN` 54 mm: F.Cu over CN8 pins 3/4, down between CN8 pins 4 and 5, via (119.1, 33.2), then B.Cu straight onto CN3 pin 6 (THT). It works and passes DRC, but it's the route to tidy by hand if wanted.
+  - CN3 (main amp): `LRCK` 40 mm and `SCLK` 42 mm on F.Cu, each with a short B.Cu hop under the CLKOUT track at U17. `SDIN` 53 mm, 2 vias (rerouted 2026-12-22): F.Cu from RN1 → via (100.11, 41.81) → B.Cu, 7.8 mm, under the U17/CLKOUT area → via (106.87, 39.57) → F.Cu along y 42.36, then up at x 131 to CN3 pin 6. It no longer crosses CN8 pins 3/4 or runs between CN8 pins 4/5.
   - CN8 (second amp): `LRCK2`/`SCLK2`/`SDIN2` drop to B.Cu at vias next to RN1/RN2 and run diagonally to the CN8 pins (THT, no second via), 27–34 mm. They cross the edge of the In2 `PWR_1V2` island near RN1/RN2.
   - Removed the +0V9 stub (90.53 → 90.8, 73.36) inside C84 pad 1: it sat 0.03 mm from `XU_BCLK_U5` (left over from the escape rework).
 - **QSPI flash U5 → U7 (2026-12-14):** all six lines are 0.2 mm, routed with the grid router. It tried every routing order and kept the shortest one in which all six lines fit. Total ≈ 72 mm, 6 vias. DRC shows no new violations.
@@ -216,10 +210,10 @@ The DSP outline is drawn on the main board's Dwgs.User layer for placement check
     - Routing (`tools/grid_route.py`, 0.15 mm, 0.45/0.25 vias, 0.10 mm rule): `XU_PRESET0` 24 mm and `XU_PRESET1` 26 mm, 2 vias each. One PRESET0 via (88.69, 58.0) sits under U4's body between the west pins and the exposed pad (tented/plugged, not in a pad).
     - `VBUS_DET` 42 mm, 8 vias, the long way: U10 pin 23 is boxed in by pin 24 (3.3V), the USB D± pair, the JTAG B.Cu bundle (x 85.4–86.7) and `COAX_TX_AC` (x 84.78). It leaves through a via at the pad's west end (83.47, 83.12), runs south on B.Cu at x 83.94, crosses the JTAG bundle on F.Cu at y 95–99 and comes back up at x 91.54 to a via under U5's bottom-right corner (94.75, 80.55) next to pin 44. Ripping up JTAG to make room didn't work (only 1 of 4 JTAG nets fitted afterwards).
     - Pin-12 `+0V9` stub to C84 straightened to x 90.6 (it was 0.108 mm from `XU_BCLK_U5`).
-  - **Still open, needs a decision:**
-    - **xLink (xSCOPE, CN5 pins 12–18):** `XU_XL_DN0` (pin 35) and `XU_XL0_OUT1` (pin 37) are boxed in by R28, C79, C56, C87, the GND via (92.06, 84.45) and the 0.4 mm GND track under C56. `XU_XL_DN1` gets out but finds the JTAG corridor full. `XU_XL_UP0/UP1` would route but were left open until DN0/DN1 have a path.
-    - **`BUCK_EN`** (U2 ↔ U3) and **`+VIN_SYS` to U2** (C39/C47): both ends sit inside the buck GND pours, about 80 mm apart.
-    - The 3.3V/GND stubs at U14/C95 and the 3.3V of U5 pins 30/38 (C87), the +1V8/+0V9 sense resistors R4/R5, and the +1V2 link (88.15, 51.85) → via (85.73, 60.14).
+  - **Finished 2026-12-21** (commit 2dca189, "finish routing"); these were open until then:
+    - ~~**xLink (xSCOPE, CN5 pins 12–18):** `XU_XL_DN0` (pin 35) and `XU_XL0_OUT1` (pin 37) are boxed in by R28, C79, C56, C87, the GND via (92.06, 84.45) and the 0.4 mm GND track under C56. `XU_XL_DN1` gets out but finds the JTAG corridor full. `XU_XL_UP0/UP1` would route but were left open until DN0/DN1 have a path.~~
+    - ~~**`BUCK_EN`** (U2 ↔ U3) and **`+VIN_SYS` to U2** (C39/C47): both ends sit inside the buck GND pours, about 80 mm apart.~~
+    - ~~The 3.3V/GND stubs at U14/C95 and the 3.3V of U5 pins 30/38 (C87), the +1V8/+0V9 sense resistors R4/R5, and the +1V2 link (88.15, 51.85) → via (85.73, 60.14).~~
 
 ### Net classes and track widths
 
@@ -473,7 +467,6 @@ How the reset works:
 - **Package:** the SOT-23-6 version is used because TI's own TPS3808G01DBVR (C19653) is out of stock
   at LCSC. The WSON version (TPS3808G01DRVR, C477447) has a **different pinout**, so don't swap it in
   without changing the symbol.
-- **To do:** the U3 (0.9 V) output isn't wired yet. Give it the net label `+0V9` when the bucks are wired.
 
 ---
 
@@ -638,6 +631,8 @@ custom cable assembly service. Order the cable together with the XTAG4. Line up 
 
 ## XU316: what the schematic still needs
 
+All items in this section are done (schematic and PCB, 2026-12-21). The tables now describe the design as built.
+
 Checked on 2026-12-01 against the XMOS **USB Audio reference schematic for the XU316** (XMS0021, rev 1V1).
 That PDF is kept in `Datasheets/` locally but is **not in git** (licence), see `.gitignore`.
 The reference is a USB DAC (PWM DAC + headphone amp); here the XU316 is only a **USB-C → I²S bridge**,
@@ -658,24 +653,24 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
 
 | U5 pins | Net | Decoupling (reference count in brackets) |
 |---|---|---|
-| VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | Done: C79–C85 7 × 100 nF around the chip + C86 10 µF 0805 at U5; 6 × 10 µF at U3's output |
-| PLL_AVDD 22 | `+0V9` via **L3** BLM18KG601SN1D (600 Ω, as main-board L15) + **C29** 1 µF → `XU_PLL_AVDD` | Done. The reference ties it straight to 0V9; L3 can be swapped for 0 Ω if not needed |
-| VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | Done: C87–C90 4 × 100 nF (one per pin, with USB_VDD33) + C91 10 µF 0805 |
+| VDD 4, 12, 19, 27, 34, 42, 49, 57, 61, 62, 63, 64 | `+0V9` | C79–C85 7 × 100 nF around the chip + C86 10 µF 0805 at U5; 6 × 10 µF at U3's output |
+| PLL_AVDD 22 | `+0V9` via **L3** BLM18KG601SN1D (600 Ω, as main-board L15) + **C29** 1 µF → `XU_PLL_AVDD` | The reference ties it straight to 0V9; L3 can be swapped for 0 Ω if not needed |
+| VDDIOL 8, VDDIOR 38, VDDIOT 52 | 3.3V | C87–C90 4 × 100 nF (one per pin, with USB_VDD33) + C91 10 µF 0805 |
 | USB_VDD33 30 | 3.3V | (see above) |
-| VDDIOB18 17, 26 / USB_VDD18 31 | `+1V8` | Done: C9, C10 100 nF, C11 1 µF |
-| GND 65 (exposed pad) | GND | Done. 9 × 0.3 mm thermal vias (3 × 3, 1.1 mm pitch) in `NeatAmp_custom:QFN-60_..._XU316-1024_ThermalVias` |
+| VDDIOB18 17, 26 / USB_VDD18 31 | `+1V8` | C9, C10 100 nF, C11 1 µF |
+| GND 65 (exposed pad) | GND | 9 × 0.3 mm thermal vias (3 × 3, 1.1 mm pitch) in `NeatAmp_custom:QFN-60_..._XU316-1024_ThermalVias` |
 | NC 25 | – | Open (no-connect flag) |
 
 ### 2. USB-C CN4 → XU316 USB
 
 | CN4 pins | Connect to |
 |---|---|
-| DP1 A6 + DP2 B6 | joined at the connector → `USB_C_D+` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_D+` → U5 **pin 29**. Done |
-| DN1 A7 + DN2 B7 | joined at the connector → `USB_C_D-` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_D-` → U5 **pin 28**. Done |
-| CC1 A5, CC2 B5 | **R44 / R45, one 5.1 kΩ to `GND_USB` each** (two resistors, never one shared): marks the board as a USB device (sink), so C-to-C hosts switch VBUS on. Done |
+| DP1 A6 + DP2 B6 | joined at the connector → `USB_C_D+` → U10 UD+ (pin 8) ‖ U10 DD+ (pin 21) → `USB_D+` → U5 **pin 29** |
+| DN1 A7 + DN2 B7 | joined at the connector → `USB_C_D-` → U10 UD− (pin 7) ‖ U10 DD− (pin 22) → `USB_D-` → U5 **pin 28** |
+| CC1 A5, CC2 B5 | **R44 / R45, one 5.1 kΩ to `GND_USB` each** (two resistors, never one shared): marks the board as a USB device (sink), so C-to-C hosts switch VBUS on |
 | SBU1 A8, SBU2 B8 | not connected |
-| VBUS A4/B9, B4/A9 | `USB_VBUS` → input protection below. Done |
-| GND A1/B12, B1/A12 | `GND_USB` (see [isolation](#ground-loop-and-galvanic-isolation)). Done |
+| VBUS A4/B9, B4/A9 | `USB_VBUS` → input protection below |
+| GND A1/B12, B1/A12 | `GND_USB` (see [isolation](#ground-loop-and-galvanic-isolation)) |
 | SHIELD | net `USB_SHIELD` → **R50 1 MΩ** (0603, C22935) ‖ **C113 10 nF** (0402, C5137480, same part as C97/C98) → `GND_USB` (added 2026-12-12). DC bleed plus an RF path, so the shell doesn't float. Both parts sit right of shell pad 1. On B.Cu, shell pads 1–4 are tied together under the connector. If the first board needs a hard shield ground, fit a 0 Ω part in place of R50 |
 
 - **No series resistors** on D+/D−: the XU316 PHY and the ISOUSB211 connect directly, as in the
@@ -683,15 +678,17 @@ VDDIOB18 (17, 26) and USB_VDD18 (31). Differences that are kept on purpose:
   must be under the connector.
 - **ESD:** **U18 USBLC6-2P6** (SOT-666, C2827693, < 1 pF) on `USB_C_D+`/`USB_C_D-`, its VBUS pin on
   `USB_5V`, GND on `GND_USB`. On the PCB it sits at CN4, directly on the D± lines without vias
-  (ISOUSB211 datasheet 11.1). Pins 1–6 and 3–4 are flow-through pairs. Done
+  (ISOUSB211 datasheet 11.1). Pins 1–6 and 3–4 are flow-through pairs.
 - **VBUS input:** `USB_VBUS` → **F1 PTC 1206L050YR** (C163512, 6 V, 0.5 A hold / 1 A trip) →
   **D1 TVS SMF5.0A** (C151296, 5 V standoff) to `GND_USB` → **ferrite L2 BLM31PG121SN1L** (C85841,
   120 Ω, 20 mΩ, 3.5 A; same part as main-board L6) → `USB_5V` (C13 4.7 µF). The reference fuse is
-  0.35 A because that board draws little; 0.5 A hold covers [standalone power](#standalone-operation-powered-from-usb-c). Done
-- **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Done through the
+  0.35 A because that board draws little; 0.5 A hold covers [standalone power](#standalone-operation-powered-from-usb-c).
+- **VBUS sense:** a self-powered USB device must not connect while VBUS is absent. Here it comes from the
   isolator: U10 **V1OK** (pin 23, high when side 1 is powered, i.e. the PC's VBUS is present, 3.3 V
   logic on the XU316 side) → `VBUS_DET` → U5 **X0D37 (pin 44, port 1N, tile 0)**. No divider needed. (Without U10 it would
   be a 15 kΩ / 22 kΩ divider from VBUS.) The firmware reads it in `XUD_HAL_GetVBusState()` (lib_xud: xcore.ai has no VBUS pin, the application supplies this function).
+
+<a id="xu316-i2s-pins"></a>
 
 ### 3. MCLK and I²S to the ADAU1466 (tile 1, pins facing U4)
 
@@ -917,6 +914,10 @@ Implementation notes for A:
   on the GND side next to D2.
 - **Side 1 parts (2026-12-10):** VBUS chain F1/D1/L2, CC resistors R44/R45, ESD U18, JP1, JP2 are on
   the schematic. Total capacitance on `USB_5V` must stay < 10 µF (C13 4.7 µF + C106 1 µF).
+- **No isolator on the I²S link to the main board (2026-12-22).** The DSP and amp grounds are already one
+  ground through CN1 (power) and CN2 (control), and the only loop, to the PC, is broken by U10. An isolator
+  on CN3 alone would change nothing. Making it work would need option B, and that adds isolator jitter on
+  the TAS3251 MCLK/BCLK and couples DC/DC noise across the barrier.
 - The **optical input and output** (U6, U13) are galvanically isolated: playing from a PC over TOSLINK has no loop at all.
   The **coax input and output** (CN7, CN6) are isolated by T1, see [S/PDIF input and output](#spdif-input-and-output).
 
@@ -927,7 +928,7 @@ Implementation notes for A:
 Review of the fully routed board (commit e0cb17d). The numbers below were measured on the PCB with
 KiCad's Python API: net length, layers and vias, and the In1/In2 copper under each track after a zone refill.
 
-**Board state:** routing complete. DRC with zones refilled: 0 unconnected, no copper errors, 137 silk
+**Board state:** routing complete. DRC with zones refilled: 0 unconnected, no copper errors, 146 silk
 warnings. Checked against JLC 4-layer 1.6 mm, 1 oz / 0.5 oz (JLC04161H-7628):
 
 | Item | Smallest on the board | JLC minimum |
@@ -1004,14 +1005,34 @@ Yes, nothing found should stop it working.
        minimal build.
    - Turn off the outputs you don't use in firmware (ADAU1466 OUT1 → CN8, the XU316 CN9 clocks).
    - Keep the cables short.
-2. **The two boards share ground only through the cable GND pins.** The M3 holes on both boards (DSP
-   MH1–MH5, main MH2/MH3/MH5/MH6/MH7) are plated 7 mm pads with **no net**. GND reaches the main board
-   only through CN1 pins 3/4 and pin 1 of CN2/CN3/CN8/CN9. At RF those wires are inductive, so the DSP
-   ground moves relative to the amp ground and clock noise becomes common-mode current on every cable.
-   - Tie the mounting holes to GND on both boards and use metal standoffs: five short, low-inductance
-     GND links. This is usually the biggest EMI gain for stacked boards.
-   - **Decided 2026-12-21: the holes stay unconnected.** GND between the boards runs only through the
-     cable GND pins, so the cable series resistors (item 1) matter more.
+2. <a id="mounting-holes-to-gnd"></a>**Mounting holes on GND (changed 2026-12-22).** Without them, GND reaches the main
+   board only through CN1 pins 3/4 and pin 1 of CN2/CN3/CN8/CN9. At RF those wires are inductive (≈ 100 nH
+   each), so the DSP ground moves relative to the amp ground and clock noise becomes common-mode current on
+   every cable. Four metal standoffs (a few nH in total) hold the two grounds together and are usually the
+   biggest EMI gain for stacked boards. They add no new ground loop: the two GNDs are already joined by the
+   cables.
+
+   | DSP hole | Main hole | Position | Net |
+   |---|---|---|---|
+   | MH1 | MH2 | (65.75, 30.07) | **GND** |
+   | MH2 | MH5 | (121.5, 30.0) | **GND** (main side sits in the U3 buck GND pour) |
+   | MH3 | MH6 | (107.5, 146.0) | **GND** |
+   | MH5 | MH3 | (65.70, 146.28) | **GND** (next to main CN1, the power entry) |
+   | **MH4** | **MH7** | (65.6, 92.5) | **No net, on both boards.** The 7 mm pad spans y 89–96, across the USB isolation gap (`GND_USB_PLANE` ends at y 92, `GND_PLANE` starts at y 94). GND there would sit within zone clearance of `GND_USB` and bridge the isolation |
+   | — | MH1, MH4 | x ≈ 220 | No net: chassis-only holes inside the speaker LC output pours (`LC_A+`, `LC_B-`) |
+
+   - Pads use a solid zone connection (they're never soldered). DRC is unchanged on both boards (0 errors,
+     0 unconnected; silk warnings only). The holes are "board only" footprints with no schematic symbol, so
+     the net is set on the PCB; check after an *Update PCB from Schematic* that they're still GND.
+   - All four shared holes are on the main board's digital/left side, away from the AGND island under the
+     TAS3251 (x 108–146, y 62–98). The DSP's DC return (≈ 150 mA) now mostly flows through them.
+   - **Standoffs:** metal between the boards (MH4 can be metal or nylon; its pads are no-net on both
+     boards). The M3 thread passes through the main-board hole into the standoff underneath, so a metal
+     standoff **under** a GND hole bonds circuit GND to the chassis. Bond it at **one** point only: a metal
+     standoff under main MH3 (next to CN1), nylon under MH2/MH5/MH6/MH7 and MH1/MH4. Several chassis bonds
+     would let the PSU's common-mode current (through its Y-caps to the earthed chassis) flow across the
+     main board's GND plane. If hum or buzz shows up on the bench, try a nylon standoff under MH3 as well
+     (circuit GND floating from the chassis).
 3. **B.Cu clocks over In2 (corrected 2026-12-21).** In2 is a full plane: `PWR_3V3` is priority 0 and
    covers the board with the same outline as the In1 GND plane. The `PWR_0V9`, `PWR_1V2` and `PWR_USB_5V`
    islands sit inside it at priority 1. So there is nothing left for an In2 GND fill. The places with no In2
@@ -1052,12 +1073,12 @@ State on 2026-12-21. The board is routed and DRC-clean apart from silkscreen.
 
 | # | Action | Effort | State |
 |---|---|---|---|
-| 1 | ~~In2 GND fill~~: not needed. In2 is already a full 3.3V plane; the gaps are via holes and In2 power tracks next to decoupling caps (see item 3 above) | — | Dropped 2026-12-21 |
-| 2 | ~~DSP MH1–MH5 (and main MH2/MH3/MH5/MH6/MH7) to GND~~ | — | Decided 2026-12-21: holes stay unconnected |
-| 3 | Cable-side series R 22 → 47 Ω:<br>• R39, R40, R46–R49 → C25118 (0402WGF470JTCE)<br>• RN1, RN2 → C55183 (4D02WGJ0470TCE, JLC **Extended**: one setup fee) | Values only, schematic and PCB fields | Done 2026-12-21 |
-| 4 | 22 Ω series on U4 CLKOUT (R51) and XU316 MCLK (R52), placed 1.4 mm from the pins | Schematic + PCB | Done 2026-12-21 |
+| 1 | ~~In2 GND fill: not needed. In2 is already a full 3.3V plane; the gaps are via holes and In2 power tracks next to decoupling caps (see item 3 above)~~ | — | Dropped 2026-12-21 |
+| 2 | ~~DSP MH1/MH2/MH3/MH5 and main MH2/MH3/MH5/MH6 to GND; DSP MH4/main MH7 stay no-net (USB isolation gap). Metal standoffs between the boards, one chassis bond under main MH3 ([details](#mounting-holes-to-gnd))~~ | ~~PCB pad nets, both boards~~ | Done 2026-12-22 (reverses the 2026-12-21 decision) |
+| 3 | ~~Cable-side series R 22 → 47 Ω:<br>• R39, R40, R46–R49 → C25118 (0402WGF470JTCE)<br>• RN1, RN2 → C55183 (4D02WGJ0470TCE, JLC **Extended**: one setup fee)~~ | ~~Values only, schematic and PCB fields~~ | Done 2026-12-21 |
+| 4 | ~~22 Ω series on U4 CLKOUT (R51) and XU316 MCLK (R52), placed 1.4 mm from the pins~~ | ~~Schematic + PCB~~ | Done 2026-12-21 |
 | 5 | **Silkscreen cleanup:** 146 warnings (80 silk over copper, 62 overlaps, 4 at the board edge). Fix the edge ones and any reference on a pad; JLC clips silk on pads | PCB only | **Open** |
-| 6 | **ERC:** 0 errors, 180 warnings, same count in KiCad and `kicad-cli sch erc NeatAmp_DSP.kicad_sch`. All 180 are `pin_to_pin` on pins of type *Unspecified* in the imported symbols (U4, U5, U10, U13–U23, U2/U3, T1); each was checked and is the intended connection. The one error, U19 QOD tied to VOUT (TPS22918 quick discharge, intended), is excluded; its exclusion was moved to the new U19 position after the sheet rearrangement | Schematic | Done 2026-12-21 |
+| 6 | ~~**ERC:** 0 errors, 180 warnings, same count in KiCad and `kicad-cli sch erc NeatAmp_DSP.kicad_sch`. All 180 are `pin_to_pin` on pins of type *Unspecified* in the imported symbols (U4, U5, U10, U13–U23, U2/U3, T1); each was checked and is the intended connection. The one error, U19 QOD tied to VOUT (TPS22918 quick discharge, intended), is excluded; its exclusion was moved to the new U19 position after the sheet rearrangement~~ | ~~Schematic~~ | Done 2026-12-21 |
 | 7 | **Second DRC opinion:** `kct check NeatAmp_DSP.kicad_pcb --mfr jlcpcb --layers 4 --copper 1` (DFM: acid traps, slivers, THT-to-SMD spacing) | Read-only check | **Open** |
 | 8 | **BOM fields:** every assembled part has an LCSC number; 115 parts have no `Manufacturer` field (wanted by the project rules, not needed by JLC) | Schematic fields | Optional |
 | 9 | **Fab files** into `jlcpcb_export/`:<br>• Gerbers + drill, zipped<br>• BOM (Comment, Designator, Footprint, LCSC)<br>• CPL (Designator, Mid X/Y, Layer, Rotation); check the rotations in JLC's viewer | Export | **Open** |
@@ -1074,13 +1095,13 @@ Tracked in the **[DSP board hardware review](../../hw_review_DSP_board.md#open-i
 
 | Item | What | State |
 |---|---|---|
-| [D1](../../hw_review_DSP_board.md#d1) | Board skeleton, outline, standoffs, parts | Open: standoff height, access to parts underneath |
-| [D2](../../hw_review_DSP_board.md#d2) | Regulators 3.3 / 1.2 / 0.9 V, EN sequencing | Parts placed, wiring open; label U3 output `+0V9` |
-| [D3](../../hw_review_DSP_board.md#d3) | XU316 flash, crystal, JTAG | Done (schematic) |
-| [D4](../../hw_review_DSP_board.md#d4) | XU316 1.8 V LDO and reset supervisor | Done (schematic) |
-| [D5](../../hw_review_DSP_board.md#d5) | XU316 power pins, USB-C, I²S/I²C pins, ADAU1466 wiring, ERC | Open |
-| [D6](../../hw_review_DSP_board.md#d6) | Layout rules | Open |
-| [D7](../../hw_review_DSP_board.md#d7) | Bench tests for the first board | Open |
-| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, diode OR + load switch, JP1) | Schematic and PCB placement done (2026-12-10): F1, D1, U19, D2/D3, JP1, `+VIN_SYS`; routing open |
-| [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | U10 + decoupling, JP2, ESD U18, CC R44/R45 placed (2026-12-10); routing open |
-| [D10](../../hw_review_DSP_board.md#d10) | S/PDIF in/out, optical + coax; board extended to the main bottom edge | Schematic done; PCB updated from the schematic and checked (2026-12-05): all 115 parts, values and pad nets match; routing and bench tests open |
+| [D1](../../hw_review_DSP_board.md#d1) | Board skeleton, outline, standoffs, parts | ~~Done: outline 71.3 × 124.3 mm, 5 standoffs, cut-outs for C4, SW1/SW2 and the main CN1.~~ Open: standoff height vs the C4 can and the main CN7 XH plug ([action 11](#actions-before-ordering)) |
+| [D2](../../hw_review_DSP_board.md#d2) | Regulators 3.3 / 1.2 / 0.9 V, EN sequencing | ~~Done: schematic, placement and routing (`BUCK_EN` and `+VIN_SYS` to U2 finished 2026-12-21); U3 output labelled `+0V9`.~~ Rails, start-up order and the 0.9 V load step are checked on the bench (D7) |
+| [D3](../../hw_review_DSP_board.md#d3) | ~~XU316 flash, crystal, JTAG~~ | ~~Done: schematic and PCB (QSPI 2026-12-14, Y1 2026-12-11, JTAG and xLink to CN5 2026-12-21)~~ |
+| [D4](../../hw_review_DSP_board.md#d4) | ~~XU316 1.8 V LDO and reset supervisor~~ | ~~Done: schematic and PCB (U8 and U9 routed)~~ |
+| [D5](../../hw_review_DSP_board.md#d5) | ~~XU316 power pins, USB-C, I²S/I²C pins, ADAU1466 wiring, ERC~~ | ~~Done: schematic complete. ERC has 0 errors and 180 checked `pin_to_pin` warnings (2026-12-21). 22 Ω series R51/R52 on CLKOUT/MCLK added; cable resistors are 47 Ω~~ |
+| [D6](../../hw_review_DSP_board.md#d6) | Layout rules | ~~Routing complete. DRC (2026-12-22, zones refilled): 0 errors, 0 unconnected, 146 silk warnings; no vias in SMD pads.~~ Open: silkscreen cleanup and the `kct` DFM check ([actions 5, 7](#actions-before-ordering)), then the fab files and the order (actions 9, 10) |
+| [D7](../../hw_review_DSP_board.md#d7) | Bench tests for the first board | Open, after assembly ([action 13](#actions-before-ordering)). Firmware: drive strength, slew and unused outputs (action 12) |
+| [D8](../../hw_review_DSP_board.md#d8) | Standalone power from USB-C (VBUS protection, diode OR + load switch, JP1) | ~~Done: schematic and PCB routed.~~ Open: USB current at full load and inrush on the bench (D7) |
+| [D9](../../hw_review_DSP_board.md#d9) | USB ground-loop isolation (ISOUSB211, GND_USB, JP2) | ~~Done: schematic and PCB routed; `GND_USB`/GND gap ≥ 2 mm on all layers.~~ Open: U10 temperature and the hum test with a PC plugged in (D7); the Y-cap across the barrier only if EMC needs it |
+| [D10](../../hw_review_DSP_board.md#d10) | S/PDIF in/out, optical + coax | ~~Done: schematic and PCB routed.~~ Open: firmware `SPDIF_TX_PIN` (0xF798) bit 4 = 1 (SPDIFOUT pull-down); bench tests of levels, lock and MP9 switching |

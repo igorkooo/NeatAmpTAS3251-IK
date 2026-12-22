@@ -184,6 +184,10 @@ wrong way round) and stay at 20–24 V PVDD until the PVDD bypass rework (A8) is
 The ADAU1466 DSP and the XU316 USB audio interface sit on a separate 4-layer board stacked on
 the main board on five M3 standoffs. It connects through **CN6** (power from +13.2V), **CN7**
 (I²C, DSP_RESET, DSP_SELFBOOT) and **CN8** (I²S to the TAS3251), and makes all its own rails.
+Main MH2/MH3/MH5/MH6 are GND and carry the DSP board on metal standoffs. MH7 has no net because it sits
+under the DSP board's USB isolation gap; MH1/MH4 have no net too. Bond circuit GND to the chassis at one
+point only: a metal standoff under MH3, next to CN1, and nylon under all the other holes
+([details](KiCADv10/DSP_Board/README.md#mounting-holes-to-gnd)).
 Everything about it (connectors, power, XU316 boot flash/crystal/JTAG, programming, USB audio
 firmware, clocking, open items) is in the **[DSP board README](KiCADv10/DSP_Board/README.md)**.
 
