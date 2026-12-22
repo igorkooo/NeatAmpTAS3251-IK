@@ -14,7 +14,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="d1"></a>
 
-- [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro`. **Status 2026-12-22:** outline, 5 standoffs and cut-outs done; shared holes on GND except MH4 ([README](KiCADv10/DSP_Board/README.md#mounting-holes-to-gnd)). Still open: standoff height vs the C4 can and the main CN7 XH plug.
+in - [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro`. **Status 2026-12-22:** outline, 5 standoffs and cut-outs done; shared holes on GND except MH4 ([README](KiCADv10/DSP_Board/README.md#mounting-holes-to-gnd)). Still open: standoff height vs the C4 can and the main CN7 XH plug.
   - **Board:** 4 layers, 1.6 mm, **1 oz** outer copper (main board is 2 oz), JLC rules 0.1 mm min track/space.
   - **Coordinates:** the same XY coordinates as the main board, so its MH1/MH2/MH3 sit exactly over main MH2 (corner), MH5 (mid-top) and MH6 (middle). The duplicate "MH2" references on the main board were renamed MH5/MH6.
   - **4 standoffs (2026-11-27):** a 4th hole was added for stability, DSP **MH4 = main MH7 at (65.6, 92.5)** (bottom-left; placed at 65.5 in KiCad, moved 0.1 mm right so the 7 mm pad keeps the 0.3 mm edge clearance on both boards). MH6 / DSP MH3 moved from x 86 to **(103, 92.5)** for a wider base. DSP CN2 moved from x 72 to **80** to clear MH4. Top-left corner rounded with R 4.572 mm, same as the main board (also on the main board's Dwgs.User outline).
@@ -115,18 +115,18 @@ Supply data used for the power budget (main review [P2-10](hw_review_2026-11-06.
 
 <a id="power-architecture"></a>
 
-## Power architecture (A24, proposal 2026-11-25)
+## Power architecture (A24, proposal 2026-11-25, input updated to 13.2 V on 2026-12-22)
 
 
-For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board through CN6: **+13.2V since 2026-12-05** (before: 5V_PVDD ≈ 5.0 V; see [DSP README → input voltage](KiCADv10/DSP_Board/README.md#input-voltage-5132-v)) (main review, [CN6](hw_review_2026-11-06.md#p2-10)). The original idea was +5V through U11 pin 2. The budget figures below were made for a 5 V input; the board's power is the same, so at 13.2 V the input currents are ≈ 2.6× lower.
+**Input: +VIN 5–13.2 V on CN1.** In NeatAmp, CN1 is fed from the main board's **+13.2V** (U1 output, before L3) through main **CN6** (main review, [CN6](hw_review_2026-11-06.md#cn6)); standalone, the board runs from USB 5 V ([D8](#d8)). D3 (SS34) on CN1 drops ≈ 0.4 V, so the bucks see ≈ 12.8 V on NeatAmp. The board never uses the main board's +5V or 3.3V: CN2 pin 2 and CN3 pin 2 are unconnected (main A26). *History: first planned on main +5V (≈ 4.6 V) through U11 pin 2, then on 5V_PVDD (≈ 5.0 V, 2026-11-26), +13.2V since 2026-12-05 ([DSP README → input voltage](KiCADv10/DSP_Board/README.md#input-voltage-5132-v)).*
 
-**Principle:** one buck per high-current rail, **each fed directly from the 4.6 V input**. Don't make 3.3 V first and then the cores linearly from it (that just moves the U4 problem onto the DSP board). Never connect two buck outputs to the same rail: these converters don't share current. Several bucks on the same *input* line is fine; give each its own 10 µF input cap.
+**Principle:** one buck per high-current rail, **each fed directly from +VIN_SYS (≈ 12.8 V on NeatAmp, ≈ 4.6 V standalone)**. Don't make 3.3 V first and then the cores linearly from it (that just moves the U4 problem onto the DSP board). Never connect two buck outputs to the same rail: these converters don't share current. Several bucks on the same *input* line is fine; give each its own 10 µF input cap.
 
 **Reusing the AP632xx family (same as U4):** yes, it fits.
-- VIN 3.8–32 V (UVLO rising 3.5 V), so 4.4–5.25 V is fine. 2 A each, more than any single rail needs.
+- VIN 3.8–32 V (UVLO rising 3.5 V), so both 13.2 V (minus D3) and USB 5 V (minus D2 and the load switch, ≈ 4.4–4.6 V) are fine. 2 A each, more than any single rail needs.
 - **AP63203** (fixed 3.3 V, 1.1 MHz, LCSC C780769, already in the amp BOM) for 3.3 V.
 - **AP63201** (adjustable, 500 kHz, **PWM only, no PFM**) for 1.2 V and 0.9 V. No light-load bursts in the audio band. The AP63200 (PFM version) is not recommended here.
-- V_FB = 800 mV ±1 %, so 0.9 V and 1.2 V are both reachable. At 4.6 V in and 500 kHz the on-time is ≥ 0.39 µs, far above the 80 ns minimum.
+- V_FB = 800 mV ±1 %, so 0.9 V and 1.2 V are both reachable. **Minimum on-time** is the limit at the high input: at 12.8 V and 500 kHz the 0.9 V buck needs ≈ 140 ns and the 1.2 V buck ≈ 190 ns, against t_ON(min) = 80 ns (1.7× margin on 0.9 V). The AP63203 (3.3 V, 1.1 MHz) needs ≈ 235 ns. At 4.6 V in they are all ≥ 0.39 µs.
 - They have **no power-good pin**, but the EN pin has a precise threshold (1.18 V rising), which is enough for sequencing (below).
 
 | Rail | Loads | Converter | Setting | Load (typ / max) |
@@ -138,17 +138,17 @@ For a separate DSP board with the ADAU1466 and the XU316, fed from the amp board
 | 1.8 V | XU316 VDDIOB18, OTP_VCC, USB_VDD18 | LDO from 3.3 V | | ~50 mA |
 
 - **0.9 V accuracy:** XU316 VDD must stay within 0.855–0.945 V (±5 %), abs. max 1.05 V. Reference ±1 % plus 1 % resistors (the divider error counts only ~11 % at this ratio) gives about ±1.3 % DC, which leaves ~3.5 % for ripple and load steps. The core current steps by several hundred mA, so the output caps and the 500 kHz loop response matter: measure the dip on the first DSP board. If it's too large, add capacitance or use a faster (1–2 MHz) adjustable buck for this one rail.
-- **Ripple:** ~~with 2.2 µH at 500 kHz, ΔI_L ≈ 0.66 A (0.9 V) and 0.81 A (1.2 V)~~. **Chosen 2026-12-02: 6.8 µH** (the part already in the BOM): ΔI_L ≈ 0.22 A (0.9 V) and 0.27 A (1.2 V) at 5 V in, ≈ 22–30 % of the real max load rather than of 2 A. That means lower output ripple; the drop-in 4.7 µH SLO0630H4R7MTT is the fallback if the 0.9 V load step is slow (D7).
-- **Input current at 4.6 V:** about **0.45 A typical, 0.7–0.8 A heavy** (~80–85 % efficiency). That's less than feeding the same board from the amp's 3.3V with linear core regulators (~0.8–1.0 A at 4.6 V), so it also relieves U3 and D5 (finding 5).
+- **Ripple:** ~~with 2.2 µH at 500 kHz, ΔI_L ≈ 0.66 A (0.9 V) and 0.81 A (1.2 V)~~. **Chosen 2026-12-02: 6.8 µH** (the part already in the BOM): ΔI_L ≈ 0.22 A (0.9 V) and 0.27 A (1.2 V) at 5 V in, and **≈ 0.25 / 0.32 A at 13.2 V in** (3.3 V: 0.15 → 0.33 A), ≈ 25–35 % of the real max load and far below the 4.5 A Isat. That means lower output ripple; the drop-in 4.7 µH SLO0630H4R7MTT is the fallback if the 0.9 V load step is slow (D7).
+- **Input power and current:** ≈ 2.0 W typical, ≈ 3.3 W heavy, ≈ 3.9 W in the ADAU1466 hot worst case (~75–85 % efficiency; slightly lower from 13.2 V than from 5 V, ≈ +0.2 W). On NeatAmp (13.2 V): **≈ 0.15 A typical, ≈ 0.25 A heavy, ≈ 0.3 A worst case**, all from main U1. Standalone (≈ 4.6 V after the load switch and D2): ≈ 0.45 / 0.7–0.8 A, which is why USB-only use is limited to a 500 mA port budget with typical programs ([D8](#d8)).
 - **Sequencing:**
   1. The AP63203 (3.3 V) starts first (EN tied to VIN, 4 ms soft-start).
   2. EN of both AP63201 bucks comes from the 3.3 V rail through a divider (e.g. 10 k / 10 k → 1.65 V, so they enable once 3.3 V passes ~2.4 V). That gives **IOVDD before DVDD** (ADAU1466) and **VDD within 50 ms of VDDIO** (XU316).
   3. The 1.8 V LDO follows 3.3 V directly.
   4. **XU316 RST_N and ADAU1466 RESET** stay low until all rails are up: a small voltage supervisor on 0.9 V/1.2 V, ANDed with DSP_RESET from the ESP32 (U10 pin 3). **XU316 side done 2026-11-30** ([D4](#d4)); ADAU1466 RESET still open ([D5](#d5)).
-- **Input:** 47–100 µF bulk + ceramics at the connector. The bucks' 4 ms soft-start limits the inrush. Optional: a load switch at the input, enabled by an ESP32 GPIO, so the firmware can power-cycle the DSP board. Plug the DSP board in only with the amp board unpowered.
-- **The amp board's 3.3V on U10/CN5** is then only a logic reference for the DSP board (I²C pull-ups R21/R22 are on the amp board), not its supply.
+- **Input:** C58 47 µF bulk after D3, plus 10 µF + 100 nF at each buck's VIN. The bucks' 4 ms soft-start limits the inrush at power-up. The cables are only connected with the amp unpowered, so no hot-plug protection is designed in.
+- **The amp board's 3.3V (CN7 pin 2)** is not used on this board: CN2 pin 2 is unconnected and the I²C pull-ups are on this board's own 3.3 V.
 
-**DSP board input (was P2-10 finding 7):** its supply arrives through a cable (U11 pin 2 +5V if A24 is adopted, otherwise U10/CN5 3.3 V). Put local bulk at the DSP board input (≥ 47–100 µF + ceramics) so its load steps don't travel back up the cable. On 3.3V, U4's 4 ms soft-start keeps the inrush of 200 µF extra bulk at ~0.17 A. On +5V there is no soft-start in front of the bulk, so give the DSP board's regulators a soft-start or an inrush limit; the hot-plug rule is the same as for the rest of the board (plug the DSP board in unpowered).
+**DSP board input (was P2-10 finding 7):** the supply arrives through the CN6 → CN1 cable from main +13.2V. C58 and the buck input caps keep the DSP's load steps local, so U1 sees only a smoothed step of a few hundred mA at most (main [CN6](hw_review_2026-11-06.md#cn6) risk 1). At power-up the main U1 and this board's bucks both soft-start. Hot-plugging is excluded by procedure (cables only connected with the amp unpowered).
 
 ---
 
