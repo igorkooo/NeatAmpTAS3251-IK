@@ -554,9 +554,10 @@ before the first power-up (details in
 | 8 | **No PVDD sense** (review P0-7, added in V1.3 on IO8) | At mains-off the firmware can't see PVDD falling, so the amp runs until GVDD collapses. You hear a thump at switch-off | Optional rework: step P2 (PVDD sense on IO4). Without it, use the soft-off procedure (step P4) |
 | 9 | **C1 = 10 nF feed-forward cap on U1** (13.2 V buck), about 50× over the LMQ66430 limit of ~180 pF (review P0-5, DNP from V1.3) | U1 may not set up for the 13.2 V divider at start-up (wrong GOOD_13.2V rail voltage), or its control loop may be unstable or oscillate | **Rework**: step A7 |
 | 10 | **No 1 µF ceramic at the TAS3251 PVDD pins 35/40** (nearest PVDD caps are 13–20 mm away; TAS3251 datasheet §8.3.1.2; fixed in V1.3 with C108/C109 on the bottom) | Output ringing at high PVDD and high power can exceed the SPK_OUT absolute maximum (50 V incl. peaks) and damage U12 | Bring-up at reduced PVDD and low volume is fine. **Before 35 V / high power**: rework step A8 |
+| 11 | **LED and OR-diode polarity uncertain** (review A31, fixed in V1.3). The V1 design files put pad 1 of the FAULT/CLIP LEDs and of the SS34 OR-diodes D3/D5 on the wrong net for the LCSC parts. For D3/D5 the board itself shows that the files were misread (it runs from 36 V, so D5 conducts U3 → +5V); for the LEDs nothing proves it either way | A reversed FAULT/CLIP LED never lights, so "red LED stays off" in step 13 means nothing. A reversed D5 would make the 5 V bench supply of step 7 back-feed U3 | **Check**: step A9 (meter, 2 minutes). Rework only what fails |
 
 The board works at the correct input voltage once items 2, 3 and 9 are reworked
-and item 4 checks out. Do item 10 before running at full PVDD and high power. Items 1, 5 and 6 are handled by procedure, not
+and items 4 and 11 check out. Do item 10 before running at full PVDD and high power. Items 1, 5 and 6 are handled by procedure, not
 rework. Items 7 and 8 only affect switch-on and switch-off noise, not
 function. Do the optional [pop-free rework](#optional-pop-free-rework-v13-equivalent)
 if the board is used for firmware development, so the power sequencing code
@@ -619,6 +620,24 @@ do sections A and B, then flash over USB-C instead of section C.
      caps charge from the meter), and no continuity from the new cap to any
      SPK_OUT pin. Optional: at full PVDD, scope SPK_OUTx at the pin and
      confirm the overshoot stays well below 50 V.
+
+9. **Check the LED and OR-diode polarity** (issue 11, review A31). Board
+   unpowered, meter in **diode mode**.
+   - **LED1 (red, FAULT) and LED2 (CLIP):** red probe on the LED pad that
+     beeps to its series resistor (R46 for LED1, R47 for LED2; the other end
+     of that resistor is 3.3V), black probe on the other pad (TAS_FAULT /
+     TAS_CLIP). A correctly fitted LED **glows faintly** and the meter reads
+     about 1.6–2.0 V. If it only glows with the probes swapped, the LED is
+     reversed: turn it 180° (two irons or hot air, 0603). If it glows neither
+     way, it's dead or the meter's test voltage is too low (red needs about
+     1.8 V); then check with a 3 V coin cell through 1 kΩ instead.
+   - **D5 (U3 → +5V) and D3 (USB → +5V):** red probe on the **+5V side**
+     (TP4 or H2 pin 1), black on the other pad. Expect **OL** (blocking).
+     Swap the probes: expect about 0.15–0.3 V (forward). The band on the
+     diode must be on the +5V side. The board already runs from 36 V, so D5
+     should pass; if it doesn't, turn it around before using the 5 V bench
+     supply of step 7. D3 only matters where USB-C power works (V1.1).
+   - Note the result on the board. It also answers review test T15.
 
 #### Optional: SW2 on IO10 (V1.2 equivalent)
 
@@ -731,7 +750,7 @@ low, and never connect a tweeter without its crossover capacitor.
    ~300 mA current limit: + to **H2 pin 1** (+5V), − to H2 pin 15/17/19/21-24
    (GND).
    - +5V feeds the AP63203 3.3 V buck directly, and D5 blocks back-feed into
-     the 36 V buck.
+     the 36 V buck (checked in step A9).
    - This is the same state as the intended USB-C programming mode, so the
      TAS3251 output stage stays unpowered.
    - Alternative: power from the main 36 V input as before, but only after
@@ -793,7 +812,8 @@ low, and never connect a tweeter without its crossover capacitor.
     (issue 5). Do not hot-plug a stiff, unlimited 36 V supply until F1 is
     replaced by a time-lag type. Expected result:
     - LED 0 goes blue → green.
-    - The red D_FAULT LED stays off.
+    - The red D_FAULT LED stays off (meaningful only after step A9 showed
+      that LED1 is fitted the right way round).
     - The log walks through the startup states to `READY`.
 14. **Measure the rails** (GND = CN1 pin 2):
 
@@ -828,6 +848,7 @@ area are the same on all revisions. These differences remain:
 | C51, R17, R18 | Removed (C51 optional on IO10) | Fitted, on the new nets | — |
 | RESET_AMP / ENABLE_12V default | Pulled **up** (amp on during ESP32 boot) | Pulled down in V1.3 (R45, R7 → GND) | Yes, step P1 |
 | PVDD sense | None | V1.3: R53 / R54 / C70 on **IO8** (ADC1_CH7) | Yes, step P2, on **IO4** (ADC1_CH3) via U7 |
+| FAULT/CLIP LED and D3/D5 polarity | As fitted; check in step A9 | V1.2 files have the same pad mix-up; fixed in V1.3 (review A31) | Yes, turn a reversed part 180° (step A9) |
 | F1 | 0451005 fast-acting | V1.3: 0452005 Slo-Blo | Yes, step P3 |
 | U7 pin 3 (IO4) | PVDD sense, if P2 is done | Spare | — |
 

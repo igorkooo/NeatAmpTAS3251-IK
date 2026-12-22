@@ -259,7 +259,7 @@ All ICs and other active parts on the main board, grouped by function. Sheet = s
 | LED1 | KT-0603R | 0603 | C2286 | Amplifier | Red, TAS3251 /FAULT (no firmware needed) |
 | LED2 | KT-0603Y | 0603 | C2287 | Amplifier | Yellow, TAS3251 /CLIP_OTW (no firmware needed) |
 
-> **Polarity check before ordering:** D3, D5, LED1 and LED2 are reversed in the V1.0 and current V1.3 files (pad 1 vs. band/chamfer); the fix and the V1.0 check (T15) are in [A31](hw_review_2026-11-06.md#open-items).
+> **Polarity (fixed in V1.3, 2026-12-22):** D3, D5, LED1 and LED2 had pad 1 on the wrong net for the LCSC parts. V1.3 now uses symbols, footprints and silk marks that agree with JLC's part models: cathode on +5V (D3/D5) and on TAS_FAULT/TAS_CLIP (LEDs). V1.0/V1.1 boards: check them with a meter, `tas/README.md` rework step A9. Details: [A31](hw_review_2026-11-06.md#open-items).
 
 ### Power supply
 
