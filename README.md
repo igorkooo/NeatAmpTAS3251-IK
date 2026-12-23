@@ -74,8 +74,8 @@ and the stacked DSP board (ADAU1466 + XU316 USB audio) in its own
 | V1.0 | EasyEDA Pro | 5 boards built (JLCPCB). Needs rework before use, see [Readme1.0.md](Readme1.0.md) |
 | V1.1 | EasyEDA Pro | USB-C orientation fix. Same rework as V1.0 otherwise |
 | V1.2 | EasyEDA Pro | Layout done, DRC clean, **not produced**. Superseded by V1.3 |
-| **V1.3** | **KiCad 10** | **Schematic done (ERC clean). PCB placement done, routing in progress.** Not yet produced |
-| DSP board 0.1 | KiCad 10 | Schematic in progress (parts placed, partly wired). See the [DSP board README](KiCADv10/DSP_Board/README.md) and its [review](hw_review_DSP_board.md#open-items) |
+| **V1.3** | **KiCad 10** | **Schematic done (ERC clean). PCB routed (0 unconnected); final DRC/silkscreen/DFM fixes open.** Not yet produced |
+| DSP board 0.1 | KiCad 10 | Schematic done, PCB routed (DRC 0 errors); silkscreen and DFM checks open. See the [DSP board README](KiCADv10/DSP_Board/README.md) and its [review](hw_review_DSP_board.md#open-items) |
 
 **What's left before V1.3 can be ordered** is tracked in the review's
 [open items summary](hw_review_2026-11-06.md#open-items):
@@ -99,6 +99,8 @@ experimental until the bench tests are done.
 | [Readme1.0.md](Readme1.0.md) | V1.0/V1.1 boards: what to rework to get close to V1.3, and the bench tests to run on them before V1.3 is ordered |
 | [KiCADv10/DSP_Board/README.md](KiCADv10/DSP_Board/README.md) | DSP board (ADAU1466 + XU316): connectors, power, XU316 boot flash/crystal/JTAG, programming, USB audio → I²S |
 | [hw_review_2026-11-06.md](hw_review_2026-11-06.md) | Full hardware review: every finding (P0 fixes, P1 savings, P2 improvements) with reasoning, datasheet references and status. Starts with the **open items summary** |
+| [neatamp-full-review.md](neatamp-full-review.md) | Review of both boards on 2026-12-23 (ERC/DRC, netlist audit, board-to-board cables, firmware pin map, layout). Its open points are in the two review files' open-items lists |
+| [u1-u3-thermal-via-and-supply-review.md](u1-u3-thermal-via-and-supply-review.md) | U1/U3 (LMQ66430) thermal vias, JLCPCB via-in-pad options and PVDDLMQ supply routing (2026-12-23), see [A33](hw_review_2026-11-06.md#pending) |
 | [hw_review_DSP_board.md](hw_review_DSP_board.md) | Hardware review of the DSP board (ADAU1466 + XU316): open items D1–D7, chip data, power architecture, XU316 datasheet checklist and part decisions |
 | [tas/README.md](tas/README.md) | ESP32-S3 firmware: ESP-IDF setup, build, debugging, firmware architecture, and the **step-by-step V1.0/V1.1 rework checklist** |
 | [KiCADv10/README.md](KiCADv10/README.md) | How the KiCad 10 project was converted from EasyEDA, libraries and netlist checks |
@@ -343,6 +345,12 @@ SNVSBV1F; top marking **3MC3Q**).
 
 TI lists no feed-forward cap at 2.2 MHz. If U1's load-step response turns out poor, fit
 47 pF C0G for C1 (limit ≈ 180 pF).
+
+- **Thermal:** each buck loses about 0.4–0.75 W (U1 ≈ 0.3 A, U3 ≈ 0.6 A), so the
+  junction runs about 20–35 °C above the board. 6 (U1) and 7 (U3) GND vias around each IC
+  tie the 2 oz F.Cu GND pour to the In1 GND plane. See
+  [u1-u3-thermal-via-and-supply-review.md](u1-u3-thermal-via-and-supply-review.md) and
+  [A33](hw_review_2026-11-06.md#pending) for the via-in-pad decision.
 
 #### 12 V GVDD chain: U1 → TPS7A4701
 
@@ -925,7 +933,7 @@ carries those pins.
 | Base material | FR-4, TG155 | same |
 | Colour / silkscreen | Blue / white | same |
 | Surface finish | ENIG | same |
-| Via covering | Plugged | same |
+| Via covering | Plugged (no via in an SMD pad allowed, see note) | same |
 | Min track / spacing | 0.16 / 0.16 mm (2 oz rules) | — |
 | Min via | 0.30 mm hole / 0.82 mm pad (default class) | 0.3 / 0.45 mm |
 | Electrical test | Flying probe | same |
@@ -937,6 +945,12 @@ carries those pins.
 > VQFN-14, TPS7A4701 VQFN-20). 2 oz outer copper carries the PVDD and speaker
 > currents. The V1.3 design rules follow JLCPCB's limits for 2 oz outer copper
 > ([V1.3-3](hw_review_2026-11-06.md#v13-3)).
+>
+> **Vias in pads:** "Plugged" fills vias with soldermask, so a via inside an open SMD
+> pad (for example U1/U3 pad 15) is not covered and wicks solder during reflow.
+> A via in a pad needs **Epoxy Filled & Capped (POFV)**, which costs extra on 4-layer
+> boards (free from 6 layers), applies to every via on the board, and is limited to
+> about 0.5 mm drill. Decision open in [A33](hw_review_2026-11-06.md#pending).
 
 ### SMT assembly
 

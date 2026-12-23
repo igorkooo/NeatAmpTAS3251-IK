@@ -10,7 +10,7 @@ Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kep
 
 <a id="open-items"></a>
 
-## 📋 Open items summary (as of 2026-12-22)
+## 📋 Open items summary (as of 2026-12-23)
 
 <a id="d1"></a>
 
@@ -61,6 +61,9 @@ in - [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv
   - [x] ~~Many vias from the exposed pad to GND, few other vias under the chip (datasheet appendix I).~~
   - [ ] CN5 reachable with the board on its standoffs; pin 1 marked on the silkscreen.
   - [ ] Silkscreen: CN2/CN3 labels (6-pin XH, don't swap the cables; main A26).
+  - [ ] Silkscreen: JP1/JP2 standalone-mode labels; CN5 note "1.8 V XTAG4 only" ([full review](neatamp-full-review.md) P0-3, 2026-12-23).
+  - [ ] ERC: the 2026-12-23 review reports 3 `pin_not_driven` errors (U11.5 MOSI, U11.6 SCK, U7.6 CLK: their drivers on U4/U5 are bidirectional/unspecified pins). `kicad-cli` on the root sheet shows 0, so check in the GUI (opened through the project). If they show up, set U4.27/U4.28 and U5.5 to Output or Bidirectional.
+  - [ ] Optional for the next spin: the 69 × 0.45/0.25 mm vias have exactly JLC's minimum 0.10 mm ring; 0.45/0.20 mm gives 0.125 mm.
 
 <a id="d7"></a>
 
@@ -69,6 +72,7 @@ in - [ ] D1. **Board skeleton (was A27, 2026-11-26):** new KiCad project `KiCADv
   - [ ] 0.9 V load-step dip with a heavy XU316 load: must stay within 0.855–0.945 V.
   - [ ] XU316 boots from U7 after `xflash`; JTAG with the XTAG4 at 1.8 V.
   - [ ] USB enumeration as UAC2 on macOS / Windows / Linux; I²S to the ADAU1466; DFU update over USB-C.
+  - [ ] ADAU1466 program: `SPDIF_TX_PIN` (0xF798) bit 4 = 1 (pull-down on SPDIFOUT) so U13/U14 never float at mid-rail during boot.
   - [ ] DSP_RESET from the ESP32 resets both chips; no back-powering while the main board's PVDD is off.
   - [ ] Standalone: current from USB at full load (target ≤ 450 mA), inrush at plug-in; on NeatAmp with JP1/JP2 open: no hum change when the PC is plugged in, DC/AC between PC GND and amp GND.
 
