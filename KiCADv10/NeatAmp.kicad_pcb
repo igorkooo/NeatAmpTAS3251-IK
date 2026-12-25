@@ -117,8 +117,8 @@
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
-			(usegerberattributes yes)
+			(usegerberextensions yes)
+			(usegerberattributes no)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
 			(dashed_line_dash_ratio 12)
@@ -145,9 +145,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "output_jlpcb/")
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -3198,7 +3198,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9 5)
@@ -5958,7 +5958,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9 5)
@@ -9848,7 +9848,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -13 6)
@@ -20794,7 +20794,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 9 -5)
@@ -23508,7 +23508,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 9 -5)
@@ -28946,7 +28946,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 9.2 -5)
@@ -29732,7 +29732,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 13 -6)
@@ -35102,7 +35102,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 9.2 -5)
@@ -38759,7 +38759,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -13 6)
@@ -48738,7 +48738,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 13 -6)
@@ -49706,7 +49706,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.2 5)
@@ -58494,7 +58494,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.2 5)
@@ -58801,7 +58801,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 1.36)
@@ -59036,7 +59036,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 0.91)
@@ -59271,7 +59271,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 0.91)
@@ -59506,7 +59506,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -59976,7 +59976,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 -1.36)
@@ -60211,7 +60211,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.711252 0.91)
@@ -61755,6 +61755,18 @@
 				(thickness 0.25)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 213.4 149.3 0)
+		(layer "B.SilkS")
+		(uuid "19cf0529-8b87-4d47-bd7c-9d6def6c9520")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(gr_text "DSP board outline (DSP_Board/NeatAmp_DSP.kicad_pcb)\non M3 standoffs 15-20 mm at MH2/MH3/MH5/MH6/MH7"
@@ -80510,11 +80522,11 @@
 			(pts
 				(xy 100.44155 26.520316) (xy 100.488331 26.573721) (xy 100.5 26.626679) (xy 100.5 31.128702) (xy 100.479998 31.196823)
 				(xy 100.463096 31.217797) (xy 100.413912 31.266981) (xy 100.41391 31.266983) (xy 85.974946 45.705945)
-				(xy 85.912634 45.739971) (xy 85.884496 45.742843) (xy 84.823051 45.73143) (xy 84.75515 45.710696)
-				(xy 84.709236 45.656544) (xy 84.699889 45.586165) (xy 84.730074 45.521905) (xy 84.735262 45.516392)
-				(xy 85.600188 44.651466) (xy 85.662496 44.617444) (xy 85.733312 44.622509) (xy 85.75928 44.635799)
-				(xy 85.846641 44.694172) (xy 85.967573 44.744263) (xy 86.095952 44.7698) (xy 86.095957 44.7698)
-				(xy 86.226843 44.7698) (xy 86.226848 44.7698) (xy 86.355227 44.744263) (xy 86.476159 44.694172)
+				(xy 85.912634 45.739971) (xy 85.884496 45.742843) (xy 84.709313 45.730207) (xy 84.641412 45.709473)
+				(xy 84.595498 45.655321) (xy 84.586151 45.584942) (xy 84.616336 45.520682) (xy 84.621554 45.515138)
+				(xy 85.53743 44.599262) (xy 85.59974 44.565238) (xy 85.670555 44.570303) (xy 85.715617 44.599262)
+				(xy 85.737806 44.621451) (xy 85.846641 44.694172) (xy 85.967573 44.744263) (xy 86.095952 44.7698)
+				(xy 86.095957 44.7698) (xy 86.226843 44.7698) (xy 86.226848 44.7698) (xy 86.355227 44.744263) (xy 86.476159 44.694172)
 				(xy 86.584994 44.621451) (xy 86.677551 44.528894) (xy 86.750272 44.420059) (xy 86.800363 44.299127)
 				(xy 86.8259 44.170748) (xy 86.8259 44.039852) (xy 86.800363 43.911473) (xy 86.750272 43.790541)
 				(xy 86.677551 43.681706) (xy 86.584994 43.589149) (xy 86.476159 43.516428) (xy 86.390647 43.481008)

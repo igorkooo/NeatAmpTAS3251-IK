@@ -949,7 +949,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "output_jlpcb/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
