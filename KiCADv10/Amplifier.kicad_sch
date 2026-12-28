@@ -9913,9 +9913,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "100b6926-7ab3-4484-82bb-27b8b91355ef")
 		(property "Reference" "C94"
@@ -9951,7 +9951,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP154K310A01/431312.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX154K31D2KN15800_C504195.pdf"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9962,7 +9962,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:150nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "150nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9973,7 +9973,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434218"
+		(property "LCSC" "C504195"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9984,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP154K310A01"
+		(property "MPN" "MPX154K31D2KN15800"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9995,7 +9995,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10028,7 +10028,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP154K310A01"
+		(property "EasyEDA Device" "MPX154K31D2KN15800"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -14822,9 +14822,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "50979b5f-5e80-45ab-853f-59202ac53874")
 		(property "Reference" "C99"
@@ -14860,7 +14860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP224K310A08%2520THB/431330.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2002271211_KNSCHA-MPX224K31D2KN15800_C489084.pdf"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14871,7 +14871,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:220nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "220nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14882,7 +14882,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434236"
+		(property "LCSC" "C489084"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14893,7 +14893,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP224K310A08 THB"
+		(property "MPN" "MPX224K31D2KN15800"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14904,7 +14904,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14937,7 +14937,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP224K310A08 THB"
+		(property "EasyEDA Device" "MPX224K31D2KN15800"
 			(at 116.84 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -15567,9 +15567,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6221e15a-237e-48c2-956e-732834a14625")
 		(property "Reference" "C91"
@@ -15605,7 +15605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP224K310A08%2520THB/431330.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2002271211_KNSCHA-MPX224K31D2KN15800_C489084.pdf"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -15616,7 +15616,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:220nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "220nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -15627,7 +15627,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434236"
+		(property "LCSC" "C489084"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -15638,7 +15638,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP224K310A08 THB"
+		(property "MPN" "MPX224K31D2KN15800"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -15649,7 +15649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -15682,7 +15682,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP224K310A08 THB"
+		(property "EasyEDA Device" "MPX224K31D2KN15800"
 			(at 116.84 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16008,9 +16008,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b6bad7e-832e-4d58-8293-894d211607cf")
 		(property "Reference" "C89"
@@ -16046,7 +16046,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP684K310A01/431256.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX684K31E3KN15800_C504210.pdf"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16057,7 +16057,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:680nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "680nF ±10% 310VAC X2 metallized polypropylene, P=22.5mm (KNSCHA MPX)"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16068,7 +16068,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434162"
+		(property "LCSC" "C504210"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16079,7 +16079,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP684K310A01"
+		(property "MPN" "MPX684K31E3KN15800"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16090,7 +16090,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16123,7 +16123,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP684K310A01"
+		(property "EasyEDA Device" "MPX684K31E3KN15800"
 			(at 93.98 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -18088,9 +18088,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "92e8b156-6e1b-4513-aa7b-6ba6a6a938bb")
 		(property "Reference" "C95"
@@ -18126,7 +18126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP224K310A08%2520THB/431330.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2002271211_KNSCHA-MPX224K31D2KN15800_C489084.pdf"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18137,7 +18137,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:220nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "220nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18148,7 +18148,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434236"
+		(property "LCSC" "C489084"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18159,7 +18159,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP224K310A08 THB"
+		(property "MPN" "MPX224K31D2KN15800"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18170,7 +18170,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18203,7 +18203,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP224K310A08 THB"
+		(property "EasyEDA Device" "MPX224K31D2KN15800"
 			(at 116.84 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -19207,9 +19207,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0deca06-334d-44c1-9235-d24f28969ad9")
 		(property "Reference" "C90"
@@ -19245,7 +19245,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP154K310A01/431312.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX154K31D2KN15800_C504195.pdf"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19256,7 +19256,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:150nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "150nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19267,7 +19267,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434218"
+		(property "LCSC" "C504195"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19278,7 +19278,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP154K310A01"
+		(property "MPN" "MPX154K31D2KN15800"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19289,7 +19289,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19322,7 +19322,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP154K310A01"
+		(property "EasyEDA Device" "MPX154K31D2KN15800"
 			(at 105.41 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -20696,9 +20696,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9d6e5e4-b8fc-4103-b083-477a6b72f8fb")
 		(property "Reference" "C93"
@@ -20734,7 +20734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP684K310A01/431256.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX684K31E3KN15800_C504210.pdf"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20745,7 +20745,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:680nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "680nF ±10% 310VAC X2 metallized polypropylene, P=22.5mm (KNSCHA MPX)"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20756,7 +20756,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434162"
+		(property "LCSC" "C504210"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20767,7 +20767,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP684K310A01"
+		(property "MPN" "MPX684K31E3KN15800"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20778,7 +20778,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20811,7 +20811,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP684K310A01"
+		(property "EasyEDA Device" "MPX684K31E3KN15800"
 			(at 93.98 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22942,9 +22942,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d287b840-b40a-463d-b4ae-9bc4f802c785")
 		(property "Reference" "C102"
@@ -22980,7 +22980,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP154K310A01/431312.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX154K31D2KN15800_C504195.pdf"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -22991,7 +22991,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:150nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "150nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23002,7 +23002,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434218"
+		(property "LCSC" "C504195"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23013,7 +23013,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP154K310A01"
+		(property "MPN" "MPX154K31D2KN15800"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23024,7 +23024,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23057,7 +23057,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP154K310A01"
+		(property "EasyEDA Device" "MPX154K31D2KN15800"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -24348,9 +24348,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1df37a5-baf6-4765-a650-592125c9f861")
 		(property "Reference" "C97"
@@ -24386,7 +24386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP684K310A01/431256.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX684K31E3KN15800_C504210.pdf"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24397,7 +24397,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:680nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "680nF ±10% 310VAC X2 metallized polypropylene, P=22.5mm (KNSCHA MPX)"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24408,7 +24408,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434162"
+		(property "LCSC" "C504210"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24419,7 +24419,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP684K310A01"
+		(property "MPN" "MPX684K31E3KN15800"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24430,7 +24430,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24463,7 +24463,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP684K310A01"
+		(property "EasyEDA Device" "MPX684K31E3KN15800"
 			(at 93.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24495,9 +24495,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e27b2dd8-4b4d-4651-87a6-9e71a83d04e6")
 		(property "Reference" "C98"
@@ -24533,7 +24533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP154K310A01/431312.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX154K31D2KN15800_C504195.pdf"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24544,7 +24544,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:150nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "150nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24555,7 +24555,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434218"
+		(property "LCSC" "C504195"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24566,7 +24566,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP154K310A01"
+		(property "MPN" "MPX154K31D2KN15800"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24577,7 +24577,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24610,7 +24610,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP154K310A01"
+		(property "EasyEDA Device" "MPX154K31D2KN15800"
 			(at 105.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -25985,9 +25985,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f42406f5-99ef-43f3-97c9-2af5fb29e301")
 		(property "Reference" "C103"
@@ -26023,7 +26023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP224K310A08%2520THB/431330.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2002271211_KNSCHA-MPX224K31D2KN15800_C489084.pdf"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26034,7 +26034,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:220nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "220nF ±10% 310VAC X2 metallized polypropylene, P=15mm (KNSCHA MPX)"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26045,7 +26045,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434236"
+		(property "LCSC" "C489084"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26056,7 +26056,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP224K310A08 THB"
+		(property "MPN" "MPX224K31D2KN15800"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26067,7 +26067,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26100,7 +26100,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP224K310A08 THB"
+		(property "EasyEDA Device" "MPX224K31D2KN15800"
 			(at 116.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26279,9 +26279,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f802631b-af6e-4ff3-b5be-abd288f608a1")
 		(property "Reference" "C101"
@@ -26317,7 +26317,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MKP684K310A01/431256.html"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004091811_KNSCHA-MPX684K31E3KN15800_C504210.pdf"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26328,7 +26328,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitance:680nF Tolerance:±10% Tolerance:±10% Voltage(AC):310V Ratings:X2"
+		(property "Description" "680nF ±10% 310VAC X2 metallized polypropylene, P=22.5mm (KNSCHA MPX)"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26339,7 +26339,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C434162"
+		(property "LCSC" "C504210"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26350,7 +26350,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKP684K310A01"
+		(property "MPN" "MPX684K31E3KN15800"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26361,7 +26361,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jimson(智新)"
+		(property "Manufacturer" "KNSCHA"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -26394,7 +26394,7 @@
 				)
 			)
 		)
-		(property "EasyEDA Device" "MKP684K310A01"
+		(property "EasyEDA Device" "MPX684K31E3KN15800"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
