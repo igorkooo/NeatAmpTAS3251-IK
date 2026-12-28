@@ -34,7 +34,7 @@ on it, so **never apply one board's numbers to the other**. JLC limits below are
 before ordering.
 
 #### Main amp board: `NeatAmp.kicad_pcb` (+ `NeatAmp.kicad_dru`)
-- **Stack-up:** JLC04162H-7628, about 1.66 mm. **2 oz (0.07 mm) outer, 0.5 oz inner.**
+- **Stack-up:** JLC04162H-7628, about 1.66 mm. **2 oz (0.07 mm) outer, 1 oz inner.**
   - F.Cu: signals and power.
   - In1.Cu: solid GND plane, with an AGND island under the TAS3251 analog side.
   - In2.Cu: PVDD planes, 3V3 lanes (`3V3_LANE_*`) and GND pours.
