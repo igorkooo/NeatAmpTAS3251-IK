@@ -9,7 +9,7 @@
 		(company "zoomMediaPlus")
 	)
 	(lib_symbols)
-	(text "For PCB use:\nJLC04162H-7628 - sufficient\nJLC04162H-3313 - better"
+	(text "For PCB use:\nJLC041621-7628 (1.6 mm, 2 oz outer / 1 oz inner)"
 		(exclude_from_sim no)
 		(at 26.67 149.86 0)
 		(effects
@@ -20,7 +20,7 @@
 		)
 		(uuid "c97ad75b-f6de-420d-bc72-0097d74a3a69")
 	)
-	(text_box "JLC04162H-3313 - needs checking on JLPXB during order. Thin mid layers, 2oz outer Cu\nJLC041622-3313 - 2oz inner, 2oz outer Cu"
+	(text_box "Decided 2026-12-28: JLC041621-7628, ENIG, FR4 TG155.\nOrder settings: hw_review_2026-11-06.md, section E (JLCPCB ordering checklist)"
 		(exclude_from_sim no)
 		(at 25.4 149.86 0)
 		(size 91.44 17.78)

@@ -136,7 +136,7 @@ most important changes are listed below. Each links to the detailed finding.
 
 **Mechanical and PCB**
 
-- **KiCad 10** project, 4-layer JLC04162H-7628 stack-up with **2 oz outer copper** and matching design rules. → [V1.3-3](hw_review_2026-11-06.md#v13-3)
+- **KiCad 10** project, 4-layer JLC041621-7628 stack-up with **2 oz outer / 1 oz inner copper** and matching design rules. → [V1.3-3](hw_review_2026-11-06.md#v13-3)
 - Board **6 mm wider**: the output stage moved to the new edge.
 - **Proper heatsink** (ATS-TI1OP-1099-C1-R1, made for TI's TAS3251EVM), grounded through plated mounting holes. → [V1.3-1](hw_review_2026-11-06.md#v13-1)
 - 3.3 V supply connector CN5: screw terminal → JST XH 2-pin. → [V1.3-2](hw_review_2026-11-06.md#v13-2)
@@ -927,8 +927,8 @@ carries those pins.
 | Parameter | V1.3 | V1.0/V1.1 (built) |
 |---|---|---|
 | Layers | 4 | 4 |
-| Stack-up | **JLC04162H-7628**, ~1.66 mm | 1.6 mm |
-| Copper (outer / inner) | 2 oz / 0.5 oz | 2 oz / 1 oz |
+| Stack-up | **JLC041621-7628**, 1.6 mm | 1.6 mm |
+| Copper (outer / inner) | 2 oz / 1 oz | 2 oz / 1 oz |
 | Dimensions | **162.55 × 124.43 mm** | 155.45 × 134.33 mm |
 | Base material | FR-4, TG155 | same |
 | Colour / silkscreen | Blue / white | same |
