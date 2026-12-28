@@ -3,6 +3,7 @@
 **Started:** 2026-11-25 (power architecture in the main review); split into this file 2026-11-30
 **Scope:** KiCad 10 project `KiCADv10/DSP_Board/NeatAmp_DSP.kicad_pro` (ADAU1466 + XU316-1024-QF60B, rev 0.1), cross-checked against the datasheets in `Datasheets/`
 **Related:** main-board review [hw_review_2026-11-06.md](hw_review_2026-11-06.md) (CN6/CN7/CN8 on the main board, 3.3 V budget [P2-10](hw_review_2026-11-06.md#p2-10)); board overview [KiCADv10/DSP_Board/README.md](KiCADv10/DSP_Board/README.md)
+**Ordering:** JLC settings (stackup JLC04161H-7628, ENIG, 0.25 mm vias, USB 90 Ω impedance) and the parts that need Global Sourcing are in the main review, [E. JLCPCB ordering checklist](hw_review_2026-11-06.md#jlc-order).
 
 Item IDs: **D** = DSP board. The old IDs from the main review (A24, A27) are kept in brackets.
 
