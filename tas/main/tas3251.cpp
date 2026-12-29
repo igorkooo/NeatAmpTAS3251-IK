@@ -17,11 +17,11 @@ namespace tas {
 namespace {
 constexpr char kTag[] = "Tas3251";
 
-/** 8-bit hardware addresses from the hardware README ("ADR -> GND: 0x90,
- *  ADR -> 3.3V: 0x92"), shifted right to the 7-bit form the ESP-IDF I2C
- *  driver expects. */
-constexpr uint8_t kAddress7BitAdrLow = 0x90 >> 1;
-constexpr uint8_t kAddress7BitAdrHigh = 0x92 >> 1;
+/** 8-bit write addresses from the TAS3251 datasheet (SLASEG6C, Table 5-3:
+ *  ADR low = 0x94, ADR high = 0x96), shifted right to the 7-bit form the
+ *  ESP-IDF I2C driver expects (0x4A / 0x4B). */
+constexpr uint8_t kAddress7BitAdrLow = 0x94 >> 1;
+constexpr uint8_t kAddress7BitAdrHigh = 0x96 >> 1;
 
 constexpr int kI2cTimeoutMs = 1000;
 } // namespace

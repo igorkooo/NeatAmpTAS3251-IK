@@ -748,9 +748,9 @@ All runtime control is over I²C (400 kHz). The bus is shared with the ADAU1466 
 With a CN9/CN10 shunt removed, the corresponding line falls back to its default.
 On V1.3 that means **the amplifier stays off**, which is the safe state.
 
-**I²C address.** ADR low: 8-bit 0x90 (7-bit 0x48); ADR high: 0x92 (0x49). This is what
-the firmware uses (`tas/main/tas3251.cpp`). The datasheet check in the review noted 0x4A
-for ADR low. Confirm with an I²C scan at bring-up ([T13](hw_review_2026-11-06.md#hw-tests)).
+**I²C address.** ADR low: 7-bit 0x4A (8-bit 0x94); ADR high: 0x4B (0x96), from the datasheet
+(Table 5-3) and used by the firmware (`tas/main/tas3251.cpp`). Earlier versions used 0x48/0x49 by
+mistake. Confirm with an I²C scan ([T13](hw_review_2026-11-06.md#hw-tests)).
 
 #### What the ESP32-S3 controls via I²C
 
