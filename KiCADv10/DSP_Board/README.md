@@ -1,5 +1,11 @@
 # NeatAmp DSP board — ADAU1466 + XU316 (USB audio)
 
+<p align="center">
+  <img src="../../Pictures/DSP_V0.1_PCB_3D.png" width="420">
+  <img src="../../Pictures/DSP_V0.1_PCB_TOP.png" width="330">
+</p>
+<p align="center"><em>DSP board V0.1, KiCad 3D render (left) and top view (right)</em></p>
+
 A small 4-layer board stacked on the NeatAmp V1.3 main board. It carries:
 
 - **ADAU1466** (Analog Devices SigmaDSP): EQ, crossover, volume, ASRC, S/PDIF receiver.

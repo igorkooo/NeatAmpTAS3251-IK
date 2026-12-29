@@ -1,20 +1,59 @@
-# NeatAmp V1.0 / V1.1 boards — rework and tests
+# NeatAmp V1.0 – V1.2 (older versions)
 
-The five V1.0/V1.1 prototypes (EasyEDA Pro, built by JLCPCB) are used for firmware
-development and the first bench and listening tests. This document covers:
+<p align="center">
+  <img src="Pictures/V1.2_PCB_3D.png" width="800">
+</p>
+<p align="center"><em>V1.2 PCB (EasyEDA Pro). V1.0/V1.1 look the same apart from the routing.</em></p>
 
-1. [What to change on them](#1-changes-upgrading-v10v11-towards-v13) to bring them as close to V1.3 as possible.
-2. [What to test on them](#2-tests-on-v10v11-before-v13-is-finalised) before V1.3 is ordered, and which
-   result decides what in V1.3 (or pushes it to 2.0).
+Everything about the EasyEDA Pro revisions lives here. The current design, **V1.3 (KiCad 10)**, is
+described in the main [README.md](README.md).
 
-Main project README (V1.3): [README.md](README.md).
-Step-by-step soldering instructions: the
-[V1.0/V1.1 rework checklist](tas/README.md#hardware-v10v11-rework-checklist-before-first-power-up)
-in the firmware README. Full reasoning per finding: [hw_review_2026-11-06.md](hw_review_2026-11-06.md).
+The five V1.0/V1.1 prototypes (built by JLCPCB) are used for firmware development and the first
+bench and listening tests. V1.2 was laid out but never produced.
+
+## What to do with a V1.0/V1.1 board
+
+1. **Before every connection:** check CN1 polarity with a meter. Q1 is mounted the wrong way round,
+   so a reversed supply is **not** blocked. → [workaround](#not-possible-on-v10v11-work-around-instead)
+2. **Before the first power-up:** changes [1–4](#must-do-before-the-first-power-up) (free IO35–IO37,
+   EN pull-up, remove C1, fit shunts). Soldering steps:
+   [rework checklist A–B](tas/README.md#hardware-v10v11-rework-checklist-before-first-power-up).
+3. **Before full PVDD / high power:** change [5](#must-do-before-running-at-full-pvdd-and-high-power)
+   (1 µF PVDD bypass, rework A8). Until then stay at **20–24 V PVDD**, low volume.
+4. **To get V1.3 behaviour** (pop-free on/off, slow-blow fuse, SW2): changes
+   [6–9](#recommended-makes-the-board-behave-like-v13).
+5. **Optional audio swaps:** changes [10–12](#optional-audio-refinements-same-footprints).
+6. **Then run the tests** in [section 2](#2-tests-on-v10v11-before-v13-is-finalised): their results
+   decide open V1.3 values (C_START, inductors, film caps, R38).
+7. **Firmware:** V1.0/V1.1 keep the V1.2 pin map ([pin map](#esp32-s3-pin-map-v10v11-vs-v13)).
+
+Full reasoning per finding: [hw_review_2026-11-06.md](hw_review_2026-11-06.md).
 
 > Names in this document follow the **V1.0/V1.1 silkscreen** (U7, U10, U11, U13, U14, U15, H2,
-> TP9 …). The V1.3 names are in the README's
-> [rename table](README.md#whats-new-in-v13) (e.g. U14 → CN9, U15 → CN10, H2 → CN12).
+> TP9 …). The V1.3 names are in the [connector rename table](#connector-names-v10v12--v13)
+> (e.g. U14 → CN9, U15 → CN10, H2 → CN12).
+
+## Contents
+
+- [Version overview](#version-overview)
+- [1. Changes (upgrading V1.0/V1.1 towards V1.3)](#1-changes-upgrading-v10v11-towards-v13)
+- [2. Tests on V1.0/V1.1 before V1.3 is finalised](#2-tests-on-v10v11-before-v13-is-finalised)
+- [3. Hardware differences from V1.3](#3-hardware-differences-from-v13)
+- [4. Design files: EasyEDA Pro](#4-design-files-easyeda-pro)
+- [5. Revision history V1.0–V1.2](#5-revision-history-v10v12)
+
+---
+
+## Version overview
+
+| Version | Tool | State |
+|---|---|---|
+| V1.0 | EasyEDA Pro | 5 boards built (JLCPCB). Needs the rework below before use |
+| V1.1 | EasyEDA Pro | USB-C orientation fix. Same rework as V1.0 otherwise |
+| V1.2 | EasyEDA Pro | Layout done, DRC clean, **not produced**. Superseded by V1.3 |
+
+What changed from V1.2 to V1.3 (with links to each review finding):
+[What's new in V1.3](README.md#whats-new-in-v13).
 
 ---
 
@@ -124,3 +163,161 @@ These don't need V1.3 hardware and are easiest to develop on a reworked V1.0:
 
 Record results (scope shots, numbers) in the review under the matching T-number, and tick the
 item in its [open items summary](hw_review_2026-11-06.md#open-items).
+
+---
+
+## 3. Hardware differences from V1.3
+
+Details of V1.0–V1.2 hardware that the main README no longer describes.
+
+### Connector names (V1.0–V1.2 → V1.3)
+
+All connectors were renamed to CN in V1.3. V1.0–V1.2 silkscreen still shows the old names.
+
+| V1.0–V1.2 | V1.3 | Function |
+|---|---|---|
+| U7 | CN4 | Expansion, JST XH 6-pin |
+| U10 | CN7 | DSP control (I²C, reset, selfboot), JST XH 6-pin |
+| U11 | CN8 | I²S to/from DSP board, JST XH 6-pin |
+| U13 | — (R38) | PWM frequency header, replaced by one resistor |
+| U14 | CN9 | ESP32 ↔ TAS3251 control jumpers, 2×4 |
+| U15 | CN10 | Power-control jumpers, 2×4 |
+| H1 | CN11 | 4-pin header |
+| H2 | CN12 | Expansion header (2×12 → 2×7) |
+| H3 | CN13 | Oscillator sync (OSC_IOM/IOP) + SDOUT, 4-pin |
+| USBC1 | CN14 | USB-C |
+| — | CN6 | New in V1.3: DSP board power, JST XH 4-pin |
+
+### Parts that differ
+
+- **C1** (feed-forward cap on the 13.2 V buck U1): 10 nF on V1.0–V1.2, ~50× over TI's limit.
+  Remove it (change 3). V1.3: DNP. → [P0-5](hw_review_2026-11-06.md#p0-5)
+- **D3, D5, LED1, LED2 polarity:** pad 1 was on the wrong net for the LCSC parts. Check them with a
+  meter, [rework step A9](tas/README.md#a-rework-soldering-iron-board-unpowered).
+  → [A31](hw_review_2026-11-06.md#open-items)
+- **C25–C28:** silkscreen polarity was inverted on the original design. Resolved by using
+  non-polarised X7R ceramics.
+- **CLIP LED** had the same colour as FAULT (yellow in V1.3).
+
+### PWM frequency header U13
+
+V1.0/V1.1 set FREQ_ADJ with header U13 instead of R38: fit **exactly one** pair,
+3-4 / 5-6 / 7-8 = 10 / 20 / 30 kΩ = **600 / 500 / 450 kHz**; pair 1-2 = 3.3 V.
+Earlier versions of the README listed 768 / 576 / 384 kHz; the datasheet gives 600 / 500 / 450 kHz.
+
+### Test points removed in V1.3
+
+These exist on V1.0–V1.2 boards only. On V1.3, probe here instead:
+
+| Old TP | Net | Probe instead (V1.3) |
+|---|---|---|
+| TP9 | ESP32 EN | SW1 pin 2 pad |
+| TP10 / TP11 | TXD / RXD | H2 pin 3 / pin 5 |
+| TP12 | IO10 (SW2) | SW2 pin 1 pad |
+| TP18 | 12V_GVDD | TP3 |
+| TP19 | TAS_MUTE | U14 pin 2 |
+| TP20 / TP22 / TP24 / TP26 | OUTA+ / OUTA− / OUTB+ / OUTB− | output inductor THT pads |
+| TP25 | U12 AVDD | C80 pad on the bottom side |
+| TP27 | 5 V buck output (before D5) | C31–C35 pads |
+| TP28 / TP29 | TAS_FAULT / TAS_RESET | U14 pin 8 / pin 6 |
+| TP30 | PVDDLMQ | C2–C7 pads |
+
+### ESP32-S3 pin map (V1.0/V1.1 vs V1.3)
+
+V1.0/V1.1 boards (after rework) use the V1.2 firmware pin map. SK9822 LEDs are on IO8/IO9
+(bodge, data/clock) on V1.2 and reworked V1.0/V1.1.
+
+| GPIO | Module pin | V1.0/V1.1 (after rework) | V1.3 |
+|---|---|---|---|
+| IO0 | 27 | SDA | H2-8 (BOOT jumper) |
+| IO3 | 15 | H2-4 | SK9822 clock |
+| IO4 | 4 | U7 pin 3; PVDD sense if change 7 done | U7 pin 3 |
+| IO8 | 12 | SK9822 data (bodge) | PVDD_SENSE |
+| IO9 | 17 | SK9822 clock (bodge) | H2-6 |
+| IO10 | 18 | H2-10 (or SW2 if reworked) | SW2, R51 pull-up |
+| IO12 | 20 | ESP_TAS_ADR | H2-10 |
+| IO13 | 21 | H2 (spare) | ESP_TAS_ADR |
+| IO14 | 22 | H2 (spare) | DSP_SELFBOOT |
+| IO21 | 23 | H2 (spare) | SCL |
+| IO35–IO37 | 28–30 | must be freed (rework A1–A5) | not connected (Octal PSRAM) |
+| IO45 | 26 | SCL | H2-11 |
+| IO46 | 16 | H2-6 | SK9822 data |
+| IO47 | 24 | DSP_RESET | SDA |
+| IO48 | 25 | DSP_SELFBOOT | DSP_RESET |
+| EN | 3 | bodge 10 kΩ (rework A6) | R52 10 kΩ pull-up |
+
+All other pins are the same as in the main README's [pin map](README.md#esp32-s3-pin-map).
+I²C on IO0/IO45 is harmless on the N8R8 module; if a warm reset leaves the board in download
+mode, power-cycle it.
+
+### I²S test tone
+
+On V1.0/V1.1 a test tone can be patched from H2 to U11
+([I2S test tone](tas/README.md#i2s-test-tone-h2-to-u11-patch)). The V1.3 H2/CN12 no longer carries
+those pins.
+
+### PCB fabrication (as built)
+
+| Parameter | V1.0/V1.1 | V1.3 |
+|---|---|---|
+| Layers / thickness | 4, 1.6 mm | 4, 1.6 mm (JLC041621-7628) |
+| Copper (outer / inner) | 2 oz / 1 oz | 2 oz / 1 oz |
+| Dimensions | 155.45 × 134.33 mm | 162.55 × 124.43 mm |
+| Min via | 0.3 / 0.45 mm | 0.30 / 0.82 mm |
+| Other settings | TG155, ENIG, blue/white, plugged vias, flying probe | same |
+
+Heatsink: V1.0–V1.2 had a footprint that needed rework; V1.3 uses the ATS heatsink
+([V1.3-1](hw_review_2026-11-06.md#v13-1)).
+
+---
+
+## 4. Design files: EasyEDA Pro
+
+The V1.0–V1.2 revisions are in [`EasyEDA-Pro/`](EasyEDA-Pro/) (made with EasyEDA Pro
+V3.2.149, V1.2 with V3.2.209). To use the custom component library, link it into
+your EasyEDA Pro libraries directory and restart EasyEDA Pro:
+
+```bash
+# macOS / Linux
+cd ~/Documents/EasyEDA-Pro/libraries
+ln -s /path/to/NeatAmpTAS3251/EasyEDA-Pro/libraries/* .
+```
+
+```cmd
+:: Windows (Command Prompt as Administrator)
+cd %USERPROFILE%\EasyEDA-Pro\libraries
+mklink /D NeatAmpTAS3251-lib C:\path\to\NeatAmpTAS3251\EasyEDA-Pro\libraries
+```
+
+The library appears under `NeatAmpTAS3251-lib` in the **Libraries** panel.
+
+<p align="center">
+  <img src="Pictures/V1.2_PCB_TOP.png" width="800">
+</p>
+<p align="center"><em>V1.2 PCB, top view</em></p>
+
+---
+
+## 5. Revision history V1.0–V1.2
+
+### V1.2 (EasyEDA Pro, not produced)
+
+- **ESP32-S3 module pins 28/29/30 (IO35/IO36/IO37) no longer used.** On the N8R8 these
+  belong to the internal Octal PSRAM. V1.0/V1.1 used them for SW2/C51 and the status LEDs,
+  which corrupts PSRAM and crashes the firmware. LEDs moved to IO8/IO9, SW2 to IO10
+  with a new R51 pull-up.
+- PCB re-routed, DRC clean. Outline, connectors and heatsink area unchanged.
+
+### V1.1
+
+- ESP32 USB-C connector was rotated 180° on V1.0. Fixed.
+- JLCPCB production settings documented.
+
+### V1.0
+
+- First prototype, routed in EasyEDA Pro. 5 boards built by JLCPCB.
+
+### Known issues from the original design
+
+- Silkscreen polarity of C25–C28 was inverted. Resolved by using non-polarised X7R ceramics.
+- Heatsink footprint needed rework. Resolved in V1.3 with the ATS heatsink.
