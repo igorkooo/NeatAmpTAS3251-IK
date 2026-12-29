@@ -139,7 +139,7 @@ most important changes are listed below. Each links to the detailed finding.
 - **Proper heatsink** (ATS-TI1OP-1099-C1-R1, made for TI's TAS3251EVM), grounded through plated mounting holes. → [V1.3-1](hw_review_2026-11-06.md#v13-1)
 - 3.3 V supply connector CN5: screw terminal → JST XH 2-pin. → [V1.3-2](hw_review_2026-11-06.md#v13-2)
 - Test points reduced from 30 to 15, and all useful ones are reachable with the heatsink fitted. → [V1.3-5](hw_review_2026-11-06.md#v13-5)
-- H2 expansion header reduced from 2×12 to 2×7 (now CN12).
+- Expansion header reduced from 2×12 to 2×7 (H2 → CN12).
 - **All connectors renamed to CN** (U7 → CN4, U10 → CN7, U11 → CN8, U14 → CN9, U15 → CN10,
   H1/H2/H3 → CN11/CN12/CN13, USBC1 → CN14) and a new **CN6** for DSP board power. Full table:
   [connector names](README-V1.0-V1.2.md#connector-names-v10v12--v13).
@@ -219,7 +219,7 @@ Follow the bring-up order in the review's
 [HW tests and measurements](hw_review_2026-11-06.md#hw-tests):
 
 1. **Before power:** bottom parts fitted, heatsink grounded, CN1 polarity checked.
-2. **Digital side first:** power from USB-C (or 5 V on H2 pin 1) and flash the firmware.
+2. **Digital side first:** power from USB-C (or 5 V on CN12 pin 1) and flash the firmware.
 3. **First PVDD:** current-limited bench supply at 20–24 V. Check all rails on the [test points](#test-points).
 4. **Full 35 V:** inrush, PSU start-up, pop/click and output overshoot measurements.
 5. **Audio:** THD+N, frequency response, inductor comparison.
@@ -409,7 +409,7 @@ USB-C charger that advertises ≥ 1.5 A.
 #### Signal chain
 
 ```text
-I²S (U11) ─→ TAS3251 DAC ─ DAC_OUT± ─ 499 Ω ─┬─ 1 nF C0G (diff) ─┬─ 10 µF ─→ SPK_IN± ─→ power stage ─ 10 µH + film caps ─→ speaker
+I²S (CN8) ─→ TAS3251 DAC ─ DAC_OUT± ─ 499 Ω ─┬─ 1 nF C0G (diff) ─┬─ 10 µF ─→ SPK_IN± ─→ power stage ─ 10 µH + film caps ─→ speaker
                                               └─ 100 kΩ to AGND ──┘
 ```
 
@@ -441,10 +441,10 @@ positions directly behind pin 18:
 | 10 kΩ | **600 kHz** (default) | C25804 |
 | 20 kΩ | 500 kHz | C4184 |
 | 30 kΩ | 450 kHz | C22984 |
-| removed, R56 = 0 Ω | Target mode (external sync via H3) | C21189 |
+| removed, R56 = 0 Ω | Target mode (external sync via CN13) | C21189 |
 
 Change it only with the board unpowered, or at least with RESET_AMP low.
-OSC_IOM/OSC_IOP (pins 19/20) reach H3 through R39/R40 (22 Ω, **DNP**). Fit them only
+OSC_IOM/OSC_IOP (pins 19/20) reach CN13 through R39/R40 (22 Ω, **DNP**). Fit them only
 when syncing several boards.
 
 #### Output filter
@@ -731,17 +731,17 @@ All runtime control is over I²C (400 kHz). The bus is shared with the ADAU1466 
 |---|---|---|---|
 | SDA | **IO47** | 54 | R21 6.8 kΩ pull-up |
 | SCL | **IO21** | 53 | R22 6.8 kΩ pull-up |
-| RESET_AMP | IO42 (via U14 5-6) | 27, active low | R45 10 kΩ **pull-down**: in reset until the firmware releases it |
-| DAC_MUTE | IO1 (via U14 1-2) | 45, active low | R35 10 kΩ pull-down: muted |
-| /FAULT | IO41 (via U14 7-8) | 28, open drain | 10 kΩ pull-up, falling-edge IRQ, red LED |
-| /CLIP_OTW | IO2 (via U14 3-4) | 29, open drain | 10 kΩ pull-up, falling-edge IRQ, yellow LED |
-| ADR | **IO13** (via H2 13-14) | 46 | 10 kΩ pull-down |
-| ENABLE_12V | IO38 (via U15 7-8) | — (U2 EN) | R7 100 kΩ **pull-down**: GVDD off |
-| GOOD_13.2V | IO39 (via U15 5-6) | — (U1 PG) | |
-| ENABLE_3.3V | IO40 (via U15 3-4) | — (U5 EN) | 100 kΩ pull-up: analog 3.3 V on |
+| RESET_AMP | IO42 (via CN9 5-6) | 27, active low | R45 10 kΩ **pull-down**: in reset until the firmware releases it |
+| DAC_MUTE | IO1 (via CN9 1-2) | 45, active low | R35 10 kΩ pull-down: muted |
+| /FAULT | IO41 (via CN9 7-8) | 28, open drain | 10 kΩ pull-up, falling-edge IRQ, red LED |
+| /CLIP_OTW | IO2 (via CN9 3-4) | 29, open drain | 10 kΩ pull-up, falling-edge IRQ, yellow LED |
+| ADR | **IO13** (via CN12 13-14) | 46 | 10 kΩ pull-down |
+| ENABLE_12V | IO38 (via CN10 7-8) | — (U2 EN) | R7 100 kΩ **pull-down**: GVDD off |
+| GOOD_13.2V | IO39 (via CN10 5-6) | — (U1 PG) | |
+| ENABLE_3.3V | IO40 (via CN10 3-4) | — (U5 EN) | 100 kΩ pull-up: analog 3.3 V on |
 | PVDD_SENSE | **IO8** (ADC1_CH7) | — | R53 100 kΩ / R54 6.8 kΩ / C70 100 nF: 35 V → 2.23 V |
 
-With a U14/U15 shunt removed, the corresponding line falls back to its default.
+With a CN9/CN10 shunt removed, the corresponding line falls back to its default.
 On V1.3 that means **the amplifier stays off**, which is the safe state.
 
 **I²C address.** ADR low: 8-bit 0x90 (7-bit 0x48); ADR high: 0x92 (0x49). This is what
@@ -810,29 +810,29 @@ The detailed per-pin table is in the review ([pin map](hw_review_2026-11-06.md#p
 
 | GPIO | Module pin | V1.3 |
 |---|---|---|
-| IO0 | 27 | **H2-8 (BOOT: jumper to H2-7 GND)** |
-| IO1 | 39 | DAC_MUTE (U14 1-2) |
-| IO2 | 38 | /CLIP_OTW (U14 3-4) |
+| IO0 | 27 | **CN12-8 (BOOT: jumper to CN12-7 GND)** |
+| IO1 | 39 | DAC_MUTE (CN9 1-2) |
+| IO2 | 38 | /CLIP_OTW (CN9 3-4) |
 | IO3 | 15 | **SK9822 clock** (R17) |
-| IO4–IO7 | 4–7 | U7 pins 3–6 (XH 6-pin) |
+| IO4–IO7 | 4–7 | CN4 pins 3–6 (XH 6-pin) |
 | IO8 | 12 | **PVDD_SENSE** (ADC1_CH7) |
-| IO9 | 17 | **H2-6** |
+| IO9 | 17 | **CN12-6** |
 | IO10 | 18 | SW2, R51 pull-up |
-| IO11 | 19 | H2-12 |
-| IO12 | 20 | **H2-10** |
-| IO13 | 21 | **ESP_TAS_ADR** (H2 13-14) |
+| IO11 | 19 | CN12-12 |
+| IO12 | 20 | **CN12-10** |
+| IO13 | 21 | **ESP_TAS_ADR** (CN12 13-14) |
 | IO14 | 22 | **DSP_SELFBOOT** |
-| IO15–IO18 | 8–11 | H1 pins 1–4 |
+| IO15–IO18 | 8–11 | CN11 pins 1–4 |
 | IO19 / IO20 | 13 / 14 | USB D− / D+ |
 | IO21 | 23 | **SCL** |
 | IO35–IO37 | 28–30 | not connected (Octal PSRAM) |
-| IO38 | 31 | ENABLE_12V (U15 7-8) |
-| IO39 | 32 | GOOD_13.2V (U15 5-6) |
-| IO40 | 33 | ENABLE_3.3V (U15 3-4) |
-| IO41 | 34 | /FAULT (U14 7-8) |
-| IO42 | 35 | RESET_AMP (U14 5-6) |
-| IO43 / IO44 | 37 / 36 | TXD0 / RXD0 (H2-3 / H2-5) |
-| IO45 | 26 | **H2-11** |
+| IO38 | 31 | ENABLE_12V (CN10 7-8) |
+| IO39 | 32 | GOOD_13.2V (CN10 5-6) |
+| IO40 | 33 | ENABLE_3.3V (CN10 3-4) |
+| IO41 | 34 | /FAULT (CN9 7-8) |
+| IO42 | 35 | RESET_AMP (CN9 5-6) |
+| IO43 / IO44 | 37 / 36 | TXD0 / RXD0 (CN12-3 / CN12-5) |
+| IO45 | 26 | **CN12-11** |
 | IO46 | 16 | **SK9822 data** (R18) |
 | IO47 | 24 | **SDA** |
 | IO48 | 25 | **DSP_RESET** |
@@ -843,7 +843,7 @@ Firmware changes for V1.3: `SDA 0→47`, `SCL 45→21`, `DSP_RESET 47→48`,
 `PVDD_SENSE = 8`. The single source of truth is [`tas/main/tas_pins.h`](tas/main/tas_pins.h),
 currently still on the V1.2 map.
 
-#### H2 expansion header (V1.3, 2×7)
+#### CN12 expansion header (V1.3, 2×7)
 
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
@@ -855,7 +855,7 @@ currently still on the V1.2 map.
 | 11 | IO45 | 12 | IO11 |
 | 13 | TAS_ADR | 14 | ESP_TAS_ADR (jumper 13–14) |
 
-Strapping-pin rules: nothing on H2 may hold **IO0 low** at reset (download mode),
+Strapping-pin rules: nothing on CN12 may hold **IO0 low** at reset (download mode),
 and nothing may pull **IO45 high** at power-up if a module without PSRAM is ever fitted.
 
 #### ESP32-S3 software configuration
@@ -873,7 +873,7 @@ These must match the N8R8 module. They are seeded from
 
 ### I²S audio input
 
-The I²S connector U11 (JST XH, 6-pin) accepts audio from:
+The I²S connector CN8 (JST XH, 6-pin) accepts audio from:
 
 - an **SPDIF → I²S receiver module** (e.g. LHY Audio DIR9001, 24-bit / 96 kHz)
 - the **DSP board** (ADAU1466 + XU316 USB audio), see the [DSP board README](KiCADv10/DSP_Board/README.md)
@@ -1035,7 +1035,7 @@ See [README-V1.0-V1.2.md](README-V1.0-V1.2.md#5-revision-history-v10v12).
 ## Next versions: ideas
 
 - Ideal-diode OR instead of D3/D5: removes ~0.7 W of diode loss at full digital load and gives a true 5.0 V (then the SK9822 lines need a 5 V buffer) ([P2-3](hw_review_2026-11-06.md#p2-3), [P2-10](hw_review_2026-11-06.md#p2-10)).
-- A real BOOT button on IO0 instead of the H2 jumper ([P2-4](hw_review_2026-11-06.md#p2-4)).
+- A real BOOT button on IO0 instead of the CN12 jumper ([P2-4](hw_review_2026-11-06.md#p2-4)).
 - Wire the PSU's DC-OK contact to a GPIO as an early mains-off warning.
 - Enclosure: the supplied 3D shell has **not passed JLCPCB's manufacturing review** and
   needs a redesign before production. It is included for reference only.

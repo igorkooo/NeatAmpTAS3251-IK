@@ -212,14 +212,14 @@ These exist on V1.0–V1.2 boards only. On V1.3, probe here instead:
 | Old TP | Net | Probe instead (V1.3) |
 |---|---|---|
 | TP9 | ESP32 EN | SW1 pin 2 pad |
-| TP10 / TP11 | TXD / RXD | H2 pin 3 / pin 5 |
+| TP10 / TP11 | TXD / RXD | CN12 pin 3 / pin 5 |
 | TP12 | IO10 (SW2) | SW2 pin 1 pad |
 | TP18 | 12V_GVDD | TP3 |
-| TP19 | TAS_MUTE | U14 pin 2 |
+| TP19 | TAS_MUTE | CN9 pin 2 |
 | TP20 / TP22 / TP24 / TP26 | OUTA+ / OUTA− / OUTB+ / OUTB− | output inductor THT pads |
 | TP25 | U12 AVDD | C80 pad on the bottom side |
 | TP27 | 5 V buck output (before D5) | C31–C35 pads |
-| TP28 / TP29 | TAS_FAULT / TAS_RESET | U14 pin 8 / pin 6 |
+| TP28 / TP29 | TAS_FAULT / TAS_RESET | CN9 pin 8 / pin 6 |
 | TP30 | PVDDLMQ | C2–C7 pads |
 
 ### ESP32-S3 pin map (V1.0/V1.1 vs V1.3)
@@ -229,18 +229,18 @@ V1.0/V1.1 boards (after rework) use the V1.2 firmware pin map. SK9822 LEDs are o
 
 | GPIO | Module pin | V1.0/V1.1 (after rework) | V1.3 |
 |---|---|---|---|
-| IO0 | 27 | SDA | H2-8 (BOOT jumper) |
+| IO0 | 27 | SDA | CN12-8 (BOOT jumper) |
 | IO3 | 15 | H2-4 | SK9822 clock |
-| IO4 | 4 | U7 pin 3; PVDD sense if change 7 done | U7 pin 3 |
+| IO4 | 4 | U7 pin 3; PVDD sense if change 7 done | CN4 pin 3 |
 | IO8 | 12 | SK9822 data (bodge) | PVDD_SENSE |
-| IO9 | 17 | SK9822 clock (bodge) | H2-6 |
+| IO9 | 17 | SK9822 clock (bodge) | CN12-6 |
 | IO10 | 18 | H2-10 (or SW2 if reworked) | SW2, R51 pull-up |
-| IO12 | 20 | ESP_TAS_ADR | H2-10 |
+| IO12 | 20 | ESP_TAS_ADR | CN12-10 |
 | IO13 | 21 | H2 (spare) | ESP_TAS_ADR |
 | IO14 | 22 | H2 (spare) | DSP_SELFBOOT |
 | IO21 | 23 | H2 (spare) | SCL |
 | IO35–IO37 | 28–30 | must be freed (rework A1–A5) | not connected (Octal PSRAM) |
-| IO45 | 26 | SCL | H2-11 |
+| IO45 | 26 | SCL | CN12-11 |
 | IO46 | 16 | H2-6 | SK9822 data |
 | IO47 | 24 | DSP_RESET | SDA |
 | IO48 | 25 | DSP_SELFBOOT | DSP_RESET |
