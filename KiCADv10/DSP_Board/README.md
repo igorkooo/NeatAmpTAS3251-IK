@@ -1089,7 +1089,7 @@ State on 2026-12-21. The board is routed and DRC-clean apart from silkscreen.
 | 8 | **BOM fields:** every assembled part has an LCSC number; 115 parts have no `Manufacturer` field (wanted by the project rules, not needed by JLC) | Schematic fields | Optional |
 | 9 | **Fab files** into `jlcpcb_export/`:<br>• Gerbers + drill, zipped<br>• BOM (Comment, Designator, Footprint, LCSC)<br>• CPL (Designator, Mid X/Y, Layer, Rotation); check the rotations in JLC's viewer | Export | **Open** |
 | 10 | **Order options:** JLC04161H-7628, 1.6 mm, 1 oz / 0.5 oz, PCBA Standard (top side), ≥ 70 × 70 mm OK | Order | **Open** |
-| 11 | **Mechanics:** standoff height vs the C4 can and the CN7 XH plug under the board edge ([D1](../../hw_review_DSP_board.md#d1)); check against the main board 3D | Review | **Open** |
+| 11 | **Mechanics:** standoff height vs the C4 can and the CN7 XH plug under the board edge ([D1](../../hw_review_DSP_board.md#d1)); check against the main board 3D. Stack preview: `tools/assembly_3d.py --height 15 --height 20` (renders in `KiCADv10/assembly/`, cable plugs not modelled) | Review | **Open** |
 | 12 | Lowest drive strength and slow slew on XU_MCLK, U4_CLKOUT and the cable outputs; turn off unused outputs | Firmware / SigmaStudio | After assembly |
 | 13 | Bench tests for the first board ([D7](../../hw_review_DSP_board.md#d7)): rails, clocks at U4/U20 with a short ground spring, USB enumeration, I²S to the amp | Bench | After assembly |
 

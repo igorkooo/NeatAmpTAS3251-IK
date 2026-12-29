@@ -178,6 +178,10 @@ wrong way round) and stay at 20–24 V PVDD until the PVDD bypass rework (A8) is
   <img src="Pictures/DSP_V0.1_PCB_3D.png" width="420">
 </p>
 <p align="center"><em>DSP board V0.1, KiCad 3D render</em></p>
+<p align="center">
+  <img src="Pictures/Assembly_H15_iso.png" width="700">
+</p>
+<p align="center"><em>Both boards stacked on 15 mm standoffs (KiCad render from <code>KiCADv10/tools/assembly_3d.py</code>)</em></p>
 
 The ADAU1466 DSP and the XU316 USB audio interface sit on a separate 4-layer board stacked on
 the main board on five M3 standoffs. It connects through **CN6** (power from +13.2V), **CN7**
@@ -1013,6 +1017,12 @@ schematic (5 sheets), PCB, custom rules (`NeatAmp.kicad_dru`) and libraries.
 - A V1.3 schematic PDF will be exported once the layout is finished.
 
 Details: [KiCADv10/README.md](KiCADv10/README.md).
+
+**3D stack preview:** `python3 tools/assembly_3d.py --height 15 --height 20` (run in `KiCADv10/`)
+puts the DSP board on the main board with standoffs and screws, for any standoff height, and
+renders iso/front/left/right/top views into `KiCADv10/assembly/` (git-ignored). Open
+`assembly/NeatAmp_assembly_H15.kicad_pcb` in the PCB editor's 3D viewer (Alt+3) to orbit it.
+Cable plugs are not modelled, so check mated XH plugs under the DSP board by hand.
 
 ### EasyEDA Pro (V1.0–V1.2)
 

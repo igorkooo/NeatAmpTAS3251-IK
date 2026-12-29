@@ -141,3 +141,6 @@ EasyEDA-Pro/*_backup/
 **/jlcpcb/legacy-migration-report.json
 **/jlcpcb/.legacy-migration-report.lock
 KiCADv10/output_jlpcb/
+
+# Generated 3D stack preview (KiCADv10/tools/assembly_3d.py)
+KiCADv10/assembly/
