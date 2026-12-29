@@ -548,13 +548,13 @@ before the first power-up (details in
 | 2 | **IO35/IO36/IO37 (module pins 28/29/30) used on an N8R8 module** (V1.0 and V1.1, fixed in V1.2). These pins belong to the internal Octal PSRAM. SW2/C51 sit on IO35; the SK9822 LEDs hang off IO36/IO37 via R18/R17 | PSRAM corruption, firmware crashes | **Rework**: steps A1–A5 |
 | 3 | **ESP32 EN (CHIP_PU) has no pull-up**, only C48 1 µF + SW1 (review P0-1, all revisions) | EN floats: the ESP32 may not start, or resets at random | **Rework**: step A6 |
 | 4 | **I²C on strapping pins IO0 (SDA) / IO45 (SCL)** (review P0-2, all revisions) | If the module's eFuse doesn't override the IO45 strap, flash/PSRAM get 1.8 V and the board doesn't boot (no damage) | **Check**: step 11a |
-| 5 | **Inrush**: 3 × 2200 µF on PVDD behind fast-acting F1 (review P0-4) | Plugging into a stiff 36 V supply can blow F1 | **Procedure**: step 13 (current-limited supply). Optional rework: step P3 (time-lag fuse, as in V1.3) |
+| 5 | **Inrush**: 3 × 2200 µF on PVDD behind fast-acting F1 (review P0-4) | Plugging into a stiff 35 V supply can blow F1 | **Procedure**: step 13 (current-limited supply). Optional rework: step P3 (time-lag fuse, as in V1.3) |
 | 6 | **Q1 reverse-polarity FET is mounted the wrong way round** (source to input, drain to PVDD; review P0-6, fixed in the KiCad redraw) | Correct polarity works normally. A **reversed** supply is not blocked: Q1's body diode and D2 conduct and F1 must blow | **Procedure**: step 12a. Not reworkable on V1.0/V1.1 |
 | 7 | **RESET_AMP and ENABLE_12V default to "on"** (R45 10 kΩ and R7 100 kΩ pull **up** to 3.3 V; review P0-7, fixed in V1.3) | For the ~0.3 s while the ESP32 boots, GVDD turns on and the power stage leaves reset with no configuration. Then the firmware resets it again. You hear a click or two at switch-on | Optional rework: step P1 |
 | 8 | **No PVDD sense** (review P0-7, added in V1.3 on IO8) | At mains-off the firmware can't see PVDD falling, so the amp runs until GVDD collapses. You hear a thump at switch-off | Optional rework: step P2 (PVDD sense on IO4). Without it, use the soft-off procedure (step P4) |
 | 9 | **C1 = 10 nF feed-forward cap on U1** (13.2 V buck), about 50× over the LMQ66430 limit of ~180 pF (review P0-5, DNP from V1.3) | U1 may not set up for the 13.2 V divider at start-up (wrong GOOD_13.2V rail voltage), or its control loop may be unstable or oscillate | **Rework**: step A7 |
 | 10 | **No 1 µF ceramic at the TAS3251 PVDD pins 35/40** (nearest PVDD caps are 13–20 mm away; TAS3251 datasheet §8.3.1.2; fixed in V1.3 with C108/C109 on the bottom) | Output ringing at high PVDD and high power can exceed the SPK_OUT absolute maximum (50 V incl. peaks) and damage U12 | Bring-up at reduced PVDD and low volume is fine. **Before 35 V / high power**: rework step A8 |
-| 11 | **LED and OR-diode polarity uncertain** (review A31, fixed in V1.3). The V1 design files put pad 1 of the FAULT/CLIP LEDs and of the SS34 OR-diodes D3/D5 on the wrong net for the LCSC parts. For D3/D5 the board itself shows that the files were misread (it runs from 36 V, so D5 conducts U3 → +5V); for the LEDs nothing proves it either way | A reversed FAULT/CLIP LED never lights, so "red LED stays off" in step 13 means nothing. A reversed D5 would make the 5 V bench supply of step 7 back-feed U3 | **Check**: step A9 (meter, 2 minutes). Rework only what fails |
+| 11 | **LED and OR-diode polarity uncertain** (review A31, fixed in V1.3). The V1 design files put pad 1 of the FAULT/CLIP LEDs and of the SS34 OR-diodes D3/D5 on the wrong net for the LCSC parts. If TP4 (+5V) comes up from PVDD alone, D5 is right (U3 → +5V conducts); D3 and the LEDs need the meter check | A reversed FAULT/CLIP LED never lights, so "red LED stays off" in step 13 means nothing. A reversed D5 would make the 5 V bench supply of step 7 back-feed U3 | **Check**: step A9 (meter, 2 minutes). Rework only what fails |
 
 The board works at the correct input voltage once items 2, 3 and 9 are reworked
 and items 4 and 11 check out. Do item 10 before running at full PVDD and high power. Items 1, 5 and 6 are handled by procedure, not
@@ -563,7 +563,13 @@ function. Do the optional [pop-free rework](#optional-pop-free-rework-v13-equiva
 if the board is used for firmware development, so the power sequencing code
 behaves the same as on V1.3.
 
-Do all of the steps below **before connecting the 36 V supply**. On V1.1,
+**First power-up of a new board:** follow the
+[initial power-on test plan](../bring-up-V1.0-V1.1.md). It says which shunts to fit at each stage, when to solder the
+output inductors and when U12 needs cooling. The sections below are the detailed instructions it refers to.
+
+**Full PVDD is 35 V, not 36 V:** both bucks are rated for 36 V maximum recommended input. Start at 20–24 V.
+
+Do all of the steps below **before connecting the PVDD supply**. On V1.1,
 do sections A and B, then flash over USB-C instead of section C.
 
 #### A. Rework (soldering iron, board unpowered)
@@ -594,9 +600,10 @@ do sections A and B, then flash over USB-C instead of section C.
    recommends. Check: TP9 measures ~10 kΩ to 3.3V and does not beep to GND.
 7. **Remove C1** (10 nF, 0402), the feed-forward cap across R3 (100 kΩ)
    between U1 pin 11 (VOUT/FB) and +13.2V. Leave the pads empty. TI
-   specifies no feed-forward cap at 2.2 MHz. Leave **C23** (10 pF on U3, the
-   5 V buck) in place. Check: R3's two pads measure ~100 kΩ, not a short.
-   After the first 36 V power-up (section D), TP2 (+13.2V) should read
+   specifies no feed-forward cap at 2.2 MHz. **C23** (10 pF on U3, the 5 V
+   buck) was excluded from the BOM, so its pads are probably empty: don't fit
+   it. If it is there, it does no harm and can stay. Check: R3's two pads measure ~100 kΩ, not a short.
+   After the first PVDD power-up (section D), TP2 (+13.2V) should read
    **13.2 V ±2 %**.
 8. **Add a 1 µF PVDD bypass cap at each TAS3251 PVDD pin** (pin 40 =
    PVDD_A, pin 35 = PVDD_B). TI requires a 1 µF ceramic as close to each
@@ -634,9 +641,9 @@ do sections A and B, then flash over USB-C instead of section C.
    - **D5 (U3 → +5V) and D3 (USB → +5V):** red probe on the **+5V side**
      (TP4 or H2 pin 1), black on the other pad. Expect **OL** (blocking).
      Swap the probes: expect about 0.15–0.3 V (forward). The band on the
-     diode must be on the +5V side. The board already runs from 36 V, so D5
-     should pass; if it doesn't, turn it around before using the 5 V bench
-     supply of step 7. D3 only matters where USB-C power works (V1.1).
+     diode must be on the +5V side. Turn a reversed D5 around before using
+     the 5 V bench supply of step 7. D3 only matters where USB-C power works
+     (V1.1).
    - Note the result on the board. It also answers review test T15.
 
 #### Optional: SW2 on IO10 (V1.2 equivalent)
@@ -675,8 +682,9 @@ of these steps is needed for the board to work.
   - Alternative without removing R45: add a 1 kΩ from U14 pin 6 to GND
     instead (about 0.3 V idle level with R45). Check that this is below the
     TAS3251 RESET_AMP V_IL before relying on it.
-- **Check**, with 5 V only on H2 pin 1 and the shunts fitted, while holding
-  SW1 (ESP32 in reset):
+- **Check**, with 5 V only on H2 pin 1, the U14 shunts fitted and the U15 7-8
+  shunt **off** (see [section B](#b-shunts--jumpers)), while holding SW1
+  (ESP32 in reset):
   - U14 pin 6 < 0.4 V
   - U15 pin 8 < 0.4 V
 - After this, the amp **stays off when the U14 5-6 or U15 7-8 shunt is
@@ -698,8 +706,8 @@ PVDD (TP1) ──[100 kΩ]──┬── U7 pin 3 (IO4)
   is limited to < 0.4 mA.
 - Put the 6.8 kΩ and the 100 nF at the U7 end (on an XH plug or on the
   header's back side).
-- **Check**: with 36 V on CN1, U7 pin 3 reads about **2.29 V**
-  (PVDD × 6.8 / 106.8).
+- **Check**: U7 pin 3 reads PVDD × 6.8 / 106.8: about **1.53 V** at 24 V,
+  **2.23 V** at 35 V.
 - No zener or clamp is needed, see review P0-7.
 - Firmware: `TAS_PIN_PVDD_SENSE` = **GPIO_NUM_4** (ADC1_CH3) on reworked
   V1.0/V1.1, GPIO_NUM_8 (ADC1_CH7) on V1.3. See the TODO in
@@ -741,19 +749,32 @@ low, and never connect a tweeter without its crossover capacitor.
 | H2 | 13-14 | TAS_ADR ↔ IO12 | I2C address strap read |
 | U13 | 3-4 (exactly one pair) | FREQ_ADJ → 10 kΩ | 600 kHz PWM, the highest (default, see top-level README) |
 
-#### C. Flash the firmware first, without 36 V
+⚠️ **Never fit a shunt on U15 1-2** (shorts 3.3 V to GND) **or H2 1-2** (connects
++5V to 3.3 V). On U13, pair 1-2 ties FREQ_ADJ to 3.3 V; don't use it either.
+
+⚠️ **Leave U15 7-8 off whenever the board runs on 5 V only** (H2 pin 1 or USB-C, no
+PVDD). Without input voltage U1's power-good output isn't valid and R1 can pull
+GOOD_13.2V high. The firmware may then drive ENABLE_12V to 3.3 V while U2 has no
+input, which exceeds U2's EN ≤ IN + 0.4 V limit. Fit it for PVDD operation.
+
+⚠️ **Leave U14 5-6 off, with U14 pin 6 wired to GND, until the output inductors and a
+heatsink are fitted.** The current firmware releases RESET_AMP at the end of its
+start-up, and on boards without P1 the amp starts even without firmware. See
+[the test plan](../bring-up-V1.0-V1.1.md#why-reset_amp-must-be-held-low-without-firmware).
+
+#### C. Flash the firmware first, without PVDD
 
 6. **Rebuild with Octal PSRAM.** Delete the old `sdkconfig` and run
    `idf.py reconfigure build`. Check that `grep SPIRAM_MODE sdkconfig` shows
    `CONFIG_SPIRAM_MODE_OCT=y`.
 7. **Power the digital side only.** Connect a 5 V bench supply with a
    ~300 mA current limit: + to **H2 pin 1** (+5V), − to H2 pin 15/17/19/21-24
-   (GND).
+   (GND). **U15 7-8 shunt off** (section B).
    - +5V feeds the AP63203 3.3 V buck directly, and D5 blocks back-feed into
-     the 36 V buck (checked in step A9).
+     the 5 V buck U3 (checked in step A9).
    - This is the same state as the intended USB-C programming mode, so the
      TAS3251 output stage stays unpowered.
-   - Alternative: power from the main 36 V input as before, but only after
+   - Alternative: power from the main PVDD input (20–24 V), but only after
      sections A and B are done.
 8. **Wire a 3.3 V-logic UART adapter:**
    - adapter TXD → H2 pin 5 (RXD0)
@@ -782,8 +803,12 @@ low, and never connect a tweeter without its crossover capacitor.
 11. **Boot and check the log.** Press SW1 again (IO0 not grounded) and check
     the monitor output at 115200:
     - You should see `esp_psram: Found 8MB PSRAM device`.
-    - The status LED (if reworked) goes blue, then amber, because
-      GOOD_13.2V is absent without 36 V. That is expected.
+    - The status LED (if reworked) goes blue, then normally amber: start-up
+      stops because there is no PVDD. If GOOD_13.2V happens to read high, it
+      gets further and stops at the first I2C error, or even reaches green.
+      None of these is a fault at this stage.
+    - An I2C error at `MUTE_I2C` means the TAS3251 doesn't answer at 0x4A
+      (7-bit, ADR low). Check SDA/SCL and run an I2C scan.
     - If PSRAM init fails or the chip reboots in a loop, recheck step 6 and
       section A.
 
@@ -798,18 +823,21 @@ low, and never connect a tweeter without its crossover capacitor.
     note the board: SCL's pull-up on IO45 selects 1.8 V for flash/PSRAM at
     reset. If step 11 boots fine, the board is OK as it is.
 
-#### D. First 36 V power-up
+#### D. First PVDD power-up
+
+Do stages 1–2 of the [test plan](../bring-up-V1.0-V1.1.md) first: they check the
+rails without firmware.
 
 12. Remove the 5 V bench supply from H2 pin 1 and keep the UART monitor
-    connected.
+    connected. Fit the U15 7-8 shunt. Keep U14 5-6 off and U14 pin 6 on GND.
 
     12a. **Check the input polarity at CN1 with a meter before connecting**
-    (issue 6): pin 1 = **+36 V**, pin 2 = **GND**. On V1.0/V1.1 a reversed
+    (issue 6): pin 1 = **+PVDD**, pin 2 = **GND**. On V1.0/V1.1 a reversed
     supply is not blocked by Q1.
-13. Apply 36 V from a **current-limited** bench supply (e.g. 1–2 A limit)
+13. Apply **20 V** from a **current-limited** bench supply (300–500 mA limit)
     and turn the output on with the board already connected. The supply's
     current limit then charges the 6600 µF PVDD bulk capacitance gently
-    (issue 5). Do not hot-plug a stiff, unlimited 36 V supply until F1 is
+    (issue 5). Do not hot-plug a stiff, unlimited 35 V supply until F1 is
     replaced by a time-lag type. Expected result:
     - LED 0 goes blue → green.
     - The red D_FAULT LED stays off (meaningful only after step A9 showed
