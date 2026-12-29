@@ -132,3 +132,12 @@ Datasheets/XMS0021-XD-SWDAC-316-SCHEMATIC-1V1-A.pdf
 
 # EasyEDA Pro local backups
 EasyEDA-Pro/*_backup/
+
+# JLCPCB fabrication plugin outputs (regenerable). Keep jlcpcb/project.db:
+# it holds the plugin's LCSC part assignments / rotation settings.
+**/jlcpcb/gerber/
+**/jlcpcb/production_files/
+**/jlcpcb/*.zip
+**/jlcpcb/legacy-migration-report.json
+**/jlcpcb/.legacy-migration-report.lock
+KiCADv10/output_jlpcb/
