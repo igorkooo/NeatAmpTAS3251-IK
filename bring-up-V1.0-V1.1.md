@@ -242,7 +242,26 @@ thermometer reads bare metal far too low, so stick matt tape on the spot first.
 - **60–80 °C:** finish the measurement, then let it cool.
 - **Above 80 °C, or still rising after 10 minutes:** switch off. A small fan helps a lot.
 
-A small heatsink of about 10–15 °C/W adds roughly 20–30 °C at idle, so it is enough for stages 5–7 at low volume. It is
-not enough for long listening or high power.
+### What fits on V1.0
+
+Measured from the V1.2 placement file, relative to U12. V1.0/V1.1 should be the same, but **check on the board before buying**.
+
+| Mounting | Largest base | Limited by |
+|---|---|---|
+| Flat on U12 | **≈ 24 × 28 mm** (28 mm along the chip) | 1210 capacitors C62, C68, C17–C19 (up to 2.8 mm high, U12 is only ≈ 2.3 mm), header H3 |
+| Raised on a ≈ 2 mm copper or aluminium spacer (≈ 10 × 18 mm) | **≈ 47 × 37 mm**, almost all of it towards the ESP32 side | C54/C55, headers H3 and U13, C4 |
+
+The V1.3 heatsink (ATS-TI1OP-1099, 78 × 36 mm) **does not fit**: it hits C54/C55, H3, U13 and C40, and there are no holes for its screws.
+
+**Suggested:** Aavid 374124B00035G, 23 × 23 × 18 mm with adhesive tape, shifted about 1.5 mm away from C54/C55 so it clears C62.
+It covers TP21 and TP23, so do stage 2 first. The tape insulates, so add a GND wire to the heatsink.
+
+| Air | Heatsink | U12 while switching without audio, 24 V *(est.)* |
+|---|---|---|
+| Still | 23.4 °C/W | ≈ 65–75 °C: short sessions only |
+| Small fan (≈ 1 m/s) | 7.4 °C/W | ≈ 40 °C: fine for stages 5–7 at low volume |
+
+**Use a small fan with it from stage 5.** It is not enough for long listening, high power or 35 V. For those, use the raised
+version with a larger heatsink, or wait for V1.3. Parts: [mouser-order-list.md](mouser-order-list.md).
 
 The bucks, LDOs and D5 need no heatsink in any stage.
