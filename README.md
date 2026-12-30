@@ -578,6 +578,7 @@ so the speaker outputs stay on F.Cu with no via in the speaker path. PVDD drops 
 - **Bootstrap:** C72 (BST_A+) and C82 (BST_B−) sit right at pins 44/31, with their output pad on the A+ / B− lane.
   BST_A− and BST_B+ have to cross an output lane (the pairs 44–41 / 43–39 interleave). They go via (137.95, 84.82) /
   (137.95, 91.198) and a B.Cu track to C73/C83, which sit inside the A− / B+ lane at x 150.5 (BST pad on its own via).
+  Shorter option (C73/C83 on B.Cu behind the pins) kept on branch `option/bootstrap-c73-c83-bcu`, pending V1.0 test 14 → [A36](hw_review_2026-11-06.md#open-items).
 - **Bulk caps and inductors:** C54/C55 (2200 µF, Ø18 mm) sit at x 159, as close to the heatsink outline (x 149.4) as
   their courtyard allows. The inductor column L7–L14 is moved 3.9 mm left, up to the cap courtyards, which shortens
   every output lane by 3.9 mm. The A+/B− risers pass between the cap pads and the inductors, right of D5/C35/C104.
