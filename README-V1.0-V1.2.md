@@ -171,7 +171,10 @@ grounding and heatsink. Repeat those on the first V1.3 board.
 |---|---|---|---|---|
 | 11 | **Inrush** at mains switch-on with the real PSU: current probe on the supply input | T6, [P0-4](hw_review_2026-11-06.md#p0-4) | I²t ≪ 12 A²s (F1 derated) | F1 rating; NTC or soft-start → 2.0 if needed |
 | 12 | **UHP-500-36 start-up** into ~6600 µF | T7 | No hiccup | PSU choice / bulk capacitance |
-| 13 | **SPK_OUT overshoot** at the pins at 35 V and high power | T9, [V1.0 PVDD](hw_review_2026-11-06.md#v10-pvdd) | Peaks well below 50 V | Shows whether the hand-fitted 1 µF is enough here. V1.3 has its caps closer (C108/C109), so repeat it there |
+| 13 | **SPK_OUT overshoot** at the pins on **all four outputs** (A+, A−, B+, B−), at 35 V, 4 Ω, idle and high power. Probe at the pin/lane next to U12 with a ground spring to the nearest GND via (no long ground clip), scope ≥ 200 MHz. Record peak, undershoot, ringing frequency and decay, rising and falling edge | T9, [V1.0 PVDD](hw_review_2026-11-06.md#v10-pvdd) | Peaks well below 50 V (abs. max SPK_OUT; ~15 V headroom at 35 V), undershoot not far below −0.3 V | Shows whether the hand-fitted 1 µF is enough here. V1.3 has its caps closer (C108/C109, C85/C74), so repeat it there |
+| 14 | **A+ vs A− (B+ vs B−) edge comparison** from the shots of test 13: rise/fall time, overshoot, ringing | T9 | The two halves of a channel look alike | Whether the long BST loop of A− / B+ (C73/C83 out in the lane, ~26 mm vs ~3 mm for C72/C82) shows. If it does: move C73/C83 to B.Cu behind pins 43/32 in V1.3 |
+| 15 | **Bootstrap stress:** 20 Hz sine into 4 Ω, up to and into clipping, both channels | T9 | No BST UVP or other fault (/FAULT pin, fault register), no half-bridge dropouts on the scope | 33 nF BST value and the BST loop layout |
+| 16 | *Optional:* **near-field probe** sweep over U12, output lanes and inductors at idle and high power; repeat on V1.3 | — | V1.3 not worse than V1.0; no strong peaks in the AM band | EMC pre-check before a box build |
 
 ### C. Firmware to finish on V1.0/V1.1
 
