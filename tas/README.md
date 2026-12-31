@@ -705,7 +705,9 @@ PVDD (TP1) ──[100 kΩ]──┬── U7 pin 3 (IO4)
   divided voltage. If that wire chafes and shorts to something, the current
   is limited to < 0.4 mA.
 - Put the 6.8 kΩ and the 100 nF at the U7 end (on an XH plug or on the
-  header's back side).
+  header's back side). Use through-hole parts (¼ W resistors, radial
+  ceramic 100 nF 50 V X7R): solder both side by side between IO4 and GND and
+  cover them with heat-shrink. An SMD cap on THT legs cracks when the wires flex.
 - **Check**: U7 pin 3 reads PVDD × 6.8 / 106.8: about **1.53 V** at 24 V,
   **2.23 V** at 35 V.
 - No zener or clamp is needed, see review P0-7.

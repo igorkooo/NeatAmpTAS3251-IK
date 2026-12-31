@@ -99,11 +99,11 @@ UHP-500-36 to 35 V ([P0-5](hw_review_2026-11-06.md#p0-5)).
 | # | V1.3 change | What to do on V1.0/V1.1 | Steps |
 |---|---|---|---|
 | 8 | RESET_AMP / ENABLE_12V default off | 4.7 kΩ U15-8 → GND; remove R45 and add 10 kΩ U14-6 → GND | [P1](tas/README.md#optional-pop-free-rework-v13-equivalent) |
-| 9 | PVDD sense | 100 kΩ / 6.8 kΩ / 100 nF divider from TP1 to U7 pin 3 (**IO4** instead of IO8) | [P2](tas/README.md#optional-pop-free-rework-v13-equivalent) |
+| 9 | PVDD sense | 100 kΩ / 6.8 kΩ / 100 nF divider from TP1 to U7 pin 3 (**IO4** instead of IO8), all through-hole | [P2](tas/README.md#optional-pop-free-rework-v13-equivalent) |
 | 10 | F1 slow-blow | Replace F1 with 0452005.MRL (same footprint) | [P3](tas/README.md#optional-pop-free-rework-v13-equivalent) |
 | 11 | SW2 user button on IO10 | Cut the trace to IO35, wire SW2 to IO10, add a 10 kΩ pull-up | [SW2 on IO10](tas/README.md#optional-sw2-on-io10-v12-equivalent) |
 | 12 | R55 10 kΩ in series with U2 EN | Fit a **10 kΩ resistor in place of the U15 7-8 shunt**. For the pull-down, remove R7 and put 100 kΩ from U15-8 to GND. This **replaces** the ENABLE_12V half of change 8: with its 4.7 kΩ pull-down, EN would only reach about 1 V (U2 needs 2.0 V) | [P0-7](hw_review_2026-11-06.md#p0-7) |
-| 13 | More decoupling at U4 (C79, C110, C44 moved) | At U4: 100 nF 50 V directly across pins 3 (VIN) and 4 (GND), one more 10 µF in parallel with C38 (input) and one with C39 (output). 10 µF = C138687, the same part | [U4 check](hw_review_2026-11-06.md#p2-10-u4) |
+| 13 | More decoupling at U4 (C79, C110, C44 moved) | At U4: 100 nF 50 V **1206** laid over the package from pin 3 (VIN) to pin 4 (GND) (lead span 2.8 mm; an 0603 is too short), one more 10 µF in parallel with C38 (input) and one with C39 (output). 10 µF = C138687, the same part | [U4 check](hw_review_2026-11-06.md#p2-10-u4) |
 
 Without 8–10 the board works, but clicks at switch-on and thumps at switch-off.
 Mute before switching off the mains ([P4](tas/README.md#optional-pop-free-rework-v13-equivalent)),

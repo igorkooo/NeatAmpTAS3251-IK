@@ -6,6 +6,10 @@ Written 2026-12-30.
 **Status:** ✅ = part number taken from the project or confirmed in a listing. ⚠️ = standard part chosen from memory:
 check value, size and voltage on Mouser before ordering.
 
+**Sizes kept to a minimum:** hand-fitted SMD capacitors are all **1206** (1 µF, 100 nF, 10 nF, 22 nF) or **1210**
+(10 µF). Off-board bodges (PVDD sense divider, pull-ups/downs) are all **through-hole**: an SMD cap on THT legs is
+fiddly and cracks when the wires flex. Only the optional replacements (0402 / 0603) keep the size of the pads they replace.
+
 ## A. Order now: V1.0 bring-up
 
 First check what is already on your boards. L7–L14 were never in the V1.0 BOM. If JLCPCB also left out through-hole parts
@@ -22,8 +26,9 @@ First check what is already on your boards. L7–L14 were never in the V1.0 BOM.
 | Resistor 6.8 kΩ ¼ W THT | Yageo MFR-25FBF52-6K8 | PVDD sense (change 9) | 1 | 5 | ⚠️ |
 | Resistor 1 kΩ ¼ W THT | Yageo MFR-25FBF52-1K | Stage 2b test | 1 | 5 | ⚠️ |
 | Resistor 1 kΩ, 2–3 W | any | Discharging PVDD | – | 1 | – |
-| Capacitor 100 nF 50 V X7R 0603 | Murata GRM188R71H104KA93D | PVDD sense, U4 input | 2 | 10 | ⚠️ |
-| Capacitor 10 µF 50 V X7R 1210 | Samsung CL32B106KBJNNNE, or Murata GRM32ER71H106KA12L | U4 input and output (change 13) | 2 | 6 | ✅ Samsung (was out of stock) / ⚠️ Murata |
+| Capacitor 100 nF 50 V X7R **1206** | Yageo CC1206KRX7R9BB104 | U4 input (change 13): laid over U4 from pin 3 (VIN) to pin 4 (GND), lead span 2.8 mm | 1 | 5 | ⚠️ |
+| Capacitor 100 nF 50 V X7R **THT**, radial 2.54/5.08 mm | Kemet C320C104K5R5TA | PVDD sense divider (change 9), next to the 6.8 kΩ at U7 | 1 | 5 | ⚠️ |
+| Capacitor 10 µF 50 V X7R 1210 | Samsung CL32B106KBJNNNE, or Murata GRM32ER71H106KA12L | V1.0: stacked on C38 / C39 at U4 (change 13). **Also covers V1.3 C20 / C68** | 2 (+2 on V1.3) | **10**, V1.0 + V1.3 | ✅ Samsung (was out of stock) / ⚠️ Murata |
 | UART adapter, 3.3 V logic | any | Flashing V1.0 | – | 1 | – |
 | Wire 30 AWG, Kapton tape | any | Bodges | – | 1 each | – |
 
@@ -48,7 +53,7 @@ First check what is already on your boards. L7–L14 were never in the V1.0 BOM.
 
 | Part | Mouser search | For | Per board | Status |
 |---|---|---|---|---|
-| 10 nF 50 V X7R 0603 | Murata GRM188R71H103KA01D | C81 pop test (test 6) | 1 | ⚠️ |
+| 10 nF 50 V X7R **1206** | Yageo CC1206KRX7R9BB103 | C81 pop test (test 6): reaches across V1.0's 0603 pads. Same part as the V1.3 C81 alternative, order 5 for both | 1 | ⚠️ |
 | 1 µF 10 V 0402 | Murata GRM155R61A105KE15D | C61, C67 (change 14) | 2 | ⚠️ |
 | 499 Ω 0.1 % 0603 | Yageo RT0603BRD07499RL | R23–R26 (change 15) | 4 | ⚠️ |
 | 100 kΩ 0.1 % 0603 | Yageo RT0603BRD07100KL | R27–R30 (change 15) | 4 | ⚠️ |
@@ -66,8 +71,8 @@ JLCPCB assembles the top side, so only these are bought separately.
 | Output inductors | MA5172-AE | L8, L10, L12, L14 | 4 | 8 | **After test 8** on V1.0 confirms the type | ✅ |
 | 1 µF 100 V X7R 1206 | CL31B105KCHNFNE or CL31B105KCHNNNE | C80, C108, C109 | 3 | In the 15 above | Now | ✅ |
 | 22 nF 50 V X7R 1206 | Yageo CC1206KRX7R9BB223 (or the J version in the BOM) | C81 | 1 | 5 | After test 6 (22 or 10 nF) | ✅ / ⚠️ K version |
-| 10 nF 50 V X7R 1206 | Yageo CC1206KRX7R9BB103 | C81 alternative | 1 | 5 | After test 6 | ⚠️ |
-| 10 µF 50 V X7R 1210 | As in list A | C20, C68 | 2 | 6 | With the V1.3 order | ✅ |
+| 10 nF 50 V X7R 1206 | Yageo CC1206KRX7R9BB103 | C81 alternative | 1 | In the 5 of list A (optional) | After test 6 | ⚠️ |
+| 10 µF 50 V X7R 1210 | As in list A | C20, C68 | 2 | In the 10 of list A | With list A | ✅ |
 | JST XH plugs 4-pin and 6-pin, crimps | XHP-4, XHP-6, SXH-001T-P0.6 | DSP board cables CN6, CN7, CN8 | 2 + 4 + 32 | 4 + 8 + 80 | With the DSP board | ⚠️ |
 
 **Don't buy yet** the parts JLCPCB fits (TAS3251, LMQ66430, AP63203 …). Their stock plan is in the review,
